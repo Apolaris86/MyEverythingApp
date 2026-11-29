@@ -68,7 +68,7 @@ button{cursor:pointer}
 /* Shell */
 .app{display:grid;grid-template-columns:var(--nav-w) minmax(0,1fr);min-height:100%}
 .nav{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:4px;padding:20px 12px;border-right:1px solid var(--line);background:var(--surface)}
-.brand{display:flex;align-items:center;gap:10px;padding:4px 10px 18px;font-family:var(--f-head);font-weight:700;font-size:1.3rem;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:10px;padding:4px 10px 18px;overflow:hidden;white-space:nowrap;font-family:var(--f-head);font-weight:700;font-size:1.3rem;text-transform:uppercase}
 .brand-mark{width:30px;height:30px;flex:none;display:block}
 .brand-word{position:relative;text-transform:none;font-style:italic;font-weight:800;font-size:1.42rem;letter-spacing:-.005em;line-height:1;padding-bottom:5px;color:var(--brand-navy)}
 .brand-word .bw-every{color:var(--brand-orange)}
@@ -405,7 +405,9 @@ body[data-route="finance"]{background:var(--pk-bg)}
 /* Today: movers, news, calendar */
 .movers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .mv-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
-.mv-list li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:.9rem}
+.mv-list li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;align-items:baseline;font-size:.9rem}
+.mv-usd{text-align:right;white-space:nowrap}
+.mv-pct{text-align:right;min-width:4.2em;white-space:nowrap;font-weight:600}
 .mv-sym{font:600 .8rem var(--f-mono)}
 .mv-name{color:var(--muted);font-size:.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .news-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 22px}
@@ -417,6 +419,11 @@ body[data-route="finance"]{background:var(--pk-bg)}
 .news-sec a{color:var(--ink);text-decoration:none}
 .news-sec a:hover{color:var(--accent);text-decoration:underline}
 .cal-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.cal-day{display:flex;flex-direction:column;gap:4px}
+.cal-day + .cal-day{border-top:1px solid var(--line);padding-top:10px}
+.cal-dayhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cal-dayhead b{font:700 1.05rem var(--f-head);text-transform:uppercase;letter-spacing:.02em}
+.cal-dayhead .mono{font-size:.72rem}
 .cal-list li{display:grid;grid-template-columns:max-content minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
 .cal-list li:last-child{border-bottom:0}
 .cal-list li.past{opacity:.55}
@@ -442,6 +449,13 @@ year-of-knowing.yok{--yok-paper:#F3F4F6;--yok-card:#FFFFFF;--yok-ink:#121B28;--y
 .lt-next{font:700 1.25rem/1.2 var(--f-head)}
 .lt-bar{height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
 .lt-bar span{display:block;height:100%;background:var(--m, var(--accent));border-radius:99px}
+
+/* Hide-amounts buttons */
+.pk-headbtns{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pk-privacy{display:inline-flex;align-items:center;gap:6px}
+.pk-privacy[aria-pressed="true"]{background:var(--pk-blue-soft);border-color:var(--pk-blue);color:var(--pk-blue)}
+.privacy-mini{display:inline-flex;align-items:center;gap:5px;font-size:.8rem}
+.privacy-mini[aria-pressed="true"]{color:var(--accent)}
 
 /* Floating "now reading" player for lesson audio */
 #tts-dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom, 0px));z-index:40;display:flex;align-items:center;gap:8px;
@@ -480,7 +494,7 @@ year-of-knowing.yok{--yok-paper:#F3F4F6;--yok-card:#FFFFFF;--yok-ink:#121B28;--y
     <a href="#today" data-route="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Today</a>
     <a href="#training" data-route="training"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Training</a>
     <a href="#todo" data-route="todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>To Do</a>
-    <a href="#finance" data-route="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>PekFinance</a>
+    <a href="#finance" data-route="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>Portfolio</a>
     <a href="#learn" data-route="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg>Learn</a>
     <div class="spacer"></div>
     <div class="sync-chip s-off" id="sync-chip" role="status">Saved on this device</div>
@@ -780,13 +794,21 @@ const srcKind = () => pekBase() ? "pek" : fhKey() ? "finnhub" : "snapshot";
 
 /* --- numbers --- */
 const ccyFmt = {};
-function cur(n, ccy){ ccy = ccy || state.pf.ccy; if(n==null || !isFinite(n)) return "—"; const f = ccyFmt[ccy] || (ccyFmt[ccy] = new Intl.NumberFormat("en-US",{style:"currency",currency:ccy,minimumFractionDigits:2,maximumFractionDigits:2})); return f.format(ccy==="AUD" ? n*state.fx.aud : n); }
+// "Hide amounts" (per device): money values and share counts show as dots; percentages and market prices stay.
+const privacyOn = () => !!store.get("privacy", false);
+function cur(n, ccy){ ccy = ccy || state.pf.ccy; if(n==null || !isFinite(n)) return "—"; if(privacyOn()) return (ccy==="AUD" ? "A$" : "$") + "•••••"; const f = ccyFmt[ccy] || (ccyFmt[ccy] = new Intl.NumberFormat("en-US",{style:"currency",currency:ccy,minimumFractionDigits:2,maximumFractionDigits:2})); return f.format(ccy==="AUD" ? n*state.fx.aud : n); }
 function usd(n){ if(n==null || !isFinite(n)) return "—"; return cur(n, "USD"); }
-function signed(n, ccy){ if(n==null || !isFinite(n)) return "—"; return (n>0?"+":n<0?"−":"") + cur(Math.abs(n), ccy); }
+// Market price per share: public information, never hidden.
+function usdPrice(n){ if(n==null || !isFinite(n)) return "—"; return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:2,maximumFractionDigits:2}).format(n); }
+function pct1(n){ if(n==null || !isFinite(n)) return "—"; return (n>0?"+":n<0?"−":"") + Math.abs(n).toFixed(1) + "%"; }
+function signed(n, ccy){ if(n==null || !isFinite(n)) return "—"; if(privacyOn()) return cur(n, ccy); return (n>0?"+":n<0?"−":"") + cur(Math.abs(n), ccy); }
 function signedUsd(n){ return signed(n, "USD"); }
 function pctTxt(n){ if(n==null || !isFinite(n)) return "—"; return (n>0?"+":n<0?"−":"") + Math.abs(n).toFixed(2) + "%"; }
 const tone = n => n>0 ? "up" : n<0 ? "down" : "";
-const sharesTxt = n => Number.isInteger(n) ? String(n) : String(+n.toFixed(4));
+const sharesTxt = n => privacyOn() ? "•••" : Number.isInteger(n) ? String(n) : String(+n.toFixed(4));
+const ICON_EYE = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>';
+const ICON_EYE_OFF = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10.9 10.9 0 0 1 12 5c6.5 0 10 7 10 7a17.6 17.6 0 0 1-3.2 4.1M6.6 6.6C3.8 8.4 2 12 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>';
+const privacyBtn = cls => '<button type="button" class="'+cls+'" data-action="toggle-privacy" aria-pressed="'+privacyOn()+'">'+(privacyOn() ? ICON_EYE+' Show amounts' : ICON_EYE_OFF+' Hide amounts')+'</button>';
 
 function rowCalc(h){
   const q = state.quotes[h.symbol] || {};
@@ -987,9 +1009,9 @@ function renderFinance(){
       '<label>Avg cost (USD)<input type="number" id="he-avg" step="any" min="0" value="'+h.avg+'" required></label>'+
       '<button class="pk-btn sm" type="submit">Save</button><button class="pk-pill sm" type="button" data-action="pk-cancel-edit">Cancel</button>'+
       '<button class="pk-pill sm danger" type="button" data-action="pk-delete" data-id="'+h.id+'" id="pk-del-btn">Delete</button></form></td></tr>';
-    return '<tr><td class="l"><div class="pk-symrow"><span class="pk-sym">'+esc(h.symbol)+'</span><button type="button" class="pk-pen" data-action="pk-edit" data-id="'+h.id+'" aria-label="Edit '+esc(h.symbol)+'">'+ICON_EDIT+'</button></div><div class="pk-name">'+esc(h.name||"")+'</div></td>'+
+    return '<tr><td class="l"><div class="pk-symrow"><span class="pk-sym">'+esc(h.symbol)+'</span>'+(privacyOn() ? '' : '<button type="button" class="pk-pen" data-action="pk-edit" data-id="'+h.id+'" aria-label="Edit '+esc(h.symbol)+'">'+ICON_EDIT+'</button>')+'</div><div class="pk-name">'+esc(h.name||"")+'</div></td>'+
       '<td>'+sharesTxt(h.shares)+'</td><td>'+usd(h.avg)+'</td>'+
-      '<td>'+usd(r.price)+'<small class="'+tone(r.dayPct)+'">'+pctTxt(r.dayPct)+'</small></td>'+
+      '<td>'+usdPrice(r.price)+'<small class="'+tone(r.dayPct)+'">'+pctTxt(r.dayPct)+'</small></td>'+
       '<td class="pk-val">'+usd(r.value)+'</td>'+
       '<td class="'+tone(r.day)+'">'+signedUsd(r.day)+'<small>'+pctTxt(r.dayPct)+'</small></td>'+
       '<td class="'+tone(r.gain)+'">'+signedUsd(r.gain)+'<small>'+pctTxt(r.gainPct)+'</small></td></tr>';
@@ -1008,7 +1030,7 @@ function renderFinance(){
     : hist.err ? 'Couldn’t load price history: '+esc(hist.err)+'.' : '';
 
   view.innerHTML = '<div class="pek">'+
-    '<div class="pk-head"><div><h1>Investment portfolio</h1><div class="pk-feed">'+feedLine()+'</div></div><button type="button" class="pk-btn" data-action="pk-add">+ Add holding</button></div>'+
+    '<div class="pk-head"><div><h1>Investment portfolio</h1><div class="pk-feed">'+feedLine()+'</div></div><div class="pk-headbtns">'+privacyBtn("pk-pill pk-privacy")+(privacyOn() ? '' : '<button type="button" class="pk-btn" data-action="pk-add">+ Add holding</button>')+'</div></div>'+
     '<section class="pk-card">'+
       '<div class="pk-row between"><div><div class="pk-label">Total value</div><div class="pk-total">'+cur(t.value)+'</div><div class="pk-sub">≈ '+cur(t.value, other).replace(/^\$/, other==="USD"?"US$":"$")+'</div></div>'+
         '<div class="pk-seg" role="group" aria-label="Currency">'+["USD","AUD"].map(c => '<button type="button" data-action="pk-ccy" data-c="'+c+'" aria-pressed="'+(pf.ccy===c)+'">'+c+'</button>').join("")+'</div></div>'+
@@ -1096,8 +1118,9 @@ function openAddHolding(){
 
 /* ---------- Today: markets card, news, calendar ---------- */
 function moverLi(r){
-  return '<li><span class="mv-sym">'+esc(r.h.symbol)+'</span><span class="mv-name">'+esc(r.h.name||"")+'</span>'+
-    '<span class="num '+(r.dayPct>0?'pos':r.dayPct<0?'neg':'')+'">'+pctTxt(r.dayPct)+'</span></li>';
+  const t = r.dayPct>0 ? 'pos' : r.dayPct<0 ? 'neg' : '';
+  return '<li title="'+esc(r.h.name||"")+'"><span class="mv-sym">'+esc(r.h.symbol)+'</span>'+
+    '<span class="num mv-usd '+t+'">'+signedUsd(r.day)+'</span><span class="num mv-pct '+t+'">'+pct1(r.dayPct)+'</span></li>';
 }
 function todayPortfolioCard(){
   const rows = (state.pf.portfolios.investment||[]).map(rowCalc), t = pfTotals(rows);
@@ -1109,7 +1132,7 @@ function todayPortfolioCard(){
   const ytdTxt = ytd ? '<span class="v num '+(ytd.chg>=0?'pos':'neg')+'">'+signedUsd(ytd.chg)+'</span><span class="muted num" style="font-size:.8rem">'+pctTxt(ytd.pct)+'</span>'
     : '<span class="v num muted">'+(srcKind()==="pek" && !(state.hist.YTD && state.hist.YTD.err) ? '…' : '—')+'</span><span class="muted" style="font-size:.8rem">'+(srcKind()==="pek" ? (state.hist.YTD && state.hist.YTD.err ? 'History unavailable' : 'Loading') : 'Needs a price source')+'</span>';
   return '<div class="card" style="display:flex;flex-direction:column;gap:14px">'+
-    '<div class="row between"><span class="label">PekFinance · Markets today</span><a class="btn small ghost" href="#finance">Open portfolio</a></div>'+
+    '<div class="row between"><span class="label">Portfolio · Markets today</span><div class="row" style="gap:4px">'+privacyBtn("btn small ghost privacy-mini")+'<a class="btn small ghost" href="#finance">Open</a></div></div>'+
     '<div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr))">'+
       '<div class="stat"><span class="muted" style="font-size:.85rem">1D change</span><span class="v num '+(t.day>=0?'pos':'neg')+'">'+signedUsd(t.day)+'</span><span class="muted num" style="font-size:.8rem">'+pctTxt(t.dayPct)+'</span></div>'+
       '<div class="stat"><span class="muted" style="font-size:.85rem">YTD change</span>'+ytdTxt+'</div>'+
@@ -1168,34 +1191,44 @@ async function loadCal(force){
   if(!force && todayData.calDay===day && Date.now() - todayData.calAt < 5*60e3) return;
   todayData.calBusy = true;
   try{
-    const from = new Date(); from.setHours(0,0,0,0); const to = new Date(from); to.setDate(to.getDate()+1);
-    const list = await relayGet("/api/calendar?url=" + encodeURIComponent(u) + "&from=" + from.getTime() + "&to=" + to.getTime() + "&day=" + day);
-    todayData.cal = list; todayData.calErr = "";
+    // Today and tomorrow, one relay call per day (the relay expands one day at a time).
+    const dayCall = offset => {
+      const from = new Date(); from.setHours(0,0,0,0); from.setDate(from.getDate()+offset);
+      const to = new Date(from); to.setDate(to.getDate()+1);
+      return relayGet("/api/calendar?url=" + encodeURIComponent(u) + "&from=" + from.getTime() + "&to=" + to.getTime() + "&day=" + addDays(day, offset));
+    };
+    const [today, tomorrow] = await Promise.all([dayCall(0), dayCall(1)]);
+    todayData.cal = { today, tomorrow }; todayData.calErr = "";
   }catch(e){ todayData.calErr = /Failed to fetch|NetworkError|Load failed/i.test(e.message) ? "Couldn’t reach your calendar" : e.message; }
   todayData.calDay = day; todayData.calAt = Date.now(); todayData.calBusy = false; schedulePaint();
 }
 function hm(ms){ return new Date(ms).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"}); }
 function calendarCard(){
   loadCal();
-  const todoToday = new Set(state.todos.filter(t => !t.done && t.due===todayISO()).map(t => t.text.trim().toLowerCase()));
-  const events = (todayData.cal || []).filter(ev => !(ev.allDay && todoToday.has((ev.title||"").trim().toLowerCase())));
+  const t = todayISO(), tm = addDays(t, 1);
+  // All-day events with the same name as an open to-do due that day are already listed under To do.
+  const todoOn = d => new Set(state.todos.filter(x => !x.done && x.due===d).map(x => x.text.trim().toLowerCase()));
+  const keep = (list, d) => { const td = todoOn(d); return (list || []).filter(ev => !(ev.allDay && td.has((ev.title||"").trim().toLowerCase()))); };
+  const cal = todayData.cal && !Array.isArray(todayData.cal) ? todayData.cal : null;
+  const evToday = cal ? keep(cal.today, t) : [], evTomorrow = cal ? keep(cal.tomorrow, tm) : [];
   const configured = !!(state.settings.calendarUrl || "").trim();
+  const now = Date.now();
+  const list = (events, isToday) => '<ul class="cal-list">'+events.map(ev => {
+    const past = isToday && !ev.allDay && ev.end && ev.end < now, current = isToday && !ev.allDay && ev.start <= now && (!ev.end || ev.end > now);
+    return '<li class="'+(past?'past':'')+(current?' now':'')+'"><span class="cal-time num">'+(ev.allDay ? 'All day' : hm(ev.start)+(ev.end ? '–'+hm(ev.end) : ''))+'</span>'+
+      '<span class="cal-what"><b>'+esc(ev.title)+'</b>'+(ev.location ? '<small class="muted">'+esc(ev.location)+'</small>' : '')+'</span>'+(current?'<span class="pill next">Now</span>':'')+'</li>';
+  }).join("")+'</ul>';
+  const dayBlock = (label, iso, events, isToday) => '<div class="cal-day"><div class="cal-dayhead"><b>'+label+'</b><span class="muted mono">'+DOW_LONG[dowIndex(iso)]+' '+shortDate(iso)+'</span></div>'+
+    (events.length ? list(events, isToday) : '<p class="muted" style="margin:0;font-size:.88rem">Nothing in your calendar.</p>')+'</div>';
   let body;
-  if(!configured) body = '<p class="muted" style="margin:0">Show today’s Google Calendar events here. In Google Calendar on the web: Settings → your calendar → <b>Integrate calendar</b> → copy <b>Secret address in iCal format</b>, then paste it in Settings here.</p><button class="btn small" type="button" data-action="open-settings" style="align-self:flex-start">Add calendar</button>';
+  if(!configured) body = '<p class="muted" style="margin:0">Show today’s and tomorrow’s Google Calendar events here. In Google Calendar on the web: Settings → your calendar → <b>Integrate calendar</b> → copy <b>Secret address in iCal format</b>, then paste it in Settings here.</p><button class="btn small" type="button" data-action="open-settings" style="align-self:flex-start">Add calendar</button>';
   else if(!relayBase()) body = '<p class="muted" style="margin:0">The calendar comes through your price relay. Set it in Settings → Price source address.</p>';
-  else if(todayData.calErr && !todayData.cal) body = '<p class="muted" style="margin:0">'+esc(todayData.calErr)+'</p>';
-  else if(!todayData.cal || todayData.calDay!==todayISO()) body = '<p class="muted" style="margin:0">Loading today’s events…</p>';
-  else if(!events.length) body = '<p class="muted" style="margin:0">'+(todayData.cal.length ? 'Only today’s to-dos are in your calendar.' : 'Nothing in your calendar today.')+'</p>';
-  else {
-    const now = Date.now();
-    body = '<ul class="cal-list">'+events.map(ev => {
-      const past = !ev.allDay && ev.end && ev.end < now, current = !ev.allDay && ev.start <= now && (!ev.end || ev.end > now);
-      return '<li class="'+(past?'past':'')+(current?' now':'')+'"><span class="cal-time num">'+(ev.allDay ? 'All day' : hm(ev.start)+(ev.end ? '–'+hm(ev.end) : ''))+'</span>'+
-        '<span class="cal-what"><b>'+esc(ev.title)+'</b>'+(ev.location ? '<small class="muted">'+esc(ev.location)+'</small>' : '')+'</span>'+(current?'<span class="pill next">Now</span>':'')+'</li>';
-    }).join("")+'</ul>';
-  }
+  else if(todayData.calErr && !cal) body = '<p class="muted" style="margin:0">'+esc(todayData.calErr)+'</p>';
+  else if(!cal || todayData.calDay!==t) body = '<p class="muted" style="margin:0">Loading your calendar…</p>';
+  else body = dayBlock("Today", t, evToday, true) + dayBlock("Tomorrow", tm, evTomorrow, false);
+  const total = evToday.length + evTomorrow.length;
   return '<div class="card" style="display:flex;flex-direction:column;gap:12px">'+
-    '<div class="row between"><span class="label">Today’s calendar</span>'+(configured && todayData.cal ? '<span class="pill num">'+events.length+' event'+(events.length===1?'':'s')+'</span>' : '')+'</div>'+body+'</div>';
+    '<div class="row between"><span class="label">Calendar</span>'+(configured && cal ? '<span class="pill num">'+evToday.length+' today · '+evTomorrow.length+' tomorrow</span>' : '')+'</div>'+body+'</div>';
 }
 
 /* ---------- cloud sync (Supabase): to-dos, training, portfolio and settings follow your account ---------- */
@@ -1687,6 +1720,9 @@ async function yokMount(){
   ["yok-progress","yok-month","yok-ready","yok-import"].forEach(n => el.addEventListener(n, () => { yok.summaryAt = 0; yokLoadSummary(); }));
   el.addEventListener("yok-error", e => { const er = e.detail && e.detail.error; if(er && /Sign in/.test(er.message||"")) toast("Sign in under Settings to generate lessons"); });
   learnHost.querySelector(".yok-slot").appendChild(el);
+  // Use the page's width: the component caps itself at 640px.
+  const wide = document.createElement("style"); wide.textContent = ".wrap{max-width:1180px !important;padding-left:24px;padding-right:24px} @media (max-width:600px){.wrap{padding-left:14px;padding-right:14px}}";
+  el.shadowRoot.appendChild(wide);
   ttsWire();
 }
 // Called when someone signs in or out: upload what this device saved, then reload from the right place.
@@ -1903,7 +1939,7 @@ function openSettings(){
     accountHTML()+'<div style="border-top:1px solid var(--line)"></div>'+
     '<label class="field"><span class="label">Race name</span><input type="text" id="set-race-name" value="'+esc(s.raceName)+'"></label>'+
     '<label class="field"><span class="label">Race date</span><input type="date" id="set-race-date" value="'+s.raceDate+'"><span class="muted" style="font-size:.8rem">The 26-week plan counts back from this date (Sunday of week 26).</span></label>'+
-    '<div style="border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:12px"><span class="label">PekFinance prices</span>'+
+    '<div style="border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:12px"><span class="label">Portfolio prices</span>'+
     '<label class="field"><span class="label">Price source address</span><input type="url" id="set-finance-url" placeholder="https://your-app.vercel.app" value="'+esc(s.financeUrl||"")+'"><span class="muted" style="font-size:.8rem">Your MyEverythingApp price relay (Cloudflare Worker), or ThePekFinance. Must allow requests from this site.</span></label>'+
     '<label class="field"><span class="label">Google Calendar secret address (iCal)</span><input type="url" id="set-calendar" placeholder="https://calendar.google.com/calendar/ical/…/basic.ics" value="'+esc(s.calendarUrl||"")+'"><span class="muted" style="font-size:.8rem">Google Calendar on the web → Settings → your calendar → Integrate calendar → Secret address in iCal format. Read-only; keep it private.</span></label>'+
     '<label class="field"><span class="label">Finnhub API key (optional)</span><input type="password" id="set-finnhub" autocomplete="off" value="'+esc(s.finnhubKey||"")+'"><span class="muted" style="font-size:.8rem">Adds real-time US trades. Stored only in this browser.</span></label></div>'+
@@ -1969,6 +2005,7 @@ document.addEventListener("click", e => {
       if(!resetArmed){ resetArmed = true; el.textContent = "Tap again to delete"; setTimeout(()=>{ resetArmed=false; const b=document.getElementById("pk-del-btn"); if(b) b.textContent="Delete"; }, 4000); break; }
       resetArmed = false; state.pf.portfolios[state.pf.active] = pfHoldings().filter(h=>h.id!==el.dataset.id); state.ui.editHolding = null; save("pf"); render(); toast("Holding deleted"); break;
     case "pk-add": openAddHolding(); break;
+    case "toggle-privacy": store.set("privacy", !privacyOn()); state.ui.editHolding = null; render(); toast(privacyOn() ? "Amounts hidden" : "Amounts shown"); break;
     case "open-settings": openSettings(); break;
     case "sign-in": doAuth("in"); break;
     case "sign-up": doAuth("up"); break;
