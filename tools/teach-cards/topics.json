@@ -1,0 +1,2557 @@
+[
+ {
+  "day": 0,
+  "date": "2026-11-30",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do koalas sleep almost all day?"
+ },
+ {
+  "day": 1,
+  "date": "2026-12-01",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have eyebrows?"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-02",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why do magnets stick to the fridge but not the table?"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-03",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does the Moon change shape?"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-04",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Mikulás: why do Hungarian children put their boots in the window on 6 December?"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-05",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a rainbow with a glass of water"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-06",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes someone a good friend?"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-07",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do bees make honey?"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-08",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need to sleep?"
+ },
+ {
+  "day": 9,
+  "date": "2026-12-09",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a straw work?"
+ },
+ {
+  "day": 10,
+  "date": "2026-12-10",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is the sky blue?"
+ },
+ {
+  "day": 11,
+  "date": "2026-12-11",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do children in Japan go to school?"
+ },
+ {
+  "day": 12,
+  "date": "2026-12-12",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper aeroplane: why does it fly?"
+ },
+ {
+  "day": 13,
+  "date": "2026-12-13",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What can you do when you feel angry?"
+ },
+ {
+  "day": 14,
+  "date": "2026-12-14",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do cicadas sing so loudly in summer?"
+ },
+ {
+  "day": 15,
+  "date": "2026-12-15",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need sunscreen?"
+ },
+ {
+  "day": 16,
+  "date": "2026-12-16",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why does ice melt?"
+ },
+ {
+  "day": 17,
+  "date": "2026-12-17",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does the sun stay up so late in summer?"
+ },
+ {
+  "day": 18,
+  "date": "2026-12-18",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Advent in Hungary: what is an adventi koszorú?"
+ },
+ {
+  "day": 19,
+  "date": "2026-12-19",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Freeze a toy in ice and rescue it"
+ },
+ {
+  "day": 20,
+  "date": "2026-12-20",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Why is it nice to say thank you?"
+ },
+ {
+  "day": 21,
+  "date": "2026-12-21",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Do reindeer really live where it snows?"
+ },
+ {
+  "day": 22,
+  "date": "2026-12-22",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why does my tummy rumble?"
+ },
+ {
+  "day": 23,
+  "date": "2026-12-23",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do fairy lights light up?"
+ },
+ {
+  "day": 24,
+  "date": "2026-12-24",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is Christmas hot in Australia but snowy in Hungary?"
+ },
+ {
+  "day": 25,
+  "date": "2026-12-25",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people celebrate Christmas around the world? (Jézuska in Hungary)"
+ },
+ {
+  "day": 26,
+  "date": "2026-12-26",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper snowflake"
+ },
+ {
+  "day": 27,
+  "date": "2026-12-27",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How does it feel to give a present?"
+ },
+ {
+  "day": 28,
+  "date": "2026-12-28",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do kangaroos carry their babies?"
+ },
+ {
+  "day": 29,
+  "date": "2026-12-29",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need to drink water?"
+ },
+ {
+  "day": 30,
+  "date": "2026-12-30",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do fireworks make colours?"
+ },
+ {
+  "day": 31,
+  "date": "2026-12-31",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does a new year start on 1 January?"
+ },
+ {
+  "day": 32,
+  "date": "2027-01-01",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do Hungarians eat lentils on New Year's Day?"
+ },
+ {
+  "day": 33,
+  "date": "2027-01-02",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a wish jar for the new year"
+ },
+ {
+  "day": 34,
+  "date": "2027-01-03",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What would you like to get better at this year?"
+ },
+ {
+  "day": 35,
+  "date": "2027-01-04",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do sharks keep swimming?"
+ },
+ {
+  "day": 36,
+  "date": "2027-01-05",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we sweat when it's hot?"
+ },
+ {
+  "day": 37,
+  "date": "2027-01-06",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why do some things float and others sink?"
+ },
+ {
+  "day": 38,
+  "date": "2027-01-07",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Where does rain come from?"
+ },
+ {
+  "day": 39,
+  "date": "2027-01-08",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people live in the desert?"
+ },
+ {
+  "day": 40,
+  "date": "2027-01-09",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Float-or-sink game in the bath or sink"
+ },
+ {
+  "day": 41,
+  "date": "2027-01-10",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does being brave mean?"
+ },
+ {
+  "day": 42,
+  "date": "2027-01-11",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do baby turtles find the sea?"
+ },
+ {
+  "day": 43,
+  "date": "2027-01-12",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do some people have freckles?"
+ },
+ {
+  "day": 44,
+  "date": "2027-01-13",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a fan keep us cool?"
+ },
+ {
+  "day": 45,
+  "date": "2027-01-14",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why are there waves in the sea?"
+ },
+ {
+  "day": 46,
+  "date": "2027-01-15",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Who lives in Antarctica?"
+ },
+ {
+  "day": 47,
+  "date": "2027-01-16",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a foil boat: how many coins can it carry?"
+ },
+ {
+  "day": 48,
+  "date": "2027-01-17",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What is patience?"
+ },
+ {
+  "day": 49,
+  "date": "2027-01-18",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why are flamingos pink?"
+ },
+ {
+  "day": 50,
+  "date": "2027-01-19",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How do our ears hear?"
+ },
+ {
+  "day": 51,
+  "date": "2027-01-20",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a mirror work?"
+ },
+ {
+  "day": 52,
+  "date": "2027-01-21",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a heatwave?"
+ },
+ {
+  "day": 53,
+  "date": "2027-01-22",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What do children eat for breakfast around the world?"
+ },
+ {
+  "day": 54,
+  "date": "2027-01-23",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a cup-and-string telephone"
+ },
+ {
+  "day": 55,
+  "date": "2027-01-24",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can you tell when someone is sad?"
+ },
+ {
+  "day": 56,
+  "date": "2027-01-25",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How does a platypus find food with its eyes closed?"
+ },
+ {
+  "day": 57,
+  "date": "2027-01-26",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we lose our baby teeth?"
+ },
+ {
+  "day": 58,
+  "date": "2027-01-27",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a zip work?"
+ },
+ {
+  "day": 59,
+  "date": "2027-01-28",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is the sea salty?"
+ },
+ {
+  "day": 60,
+  "date": "2027-01-29",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Who were the first people to live in Australia?"
+ },
+ {
+  "day": 61,
+  "date": "2027-01-30",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Paint a rock with a happy face"
+ },
+ {
+  "day": 62,
+  "date": "2027-01-31",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How do you feel about starting a new school year?"
+ },
+ {
+  "day": 63,
+  "date": "2027-02-01",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do cats purr?"
+ },
+ {
+  "day": 64,
+  "date": "2027-02-02",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we yawn?"
+ },
+ {
+  "day": 65,
+  "date": "2027-02-03",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a pencil write?"
+ },
+ {
+  "day": 66,
+  "date": "2027-02-04",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What are shooting stars?"
+ },
+ {
+  "day": 67,
+  "date": "2027-02-05",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do people celebrate Lunar New Year with red and dragons?"
+ },
+ {
+  "day": 68,
+  "date": "2027-02-06",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper lantern"
+ },
+ {
+  "day": 69,
+  "date": "2027-02-07",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we help a new kid feel welcome?"
+ },
+ {
+  "day": 70,
+  "date": "2027-02-08",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do spiders make webs?"
+ },
+ {
+  "day": 71,
+  "date": "2027-02-09",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have fingerprints?"
+ },
+ {
+  "day": 72,
+  "date": "2027-02-10",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a bike move?"
+ },
+ {
+  "day": 73,
+  "date": "2027-02-11",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do we see lightning before we hear thunder?"
+ },
+ {
+  "day": 74,
+  "date": "2027-02-12",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is Farsang, and why do people wear masks in Mohács?"
+ },
+ {
+  "day": 75,
+  "date": "2027-02-13",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper mask for Farsang"
+ },
+ {
+  "day": 76,
+  "date": "2027-02-14",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Is it okay to make mistakes?"
+ },
+ {
+  "day": 77,
+  "date": "2027-02-15",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do zebras have stripes?"
+ },
+ {
+  "day": 78,
+  "date": "2027-02-16",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does our nose smell things?"
+ },
+ {
+  "day": 79,
+  "date": "2027-02-17",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why are bubbles round?"
+ },
+ {
+  "day": 80,
+  "date": "2027-02-18",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does the wind blow?"
+ },
+ {
+  "day": 81,
+  "date": "2027-02-19",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people say hello around the world?"
+ },
+ {
+  "day": 82,
+  "date": "2027-02-20",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make giant bubbles"
+ },
+ {
+  "day": 83,
+  "date": "2027-02-21",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does it mean to share?"
+ },
+ {
+  "day": 84,
+  "date": "2027-02-22",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How does a caterpillar turn into a butterfly?"
+ },
+ {
+  "day": 85,
+  "date": "2027-02-23",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we blink?"
+ },
+ {
+  "day": 86,
+  "date": "2027-02-24",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why do wheels make things easier to move?"
+ },
+ {
+  "day": 87,
+  "date": "2027-02-25",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a cloud made of?"
+ },
+ {
+  "day": 88,
+  "date": "2027-02-26",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What languages do people speak in Australia?"
+ },
+ {
+  "day": 89,
+  "date": "2027-02-27",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a pinwheel that spins in the wind"
+ },
+ {
+  "day": 90,
+  "date": "2027-02-28",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How do you say sorry well?"
+ },
+ {
+  "day": 91,
+  "date": "2027-03-01",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do some leaves change colour in autumn?"
+ },
+ {
+  "day": 92,
+  "date": "2027-03-02",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we shiver when we're cold?"
+ },
+ {
+  "day": 93,
+  "date": "2027-03-03",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a torch work?"
+ },
+ {
+  "day": 94,
+  "date": "2027-03-04",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do we have seasons?"
+ },
+ {
+  "day": 95,
+  "date": "2027-03-05",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What games do children play in Kenya?"
+ },
+ {
+  "day": 96,
+  "date": "2027-03-06",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make leaf rubbings with crayons"
+ },
+ {
+  "day": 97,
+  "date": "2027-03-07",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does fair mean?"
+ },
+ {
+  "day": 98,
+  "date": "2027-03-08",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Where do birds go when they fly far away?"
+ },
+ {
+  "day": 99,
+  "date": "2027-03-09",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How do our muscles move us?"
+ },
+ {
+  "day": 100,
+  "date": "2027-03-10",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a clock tell the time?"
+ },
+ {
+  "day": 101,
+  "date": "2027-03-11",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why are some stars brighter than others?"
+ },
+ {
+  "day": 102,
+  "date": "2027-03-12",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do Hungarians wear a red-white-green kokárda on 15 March?"
+ },
+ {
+  "day": 103,
+  "date": "2027-03-13",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a kokárda (ribbon rosette)"
+ },
+ {
+  "day": 104,
+  "date": "2027-03-14",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes you feel proud?"
+ },
+ {
+  "day": 105,
+  "date": "2027-03-15",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do possums live in our gardens and roofs?"
+ },
+ {
+  "day": 106,
+  "date": "2027-03-16",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we get goosebumps?"
+ },
+ {
+  "day": 107,
+  "date": "2027-03-17",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a seesaw work?"
+ },
+ {
+  "day": 108,
+  "date": "2027-03-18",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How big is the Sun?"
+ },
+ {
+  "day": 109,
+  "date": "2027-03-19",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Where is Hungary, and what is it like?"
+ },
+ {
+  "day": 110,
+  "date": "2027-03-20",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Plant a bean in a jar and watch it grow"
+ },
+ {
+  "day": 111,
+  "date": "2027-03-21",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Why do we keep promises?"
+ },
+ {
+  "day": 112,
+  "date": "2027-03-22",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do chickens lay eggs?"
+ },
+ {
+  "day": 113,
+  "date": "2027-03-23",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What does our heart do all day?"
+ },
+ {
+  "day": 114,
+  "date": "2027-03-24",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a light switch work?"
+ },
+ {
+  "day": 115,
+  "date": "2027-03-25",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do the planets go around the Sun?"
+ },
+ {
+  "day": 116,
+  "date": "2027-03-26",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Easter in Hungary: why do boys sprinkle girls with water?"
+ },
+ {
+  "day": 117,
+  "date": "2027-03-27",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Decorate eggs (tojásfestés)"
+ },
+ {
+  "day": 118,
+  "date": "2027-03-28",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Why do people give each other gifts?"
+ },
+ {
+  "day": 119,
+  "date": "2027-03-29",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do rabbits have such long ears?"
+ },
+ {
+  "day": 120,
+  "date": "2027-03-30",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have bones?"
+ },
+ {
+  "day": 121,
+  "date": "2027-03-31",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do glasses help people see?"
+ },
+ {
+  "day": 122,
+  "date": "2027-04-01",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do we change the clocks?"
+ },
+ {
+  "day": 123,
+  "date": "2027-04-02",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is the difference between a city and a village?"
+ },
+ {
+  "day": 124,
+  "date": "2027-04-03",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a sundial with a stick"
+ },
+ {
+  "day": 125,
+  "date": "2027-04-04",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What can you do when you feel left out?"
+ },
+ {
+  "day": 126,
+  "date": "2027-04-05",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do ants work together?"
+ },
+ {
+  "day": 127,
+  "date": "2027-04-06",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need to eat vegetables?"
+ },
+ {
+  "day": 128,
+  "date": "2027-04-07",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a seatbelt keep us safe?"
+ },
+ {
+  "day": 129,
+  "date": "2027-04-08",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is gravity?"
+ },
+ {
+  "day": 130,
+  "date": "2027-04-09",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do some people eat with chopsticks?"
+ },
+ {
+  "day": 131,
+  "date": "2027-04-10",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper chain as long as the room"
+ },
+ {
+  "day": 132,
+  "date": "2027-04-11",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can you be a good listener?"
+ },
+ {
+  "day": 133,
+  "date": "2027-04-12",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do owls hunt at night?"
+ },
+ {
+  "day": 134,
+  "date": "2027-04-13",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How do our eyes see colours?"
+ },
+ {
+  "day": 135,
+  "date": "2027-04-14",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a lift go up and down?"
+ },
+ {
+  "day": 136,
+  "date": "2027-04-15",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is the Milky Way?"
+ },
+ {
+  "day": 137,
+  "date": "2027-04-16",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is it like to live on an island?"
+ },
+ {
+  "day": 138,
+  "date": "2027-04-17",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Put on a shadow puppet show"
+ },
+ {
+  "day": 139,
+  "date": "2027-04-18",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does it feel like to be jealous?"
+ },
+ {
+  "day": 140,
+  "date": "2027-04-19",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do worms come out after rain?"
+ },
+ {
+  "day": 141,
+  "date": "2027-04-20",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we get hiccups?"
+ },
+ {
+  "day": 142,
+  "date": "2027-04-21",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does recycling work?"
+ },
+ {
+  "day": 143,
+  "date": "2027-04-22",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why should we look after planet Earth?"
+ },
+ {
+  "day": 144,
+  "date": "2027-04-23",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people in the Arctic stay warm?"
+ },
+ {
+  "day": 145,
+  "date": "2027-04-24",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a bird bath from a plant saucer"
+ },
+ {
+  "day": 146,
+  "date": "2027-04-25",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Why do we remember people on Anzac Day?"
+ },
+ {
+  "day": 147,
+  "date": "2027-04-26",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do bats find their way in the dark?"
+ },
+ {
+  "day": 148,
+  "date": "2027-04-27",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What happens when we breathe?"
+ },
+ {
+  "day": 149,
+  "date": "2027-04-28",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a balloon rocket zoom?"
+ },
+ {
+  "day": 150,
+  "date": "2027-04-29",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a comet?"
+ },
+ {
+  "day": 151,
+  "date": "2027-04-30",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Anyák napja: how do Hungarians celebrate Mother's Day?"
+ },
+ {
+  "day": 152,
+  "date": "2027-05-01",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a flower card for Anyák napja"
+ },
+ {
+  "day": 153,
+  "date": "2027-05-02",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes our family special?"
+ },
+ {
+  "day": 154,
+  "date": "2027-05-03",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do whales sing?"
+ },
+ {
+  "day": 155,
+  "date": "2027-05-04",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we brush our teeth?"
+ },
+ {
+  "day": 156,
+  "date": "2027-05-05",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a camera take a photo?"
+ },
+ {
+  "day": 157,
+  "date": "2027-05-06",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is Mars red?"
+ },
+ {
+  "day": 158,
+  "date": "2027-05-07",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is a school day like for children in Hungary?"
+ },
+ {
+  "day": 159,
+  "date": "2027-05-08",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a flower press with heavy books"
+ },
+ {
+  "day": 160,
+  "date": "2027-05-09",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we show Mum we love her?"
+ },
+ {
+  "day": 161,
+  "date": "2027-05-10",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do snails carry their homes?"
+ },
+ {
+  "day": 162,
+  "date": "2027-05-11",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do cuts get a scab?"
+ },
+ {
+  "day": 163,
+  "date": "2027-05-12",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Where does the water go when we flush?"
+ },
+ {
+  "day": 164,
+  "date": "2027-05-13",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How do rockets get to space?"
+ },
+ {
+  "day": 165,
+  "date": "2027-05-14",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What do people wear in different countries?"
+ },
+ {
+  "day": 166,
+  "date": "2027-05-15",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a balloon rocket on a string"
+ },
+ {
+  "day": 167,
+  "date": "2027-05-16",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What can you do when you feel bored?"
+ },
+ {
+  "day": 168,
+  "date": "2027-05-17",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do dogs wag their tails?"
+ },
+ {
+  "day": 169,
+  "date": "2027-05-18",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What are germs, and why do we wash our hands?"
+ },
+ {
+  "day": 170,
+  "date": "2027-05-19",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a phone call travel?"
+ },
+ {
+  "day": 171,
+  "date": "2027-05-20",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Which is the hottest planet?"
+ },
+ {
+  "day": 172,
+  "date": "2027-05-21",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Who lived in castles? (Hungary has many!)"
+ },
+ {
+  "day": 173,
+  "date": "2027-05-22",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Build a castle from boxes or cups"
+ },
+ {
+  "day": 174,
+  "date": "2027-05-23",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does it mean to be honest?"
+ },
+ {
+  "day": 175,
+  "date": "2027-05-24",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do lyrebirds copy sounds?"
+ },
+ {
+  "day": 176,
+  "date": "2027-05-25",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have belly buttons?"
+ },
+ {
+  "day": 177,
+  "date": "2027-05-26",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a microwave heat food?"
+ },
+ {
+  "day": 178,
+  "date": "2027-05-27",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do stars twinkle?"
+ },
+ {
+  "day": 179,
+  "date": "2027-05-28",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Gyereknap: Children's Day in Hungary"
+ },
+ {
+  "day": 180,
+  "date": "2027-05-29",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a crown from leaves and flowers"
+ },
+ {
+  "day": 181,
+  "date": "2027-05-30",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes you feel happy?"
+ },
+ {
+  "day": 182,
+  "date": "2027-05-31",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do frogs croak?"
+ },
+ {
+  "day": 183,
+  "date": "2027-06-01",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How do we taste our food?"
+ },
+ {
+  "day": 184,
+  "date": "2027-06-02",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do bridges stay up?"
+ },
+ {
+  "day": 185,
+  "date": "2027-06-03",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is frost?"
+ },
+ {
+  "day": 186,
+  "date": "2027-06-04",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do some countries drive on the other side of the road?"
+ },
+ {
+  "day": 187,
+  "date": "2027-06-05",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Build a paper bridge: how much can it hold?"
+ },
+ {
+  "day": 188,
+  "date": "2027-06-06",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What can you do when you feel worried?"
+ },
+ {
+  "day": 189,
+  "date": "2027-06-07",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do penguins keep warm?"
+ },
+ {
+  "day": 190,
+  "date": "2027-06-08",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we catch colds in winter?"
+ },
+ {
+  "day": 191,
+  "date": "2027-06-09",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a heater warm a room?"
+ },
+ {
+  "day": 192,
+  "date": "2027-06-10",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Does it ever snow in Australia?"
+ },
+ {
+  "day": 193,
+  "date": "2027-06-11",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What do children in Hungary do in winter?"
+ },
+ {
+  "day": 194,
+  "date": "2027-06-12",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a snow globe in a jar"
+ },
+ {
+  "day": 195,
+  "date": "2027-06-13",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How do we look after someone who is sick?"
+ },
+ {
+  "day": 196,
+  "date": "2027-06-14",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do echidnas protect themselves?"
+ },
+ {
+  "day": 197,
+  "date": "2027-06-15",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have hair?"
+ },
+ {
+  "day": 198,
+  "date": "2027-06-16",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a thermometer work?"
+ },
+ {
+  "day": 199,
+  "date": "2027-06-17",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is fog?"
+ },
+ {
+  "day": 200,
+  "date": "2027-06-18",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people live in very cold places like Lapland?"
+ },
+ {
+  "day": 201,
+  "date": "2027-06-19",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Build a blanket fort"
+ },
+ {
+  "day": 202,
+  "date": "2027-06-20",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What helps you calm down?"
+ },
+ {
+  "day": 203,
+  "date": "2027-06-21",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do some animals sleep all winter?"
+ },
+ {
+  "day": 204,
+  "date": "2027-06-22",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we cough and sneeze?"
+ },
+ {
+  "day": 205,
+  "date": "2027-06-23",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does an umbrella keep us dry?"
+ },
+ {
+  "day": 206,
+  "date": "2027-06-24",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why are winter days so short?"
+ },
+ {
+  "day": 207,
+  "date": "2027-06-25",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is it like to live in Budapest?"
+ },
+ {
+  "day": 208,
+  "date": "2027-06-26",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a rain gauge from a bottle"
+ },
+ {
+  "day": 209,
+  "date": "2027-06-27",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes a good team?"
+ },
+ {
+  "day": 210,
+  "date": "2027-06-28",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do octopuses hide?"
+ },
+ {
+  "day": 211,
+  "date": "2027-06-29",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does our brain remember things?"
+ },
+ {
+  "day": 212,
+  "date": "2027-06-30",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a toaster make toast?"
+ },
+ {
+  "day": 213,
+  "date": "2027-07-01",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How did sailors use the stars to find their way?"
+ },
+ {
+  "day": 214,
+  "date": "2027-07-02",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do people have different skin colours?"
+ },
+ {
+  "day": 215,
+  "date": "2027-07-03",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a memory game with pairs of cards"
+ },
+ {
+  "day": 216,
+  "date": "2027-07-04",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What makes everyone different and special?"
+ },
+ {
+  "day": 217,
+  "date": "2027-07-05",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why is wombat poo shaped like cubes?"
+ },
+ {
+  "day": 218,
+  "date": "2027-07-06",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need to exercise?"
+ },
+ {
+  "day": 219,
+  "date": "2027-07-07",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "Why do we slide down a slide?"
+ },
+ {
+  "day": 220,
+  "date": "2027-07-08",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is the Southern Cross?"
+ },
+ {
+  "day": 221,
+  "date": "2027-07-09",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do Aboriginal and Torres Strait Islander people share stories through art?"
+ },
+ {
+  "day": 222,
+  "date": "2027-07-10",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a dot painting with cotton buds"
+ },
+ {
+  "day": 223,
+  "date": "2027-07-11",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Why do we respect other people's cultures?"
+ },
+ {
+  "day": 224,
+  "date": "2027-07-12",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How can eagles see so far?"
+ },
+ {
+  "day": 225,
+  "date": "2027-07-13",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do our fingers go wrinkly in the bath?"
+ },
+ {
+  "day": 226,
+  "date": "2027-07-14",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do electric cars work?"
+ },
+ {
+  "day": 227,
+  "date": "2027-07-15",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a black hole?"
+ },
+ {
+  "day": 228,
+  "date": "2027-07-16",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do children get to school around the world?"
+ },
+ {
+  "day": 229,
+  "date": "2027-07-17",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper helicopter spinner"
+ },
+ {
+  "day": 230,
+  "date": "2027-07-18",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can you help at home?"
+ },
+ {
+  "day": 231,
+  "date": "2027-07-19",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do fish have scales?"
+ },
+ {
+  "day": 232,
+  "date": "2027-07-20",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does a broken bone fix itself?"
+ },
+ {
+  "day": 233,
+  "date": "2027-07-21",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do astronauts eat and sleep in space?"
+ },
+ {
+  "day": 234,
+  "date": "2027-07-22",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How did people land on the Moon?"
+ },
+ {
+  "day": 235,
+  "date": "2027-07-23",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What games do children play in Hungary?"
+ },
+ {
+  "day": 236,
+  "date": "2027-07-24",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make Moon craters with flour and marbles"
+ },
+ {
+  "day": 237,
+  "date": "2027-07-25",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What is a dream?"
+ },
+ {
+  "day": 238,
+  "date": "2027-07-26",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do jellyfish swim without a brain?"
+ },
+ {
+  "day": 239,
+  "date": "2027-07-27",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need vitamins?"
+ },
+ {
+  "day": 240,
+  "date": "2027-07-28",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a key open a lock?"
+ },
+ {
+  "day": 241,
+  "date": "2027-07-29",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does Saturn have rings?"
+ },
+ {
+  "day": 242,
+  "date": "2027-07-30",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is a name day (névnap)?"
+ },
+ {
+  "day": 243,
+  "date": "2027-07-31",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a birthday crown"
+ },
+ {
+  "day": 244,
+  "date": "2027-08-01",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we make someone feel special?"
+ },
+ {
+  "day": 245,
+  "date": "2027-08-02",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do birds sing in the morning?"
+ },
+ {
+  "day": 246,
+  "date": "2027-08-03",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have two eyes?"
+ },
+ {
+  "day": 247,
+  "date": "2027-08-04",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do computers follow instructions?"
+ },
+ {
+  "day": 248,
+  "date": "2027-08-05",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is the Earth round?"
+ },
+ {
+  "day": 249,
+  "date": "2027-08-06",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people build houses in different countries?"
+ },
+ {
+  "day": 250,
+  "date": "2027-08-07",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Build a tower from paper cups"
+ },
+ {
+  "day": 251,
+  "date": "2027-08-08",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does it mean to be responsible?"
+ },
+ {
+  "day": 252,
+  "date": "2027-08-09",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How does a seed become a plant?"
+ },
+ {
+  "day": 253,
+  "date": "2027-08-10",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does our tongue help us talk?"
+ },
+ {
+  "day": 254,
+  "date": "2027-08-11",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a vacuum cleaner suck up dust?"
+ },
+ {
+  "day": 255,
+  "date": "2027-08-12",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How far away is the Moon?"
+ },
+ {
+  "day": 256,
+  "date": "2027-08-13",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What are the Olympic Games?"
+ },
+ {
+  "day": 257,
+  "date": "2027-08-14",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Hold a mini Olympics with paper medals"
+ },
+ {
+  "day": 258,
+  "date": "2027-08-15",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How do you feel when you win or lose?"
+ },
+ {
+  "day": 259,
+  "date": "2027-08-16",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do crabs grow when their shell is hard?"
+ },
+ {
+  "day": 260,
+  "date": "2027-08-17",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we get dizzy when we spin?"
+ },
+ {
+  "day": 261,
+  "date": "2027-08-18",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a guitar make music?"
+ },
+ {
+  "day": 262,
+  "date": "2027-08-19",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a solar eclipse?"
+ },
+ {
+  "day": 263,
+  "date": "2027-08-20",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why are there fireworks in Budapest on 20 August?"
+ },
+ {
+  "day": 264,
+  "date": "2027-08-21",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make your own mini book"
+ },
+ {
+  "day": 265,
+  "date": "2027-08-22",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What is your favourite story, and why?"
+ },
+ {
+  "day": 266,
+  "date": "2027-08-23",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do tadpoles turn into frogs?"
+ },
+ {
+  "day": 267,
+  "date": "2027-08-24",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we get tired after running?"
+ },
+ {
+  "day": 268,
+  "date": "2027-08-25",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a plane stay in the air?"
+ },
+ {
+  "day": 269,
+  "date": "2027-08-26",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What are the planets in our solar system?"
+ },
+ {
+  "day": 270,
+  "date": "2027-08-27",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do people write with different alphabets?"
+ },
+ {
+  "day": 271,
+  "date": "2027-08-28",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a secret code"
+ },
+ {
+  "day": 272,
+  "date": "2027-08-29",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does it mean to be curious?"
+ },
+ {
+  "day": 273,
+  "date": "2027-08-30",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why is golden wattle Australia's flower?"
+ },
+ {
+  "day": 274,
+  "date": "2027-08-31",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How tall will I grow?"
+ },
+ {
+  "day": 275,
+  "date": "2027-09-01",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does water get to our taps?"
+ },
+ {
+  "day": 276,
+  "date": "2027-09-02",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does spring come?"
+ },
+ {
+  "day": 277,
+  "date": "2027-09-03",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What do the colours on flags mean?"
+ },
+ {
+  "day": 278,
+  "date": "2027-09-04",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Colour-changing celery experiment"
+ },
+ {
+  "day": 279,
+  "date": "2027-09-05",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What do you love doing with Dad?"
+ },
+ {
+  "day": 280,
+  "date": "2027-09-06",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do flowers smell nice?"
+ },
+ {
+  "day": 281,
+  "date": "2027-09-07",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What are allergies?"
+ },
+ {
+  "day": 282,
+  "date": "2027-09-08",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do bike brakes stop us?"
+ },
+ {
+  "day": 283,
+  "date": "2027-09-09",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why do we have day and night?"
+ },
+ {
+  "day": 284,
+  "date": "2027-09-10",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is life like on a farm in Hungary?"
+ },
+ {
+  "day": 285,
+  "date": "2027-09-11",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a flower from tissue paper"
+ },
+ {
+  "day": 286,
+  "date": "2027-09-12",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What helps when you feel shy?"
+ },
+ {
+  "day": 287,
+  "date": "2027-09-13",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do magpies swoop in spring?"
+ },
+ {
+  "day": 288,
+  "date": "2027-09-14",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does our skin protect us?"
+ },
+ {
+  "day": 289,
+  "date": "2027-09-15",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do submarines go up and down?"
+ },
+ {
+  "day": 290,
+  "date": "2027-09-16",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How hot is the Sun?"
+ },
+ {
+  "day": 291,
+  "date": "2027-09-17",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people grow rice?"
+ },
+ {
+  "day": 292,
+  "date": "2027-09-18",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a wind chime"
+ },
+ {
+  "day": 293,
+  "date": "2027-09-19",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we be kind to animals?"
+ },
+ {
+  "day": 294,
+  "date": "2027-09-20",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do baby animals learn?"
+ },
+ {
+  "day": 295,
+  "date": "2027-09-21",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we get bruises?"
+ },
+ {
+  "day": 296,
+  "date": "2027-09-22",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do traffic lights know when to change?"
+ },
+ {
+  "day": 297,
+  "date": "2027-09-23",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What are tides?"
+ },
+ {
+  "day": 298,
+  "date": "2027-09-24",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Who were the first explorers to sail around the world?"
+ },
+ {
+  "day": 299,
+  "date": "2027-09-25",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a compass with a needle and water"
+ },
+ {
+  "day": 300,
+  "date": "2027-09-26",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does respect mean?"
+ },
+ {
+  "day": 301,
+  "date": "2027-09-27",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do lizards lie in the sun?"
+ },
+ {
+  "day": 302,
+  "date": "2027-09-28",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do our voices sound different?"
+ },
+ {
+  "day": 303,
+  "date": "2027-09-29",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do wind turbines make electricity?"
+ },
+ {
+  "day": 304,
+  "date": "2027-09-30",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How do we know the Earth spins?"
+ },
+ {
+  "day": 305,
+  "date": "2027-10-01",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is life like in a rainforest village?"
+ },
+ {
+  "day": 306,
+  "date": "2027-10-02",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a simple kite"
+ },
+ {
+  "day": 307,
+  "date": "2027-10-03",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What does excited feel like?"
+ },
+ {
+  "day": 308,
+  "date": "2027-10-04",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do birds build nests?"
+ },
+ {
+  "day": 309,
+  "date": "2027-10-05",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why does our heart beat faster when we run?"
+ },
+ {
+  "day": 310,
+  "date": "2027-10-06",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How is paper made?"
+ },
+ {
+  "day": 311,
+  "date": "2027-10-07",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What are the southern lights?"
+ },
+ {
+  "day": 312,
+  "date": "2027-10-08",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is school like for children in China?"
+ },
+ {
+  "day": 313,
+  "date": "2027-10-09",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a nest from twigs and grass"
+ },
+ {
+  "day": 314,
+  "date": "2027-10-10",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we be good friends to nature?"
+ },
+ {
+  "day": 315,
+  "date": "2027-10-11",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do mosquitoes bite?"
+ },
+ {
+  "day": 316,
+  "date": "2027-10-12",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What are growing pains?"
+ },
+ {
+  "day": 317,
+  "date": "2027-10-13",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a battery work?"
+ },
+ {
+  "day": 318,
+  "date": "2027-10-14",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is a satellite?"
+ },
+ {
+  "day": 319,
+  "date": "2027-10-15",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What is a táncház (Hungarian folk dance house)?"
+ },
+ {
+  "day": 320,
+  "date": "2027-10-16",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a shaker instrument"
+ },
+ {
+  "day": 321,
+  "date": "2027-10-17",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How does music make us feel?"
+ },
+ {
+  "day": 322,
+  "date": "2027-10-18",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do dolphins talk to each other?"
+ },
+ {
+  "day": 323,
+  "date": "2027-10-19",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we need milk and calcium?"
+ },
+ {
+  "day": 324,
+  "date": "2027-10-20",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do pilots find their way?"
+ },
+ {
+  "day": 325,
+  "date": "2027-10-21",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What does an astronaut do all day?"
+ },
+ {
+  "day": 326,
+  "date": "2027-10-22",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do some people speak two languages, like us?"
+ },
+ {
+  "day": 327,
+  "date": "2027-10-23",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make an English-Hungarian word wall"
+ },
+ {
+  "day": 328,
+  "date": "2027-10-24",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What do you like about yourself?"
+ },
+ {
+  "day": 329,
+  "date": "2027-10-25",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do pumpkins grow so big?"
+ },
+ {
+  "day": 330,
+  "date": "2027-10-26",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "What happens in our body when we're scared?"
+ },
+ {
+  "day": 331,
+  "date": "2027-10-27",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do glow sticks glow?"
+ },
+ {
+  "day": 332,
+  "date": "2027-10-28",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why is the night dark?"
+ },
+ {
+  "day": 333,
+  "date": "2027-10-29",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do people light lamps for Diwali?"
+ },
+ {
+  "day": 334,
+  "date": "2027-10-30",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a friendly monster puppet"
+ },
+ {
+  "day": 335,
+  "date": "2027-10-31",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "Is it okay to feel scared?"
+ },
+ {
+  "day": 336,
+  "date": "2027-11-01",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do jacaranda trees turn purple?"
+ },
+ {
+  "day": 337,
+  "date": "2027-11-02",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we have toenails?"
+ },
+ {
+  "day": 338,
+  "date": "2027-11-03",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do hot air balloons fly?"
+ },
+ {
+  "day": 339,
+  "date": "2027-11-04",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "What is space made of?"
+ },
+ {
+  "day": 340,
+  "date": "2027-11-05",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "What are Hungarian folk patterns (like Matyó embroidery)?"
+ },
+ {
+  "day": 341,
+  "date": "2027-11-06",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Draw your own folk pattern"
+ },
+ {
+  "day": 342,
+  "date": "2027-11-07",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What are you thankful for?"
+ },
+ {
+  "day": 343,
+  "date": "2027-11-08",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do kookaburras laugh?"
+ },
+ {
+  "day": 344,
+  "date": "2027-11-09",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we wear a helmet when we ride?"
+ },
+ {
+  "day": 345,
+  "date": "2027-11-10",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How do messages travel on the internet?"
+ },
+ {
+  "day": 346,
+  "date": "2027-11-11",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Will people live on Mars one day?"
+ },
+ {
+  "day": 347,
+  "date": "2027-11-12",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Why do we wear a red poppy on Remembrance Day?"
+ },
+ {
+  "day": 348,
+  "date": "2027-11-13",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make a paper poppy"
+ },
+ {
+  "day": 349,
+  "date": "2027-11-14",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "How can we help people who need it?"
+ },
+ {
+  "day": 350,
+  "date": "2027-11-15",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Why do beetles have hard shells?"
+ },
+ {
+  "day": 351,
+  "date": "2027-11-16",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "How does our body keep cool in summer?"
+ },
+ {
+  "day": 352,
+  "date": "2027-11-17",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does an escalator work?"
+ },
+ {
+  "day": 353,
+  "date": "2027-11-18",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "Why does the sky turn orange at sunset?"
+ },
+ {
+  "day": 354,
+  "date": "2027-11-19",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "Which are the biggest and smallest countries?"
+ },
+ {
+  "day": 355,
+  "date": "2027-11-20",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Draw a map of your street"
+ },
+ {
+  "day": 356,
+  "date": "2027-11-21",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What is the best thing you learned this year?"
+ },
+ {
+  "day": 357,
+  "date": "2027-11-22",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "How do geckos walk on walls?"
+ },
+ {
+  "day": 358,
+  "date": "2027-11-23",
+  "weekday": "Tue",
+  "theme": "My amazing body",
+  "topic": "Why do we laugh?"
+ },
+ {
+  "day": 359,
+  "date": "2027-11-24",
+  "weekday": "Wed",
+  "theme": "How things work",
+  "topic": "How does a garden sprinkler work?"
+ },
+ {
+  "day": 360,
+  "date": "2027-11-25",
+  "weekday": "Thu",
+  "theme": "Sky, space & weather",
+  "topic": "How do we know what the weather will be tomorrow?"
+ },
+ {
+  "day": 361,
+  "date": "2027-11-26",
+  "weekday": "Fri",
+  "theme": "World & people",
+  "topic": "How do people get ready for Christmas around the world?"
+ },
+ {
+  "day": 362,
+  "date": "2027-11-27",
+  "weekday": "Sat",
+  "theme": "Make & do",
+  "topic": "Make an Advent calendar"
+ },
+ {
+  "day": 363,
+  "date": "2027-11-28",
+  "weekday": "Sun",
+  "theme": "Feelings & big questions",
+  "topic": "What are you looking forward to this summer?"
+ },
+ {
+  "day": 364,
+  "date": "2027-11-29",
+  "weekday": "Mon",
+  "theme": "Animals & nature",
+  "topic": "Which animal is the fastest in the world?"
+ }
+]
