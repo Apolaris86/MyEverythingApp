@@ -16,7 +16,17 @@ const MODEL = process.env.YOK_MODEL || "claude-haiku-5-5";
 const OUT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../lessons/yok");
 const PRICES = { "claude-haiku-5-5": [0.10, 0.50], "claude-sonnet-5-5": [2, 10], "claude-opus-5-5": [4, 20] }; // $ per MTok in/out
 const PRICE = PRICES[MODEL] || [0, 0];
-const client = new Anthropic();
+// Use only ANTHROPIC_API_KEY. Passing the key (and authToken: null) explicitly stops the SDK from
+// falling back to another Anthropic login on this computer (ANTHROPIC_AUTH_TOKEN or a saved profile).
+const API_KEY = (process.env.ANTHROPIC_API_KEY || "").trim().replace(/^["']|["']$/g, "");
+if (!API_KEY.startsWith("sk-ant-")) {
+  console.error("ANTHROPIC_API_KEY isn't set in this window (or doesn't look like an API key).\n" +
+    "Command Prompt:  set ANTHROPIC_API_KEY=sk-ant-...   (no quotes, no spaces around =)\n" +
+    "PowerShell:      $env:ANTHROPIC_API_KEY=\"sk-ant-...\"\n" +
+    "Create a key at platform.claude.com -> Settings -> API keys.");
+  process.exit(1);
+}
+const client = new Anthropic({ apiKey: API_KEY, authToken: null });
 fs.mkdirSync(OUT, { recursive: true });
 
 const ALL = CURRICULUM.flatMap((m, mi) => m.days.map((_, di) => `${mi}-${di}`));
@@ -89,7 +99,16 @@ async function batch() {
 }
 
 const [cmd, ...args] = process.argv.slice(2);
-if (cmd === "sample") await sample(args.length ? args : ["0-0", "5-10", "11-27"]);
-else if (cmd === "batch") await batch();
-else if (cmd === "collect" && args[0]) await collect(args[0]);
-else { console.log("Usage: node generate.mjs sample [m-d ...] | batch | collect <batch_id>"); process.exit(1); }
+try {
+  if (cmd === "sample") await sample(args.length ? args : ["0-0", "5-10", "11-27"]);
+  else if (cmd === "batch") await batch();
+  else if (cmd === "collect" && args[0]) await collect(args[0]);
+  else { console.log("Usage: node generate.mjs sample [m-d ...] | batch | collect <batch_id>"); process.exitCode = 1; }
+} catch (e) {
+  if (e instanceof Anthropic.AuthenticationError) console.error("The API key was rejected (401). Check you copied the whole key from platform.claude.com -> Settings -> API keys, then set it again.");
+  else if (e instanceof Anthropic.PermissionDeniedError) console.error("This key isn't allowed to use " + MODEL + " (403): " + e.message);
+  else if (e instanceof Anthropic.RateLimitError) console.error("Rate limited (429). Wait a minute and run the same command again.");
+  else if (e instanceof Anthropic.APIError && /credit|billing/i.test(e.message)) console.error("Anthropic says the account has no usable credit: " + e.message);
+  else console.error(e.message || e);
+  process.exitCode = 1;
+}
