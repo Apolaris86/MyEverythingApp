@@ -1,0 +1,5 @@
+# Copy to .dev.vars for `npm run dev` (never commit .dev.vars).
+# In production set the key with: npx wrangler secret put ANTHROPIC_API_KEY
+ANTHROPIC_API_KEY=
+# Optional, default claude-sonnet-5-5
+YOK_MODEL=

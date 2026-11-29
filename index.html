@@ -9,6 +9,7 @@
 <link rel="icon" href="icons/me-favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="icons/me-apple-touch-icon.png">
 <script src="vendor/supabase-js-2.119.0.js"></script>
+<script src="vendor/year-of-knowing-1.0.0.js"></script>
 <!--APP-START-->
 <title>MyEverythingApp</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -426,6 +427,22 @@ body[data-route="finance"]{background:var(--pk-bg)}
 .pill.next{background:var(--accent-soft);color:var(--accent)}
 @media (max-width:420px){.movers{grid-template-columns:1fr}}
 
+/* Learn: The Year of Knowing. Themed with the app's light tokens; it stays a light "paper" card in dark mode
+   because the component's buttons use fixed white text. The 12 month colours are the package's own. */
+year-of-knowing.yok{--yok-paper:#F3F4F6;--yok-card:#FFFFFF;--yok-ink:#121B28;--yok-ink-soft:#5B6575;--yok-line:#DADFE6;--yok-done:#2E7D4F;
+  --yok-display:"Barlow Condensed","Arial Narrow",sans-serif;--yok-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  display:block;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);color-scheme:light}
+#learn-host .page{padding-top:0}
+#learn-host{padding-bottom:8px}
+.learn-tile{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);border-left:6px solid var(--m, var(--accent))}
+.learn-tile:hover{border-color:var(--m, var(--accent));box-shadow:0 0 0 1px var(--m, var(--accent)) inset}
+.lt-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lt-body{display:flex;flex-direction:column;gap:2px}
+.lt-month{font-size:.85rem;color:var(--muted)}
+.lt-next{font:700 1.25rem/1.2 var(--f-head)}
+.lt-bar{height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.lt-bar span{display:block;height:100%;background:var(--m, var(--accent));border-radius:99px}
+
 /* Sync status */
 .sync-chip{margin:0 12px 6px;font-size:.75rem;color:var(--muted);display:flex;align-items:center;gap:6px}
 .sync-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--rest)}
@@ -452,12 +469,13 @@ body[data-route="finance"]{background:var(--pk-bg)}
     <a href="#training" data-route="training"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>Training</a>
     <a href="#todo" data-route="todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>To Do</a>
     <a href="#finance" data-route="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>PekFinance</a>
+    <a href="#learn" data-route="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg>Learn</a>
     <div class="spacer"></div>
     <div class="sync-chip s-off" id="sync-chip" role="status">Saved on this device</div>
     <button class="navbtn" type="button" data-action="open-settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
   </nav>
   <header class="m-top" aria-label="MyEverythingApp"><a href="#today" class="m-brand"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#1F3B5C"/><path d="M231.9017018034036 118.65176530353057H277.16459232918464Q278.84099568199133 118.65176530353057 279.84683769367535 119.82524765049527Q280.8526797053594 120.99872999745998 280.5173990347981 122.67513335026666L252.68910337820677 349.3248666497333Q252.3538227076454 351.00127000253997 251.1803403606807 352.1747523495047Q250.00685801371603 353.3482346964694 248.33045466090934 353.3482346964694H202.06172212344424Q200.38531877063753 353.3482346964694 199.3794767589535 352.1747523495047Q198.37363474726948 351.00127000253997 198.70891541783084 349.3248666497333L216.4787909575819 205.48945897891792Q216.81407162814327 204.14833629667257 215.97586995173992 203.98069596139192Q215.13766827533655 203.81305562611124 214.46710693421386 204.81889763779526L186.63881127762255 245.72313944627888Q185.2976885953772 248.4053848107696 184.6271272542545 248.4053848107696Q183.62128524257048 248.4053848107696 182.61544323088646 245.72313944627888L164.8455676911354 204.81889763779526Q164.1750063500127 203.81305562611124 163.67208534417068 203.81305562611124Q163.16916433832867 203.81305562611124 162.83388366776734 205.1541783083566L145.06400812801627 349.3248666497333Q144.7287274574549 351.00127000253997 143.5552451104902 352.1747523495047Q142.38176276352553 353.3482346964694 140.7053594107188 353.3482346964694H94.43662687325374Q92.76022352044703 353.3482346964694 91.754381508763 352.1747523495047Q90.748539497079 351.00127000253997 91.08382016764033 349.3248666497333L118.91211582423165 122.67513335026666Q119.24739649479298 120.99872999745998 120.42087884175768 119.82524765049527Q121.59436118872237 118.65176530353057 123.27076454152908 118.65176530353057H168.86893573787148Q171.88646177292355 118.65176530353057 173.56286512573024 121.3340106680213L193.34442468884936 169.94970789941578Q194.35026670053338 171.29083058166114 195.3561087122174 169.94970789941578L226.87249174498348 121.3340106680213Q228.21361442722886 118.65176530353057 231.9017018034036 118.65176530353057Z" fill="#FFFFFF"/><path d="M411.6121412242825 166.26162052324102H346.23241046482093Q344.8912877825756 166.26162052324102 344.2207264414529 167.93802387604774L339.19151638303276 210.1833883667767Q339.19151638303276 211.85979171958343 340.53263906527815 211.85979171958343H376.40767081534165Q378.0840741681484 211.85979171958343 379.0899161798324 213.03327406654813Q380.09575819151644 214.2067564135128 379.7604775209551 215.8831597663195L374.73126746253496 255.78155956311912Q374.73126746253496 257.4579629159258 373.3901447802896 258.6314452628905Q372.04902209804425 259.8049276098552 370.3726187452375 259.8049276098552H334.83286766573536Q333.49174498349 259.8049276098552 332.8211836423673 261.4813309626619L327.7919735839472 304.0619761239522Q327.1214122428245 305.73837947675895 329.1330962661925 305.73837947675895H394.5128270256541Q396.1892303784608 305.73837947675895 397.19507239014484 306.9118618237236Q398.20091440182887 308.0853441706883 397.8656337312675 309.76174752349505L393.1717043434087 349.3248666497333Q392.83642367284733 351.00127000253997 391.495300990602 352.1747523495047Q390.1541783083566 353.3482346964694 388.47777495554993 353.3482346964694H271.46482092964186Q269.7884175768352 353.3482346964694 268.78257556515115 352.1747523495047Q267.7767335534671 351.00127000253997 268.1120142240285 349.3248666497333L295.9403098806198 122.67513335026666Q296.2755905511811 120.99872999745998 297.4490728981458 119.82524765049527Q298.6225552451105 118.65176530353057 300.2989585979172 118.65176530353057H417.31191262382526Q421.0 118.65176530353057 421.0 122.67513335026666L415.97078994157994 162.23825247650493Q415.6355092710186 163.91465582931164 414.4620269240539 165.08813817627635Q413.28854457708917 166.26162052324102 411.6121412242825 166.26162052324102Z" fill="#F26A1B"/><path d="M106.0 383.3 C216.0 415.3 346.0 405.3 426.0 359.3 C351.0 381.3 226.0 391.3 106.0 383.3Z" fill="#FFFFFF"/></svg><span class="brand-word"><span class="bw-my">My</span><span class="bw-every">Everything</span><span class="bw-app">App</span></span></a></header>
-  <main id="view"></main>
+  <main><div id="view"></div><section id="learn-host" hidden></section></main>
 </div>
 <div id="overlay-root"></div>
 
@@ -1258,12 +1276,13 @@ function initSync(){
     const was = sync.user && sync.user.id;
     sync.user = u || null;
     if(u && u.id !== was) setTimeout(pullAll, 0);
+    if((u && u.id) !== was) yokAuthChanged();
     if(!u){ setSync("off"); }
     if(overlayRoot.querySelector("#acct")) renderAccount();
     if(route()==="today") render();
   });
   document.addEventListener("visibilitychange", () => { if(!document.hidden) pullAll(); });
-  window.addEventListener("online", () => { pullAll(); });
+  window.addEventListener("online", () => { pullAll(); yokFlush().catch(() => {}); });
   window.addEventListener("offline", () => setSync("offline"));
   setInterval(() => { if(!document.hidden) pullAll(); }, 60000);
   setSync("off");
@@ -1394,6 +1413,7 @@ function renderToday(){
       '</div>'+
       todayPortfolioCard()+
     '</div>'+
+    learnTile()+
     newsCard()+
   '</div>';
 }
@@ -1574,6 +1594,126 @@ function renderTodo(){
   '</div>';
 }
 
+/* ---------- Learn: The Year of Knowing (vendor/year-of-knowing-1.0.0.js, website and app only) ---------- */
+// The component is created once and kept in #learn-host; it is shown/hidden, never re-attached
+// (re-attaching would add its click handlers twice).
+const YOK = window.YearOfKnowing || null;
+const learnHost = document.getElementById("learn-host");
+const yok = { el:null, summary:null, summaryAt:0, summaryBusy:false };
+
+// Keys that couldn't reach the cloud (signed out / offline) and still need uploading.
+const yokPending = () => store.get("yok-pending", []);
+function yokMarkPending(k){ const p = new Set(yokPending()); p.add(k); store.set("yok-pending", [...p]); }
+
+// Cloud half of the storage: Supabase table yok_kv, one row per key, scoped to the signed-in user by RLS.
+const yokCloud = {
+  async get(k){
+    if(!sync.user) return null;
+    const { data, error } = await sync.client.from("yok_kv").select("value").eq("key", k).maybeSingle();
+    if(error) throw error;
+    return data ? data.value : null;
+  },
+  async set(k, v){
+    if(!sync.user || !navigator.onLine){ yokMarkPending(k); throw new Error("Saved on this device; it syncs when you're signed in and online"); }
+    const { error } = await sync.client.from("yok_kv").upsert({ key:k, value:String(v), updated_at:new Date().toISOString() }, { onConflict:"user_id,key" });
+    if(error){ yokMarkPending(k); throw error; }
+  },
+  async delete(k){ if(sync.user) await sync.client.from("yok_kv").delete().eq("key", k); }
+};
+function yokStorage(){ return YOK ? YOK.layeredAdapter(yokCloud, YOK.localStorageAdapter()) : null; }
+
+async function yokFlush(){
+  if(!sync.user || !navigator.onLine) return;
+  const keys = yokPending(); if(!keys.length) return;
+  const rows = [];
+  keys.forEach(k => { let v = null; try{ v = localStorage.getItem(k); }catch(e){} if(v!=null) rows.push({ key:k, value:v, updated_at:new Date().toISOString() }); });
+  for(let i=0; i<rows.length; i+=20){
+    const { error } = await sync.client.from("yok_kv").upsert(rows.slice(i, i+20), { onConflict:"user_id,key" });
+    if(error) return;
+  }
+  store.set("yok-pending", []);
+}
+
+// Lessons are generated on the relay (POST /api/yok-lesson); the browser only sends the day and its Supabase login.
+async function yokGenerate({ monthIndex, dayIndex }){
+  if(!relayBase()) throw new Error("Set the price source address in Settings first");
+  const session = sync.client && (await sync.client.auth.getSession()).data.session;
+  if(!session) throw new Error("Sign in under Settings to generate lessons");
+  const r = await fetch(relayBase() + "/api/yok-lesson", {
+    method:"POST", headers:{ "Content-Type":"application/json", Authorization:"Bearer " + session.access_token },
+    body: JSON.stringify({ monthIndex, dayIndex })
+  });
+  let body = null; try{ body = await r.json(); }catch(e){}
+  if(r.status===404) throw new Error("Your relay needs updating: run npx wrangler deploy in the worker folder");
+  if(r.status===401) throw new Error("Sign in under Settings to generate lessons");
+  if(!r.ok) throw new Error((body && body.error) || ("Lesson server returned " + r.status));
+  if(!body || !body.text) throw new Error("The lesson server returned no text");
+  return body.text;
+}
+
+async function yokMount(){
+  if(yok.el || !YOK || !learnHost) return;
+  const el = document.createElement("year-of-knowing");
+  el.setAttribute("no-fonts", "");
+  el.className = "yok";
+  el.generateLesson = yokGenerate;
+  yok.el = el;
+  await yokFlush().catch(() => {});
+  el.storage = yokStorage(); // set before attaching: connectedCallback loads from it
+  ["yok-progress","yok-month","yok-ready","yok-import"].forEach(n => el.addEventListener(n, () => { yok.summaryAt = 0; yokLoadSummary(); }));
+  el.addEventListener("yok-error", e => { const er = e.detail && e.detail.error; if(er && /Sign in/.test(er.message||"")) toast("Sign in under Settings to generate lessons"); });
+  learnHost.querySelector(".yok-slot").appendChild(el);
+}
+// Called when someone signs in or out: upload what this device saved, then reload from the right place.
+function yokAuthChanged(){
+  yok.summaryAt = 0;
+  yokFlush().catch(() => {}).then(() => { if(yok.el) yok.el.storage = yokStorage(); yokLoadSummary(); });
+}
+
+function renderLearn(){
+  view.innerHTML = '<div class="page wide"><div class="page-head"><div><h1>Learn</h1><p class="muted">The Year of Knowing: 12 subjects, 336 study days, one deep-dive lesson a day.</p></div>'+
+    (YOK ? '<span class="pill">'+(sync.user ? 'Synced to your account' : 'Saved on this device')+'</span>' : '')+'</div>'+
+    (!YOK ? '<div class="empty">Learn works on the website and in the app: <b>apolaris86.github.io/MyEverythingApp</b>. This preview can’t load it.</div>' :
+     !sync.user ? '<div class="card signin-card"><div><b>Sign in to generate lessons and sync your progress</b><div class="muted" style="font-size:.85rem">You can tick days without signing in; they’re kept on this device and upload when you sign in.</div></div><button class="btn primary small" type="button" data-action="open-settings">Sign in</button></div>' : '')+
+  '</div>';
+  if(YOK){
+    if(!learnHost.querySelector(".yok-slot")) learnHost.innerHTML = '<div class="page wide"><div class="yok-slot"></div></div>';
+    yokMount();
+  }
+}
+
+// Summary for the Today tile (reads the same keys the component writes).
+async function yokLoadSummary(){
+  if(!YOK || yok.summaryBusy) return;
+  if(yok.summary && Date.now() - yok.summaryAt < 60e3) return;
+  yok.summaryBusy = true;
+  try{
+    const st = yokStorage();
+    const p = await st.get("yok-progress"), m = await st.get("yok-month");
+    let progress = {}; try{ progress = p ? JSON.parse(p) : {}; }catch(e){}
+    yok.summary = { progress, month: Math.min(11, Math.max(0, parseInt(m) || 0)) };
+    yok.summaryAt = Date.now();
+  }catch(e){}
+  yok.summaryBusy = false;
+  if(route()==="today") schedulePaint();
+}
+function learnTile(){
+  if(!YOK) return "";
+  yokLoadSummary();
+  const C = YOK.CURRICULUM, T = YOK.TOTAL_DAYS, s = yok.summary;
+  if(!s) return '<div class="card learn-tile"><span class="label">Today’s lesson</span><p class="muted" style="margin:6px 0 0">Loading your Year of Knowing…</p></div>';
+  const done = Object.values(s.progress).filter(Boolean).length, pct = Math.round(done / T * 100);
+  const mon = C[s.month], di = mon.days.findIndex((_, i) => !s.progress[s.month + "-" + i]);
+  const monthDone = mon.days.filter((_, i) => s.progress[s.month + "-" + i]).length;
+  return '<a class="card learn-tile" href="#learn" style="--m:'+esc(mon.color)+'">'+
+    '<div class="lt-top"><span class="label">Today’s lesson · The Year of Knowing</span><span class="pill num">'+pct+'% of the year</span></div>'+
+    '<div class="lt-body"><span class="lt-month">Month '+(s.month+1)+' · '+esc(mon.name)+'</span>'+
+      '<b class="lt-next">'+(di >= 0 ? 'Day '+(di+1)+': '+esc(mon.days[di][0]) : 'This month is complete. Pick the next subject')+'</b></div>'+
+    '<div class="lt-bar" aria-hidden="true"><span style="width:'+pct+'%"></span></div>'+
+    '<div class="muted num" style="font-size:.8rem">'+done+' of '+T+' days done · '+monthDone+' of '+mon.days.length+' this month</div>'+
+  '</a>';
+}
+
 /* ---------- settings ---------- */
 const overlayRoot = document.getElementById("overlay-root");
 function openSettings(){
@@ -1607,10 +1747,10 @@ function toast(msg){
 }
 
 /* ---------- routing ---------- */
-const ROUTES = {today:renderToday, training:renderTraining, todo:renderTodo, finance:renderFinance};
+const ROUTES = {today:renderToday, training:renderTraining, todo:renderTodo, finance:renderFinance, learn:renderLearn};
 function route(){ return (location.hash||"").slice(1) in ROUTES ? location.hash.slice(1) : "today"; }
 function render(){
-  const r = route(); document.body.dataset.route = r; ROUTES[r]();
+  const r = route(); document.body.dataset.route = r; if(learnHost) learnHost.hidden = r!=="learn"; ROUTES[r]();
   document.querySelectorAll(".nav a").forEach(a => a.getAttribute("data-route")===r ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
 }
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0,0); });

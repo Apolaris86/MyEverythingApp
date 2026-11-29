@@ -2,3 +2,9 @@ name = "myeverythingapp-prices"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
+
+# Public values used to check that a lesson request comes from a signed-in user.
+# The Anthropic key is NOT here: set it with `npx wrangler secret put ANTHROPIC_API_KEY`.
+[vars]
+SUPABASE_URL = "https://hnptfejxbxvqhdmyzpig.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_J5f2Xt6vI2jhW3lpfa2DbQ_HC7QItjj"

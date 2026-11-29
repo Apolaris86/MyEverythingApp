@@ -1,4 +1,5 @@
 import ICAL from "ical.js";
+import { createLessonHandler } from "year-of-knowing/server";
 
 // MyEverythingApp relay (Cloudflare Worker): prices, news headlines and today's calendar.
 // Fetches Yahoo Finance chart data server-side and returns it with CORS for the GitHub Pages site.
@@ -9,6 +10,8 @@ import ICAL from "ical.js";
 //   GET /api/news?feeds=world,au,hu,finance,tech&n=3 -> { world: [{title, url, source, published}], ... }
 //   GET /api/calendar?url=<Google Calendar secret iCal address>&from=<ms>&to=<ms>&day=YYYY-MM-DD
 //        -> [{title, start, end, allDay, location}] for that day (recurring events expanded)
+//   POST /api/yok-lesson {monthIndex, dayIndex} -> { text }  Year of Knowing lesson, generated with the
+//        Anthropic API (key in the ANTHROPIC_API_KEY secret). Requires a signed-in Supabase user.
 
 const ALLOWED_ORIGINS = ["https://apolaris86.github.io", "http://localhost:8000", "http://127.0.0.1:8000"];
 const MAX_SYMBOLS = 45; // free Workers allow 50 outbound requests per call
@@ -26,6 +29,7 @@ export default {
     const origin = request.headers.get("Origin") || "";
     const cors = corsHeaders(origin);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+    if (url.pathname === "/api/yok-lesson") return withCors(await yokLesson(request, env), cors); // POST, never cached
     if (request.method !== "GET") return json({ error: "GET only" }, 405, cors);
 
     // Edge cache per full URL, so many tabs share one Yahoo call.
@@ -52,7 +56,7 @@ export default {
 };
 
 function corsHeaders(origin) {
-  const h = { "Access-Control-Allow-Methods": "GET, OPTIONS", "Vary": "Origin" };
+  const h = { "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Authorization, Content-Type", "Access-Control-Max-Age": "86400", "Vary": "Origin" };
   if (ALLOWED_ORIGINS.includes(origin)) h["Access-Control-Allow-Origin"] = origin;
   return h;
 }
@@ -300,4 +304,27 @@ function startNear(ev, from) {
     return new ICAL.Time({ year: Math.floor(total / 12), month: total % 12 + 1, day: s.day, hour: s.hour, minute: s.minute, second: s.second, isDate: s.isDate }, s.zone);
   }
   return null;
+}
+
+/* ---------- Year of Knowing lessons ---------- */
+// The package's handler builds the prompt from {monthIndex, dayIndex} only, so this can't be used as a
+// general Claude proxy. The key stays in the Worker secret; the browser never sees it.
+// Only signed-in MyEverythingApp users (a valid Supabase session) may spend API credit.
+async function supabaseUser(request, env) {
+  const auth = request.headers.get("Authorization") || "";
+  if (!/^Bearer\s+\S+/.test(auth) || !env.SUPABASE_URL || !env.SUPABASE_PUBLISHABLE_KEY) return false;
+  try {
+    const r = await fetch(env.SUPABASE_URL.replace(/\/+$/, "") + "/auth/v1/user", {
+      headers: { Authorization: auth, apikey: env.SUPABASE_PUBLISHABLE_KEY }
+    });
+    return r.ok;
+  } catch { return false; }
+}
+function yokLesson(request, env) {
+  const handler = createLessonHandler({
+    apiKey: env.ANTHROPIC_API_KEY,
+    model: env.YOK_MODEL || undefined, // package default: claude-sonnet-5-5
+    authorize: req => supabaseUser(req, env)
+  });
+  return handler(request);
 }

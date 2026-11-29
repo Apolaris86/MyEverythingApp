@@ -10,6 +10,7 @@
     "wrangler": "4.158.0"
   },
   "dependencies": {
-    "ical.js": "2.2.1"
+    "ical.js": "2.2.1",
+    "year-of-knowing": "file:../year-of-knowing-1.0.0.tgz"
   }
 }
