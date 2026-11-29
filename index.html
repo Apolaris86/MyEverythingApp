@@ -450,6 +450,39 @@ year-of-knowing.yok{--yok-paper:#F3F4F6;--yok-card:#FFFFFF;--yok-ink:#121B28;--y
 .lt-bar{height:6px;border-radius:99px;background:var(--surface-2);overflow:hidden}
 .lt-bar span{display:block;height:100%;background:var(--m, var(--accent));border-radius:99px}
 
+/* Teach */
+.tc{display:flex;flex-direction:column;gap:12px;border-top:5px solid var(--tc)}
+.tc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tc-theme{display:inline-flex;align-items:center;gap:8px;font:700 .8rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--tc)}
+.tc-emoji{font-size:1.6rem;line-height:1}
+.tc-lang{display:flex;flex-direction:column;gap:8px;position:relative}
+.tc-lang + .tc-lang{border-top:1px dashed var(--line);padding-top:14px}
+.tc-flag{align-self:flex-start;font:700 .7rem var(--f-mono);background:var(--surface-2);color:var(--muted);padding:2px 7px;border-radius:4px}
+.tc-q{margin:0;font:700 1.45rem/1.2 var(--f-head)}
+.tc-explain{margin:0;font-size:1.02rem;line-height:1.55}
+.tc-parts{margin:0;display:grid;gap:8px}
+.tc-parts > div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px}
+.tc-parts dt{font:700 .78rem var(--f-body);text-transform:uppercase;letter-spacing:.05em;color:var(--tc);padding-top:2px}
+.tc-parts dd{margin:0}
+.tc-seven{display:block;margin-top:4px;color:var(--muted)}
+@media (max-width:560px){.tc-parts > div{grid-template-columns:1fr;gap:2px}.tc-q{font-size:1.3rem}}
+.tc-zh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:10px 14px;border-radius:10px;background:color-mix(in srgb, var(--tc) 10%, var(--surface))}
+.tc-zh-chars{font-size:2rem;font-weight:600;color:var(--tc);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.tc-zh-py{font-size:1.1rem}
+.tc-zh-mean{color:var(--muted)}
+.tc-parent summary{cursor:pointer;color:var(--accent);font-size:.88rem}
+.tc-parent p{margin:6px 0 0;color:var(--muted);font-size:.9rem}
+.tc-day{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 14px}
+.tc-date{flex:1;display:flex;align-items:center;gap:10px;justify-content:center;min-width:0}
+.tc-date b{font:700 1.15rem var(--f-head)}
+.tc-done{display:flex;align-items:center;gap:12px;padding:14px 18px}
+.teach-tile{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);border-left:6px solid var(--tc)}
+.tt-q{display:flex;align-items:center;gap:10px}
+.tt-q b{font:700 1.2rem/1.25 var(--f-head)}
+/* phone: Settings moves to the header to make room for 7 sections */
+.m-settings{display:none}
+@media (max-width:760px){.m-top{justify-content:space-between}.m-top .m-brand{order:1}.m-settings{display:grid;order:2;width:40px;height:40px}.nav .navbtn[data-action="open-settings"]{display:none}}
+
 /* Hide-amounts buttons */
 .pk-headbtns{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .pk-privacy{display:inline-flex;align-items:center;gap:6px}
@@ -496,11 +529,12 @@ year-of-knowing.yok{--yok-paper:#F3F4F6;--yok-card:#FFFFFF;--yok-ink:#121B28;--y
     <a href="#todo" data-route="todo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 12l3 3 5-6"/></svg>To Do</a>
     <a href="#finance" data-route="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>Portfolio</a>
     <a href="#learn" data-route="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 8h7M9 12h5"/></svg>Learn</a>
+    <a href="#teach" data-route="teach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V16h5.2v-.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>Teach</a>
     <div class="spacer"></div>
     <div class="sync-chip s-off" id="sync-chip" role="status">Saved on this device</div>
     <button class="navbtn" type="button" data-action="open-settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
   </nav>
-  <header class="m-top" aria-label="MyEverythingApp"><a href="#today" class="m-brand"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#1F3B5C"/><path d="M231.9017018034036 118.65176530353057H277.16459232918464Q278.84099568199133 118.65176530353057 279.84683769367535 119.82524765049527Q280.8526797053594 120.99872999745998 280.5173990347981 122.67513335026666L252.68910337820677 349.3248666497333Q252.3538227076454 351.00127000253997 251.1803403606807 352.1747523495047Q250.00685801371603 353.3482346964694 248.33045466090934 353.3482346964694H202.06172212344424Q200.38531877063753 353.3482346964694 199.3794767589535 352.1747523495047Q198.37363474726948 351.00127000253997 198.70891541783084 349.3248666497333L216.4787909575819 205.48945897891792Q216.81407162814327 204.14833629667257 215.97586995173992 203.98069596139192Q215.13766827533655 203.81305562611124 214.46710693421386 204.81889763779526L186.63881127762255 245.72313944627888Q185.2976885953772 248.4053848107696 184.6271272542545 248.4053848107696Q183.62128524257048 248.4053848107696 182.61544323088646 245.72313944627888L164.8455676911354 204.81889763779526Q164.1750063500127 203.81305562611124 163.67208534417068 203.81305562611124Q163.16916433832867 203.81305562611124 162.83388366776734 205.1541783083566L145.06400812801627 349.3248666497333Q144.7287274574549 351.00127000253997 143.5552451104902 352.1747523495047Q142.38176276352553 353.3482346964694 140.7053594107188 353.3482346964694H94.43662687325374Q92.76022352044703 353.3482346964694 91.754381508763 352.1747523495047Q90.748539497079 351.00127000253997 91.08382016764033 349.3248666497333L118.91211582423165 122.67513335026666Q119.24739649479298 120.99872999745998 120.42087884175768 119.82524765049527Q121.59436118872237 118.65176530353057 123.27076454152908 118.65176530353057H168.86893573787148Q171.88646177292355 118.65176530353057 173.56286512573024 121.3340106680213L193.34442468884936 169.94970789941578Q194.35026670053338 171.29083058166114 195.3561087122174 169.94970789941578L226.87249174498348 121.3340106680213Q228.21361442722886 118.65176530353057 231.9017018034036 118.65176530353057Z" fill="#FFFFFF"/><path d="M411.6121412242825 166.26162052324102H346.23241046482093Q344.8912877825756 166.26162052324102 344.2207264414529 167.93802387604774L339.19151638303276 210.1833883667767Q339.19151638303276 211.85979171958343 340.53263906527815 211.85979171958343H376.40767081534165Q378.0840741681484 211.85979171958343 379.0899161798324 213.03327406654813Q380.09575819151644 214.2067564135128 379.7604775209551 215.8831597663195L374.73126746253496 255.78155956311912Q374.73126746253496 257.4579629159258 373.3901447802896 258.6314452628905Q372.04902209804425 259.8049276098552 370.3726187452375 259.8049276098552H334.83286766573536Q333.49174498349 259.8049276098552 332.8211836423673 261.4813309626619L327.7919735839472 304.0619761239522Q327.1214122428245 305.73837947675895 329.1330962661925 305.73837947675895H394.5128270256541Q396.1892303784608 305.73837947675895 397.19507239014484 306.9118618237236Q398.20091440182887 308.0853441706883 397.8656337312675 309.76174752349505L393.1717043434087 349.3248666497333Q392.83642367284733 351.00127000253997 391.495300990602 352.1747523495047Q390.1541783083566 353.3482346964694 388.47777495554993 353.3482346964694H271.46482092964186Q269.7884175768352 353.3482346964694 268.78257556515115 352.1747523495047Q267.7767335534671 351.00127000253997 268.1120142240285 349.3248666497333L295.9403098806198 122.67513335026666Q296.2755905511811 120.99872999745998 297.4490728981458 119.82524765049527Q298.6225552451105 118.65176530353057 300.2989585979172 118.65176530353057H417.31191262382526Q421.0 118.65176530353057 421.0 122.67513335026666L415.97078994157994 162.23825247650493Q415.6355092710186 163.91465582931164 414.4620269240539 165.08813817627635Q413.28854457708917 166.26162052324102 411.6121412242825 166.26162052324102Z" fill="#F26A1B"/><path d="M106.0 383.3 C216.0 415.3 346.0 405.3 426.0 359.3 C351.0 381.3 226.0 391.3 106.0 383.3Z" fill="#FFFFFF"/></svg><span class="brand-word"><span class="bw-my">My</span><span class="bw-every">Everything</span><span class="bw-app">App</span></span></a></header>
+  <header class="m-top" aria-label="MyEverythingApp"><button type="button" class="m-settings iconbtn" data-action="open-settings" aria-label="Settings"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button><a href="#today" class="m-brand"><svg class="brand-mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#1F3B5C"/><path d="M231.9017018034036 118.65176530353057H277.16459232918464Q278.84099568199133 118.65176530353057 279.84683769367535 119.82524765049527Q280.8526797053594 120.99872999745998 280.5173990347981 122.67513335026666L252.68910337820677 349.3248666497333Q252.3538227076454 351.00127000253997 251.1803403606807 352.1747523495047Q250.00685801371603 353.3482346964694 248.33045466090934 353.3482346964694H202.06172212344424Q200.38531877063753 353.3482346964694 199.3794767589535 352.1747523495047Q198.37363474726948 351.00127000253997 198.70891541783084 349.3248666497333L216.4787909575819 205.48945897891792Q216.81407162814327 204.14833629667257 215.97586995173992 203.98069596139192Q215.13766827533655 203.81305562611124 214.46710693421386 204.81889763779526L186.63881127762255 245.72313944627888Q185.2976885953772 248.4053848107696 184.6271272542545 248.4053848107696Q183.62128524257048 248.4053848107696 182.61544323088646 245.72313944627888L164.8455676911354 204.81889763779526Q164.1750063500127 203.81305562611124 163.67208534417068 203.81305562611124Q163.16916433832867 203.81305562611124 162.83388366776734 205.1541783083566L145.06400812801627 349.3248666497333Q144.7287274574549 351.00127000253997 143.5552451104902 352.1747523495047Q142.38176276352553 353.3482346964694 140.7053594107188 353.3482346964694H94.43662687325374Q92.76022352044703 353.3482346964694 91.754381508763 352.1747523495047Q90.748539497079 351.00127000253997 91.08382016764033 349.3248666497333L118.91211582423165 122.67513335026666Q119.24739649479298 120.99872999745998 120.42087884175768 119.82524765049527Q121.59436118872237 118.65176530353057 123.27076454152908 118.65176530353057H168.86893573787148Q171.88646177292355 118.65176530353057 173.56286512573024 121.3340106680213L193.34442468884936 169.94970789941578Q194.35026670053338 171.29083058166114 195.3561087122174 169.94970789941578L226.87249174498348 121.3340106680213Q228.21361442722886 118.65176530353057 231.9017018034036 118.65176530353057Z" fill="#FFFFFF"/><path d="M411.6121412242825 166.26162052324102H346.23241046482093Q344.8912877825756 166.26162052324102 344.2207264414529 167.93802387604774L339.19151638303276 210.1833883667767Q339.19151638303276 211.85979171958343 340.53263906527815 211.85979171958343H376.40767081534165Q378.0840741681484 211.85979171958343 379.0899161798324 213.03327406654813Q380.09575819151644 214.2067564135128 379.7604775209551 215.8831597663195L374.73126746253496 255.78155956311912Q374.73126746253496 257.4579629159258 373.3901447802896 258.6314452628905Q372.04902209804425 259.8049276098552 370.3726187452375 259.8049276098552H334.83286766573536Q333.49174498349 259.8049276098552 332.8211836423673 261.4813309626619L327.7919735839472 304.0619761239522Q327.1214122428245 305.73837947675895 329.1330962661925 305.73837947675895H394.5128270256541Q396.1892303784608 305.73837947675895 397.19507239014484 306.9118618237236Q398.20091440182887 308.0853441706883 397.8656337312675 309.76174752349505L393.1717043434087 349.3248666497333Q392.83642367284733 351.00127000253997 391.495300990602 352.1747523495047Q390.1541783083566 353.3482346964694 388.47777495554993 353.3482346964694H271.46482092964186Q269.7884175768352 353.3482346964694 268.78257556515115 352.1747523495047Q267.7767335534671 351.00127000253997 268.1120142240285 349.3248666497333L295.9403098806198 122.67513335026666Q296.2755905511811 120.99872999745998 297.4490728981458 119.82524765049527Q298.6225552451105 118.65176530353057 300.2989585979172 118.65176530353057H417.31191262382526Q421.0 118.65176530353057 421.0 122.67513335026666L415.97078994157994 162.23825247650493Q415.6355092710186 163.91465582931164 414.4620269240539 165.08813817627635Q413.28854457708917 166.26162052324102 411.6121412242825 166.26162052324102Z" fill="#F26A1B"/><path d="M106.0 383.3 C216.0 415.3 346.0 405.3 426.0 359.3 C351.0 381.3 226.0 391.3 106.0 383.3Z" fill="#FFFFFF"/></svg><span class="brand-word"><span class="bw-my">My</span><span class="bw-every">Everything</span><span class="bw-app">App</span></span></a></header>
   <main><div id="view"></div><section id="learn-host" hidden></section></main>
 </div>
 <div id="overlay-root"></div>
@@ -549,6 +583,7 @@ if(state.settings.planVersion !== 2){
 if(!state.training.gear) state.training.gear = {};
 if(!state.training.moves) state.training.moves = {};
 if(!state.training.skipped) state.training.skipped = {};
+if(!state.training.teach) state.training.teach = { done:{} };
 // Price source: MyEverythingApp's own relay (Cloudflare Worker), set in Settings. Drop the old automatic ThePekFinance default.
 if(state.settings.financeUrlSet && !state.settings.priceSourceV2){ if(state.settings.financeUrl === "https://thepekfinance.vercel.app") state.settings.financeUrl = ""; }
 if(!state.settings.priceSourceV2){ state.settings.priceSourceV2 = true; store.set("settings", state.settings); }
@@ -939,7 +974,7 @@ function schedulePaint(){
   if(paintTimer) return;
   paintTimer = setTimeout(() => {
     paintTimer = null; lastPaint = Date.now();
-    const r = route(); if(r!=="finance" && r!=="today") return;
+    const r = route(); if(r!=="finance" && r!=="today" && r!=="teach") return;
     const a = document.activeElement;
     if(state.ui.editHolding || (a && view.contains(a) && /INPUT|SELECT|TEXTAREA/.test(a.tagName))) return;
     render();
@@ -1277,7 +1312,7 @@ async function pushDirty(){
 function applyRemote(k, data){
   if(k==="settings"){ const fk = state.settings.finnhubKey; state.settings = Object.assign({}, data, fk ? {finnhubKey:fk} : {}); }
   else state[k] = data;
-  if(k==="training"){ state.training.done = state.training.done || {}; state.training.gear = state.training.gear || {}; }
+  if(k==="training"){ state.training.done = state.training.done || {}; state.training.gear = state.training.gear || {}; state.training.moves = state.training.moves || {}; state.training.skipped = state.training.skipped || {}; state.training.teach = state.training.teach || { done:{} }; }
   if(k==="pf"){ state.pf.portfolios = {investment: (state.pf.portfolios && state.pf.portfolios.investment) || []}; state.pf.active = "investment"; }
   store.set(k, state[k]);
 }
@@ -1458,6 +1493,7 @@ function renderToday(){
       '</div>'+
       todayPortfolioCard()+
     '</div>'+
+    teachTile()+
     learnTile()+
     newsCard()+
   '</div>';
@@ -1930,6 +1966,167 @@ function ttsWire(){
 window.addEventListener("hashchange", () => { if(route() !== "learn") ttsStop(); else ttsDock(); });
 document.addEventListener("visibilitychange", () => { if(document.hidden && ttsWeb && tts.state === "playing" && /Android/i.test(navigator.userAgent)) ttsPause(); });
 
+/* ---------- Teach: a 2-minute idea a day for the girls (English, Hungarian, plus a Chinese corner) ----------
+   Cards are pregenerated into teach/YYYY-MM.json (tools/teach-cards). The shared "done" tick is saved in the
+   synced training document (training.teach). Read aloud uses the same engines as Learn. */
+const TEACH = { months:{}, loading:{}, index:null, date:null, picked:false, err:"" };
+const TEACH_THEMES = {
+  "Animals & nature":"#3B7A51", "My amazing body":"#C0403A", "How things work":"#1F6DAF", "Sky, space & weather":"#24476E",
+  "World & people":"#C8701C", "Make & do":"#8E44AD", "Feelings & big questions":"#D4607A", "Chinese corner":"#C62828"
+};
+const TEACH_HU_THEMES = {
+  "Animals & nature":"Állatok és természet", "My amazing body":"A csodálatos testünk", "How things work":"Hogyan működik?",
+  "Sky, space & weather":"Ég, űr és időjárás", "World & people":"Világ és emberek", "Make & do":"Alkossunk!",
+  "Feelings & big questions":"Érzések és nagy kérdések", "Chinese corner":"Kínai sarok"
+};
+const teachLang = () => store.get("teach-lang", "both");
+function teachDone(date){ return !!((state.training.teach || {}).done || {})[date]; }
+
+async function teachLoadMonth(ym){
+  if(TEACH.months[ym] || TEACH.loading[ym]) return;
+  TEACH.loading[ym] = true;
+  try{
+    const r = await fetch("teach/" + ym + ".json", { cache:"no-cache" });
+    TEACH.months[ym] = r.ok ? await r.json() : [];
+    TEACH.err = "";
+  }catch(e){ TEACH.err = "Couldn’t load the cards. Check your connection."; }
+  TEACH.loading[ym] = false;
+  if(route()==="teach" || route()==="today") schedulePaint();
+}
+async function teachLoadIndex(){
+  if(TEACH.index || TEACH.loading.index) return;
+  TEACH.loading.index = true;
+  try{ const r = await fetch("teach/index.json", { cache:"no-cache" }); if(r.ok) TEACH.index = await r.json(); }catch(e){}
+  TEACH.loading.index = false;
+  if(route()==="teach" || route()==="today") schedulePaint();
+}
+// The day to show: today inside the year, otherwise the nearest end of it.
+function teachDefaultDate(){
+  const t = todayISO(), ix = TEACH.index;
+  if(!ix) return t;
+  return t < ix.start ? ix.start : t > ix.end ? ix.end : t;
+}
+function teachCards(date){
+  const m = TEACH.months[date.slice(0,7)];
+  if(!m){ teachLoadMonth(date.slice(0,7)); return null; }
+  return m.filter(c => c.date === date);
+}
+
+// One language block of a card.
+function teachLangBlock(c, l){
+  const x = c[l]; if(!x) return "";
+  const L = l === "hu"
+    ? { tryIt:"Próbáld ki", wow:"Érdekesség", ask:"Kérdezd meg őket", ask7:"A 7 évesnek", word:"Új szó" }
+    : { tryIt:"Try it", wow:"Wow", ask:"Ask them", ask7:"For the 7-year-old", word:"New word" };
+  return '<div class="tc-lang" lang="'+l+'">'+(teachLang()==="both" ? '<span class="tc-flag">'+(l==="hu"?"HU":"EN")+'</span>' : '')+
+    '<p class="tc-q">'+esc(x.question)+'</p>'+
+    '<p class="tc-explain">'+esc(x.explain)+'</p>'+
+    '<dl class="tc-parts">'+
+      '<div><dt>'+L.tryIt+'</dt><dd>'+esc(x.tryIt)+'</dd></div>'+
+      '<div><dt>'+L.wow+'</dt><dd>'+esc(x.wow)+'</dd></div>'+
+      '<div><dt>'+L.ask+'</dt><dd>'+esc(x.ask)+'<span class="tc-seven"><b>'+L.ask7+':</b> '+esc(x.ask7)+'</span></dd></div>'+
+      '<div><dt>'+L.word+'</dt><dd><b>'+esc(x.word)+'</b>: '+esc(x.wordMeaning)+'</dd></div>'+
+    '</dl></div>';
+}
+function teachCardHTML(c, date){
+  const lang = teachLang(), color = TEACH_THEMES[c.theme] || "var(--accent)";
+  const themeName = lang === "hu" ? (TEACH_HU_THEMES[c.theme] || c.theme) : c.theme;
+  const reading = teachTTS.cardId === c.id;
+  return '<article class="card tc'+(c.bonus?' tc-cn':'')+'" style="--tc:'+color+'">'+
+    '<div class="tc-top"><span class="tc-theme"><span class="tc-emoji" aria-hidden="true">'+esc(c.emoji||"💡")+'</span>'+esc(themeName)+'</span>'+
+      '<button type="button" class="btn small'+(reading?' primary':'')+'" data-action="teach-listen" data-id="'+c.id+'">'+(reading ? '■ Stop' : '🔊 Listen')+'</button></div>'+
+    (c.zh ? '<div class="tc-zh"><span class="tc-zh-chars" lang="zh-Hans">'+esc(c.zh.chars)+'</span><span class="tc-zh-py">'+esc(c.zh.pinyin)+'</span><span class="tc-zh-mean">'+esc(c.zh.meaning)+'</span>'+
+      '<button type="button" class="btn small ghost" data-action="teach-say-zh" data-id="'+c.id+'">🔊 Say it</button></div>' : '')+
+    (lang !== "hu" ? teachLangBlock(c, "en") : '')+
+    (lang !== "en" ? teachLangBlock(c, "hu") : '')+
+    (c.forParent ? '<details class="tc-parent"><summary>For you (background)</summary><p>'+esc(c.forParent)+'</p></details>' : '')+
+  '</article>';
+}
+
+function renderTeach(){
+  teachLoadIndex();
+  if(!TEACH.picked || !TEACH.date) TEACH.date = teachDefaultDate(); // follows "today" until you browse
+  const date = TEACH.date, ix = TEACH.index, t = todayISO();
+  const cards = teachCards(date);
+  const lang = teachLang(), done = teachDone(date);
+  const d = new Date(date + "T00:00:00");
+  const label = DOW_LONG[dowIndex(date)] + ", " + d.getDate() + " " + MON_LONG[d.getMonth()];
+  const rel = date === t ? "Today" : date === addDays(t, 1) ? "Tomorrow" : date === addDays(t, -1) ? "Yesterday" : "";
+  const before = ix && t < ix.start;
+  let body;
+  if(TEACH.err && !cards) body = '<div class="empty">'+esc(TEACH.err)+'</div>';
+  else if(!cards) body = '<div class="empty">Loading the cards…</div>';
+  else if(!cards.length) body = '<div class="empty">This day’s card hasn’t been generated yet. Run the Teach generator (tools/teach-cards) and push the cards.</div>';
+  else body = cards.map(c => teachCardHTML(c, date)).join("");
+  view.innerHTML = '<div class="page">'+
+    '<div class="page-head"><div><h1>Teach</h1><p class="muted">A 2-minute idea a day for the girls, in English and Hungarian, with a Chinese corner every week.</p></div>'+
+      '<div class="seg" role="group" aria-label="Language">'+[["en","English"],["hu","Magyar"],["both","Both"]].map(([k,l]) => '<button type="button" data-action="teach-lang" data-l="'+k+'" aria-pressed="'+(lang===k)+'">'+l+'</button>').join("")+'</div></div>'+
+    (before ? '<div class="card signin-card"><div><b>Teach starts '+(addDays(t,1)===ix.start?'tomorrow':'on '+shortDate(ix.start))+'</b><div class="muted" style="font-size:.85rem">Here’s a preview of the first card.</div></div></div>' : '')+
+    '<div class="card tc-day">'+
+      '<button class="iconbtn" type="button" data-action="teach-prev" aria-label="Previous day"'+(ix && date <= ix.start ? ' disabled' : '')+'>'+ICON_L+'</button>'+
+      '<div class="tc-date"><b>'+label+'</b>'+(rel ? '<span class="pill'+(rel==="Today"?' next':'')+'">'+rel+'</span>' : '')+'</div>'+
+      '<button class="iconbtn" type="button" data-action="teach-next" aria-label="Next day"'+(ix && date >= ix.end ? ' disabled' : '')+'>'+ICON_R+'</button>'+
+      (date !== teachDefaultDate() ? '<button class="btn small" type="button" data-action="teach-today">Today</button>' : '')+
+    '</div>'+
+    body+
+    (cards && cards.length ? '<div class="card tc-done">'+checkBtn(done, "teach-done", 'data-date="'+date+'"', "Mark this day's idea done")+'<span>'+(done ? "Done! We talked about it." : "Mark as done after you’ve talked about it")+'</span></div>' : '')+
+  '</div>';
+}
+
+// Today page tile.
+function teachTile(){
+  teachLoadIndex();
+  if(!TEACH.index) return "";
+  const date = teachDefaultDate(), cards = teachCards(date);
+  if(!cards || !cards.length) return "";
+  const c = cards.find(x => !x.bonus) || cards[0], cn = cards.find(x => x.bonus);
+  const lang = teachLang() === "hu" ? "hu" : "en";
+  const done = teachDone(date), soon = todayISO() < TEACH.index.start;
+  return '<a class="card teach-tile" href="#teach" style="--tc:'+(TEACH_THEMES[c.theme]||"var(--accent)")+'">'+
+    '<div class="row between"><span class="label">'+(soon ? "Teach · starts tomorrow" : "Today’s idea · Teach")+'</span>'+(done ? '<span class="pill">Done ✓</span>' : '')+'</div>'+
+    '<div class="tt-q"><span class="tc-emoji" aria-hidden="true">'+esc(c.emoji||"💡")+'</span><b>'+esc(c[lang].question)+'</b></div>'+
+    (cn ? '<div class="muted" style="font-size:.85rem">+ Chinese corner: '+esc(cn.en.question)+'</div>' : '')+
+  '</a>';
+}
+
+// Read a card aloud in the chosen language(s); the Chinese word in Mandarin.
+const teachTTS = { cardId:null, run:0 };
+async function teachSpeak(parts){
+  const run = ++teachTTS.run;
+  for(const p of parts){
+    if(run !== teachTTS.run) return;
+    try{
+      if(ttsNative) await ttsNative.speak({ text:p.text, lang:p.lang, rate:tts.rate, pitch:1, volume:1, queueStrategy:0 });
+      else if(ttsWeb){
+        await new Promise((resolve, reject) => {
+          const u = new SpeechSynthesisUtterance(p.text);
+          const v = ttsWeb.getVoices().find(v => v.lang.replace("_","-").toLowerCase().startsWith(p.lang.slice(0,2).toLowerCase()));
+          if(v) u.voice = v;
+          u.lang = p.lang; u.rate = tts.rate;
+          u.onend = resolve; u.onerror = e => (e.error === "interrupted" || e.error === "canceled") ? resolve() : reject(new Error(e.error || "speech error"));
+          ttsWeb.speak(u);
+        });
+      } else { toast("Reading aloud isn’t available on this device"); break; }
+    }catch(e){ if(run === teachTTS.run) toast(/lang|language|voice/i.test(e.message||"") ? "No "+(p.lang==="hu-HU"?"Hungarian":p.lang==="zh-CN"?"Chinese":"English")+" voice on this device. Add one in your phone’s text-to-speech settings." : "Couldn’t read aloud: "+(e.message||e)); break; }
+  }
+  if(run === teachTTS.run){ teachTTS.cardId = null; if(route()==="teach") render(); }
+}
+function teachStop(){ teachTTS.run++; teachTTS.cardId = null; ttsCancelAudio(); }
+function teachListen(id){
+  if(teachTTS.cardId === id){ teachStop(); render(); return; }
+  teachStop(); ttsStop();
+  const c = (teachCards(TEACH.date) || []).find(x => x.id === id); if(!c) return;
+  const lang = teachLang(), parts = [];
+  const add = (l, code) => { const x = c[l]; if(!x) return;
+    const L = l === "hu" ? { tryIt:"Próbáld ki", wow:"Érdekesség", word:"Új szó" } : { tryIt:"Try it", wow:"Wow", word:"New word" };
+    [x.question, x.explain, L.tryIt + ". " + x.tryIt, L.wow + ". " + x.wow, x.ask, x.ask7, L.word + ": " + x.word + ". " + x.wordMeaning].forEach(t => parts.push({ text:t, lang:code })); };
+  if(lang !== "hu") add("en", "en-AU");
+  if(lang !== "en") add("hu", "hu-HU");
+  if(c.zh) parts.push({ text:c.zh.chars, lang:"zh-CN" });
+  teachTTS.cardId = id; render(); teachSpeak(parts);
+}
+window.addEventListener("hashchange", () => { if(route() !== "teach" && teachTTS.cardId){ teachStop(); } });
+
 /* ---------- settings ---------- */
 const overlayRoot = document.getElementById("overlay-root");
 function openSettings(){
@@ -1963,7 +2160,7 @@ function toast(msg){
 }
 
 /* ---------- routing ---------- */
-const ROUTES = {today:renderToday, training:renderTraining, todo:renderTodo, finance:renderFinance, learn:renderLearn};
+const ROUTES = {today:renderToday, training:renderTraining, todo:renderTodo, finance:renderFinance, learn:renderLearn, teach:renderTeach};
 function route(){ return (location.hash||"").slice(1) in ROUTES ? location.hash.slice(1) : "today"; }
 function render(){
   const r = route(); document.body.dataset.route = r; if(learnHost) learnHost.hidden = r!=="learn"; ROUTES[r]();
@@ -2005,6 +2202,13 @@ document.addEventListener("click", e => {
       if(!resetArmed){ resetArmed = true; el.textContent = "Tap again to delete"; setTimeout(()=>{ resetArmed=false; const b=document.getElementById("pk-del-btn"); if(b) b.textContent="Delete"; }, 4000); break; }
       resetArmed = false; state.pf.portfolios[state.pf.active] = pfHoldings().filter(h=>h.id!==el.dataset.id); state.ui.editHolding = null; save("pf"); render(); toast("Holding deleted"); break;
     case "pk-add": openAddHolding(); break;
+    case "teach-lang": store.set("teach-lang", el.dataset.l); if(teachTTS.cardId) teachStop(); render(); break;
+    case "teach-prev": teachStop(); TEACH.picked = true; TEACH.date = addDays(TEACH.date, -1); render(); break;
+    case "teach-next": teachStop(); TEACH.picked = true; TEACH.date = addDays(TEACH.date, 1); render(); break;
+    case "teach-today": teachStop(); TEACH.picked = false; TEACH.date = teachDefaultDate(); render(); break;
+    case "teach-listen": teachListen(el.dataset.id); break;
+    case "teach-say-zh": { const c = (teachCards(TEACH.date)||[]).find(x => x.id===el.dataset.id); if(c && c.zh){ teachStop(); ttsStop(); teachSpeak([{ text:c.zh.chars, lang:"zh-CN" }]); } break; }
+    case "teach-done": { const d = el.dataset.date, T = state.training.teach || (state.training.teach = {done:{}}); T.done = T.done || {}; if(T.done[d]) delete T.done[d]; else T.done[d] = Date.now(); save("training"); render(); break; }
     case "toggle-privacy": store.set("privacy", !privacyOn()); state.ui.editHolding = null; render(); toast(privacyOn() ? "Amounts hidden" : "Amounts shown"); break;
     case "open-settings": openSettings(); break;
     case "sign-in": doAuth("in"); break;

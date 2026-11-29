@@ -1,0 +1,9 @@
+{
+  "name": "teach-cards",
+  "private": true,
+  "type": "module",
+  "description": "One-off generator for the Teach cards (teach/YYYY-MM.json). Uses the Anthropic Message Batches API.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0"
+  }
+}

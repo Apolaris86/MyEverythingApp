@@ -214,6 +214,64 @@ WEEKS = [
  ["Which animal is the fastest in the world?"],
 ]
 
+# Chinese corner: one extra card per week (Mum is Chinese, Dad Hungarian, the family lives in Australia).
+# Festivals sit on (or near) their 2026-27 date; other weeks use the Friday. Each card also teaches a Mandarin word.
+CHINESE = [
+ ("Mum's language: how do you say hello in Chinese?", None),
+ ("Why is red a lucky colour in China?", None),
+ ("How do people write Chinese characters?", None),
+ ("Dongzhi: why do Chinese families eat sweet rice balls (tangyuan) in December?", "2026-12-22"),
+ ("What is the Chinese zodiac?", None),
+ ("Where do giant pandas live?", None),
+ ("Laba Festival: why do people eat a special porridge in January?", "2027-01-15"),
+ ("How do families get their home ready for Chinese New Year?", None),
+ ("What are red envelopes (hongbao)?", None),
+ ("Chinese New Year: the Year of the Goat begins!", "2027-02-06"),
+ ("The legend of Nian: why do people use red decorations and loud noises at New Year?", None),
+ ("Lantern Festival: lanterns, riddles and sweet rice balls", "2027-02-20"),
+ ("What is the difference between a lion dance and a dragon dance?", None),
+ ("What is the Great Wall of China?", None),
+ ("Who were the Terracotta Warriors?", None),
+ ("How did people in China invent paper?", None),
+ ("How do you count to ten in Chinese?", None),
+ ("Why do people in China drink so much tea?", None),
+ ("Qingming: how do Chinese families remember their great-grandparents?", "2027-04-05"),
+ ("What is a tangram puzzle?", None),
+ ("How did the first compass come from China?", None),
+ ("What is silk, and how do silkworms make it?", None),
+ ("What is Chinese paper-cutting?", None),
+ ("What are kung fu and tai chi?", None),
+ ("What are China's two great rivers, the Yellow River and the Yangtze?", None),
+ ("Why do people eat long noodles on their birthday in China?", None),
+ ("What is the Forbidden City?", None),
+ ("Dragon Boat Festival: boat races and zongzi rice parcels", "2027-06-09"),
+ ("Why is the number 8 lucky in China?", None),
+ ("How are Chinese dragons different from dragons in European stories?", None),
+ ("How did people in China print books long ago?", None),
+ ("What was the Silk Road?", None),
+ ("Why does Chinese have tones (the same sound, different meanings)?", None),
+ ("What is Chinese chess (xiangqi)?", None),
+ ("How are dumplings made, and why do families make them together?", None),
+ ("Qixi: the story of the Cowherd and the Weaver Girl", "2027-08-08"),
+ ("What is an abacus?", None),
+ ("Why do Chinese opera performers paint their faces?", None),
+ ("Who was Confucius, and what did he teach about kindness?", None),
+ ("Why were kites first made in China?", None),
+ ("How fast does bamboo grow?", None),
+ ("Mid-Autumn Festival: mooncakes and the story of Chang'e on the Moon", "2027-09-15"),
+ ("Why is fine porcelain called 'china'?", None),
+ ("Why does the family name come first in Chinese names?", None),
+ ("Double Ninth Festival: climbing hills and honouring grandparents", "2027-10-08"),
+ ("What is Chinese calligraphy?", None),
+ ("Why do some families have three cultures, like ours?", None),
+ ("Who is the Monkey King?", None),
+ ("What is a Chinatown?", None),
+ ("What is jade, and why is it special in China?", None),
+ ("Which animal year were you born in?", None),
+ ("How do you say thank you and I love you in Chinese?", None),
+]
+assert len(CHINESE) == 52
+
 days = []
 for wi, week in enumerate(WEEKS):
     for di, topic in enumerate(week):
@@ -222,13 +280,23 @@ for wi, week in enumerate(WEEKS):
         days.append({"day": n, "date": d.isoformat(), "weekday": d.strftime("%a"), "theme": THEMES[d.weekday()], "topic": topic})
 
 assert len(days) == 365, len(days)
+for x in days: x["id"] = f"d{x['day']:03d}"
+extra = []
+for wi, (topic, pinned) in enumerate(CHINESE):
+    d = datetime.date.fromisoformat(pinned) if pinned else START + datetime.timedelta(days=wi * 7 + 4)  # Friday
+    assert (d - START).days // 7 == wi, (topic, d)  # stays in its own week
+    n = (d - START).days
+    extra.append({"day": n, "date": d.isoformat(), "weekday": d.strftime("%a"), "theme": "Chinese corner", "topic": topic,
+                  "id": f"d{n:03d}-cn", "bonus": True, "festival": bool(pinned)})
+days = sorted(days + extra, key=lambda x: (x["day"], x.get("bonus", False)))
+assert len(days) == 417
 assert all(x["weekday"] == ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"][datetime.date.fromisoformat(x["date"]).weekday()] for x in days)
 dupes = {t for t in [x["topic"] for x in days] if [x["topic"] for x in days].count(t) > 1}
 assert not dupes, dupes
 
 here = os.path.dirname(os.path.abspath(__file__))
 json.dump(days, open(os.path.join(here, "topics.json"), "w"), indent=1, ensure_ascii=False)
-lines = ["# Teach: 365 topics (Mon 30 Nov 2026 to Mon 29 Nov 2027)", "",
+lines = ["# Teach: 365 daily topics + 52 Chinese corner cards (Mon 30 Nov 2026 to Mon 29 Nov 2027)", "",
          "Mon animals & nature · Tue my amazing body · Wed how things work · Thu sky, space & weather · "
          "Fri world & people · Sat make & do · Sun feelings & big questions", ""]
 month = None
@@ -236,6 +304,6 @@ for x in days:
     d = datetime.date.fromisoformat(x["date"])
     if d.strftime("%B %Y") != month:
         month = d.strftime("%B %Y"); lines += ["", "## " + month, "", "| Date | Theme | Topic |", "|---|---|---|"]
-    lines.append(f"| {d.strftime('%a %d %b')} | {x['theme']} | {x['topic']} |")
+    lines.append(f"| {d.strftime('%a %d %b')} | {'🇨🇳 ' if x.get('bonus') else ''}{x['theme']} | {x['topic']}{' (festival day)' if x.get('festival') else ''} |")
 open(os.path.join(here, "topics.md"), "w").write("\n".join(lines) + "\n")
-print("ok", len(days), "topics;", days[0]["date"], "to", days[-1]["date"])
+print("ok", len(days), "cards (365 daily + 52 Chinese corner);", days[0]["date"], "to", days[-1]["date"])
