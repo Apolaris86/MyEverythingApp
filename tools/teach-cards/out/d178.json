@@ -1,0 +1,25 @@
+{
+ "emoji": "⭐",
+ "en": {
+  "question": "Why do you think stars seem to twinkle when we look up at night?",
+  "explain": "Stars are very far away, so their light has to travel a long, long way to reach your eyes. On its way, the light passes through the air, which is always moving and wobbling a little. The wobbly air bends the starlight, so the star seems to flicker and sparkle.",
+  "tryIt": "Look at a far-away light outside at night, like a streetlight or a star. Then look at it through a cup of water, or squint your eyes and see if it flickers more. Count how many twinkles you see in ten seconds.",
+  "wow": "Stars twinkle, but planets usually don't. Planets are much closer, so their light is steadier and they shine without flickering.",
+  "ask": "Did you see any twinkles tonight?",
+  "ask7": "Why do you think a star might twinkle more when it is low near the edge of the sky?",
+  "word": "twinkle",
+  "wordMeaning": "to shine with little quick flashes of light."
+ },
+ "hu": {
+  "question": "Szerintetek miért pislognak a csillagok, amikor éjszaka felnézünk az égre?",
+  "explain": "A csillagok nagyon messze vannak, ezért a fényük nagyon hosszú utat tesz meg, mire a szemetekbe ér. Útközben átmegy a levegőn, ami mindig kicsit mozog és remeg. A remegő levegő megtöri a csillagfényt, ezért a csillag villogni és csillogni látszik.",
+  "tryIt": "Nézzetek ki éjjel az ablakon vagy a kertbe egy távoli fényt, például egy utcai lámpát vagy egy csillagot. Aztán nézzétek résnyire hunyorítva, és figyeljétek, villog-e jobban. Számoljátok meg, hányszor villan tíz másodperc alatt!",
+  "wow": "A csillagok pislognak, de a bolygók általában nem. A bolygók sokkal közelebb vannak, ezért a fényük nyugodt, és nem villog.",
+  "ask": "Láttatok ma este pislogó csillagot?",
+  "ask7": "Szerintetek miért villoghat jobban egy csillag, ha alacsonyan van, az égbolt szélén?",
+  "word": "pislogni",
+  "wordMeaning": "apró, gyors villanásokkal fényleni."
+ },
+ "forParent": "Stars twinkle because their light is refracted by turbulent layers of the atmosphere, while planets, being closer and appearing as small discs, shine steadily. Stars low on the horizon twinkle more because their light passes through more air.",
+ "model": "claude-haiku-5-5"
+}

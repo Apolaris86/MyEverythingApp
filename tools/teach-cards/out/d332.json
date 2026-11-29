@@ -1,0 +1,25 @@
+{
+ "emoji": "🌙",
+ "en": {
+  "question": "Why is the night sky dark when the sun is so bright?",
+  "explain": "The sun is still shining at night, but it is on the other side of the Earth. The Earth turns around like a spinning ball, so our side faces away from the sun. Without sunlight bouncing around here, the sky looks dark, and we can see the stars far, far away.",
+  "tryIt": "Turn off the lights in one room and close the curtains a little. Shine a torch at a white paper ball, then at a wall. Notice how the room gets dark once the torch is off.",
+  "wow": "The nearest star to us, the Sun, is so bright that its light takes about 8 minutes to reach Australia, yet the night sky still shows us stars that are so far away their light has taken thousands of years to get here.",
+  "ask": "What did you see when the torch went off?",
+  "ask7": "Why do you think we can still see the stars at night even though they are so far away?",
+  "word": "rotate",
+  "wordMeaning": "to turn around and around, like the Earth spinning once every day."
+ },
+ "hu": {
+  "question": "Miért sötét az éjszakai égbolt, amikor a nap olyan fényes?",
+  "explain": "A nap éjszaka is ragyog, de a Föld másik oldalán van. A Föld úgy forog, mint egy pörgő labda, ezért a mi oldalunk elfordul a naptól. Napfény nélkül itt sötét van az égen, és láthatjuk a messze lévő csillagokat.",
+  "tryIt": "Oltsátok le a villanyt az egyik szobában, és húzzátok be kicsit a függönyt. Világítsatok egy fehér papírgolyóra, aztán a falra. Figyeljétek meg, hogy a torch kikapcsolása után milyen sötét lesz a szobában.",
+  "wow": "A legközelebbi csillagunk, a Nap, olyan fényes, hogy fénye körülbelül 8 perc alatt ér el Ausztráliába. Az éjszakai égbolton mégis olyan csillagokat látunk, amelyek fénye évezredek alatt jut el hozzánk.",
+  "ask": "Mit láttatok, amikor kialudt a lámpa?",
+  "ask7": "Szerinted miért látjuk éjszaka a csillagokat, pedig olyan messze vannak?",
+  "word": "forog",
+  "wordMeaning": "körbe-körbe fordul, mint a Föld, ami naponta egyszer megfordul."
+ },
+ "forParent": "Night happens because Earth rotates once roughly every 24 hours, so your side faces away from the sun. Sunlight from the Sun takes about 8 minutes to reach Earth, while some starlight has travelled thousands of years, and the sky looks dark mainly because there is little light scattered down from the air at night.",
+ "model": "claude-haiku-5-5"
+}

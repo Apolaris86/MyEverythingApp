@@ -1,0 +1,25 @@
+{
+ "emoji": "🥺",
+ "en": {
+  "question": "How can you tell when someone is sad, even if they don't say anything?",
+  "explain": "Our faces, voices and bodies often show how we feel. A sad person might have droopy eyes, a quiet voice, or slow movements. Sometimes they might want to be alone, or they might cry. Noticing these signs helps us know when a friend or family member needs a hug or a kind word.",
+  "tryIt": "Make a sad face in the mirror, then a happy face. Look at what changed: your eyebrows, your mouth, your shoulders. Then show me a sad face and I'll guess how you feel!",
+  "wow": "Babies can read faces before they can talk, and by about age 6 most kids can tell a sad face from a happy one almost every time.",
+  "ask": "What is one thing that tells you someone is sad?",
+  "ask7": "Why do you think some people hide being sad, and what could help them feel safe enough to share it?",
+  "word": "empathy",
+  "wordMeaning": "noticing how someone else feels and caring about it."
+ },
+ "hu": {
+  "question": "Honnan lehet észrevenni, hogy valaki szomorú, akkor is, ha nem mond semmit?",
+  "explain": "Az arcunk, a hangunk és a testünk gyakran megmutatja, hogyan érezzük magunkat. Egy szomorú embernek lehet lehajtott a tekintete, halk a hangja, vagy lassúak a mozdulatai. Néha egyedül akar lenni, vagy sír. Ha ezeket a jeleket észrevesszük, tudjuk, mikor van szüksége egy barátnak vagy a családnak ölelésre vagy egy kedves szóra.",
+  "tryIt": "Nézzetek a tükörbe, csináljatok szomorú arcot, aztán vidámat. Figyeljétek meg, mi változott: a szemöldök, a száj, a vállak. Aztán mutassatok egy szomorú arcot, és én kitalálom, hogyan érzitek magatokat!",
+  "wow": "A babák arcról olvasnak, még mielőtt beszélni tudnának, és kb. 6 évesen a legtöbb gyerek szinte mindig megkülönbözteti a szomorú és a vidám arcot.",
+  "ask": "Mi az egy dolog, ami elárulja, hogy valaki szomorú?",
+  "ask7": "Szerinted miért rejtik el néha az emberek, hogy szomorúak, és mi segíthetne abban, hogy merjenek beszélni róla?",
+  "word": "empátia",
+  "wordMeaning": "észrevenni, hogy valaki más hogyan érez, és törődni vele."
+ },
+ "forParent": "Reading emotional cues like facial expression, tone of voice and posture is a core part of early empathy, and children usually get good at recognising basic emotions between about 4 and 7. Sadness is often shown through withdrawal or quietness rather than tears, so it helps to gently name what you notice.",
+ "model": "claude-haiku-5-5"
+}

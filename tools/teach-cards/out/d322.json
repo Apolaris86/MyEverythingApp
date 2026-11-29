@@ -1,0 +1,25 @@
+{
+ "emoji": "🐬",
+ "en": {
+  "question": "How do dolphins talk to each other if they can't speak words like we do?",
+  "explain": "Dolphins talk with clicks, whistles and squeaks. Each dolphin has its own special whistle, a bit like its name. They send sound through the water, and other dolphins hear it with their ears and their jaws.",
+  "tryIt": "Make clicking sounds with your tongue, then make a high whistle with your lips. Can you copy your sister's sound? Take turns guessing who is making which sound.",
+  "wow": "Dolphins can give each other a name-like whistle, and they can even copy a friend's whistle to call them by name.",
+  "ask": "Which sound would you choose for your own dolphin name?",
+  "ask7": "Why do you think dolphins need a special whistle for each friend when they swim in big groups?",
+  "word": "echo",
+  "wordMeaning": "a sound that bounces back to you after it hits something, like a wall or the water."
+ },
+ "hu": {
+  "question": "Hogyan beszélnek egymással a delfinek, ha nem tudnak szavakat mondani úgy, mint mi?",
+  "explain": "A delfinek kattogó hangokkal, füttyökkel és csicsergéssel beszélnek. Minden delfinnek van saját, különleges füttye, ami a neve is lehet. A hangot a vízen át küldik, és a többi delfin a fülével és az állkapcsával hallja meg.",
+  "tryIt": "Kattogjatok a nyelvetekkel, aztán fütyüljetek magas hangon az ajkatokkal. Tudod utánozni a húgod hangját? Váltogassatok, és találjátok ki, ki melyik hangot adja ki.",
+  "wow": "A delfinek névszerű füttyöt használnak egymásnak, és még a barátjuk füttyét is tudják utánozni, hogy így hívják őt.",
+  "ask": "Melyik hangot választanád a saját delfinnevednek?",
+  "ask7": "Szerinted miért kell a delfineknek minden barátjuknak külön füttyöt használniuk, amikor nagy csoportokban úsznak?",
+  "word": "visszhang",
+  "wordMeaning": "olyan hang, ami visszapattan hozzánk, miután nekiütközött valaminek, például a falnak vagy a víznek."
+ },
+ "forParent": "Dolphins use echolocation, sending clicks and reading the returning echoes, plus signature whistles that identify individuals, and they can mimic other dolphins' whistles, which research on bottlenose dolphins supports. Their social calls are only partly understood, so keep the explanation simple.",
+ "model": "claude-haiku-5-5"
+}

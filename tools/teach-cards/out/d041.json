@@ -1,0 +1,25 @@
+{
+ "emoji": "🦁",
+ "en": {
+  "question": "What does it mean to be brave?",
+  "explain": "Being brave doesn't mean you never feel scared. Lots of people feel scared and still do the thing they need to do. Brave means your heart is worried, but you take a small step anyway.",
+  "tryIt": "Stand up tall, take a big breath in, and make your bravest lion face and roar quietly. Then do it again, but this time make your roar a tiny bit louder.",
+  "wow": "Your heart beats faster when you feel scared, and that's your body getting ready to help you. Even grown-up firefighters and doctors feel scared sometimes.",
+  "ask": "When is one time you were brave this week?",
+  "ask7": "Why do you think it helps to talk about a worry instead of keeping it inside?",
+  "word": "courage",
+  "wordMeaning": "the strength inside you that helps you do something even when it feels scary."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy valaki bátor?",
+  "explain": "Bátornak lenni nem azt jelenti, hogy sosem félsz. Sok ember fél, mégis megteszi, amit meg kell tennie. A bátor ember szíve aggódik, de akkor is tesz egy kis lépést előre.",
+  "tryIt": "Állj egyenesen, szíjj nagy levegőt, és csinálj a legbátrabb oroszlánarcodat, aztán morogj egy kicsit halkan. Most próbáld meg kicsit hangosabban.",
+  "wow": "Amikor félsz, a szíved gyorsabban ver, mert a tested így készül, hogy segítsen neked. Még a tűzoltók és az orvosok is éreznek néha félelmet.",
+  "ask": "Mikor voltál a héten bátor?",
+  "ask7": "Szerinted miért segít, ha egy aggodalmunkról beszélünk, ahelyett hogy magunkban tartjuk?",
+  "word": "bátorság",
+  "wordMeaning": "az a belső erő, ami segít megtenni valamit akkor is, ha ijesztőnek tűnik."
+ },
+ "forParent": "Courage is about acting despite fear, and talking about worries helps children process them. The fast heartbeat under stress is the normal fight-or-flight response, which is helpful for children to understand.",
+ "model": "claude-haiku-5-5"
+}

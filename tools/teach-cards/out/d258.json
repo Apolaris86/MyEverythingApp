@@ -1,0 +1,25 @@
+{
+ "emoji": "🏆",
+ "en": {
+  "question": "How do you feel when you win, and how do you feel when you lose?",
+  "explain": "Winning can make your tummy feel bubbly and happy. Losing can make you feel sad, cross or wobbly, and that's okay. Your body and your feelings both change, and every feeling is allowed.",
+  "tryIt": "Make three faces in the mirror: a happy winning face, a sad losing face, and a calm face. Notice where you feel it in your body, like your tummy, your hands or your cheeks.",
+  "wow": "Your brain actually learns from losing. Mistakes help your brain grow new connections, so losing a game can make you better at it next time.",
+  "ask": "What is one thing that makes you feel happy after a game?",
+  "ask7": "Why do you think it can feel good to try again after you lose?",
+  "word": "feelings",
+  "wordMeaning": "the way your body and heart feel inside, like happy, sad or cross."
+ },
+ "hu": {
+  "question": "Hogyan éreztétek magatokat, amikor nyertetek, és hogyan, amikor vesztettetek?",
+  "explain": "Nyerni jó érzés lehet: a hasatok pezsgőnek érződik, és boldogok lesztek. Veszíteni szomorúvá, mérgessé vagy zavarttá tehet, és ez így van rendjén. A testetek és az érzéseitek is változnak, és minden érzés szabad.",
+  "tryIt": "Csináljatok három arcot a tükör előtt: egy boldog győztes arcot, egy szomorú vesztes arcot és egy nyugodt arcot. Figyeljétek meg, hol érzitek a testetekben, például a hasatokban, a kezetekben vagy az arcotokban.",
+  "wow": "Az agyatok valóban tanul a vereségekből. A hibák új kapcsolatokat építenek az agyban, ezért ha veszítetek egy játékban, legközelebb jobbak lehettek benne.",
+  "ask": "Mi az, ami boldoggá tesz egy játék után?",
+  "ask7": "Szerinted miért jó érzés újra próbálkozni, miután vesztettél?",
+  "word": "érzések",
+  "wordMeaning": "ahogy a testetek és a szívetek belül érzi magát, például boldogan, szomorúan vagy mérgesen."
+ },
+ "forParent": "Winning and losing trigger real emotions and body responses, and research on the brain suggests that errors drive learning through feedback signals. Keep the focus on the girls' feelings being valid rather than on who wins.",
+ "model": "claude-haiku-5-5"
+}

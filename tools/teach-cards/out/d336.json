@@ -1,0 +1,25 @@
+{
+ "emoji": "💜",
+ "en": {
+  "question": "Why do jacaranda trees turn purple in spring?",
+  "explain": "The jacaranda tree doesn't paint its leaves. Its flowers grow in big bunches, and they are purple-blue. The purple is a natural colour in the petals, and it helps bees and other insects spot the flowers.",
+  "tryIt": "Find something purple at home, like a toy or a towel. Hold it next to a green leaf. Which colour looks brighter? Then guess which one a bee would like to visit.",
+  "wow": "A big jacaranda can drop so many flowers that the ground underneath turns into a purple carpet!",
+  "ask": "What is your favourite purple thing?",
+  "ask7": "Why do you think flowers need bright colours?",
+  "word": "blossom",
+  "wordMeaning": "the flowers that open on a tree or plant, usually in spring."
+ },
+ "hu": {
+  "question": "Miért lesznek lilák a jacaranda fák tavasszal?",
+  "explain": "A jacaranda fa nem festi át a leveleit. Virágai nagy csomókban nyílnak, és lilák vagy kékeslilák. A lila szín a szirmokban lévő természetes festék, és a méheknek is könnyen feltűnik.",
+  "tryIt": "Keressetek otthon valami lilát, például egy játékot vagy egy törölközőt. Tartsátok egy zöld levél mellé. Melyik szín tűnik erősebbnek? Aztán tippeljetek, melyik virágra szállna szívesen egy méh.",
+  "wow": "Egy nagy jacaranda annyi virágot tud elhullatni, hogy a fa alatt a föld lila szőnyeggé válik!",
+  "ask": "Melyik a kedvenc lila dolgod?",
+  "ask7": "Szerinted miért kell a virágoknak feltűnő szín?",
+  "word": "virágzás",
+  "wordMeaning": "az az időszak, amikor a fa vagy a növény kinyitja a virágait."
+ },
+ "forParent": "The purple colour comes from pigments in the petals, not the leaves, which stay green. Jacarandas are native to South America and were widely planted in Australia from the late 1800s; they bloom in late spring to early summer, around November and December.",
+ "model": "claude-haiku-5-5"
+}

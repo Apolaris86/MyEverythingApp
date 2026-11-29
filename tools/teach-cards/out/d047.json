@@ -1,0 +1,25 @@
+{
+ "emoji": "🚢",
+ "en": {
+  "question": "How many coins do you think your foil boat can carry before it sinks?",
+  "explain": "A flat piece of foil sinks because it is heavy for its size. When you shape it into a boat, it spreads out and pushes more water aside, so it can hold more weight. That is also why huge steel ships float.",
+  "tryIt": "Give each girl a square of foil about the size of a hand. Fold it into a boat with raised sides, float it in a sink or bath of cool water, and drop in coins one at a time. Count them until it tips. Guess first!",
+  "wow": "A huge cargo ship is made of steel, which is much heavier than water, but its hollow shape traps so much air that the whole ship floats.",
+  "ask": "Whose boat carried the most coins?",
+  "ask7": "Why do you think the boat with higher sides could hold more coins?",
+  "word": "buoyancy",
+  "wordMeaning": "the upward push from water that keeps things floating."
+ },
+ "hu": {
+  "question": "Hány érmét gondoltok, bír el a fóliacsónakotok, mielőtt elsüllyed?",
+  "explain": "Egy sima fóliadarab azért süllyed el, mert a méretéhez képest nehéz. Ha csónakot formázunk belőle, szélesebben terül el, és több vizet tol el maga elől, ezért több súlyt bír el. Ezért úszik a hatalmas acélhajó is.",
+  "tryIt": "Adjatok mindkettőtöknek egy kéznyi fóliát. Hajtsátok csónakká úgy, hogy legyenek felhajtott oldalai, tegyétek hideg vízbe a mosogatóba vagy a kádba, és egyesével dobjatok bele érméket. Számoljátok, hányat bír el, mielőtt megbillen. Előbb tippeljetek!",
+  "wow": "Egy hatalmas teherhajó acélból készül, ami sokkal nehezebb a víznél, mégis úszik, mert a belseje annyi levegőt zár magába.",
+  "ask": "Melyik csónak bírta el a legtöbb érmét?",
+  "ask7": "Szerinted miért bírta el többet a magasabb oldalú csónak?",
+  "word": "felhajtóerő",
+  "wordMeaning": "a víz felfelé toló ereje, ami megtartja a tárgyat a víz felszínén."
+ },
+ "forParent": "A boat floats because it displaces water equal to its own weight plus the coins, so shape matters more than the material. Use cool tap water and check the sink is clear before starting.",
+ "model": "claude-haiku-5-5"
+}

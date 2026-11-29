@@ -1,0 +1,25 @@
+{
+ "emoji": "🦶",
+ "en": {
+  "question": "Why do you think we have toenails on our toes?",
+  "explain": "Toenails are hard, flat shields on the tips of your toes. They protect the soft skin and bones underneath when you bump your foot or stub your toe. They also help you grip the ground a little when you walk, run and hop.",
+  "tryIt": "Press your fingertip on the table, then press the tip of your big toe on the floor (or just wiggle your toes). Feel how the hard nail stops the tip from bending backwards like soft skin would.",
+  "wow": "Toenails grow much more slowly than fingernails, so it can take about 12 to 18 months for a toenail to grow all the way back after it falls off.",
+  "ask": "Which toe is your favourite to wiggle?",
+  "ask7": "Why do you think your toenails are good for protecting your toes when you play at the park or at school?",
+  "word": "protect",
+  "wordMeaning": "to keep something safe from harm."
+ },
+ "hu": {
+  "question": "Szerinted miért van körmünk a lábujjainkon?",
+  "explain": "A lábujjkörmök kemény, lapos pajzsok a lábujjaid hegyén. Megvédik a puha bőrt és a csontokat, ha beütöd a lábad vagy megrúgod a lábujjad. Segítenek is abban, hogy kicsit jobban megfogjon a talaj, amikor sétálsz, futsz vagy ugrálsz.",
+  "tryIt": "Nyomd meg az ujjbegyed az asztalon, aztán a nagylábujjad hegyét a padlón (vagy csak mozgasd meg a lábujjaidat). Figyeld meg, hogy a kemény köröm nem engedi hátrahajlani a hegyét, ahogy a puha bőr tenné.",
+  "wow": "A lábkörmök sokkal lassabban nőnek, mint a kézkörmök, ezért egy lábkörömnek akár 12-18 hónap is kell, mire teljesen visszanő, miután leesett.",
+  "ask": "Melyik lábujjadat szeretnéd a legjobban mozgatni?",
+  "ask7": "Szerinted miért jók a körmeid arra, hogy megvédjék a lábujjaidat, amikor a parkban vagy az iskolában játszol?",
+  "word": "megvéd",
+  "wordMeaning": "valamit biztonságban tart, hogy ne essen bajba."
+ },
+ "forParent": "Toenails are made of keratin, the same protein as fingernails, and grow roughly 1 to 2 mm per month, about a third to a quarter the speed of fingernails. A toenail can take 12 to 18 months to regrow fully after loss, which is a fun, true surprise for children.",
+ "model": "claude-haiku-5-5"
+}

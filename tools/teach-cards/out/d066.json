@@ -1,0 +1,25 @@
+{
+ "emoji": "🌠",
+ "en": {
+  "question": "What do you think a shooting star really is?",
+  "explain": "A shooting star is not a star at all. It is a tiny bit of dust or a small rock from space that zooms into our air very fast. The air around it gets hot and glows for a moment, so we see a bright streak across the sky.",
+  "tryIt": "Go outside or stand by a window after dark, look up, and count how many stars you can see in one minute. If you see a streak of light, shout 'Shooting star!' and make a wish.",
+  "wow": "Most shooting stars are smaller than a grain of sand, and they burn up high above us, about 80 kilometres up, before reaching the ground.",
+  "ask": "If you could make a wish on a shooting star, what would it be?",
+  "ask7": "Why do you think a shooting star looks like it is moving across the sky, even though it is really falling down into the air?",
+  "word": "meteor",
+  "wordMeaning": "a bit of space rock or dust that burns with a bright streak when it hits our air."
+ },
+ "hu": {
+  "question": "Szerintetek mi is valójában a hullócsillag?",
+  "explain": "A hullócsillag valójában nem csillag. Egy apró porszem vagy egy kis kő az űrből, ami nagy sebességgel belerepül a levegőnkbe. A levegő felforrósodik körülötte és egy pillanatra izzani kezd, ezért látunk fényes csíkot az égen.",
+  "tryIt": "Menjetek ki sötétedés után, vagy álljatok az ablakhoz, nézzetek fel, és számoljátok meg, hány csillagot láttok egy perc alatt. Ha megpillantotok egy fénycsíkot, kiáltsatok: „Hullócsillag!” és kívánjatok valamit.",
+  "wow": "A legtöbb hullócsillag kisebb egy homokszemnél, és a föld felett, körülbelül 80 kilométer magasan ég el, mielőtt elérné a talajt.",
+  "ask": "Ha kívánhatnál egy hullócsillagtól, mit kívánnál?",
+  "ask7": "Szerintetek miért úgy tűnik, mintha a hullócsillag az égen vízszintesen haladna, pedig valójában lefelé zuhan a levegőbe?",
+  "word": "meteor",
+  "wordMeaning": "egy apró űrbeli kő vagy porszem, ami fényes csíkot húzva ég el, amikor a levegőbe ér."
+ },
+ "forParent": "Most shooting stars are meteoroids no bigger than a grain of sand, burning up roughly 80 to 120 km high. Summer is a good season to watch them, and the Australian sky is especially clear, though the Quadrantid and Perseid showers are better known than random sporadic streaks.",
+ "model": "claude-haiku-5-5"
+}

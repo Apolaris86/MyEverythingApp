@@ -1,0 +1,30 @@
+{
+ "emoji": "🖌️",
+ "en": {
+  "question": "Have you ever seen someone write with a brush and ink instead of a pen?",
+  "explain": "Chinese calligraphy is beautiful writing done with a soft brush and black ink. Each Chinese character is a picture-like shape, and the brush strokes can be thick, thin, curvy or sharp. People have practised it for thousands of years, and it is still loved today.",
+  "tryIt": "Dip a paintbrush in water and paint big slow strokes on the fence, the path or a piece of paper outside. Make one line thick and one line thin by pressing hard, then soft. Can you make a curvy line like a wave?",
+  "wow": "Chinese characters have been written for more than 3,000 years, and some of the oldest ones were carved into animal bones and turtle shells!",
+  "ask": "Which line did you like best, the thick one or the thin one?",
+  "ask7": "Why do you think people took so much care to make each character look neat and balanced?",
+  "word": "brush",
+  "wordMeaning": "a tool with soft hairs on the end that holds ink or paint for writing or painting."
+ },
+ "hu": {
+  "question": "Láttatok már valakit tollal helyett ecsettel és tussal írni?",
+  "explain": "A kínai kalligráfia szép írás puha ecsettel és fekete tussal. Minden kínai jel egy kis képre hasonlít, és az ecsetvonások lehetnek vastagok, vékonyak, görbék vagy élesek. Az emberek évezredek óta gyakorolják, és ma is sokan szeretik.",
+  "tryIt": "Mártsatok egy festőecsetet vízbe, és húzzatok nagy, lassú vonalakat a kerítésen, a járdán vagy egy papírlapon. Nyomjátok az ecsetet erősen, aztán gyengéden, hogy vastag és vékony vonal legyen. Tudtok hullámos vonalat húzni?",
+  "wow": "A kínai jeleket több mint 3000 éve írják, és a legrégebbi jelek közül néhányat állatcsontokba és teknősök páncéljába véstek!",
+  "ask": "Melyik vonal tetszett a legjobban, a vastag vagy a vékony?",
+  "ask7": "Szerinted miért figyeltek az emberek ennyire arra, hogy minden jel szép és kiegyensúlyozott legyen?",
+  "word": "ecset",
+  "wordMeaning": "puha szőrű eszköz, amivel tust vagy festéket viszünk fel az íráshoz vagy a festéshez."
+ },
+ "forParent": "Calligraphy is considered one of the highest arts in China, practised with brush, ink, inkstone and paper; oracle bone script from the late Shang dynasty (around 1250 BCE) is among the oldest Chinese writing.",
+ "zh": {
+  "chars": "书法",
+  "pinyin": "shūfǎ",
+  "meaning": "calligraphy (the art of beautiful writing)"
+ },
+ "model": "claude-haiku-5-5"
+}

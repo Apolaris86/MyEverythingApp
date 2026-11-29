@@ -1,0 +1,25 @@
+{
+ "emoji": "🔋",
+ "en": {
+  "question": "How does a battery make electricity flow to your torch or toy?",
+  "explain": "A battery is like a tiny storage box full of energy. Inside, chemicals work together to push tiny bits of electricity out through one end, called the positive end, and back in through the other, the negative end. When you connect it to a toy, the electricity flows around a loop and makes the toy work. When the chemicals run out, the battery goes flat.",
+  "tryIt": "Find a battery and look closely at both ends. Find the + sign on one end and the - sign on the other. Then point to the + end and say 'push' and the - end and say 'back'.",
+  "wow": "The first battery was made in 1800 by an Italian scientist, Alessandro Volta, who stacked discs of zinc and copper with salty cloth between them.",
+  "ask": "Which end of the battery has the plus sign?",
+  "ask7": "Why do you think a toy stops working when the battery is flat?",
+  "word": "battery",
+  "wordMeaning": "a little box that stores energy and sends it out as electricity."
+ },
+ "hu": {
+  "question": "Hogyan viszi az elemem az áramot a lámpádba vagy a játékodba?",
+  "explain": "Az elem olyan, mint egy kicsi energiatároló doboz. Belül vegyszerek dolgoznak együtt, és apró elektromos részecskéket tolnak ki az egyik végén, a pozitív végén, majd vissza a másikon, a negatív végén. Ha játékhoz kötöd, az áram körbefolyik, és a játék működik. Ha a vegyszerek elfogynak, az elem lemerül.",
+  "tryIt": "Nézzétek meg közelebbről egy elemet! Keressétek meg a + jelet az egyik végén és a - jelet a másikon. Mutassatok a + végre, és mondjátok, hogy 'kifelé', a - végre, hogy 'vissza'.",
+  "wow": "Az első elemet 1800-ban készítette Alessandro Volta olasz tudós. Cink- és rézlemezeket rakott egymásra, közéjük sós vászon került.",
+  "ask": "Melyik végén van a pluszjel?",
+  "ask7": "Szerinted miért áll le a játék, amikor lemerül az elem?",
+  "word": "elem",
+  "wordMeaning": "egy kis doboz, ami energiát tárol, és árammá alakítja."
+ },
+ "forParent": "A battery converts stored chemical energy into electrical energy through redox reactions between electrodes (zinc and copper in Volta's pile) and an electrolyte, with electrons flowing through the external circuit from negative to positive terminal. Volta's 1800 voltaic pile is the widely cited first battery.",
+ "model": "claude-haiku-5-5"
+}

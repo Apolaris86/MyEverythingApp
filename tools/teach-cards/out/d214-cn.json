@@ -1,0 +1,30 @@
+{
+ "emoji": "📜",
+ "en": {
+  "question": "How did people in China print books long ago, before computers and printers?",
+  "explain": "Long, long ago, people in China carved a whole page of writing backwards into a block of wood. They spread ink on the carved wood and pressed paper on top, like a giant stamp. Then they could make lots of copies of the same page.",
+  "tryIt": "Press a Lego brick into an ink pad or some paint, then stamp a row of shapes on paper. Count how many stamps you can make in one minute!",
+  "wow": "The Diamond Sutra, printed in China in 868 CE, is the oldest dated printed book we know of, and it was printed from wood blocks.",
+  "ask": "Which part of the stamping was your favourite?",
+  "ask7": "Why do you think printing many copies of one page helped lots of people get books?",
+  "word": "printing",
+  "wordMeaning": "making many copies of the same words or pictures, quickly, using a pattern that is pressed onto paper."
+ },
+ "hu": {
+  "question": "Hogyan nyomtattak könyveket régen Kínában, a számítógépek és nyomtatók előtt?",
+  "explain": "Régen Kínában az emberek egy fatömbbe faragták ki egy egész oldal szövegét, fordítva. Aztán festéket kentek a faragott fára, és papírt nyomtak rá, mint egy óriási pecsétet. Így ugyanannak az oldalnak sok másolatát el tudták készíteni.",
+  "tryIt": "Nyomjatok egy Lego-kockát festékes párnába vagy festékbe, majd nyomjatok vele egy sor mintát papírra. Számoljátok meg, hány lenyomatot tudtok készíteni egy perc alatt!",
+  "wow": "A Gyémánt szútra nevű könyv 868-ban készült Kínában. Ez a legrégebbi dátummal ellátott nyomtatott könyv, amit ismerünk.",
+  "ask": "Melyik rész tetszett a legjobban a nyomtatásban?",
+  "ask7": "Szerinted miért segített az, hogy egy oldalból sok példány készülhetett, abban, hogy sok embernek jutott könyv?",
+  "word": "nyomtatás",
+  "wordMeaning": "amikor ugyanazt a szöveget vagy rajzot sok másolatban, gyorsan, egy mintából papírra nyomjuk."
+ },
+ "forParent": "Woodblock printing developed in China by around the 7th century CE, and the Diamond Sutra (868 CE) is the oldest dated surviving printed book. Bi Sheng invented movable clay type around 1040 CE, but woodblocks stayed more common because of the huge number of Chinese characters.",
+ "zh": {
+  "chars": "印刷",
+  "pinyin": "yìnshuā",
+  "meaning": "printing"
+ },
+ "model": "claude-haiku-5-5"
+}

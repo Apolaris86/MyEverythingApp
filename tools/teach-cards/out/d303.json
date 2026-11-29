@@ -1,0 +1,25 @@
+{
+ "emoji": "💨",
+ "en": {
+  "question": "How do you think a giant windmill on a hill can turn wind into electricity for our lights?",
+  "explain": "A wind turbine has big blades, like a windmill. When the wind pushes the blades, they spin round. The spinning turns a magnet inside a coil of wire, and that makes electricity flow down the cables to our homes.",
+  "tryIt": "Hold a paper fan or a book and wave it near your face. Feel the air push on it. Now try blowing gently on a pinwheel or a paper strip and watch it spin.",
+  "wow": "Some wind turbines in Australia are taller than the Sydney Harbour Bridge is high, and one blade can be longer than a bus.",
+  "ask": "Would you like to fly a kite on a windy day?",
+  "ask7": "Why do you think wind turbines are built on hills or near the sea, where the wind is strong?",
+  "word": "turbine",
+  "wordMeaning": "a big machine with blades that spins when wind or water pushes it, to make power."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan tud egy óriási szélmalomszerű torony a szélből villanyt csinálni a lámpáinknak?",
+  "explain": "A szélturbinának nagy lapátjai vannak, mint egy szélmalomnak. Amikor a szél meglöki a lapátokat, azok forogni kezdenek. A forgás egy mágnest mozgat egy drótteke belsejében, és ettől áram indul el a kábeleken a házainkig.",
+  "tryIt": "Fogjatok egy papírlegyezőt vagy egy könyvet, és legyezgessetek vele az arcotokhoz. Érezzétek, ahogy a levegő nyomja. Most fújjatok finoman egy papírszélforgót, és figyeljétek, ahogy pörög.",
+  "wow": "Ausztráliában vannak olyan szélturbinák, amelyek magasabbak, mint a Sydney-i kikötőhíd, és egy-egy lapátjuk hosszabb, mint egy busz.",
+  "ask": "Szeretnétek egy szeles napon sárkányt eregetni?",
+  "ask7": "Szerintetek miért építenek a szélturbinákat dombokra vagy a tenger közelébe, ahol erősebb a szél?",
+  "word": "turbina",
+  "wordMeaning": "nagy gép, amely lapátjaival forog, ha szél vagy víz hajtja, és így energiát termel."
+ },
+ "forParent": "Wind turbines use the kinetic energy of moving air to spin a rotor connected to a generator, which uses electromagnetic induction to produce electricity. Modern Australian turbines often have blades over 60 metres long, and the tallest hub heights exceed the height of the Sydney Harbour Bridge arch.",
+ "model": "claude-haiku-5-5"
+}

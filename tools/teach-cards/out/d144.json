@@ -1,0 +1,25 @@
+{
+ "emoji": "🧊",
+ "en": {
+  "question": "How do you think people who live in the Arctic stay warm when it is freezing cold?",
+  "explain": "The Arctic is very cold, with snow and ice all year. People there wear thick clothes made from animal fur and skin, and they build homes that keep the cold out. Many Arctic families, like the Inuit, also eat food rich in fat, which gives the body energy to make heat.",
+  "tryIt": "Wrap a teddy bear or doll in a scarf, then wrap another one in a thin tea towel. Feel which one stays warmer for longer. Then talk about why thick layers trap warm air.",
+  "wow": "Some Arctic animals, like polar bears, have black skin under their white fur, which soaks up sunlight and helps them stay warm.",
+  "ask": "What would you wear if you went to the snow?",
+  "ask7": "Why do you think a thick coat keeps you warm even though it does not make heat itself?",
+  "word": "insulation",
+  "wordMeaning": "something that stops warmth from escaping, like a thick coat or a blanket."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan melegednek az emberek az Északi-sarkvidéken, amikor kint fagyos a hideg?",
+  "explain": "Az Északi-sarkvidék nagyon hideg, egész évben van ott hó és jég. Az emberek vastag ruhát viselnek, ami állatok szőrméjéből és bőréből készül, és olyan házakat építenek, amelyek kint tartják a hideget. Sok sarkvidéki család, például az inuitok, zsíros ételeket eszik, mert a zsír energiát ad a testnek, hogy meleget termeljen.",
+  "tryIt": "Tekerjetek egy plüssmaciba vagy babába egy sálat, egy másikat pedig egy vékony konyharuhába. Tapintsátok meg, melyik marad melegebb tovább. Utána beszéljétek meg, miért tartják meg a vastag rétegek a meleg levegőt.",
+  "wow": "Egyes sarkvidéki állatoknak, például a jegesmedvéknek, a fehér szőr alatt fekete a bőrük, ami elnyeli a napfényt, és segít melegen tartani őket.",
+  "ask": "Mit vennétek fel, ha a hóba mennétek?",
+  "ask7": "Szerintetek miért tart melegen a vastag kabát, pedig maga nem termel meleget?",
+  "word": "szigetelés",
+  "wordMeaning": "olyan anyag, ami megakadályozza, hogy a meleg kiszökjön, például a vastag kabát vagy a takaró."
+ },
+ "forParent": "Inuit and other Arctic peoples traditionally used caribou, seal and polar bear fur and skin, plus high-fat foods like blubber, to survive extreme cold. Dark skin under white polar bear fur is a real adaptation that absorbs sunlight, though the fur itself is translucent rather than white.",
+ "model": "claude-haiku-5-5"
+}

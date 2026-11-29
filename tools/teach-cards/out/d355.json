@@ -1,0 +1,25 @@
+{
+ "emoji": "🗺️",
+ "en": {
+  "question": "Have you ever drawn a map, and what did you put on it?",
+  "explain": "A map is a drawing that shows where things are, seen from high up, like a bird looking down. Your street has a house, a road, and maybe a tree or a fence. On a map, each thing gets a little picture or a symbol so we know what it is.",
+  "tryIt": "Grab a piece of paper and a pencil. Draw a square for your house, then draw the road as a long line next to it. Add one tree with a small circle and a tiny dot for a letterbox or gate.",
+  "wow": "Some of the oldest known maps are over 4,000 years old, drawn on clay tablets in Mesopotamia, which is now Iraq.",
+  "ask": "What is the first thing you would draw on your street map?",
+  "ask7": "Why do you think a map looks different when you see it from high up instead of standing on the street?",
+  "word": "symbol",
+  "wordMeaning": "a small picture or mark that stands for something else, like a tree dot on a map."
+ },
+ "hu": {
+  "question": "Rajzoltatok már térképet, és mit raktatok rá?",
+  "explain": "A térkép olyan rajz, ami megmutatja, hol van minden, mintha madár nézne le magasról. Az utcátokban van egy ház, egy út, és talán egy fa vagy egy kerítés. A térképen minden dolognak van egy kis képe vagy jele, hogy tudjuk, mi az.",
+  "tryIt": "Fogjatok egy papírt és egy ceruzát. Rajzoljatok egy négyzetet a házatoknak, aztán húzzatok egy hosszú vonalat mellé az útnak. Tegyetek egy kis kört fának, és egy apró pöttyöt kapunak vagy postaládának.",
+  "wow": "A legrégebbi ismert térképek közül néhány több mint 4000 éves, agyagtáblákra rajzolták Mezopotámiában, ahol ma Irak van.",
+  "ask": "Mit rajzolnál először az utcás térképedre?",
+  "ask7": "Szerinted miért néz ki másképp a térkép magasról, mint ha az utcán állsz?",
+  "word": "jel",
+  "wordMeaning": "egy kis kép vagy jel, ami valami mást jelent, például a térképen a fa pöttyöt."
+ },
+ "forParent": "Maps use symbols and a scale, and the bird's-eye view is a core mapping skill; the Mesopotamian Imgur-Enlil and Nippur clay maps are among the oldest known, dating to about 2300 BCE or earlier.",
+ "model": "claude-haiku-5-5"
+}

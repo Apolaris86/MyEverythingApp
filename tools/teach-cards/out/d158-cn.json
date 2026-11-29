@@ -1,0 +1,30 @@
+{
+ "emoji": "✂️",
+ "en": {
+  "question": "Have you ever seen paper cut into beautiful shapes, like flowers or animals?",
+  "explain": "Chinese paper-cutting is an old art where people use small sharp scissors to cut patterns out of thin red paper. When the paper is unfolded, it makes a lovely lace-like picture. Families often put these pictures on windows for lucky festivals like Chinese New Year.",
+  "tryIt": "Fold a piece of paper in half, then in half again, then once more into a triangle. Use kids' scissors to snip a few small shapes along the edges, then unfold it and look. Each cut makes a matching shape on the other side!",
+  "wow": "Some paper-cuts are made by folding paper many times, so one snip makes lots of matching shapes at once, like a paper snowflake.",
+  "ask": "What shape would you cut out if you were an artist?",
+  "ask7": "Why do you think families hang red paper-cuts in their windows during festivals?",
+  "word": "paper-cutting",
+  "wordMeaning": "making pictures or patterns by cutting into folded paper with scissors."
+ },
+ "hu": {
+  "question": "Láttatok már papírt szép formákra, például virágokra vagy állatokra vágva?",
+  "explain": "A kínai papírvágás egy régi művészet, ahol kis éles ollóval mintákat vágnak vékony piros papírból. Ha a papírt kinyitják, olyan csipkés kép lesz belőle. A családok gyakran ilyen képeket tesznek az ablakba a szerencsét hozó ünnepeken, például a kínai újévkor.",
+  "tryIt": "Hajtsatok egy papírlapot félbe, aztán megint félbe, majd még egyszer háromszöggé. Gyerekollóval vágjatok bele pár kis formát a széleken, aztán nyissátok ki, és nézzétek meg. Minden vágás egy párját is kivágja a másik oldalon!",
+  "wow": "Egyes papírvágásokat úgy készítenek, hogy a papírt sokszor összehajtják, így egy vágással sok egyforma minta lesz egyszerre, mint egy papírhópehely.",
+  "ask": "Milyen formát vágnál ki, ha művész lennél?",
+  "ask7": "Szerinted miért akasztanak a családok piros papírvágásokat az ablakba az ünnepeken?",
+  "word": "papírvágás",
+  "wordMeaning": "képek vagy minták készítése összehajtott papírba vágva ollóval."
+ },
+ "forParent": "Paper-cutting (jianzhi) is one of China's oldest folk arts, with roots going back well over 1,500 years, and red paper-cuts are used to decorate homes for festivals like Spring Festival (Chinese New Year). Traditionally it was made by hand with small scissors or knives, often by women, and the designs are passed down through families.",
+ "zh": {
+  "chars": "剪纸",
+  "pinyin": "jiǎnzhǐ",
+  "meaning": "paper-cutting (Chinese paper-cutting art)"
+ },
+ "model": "claude-haiku-5-5"
+}

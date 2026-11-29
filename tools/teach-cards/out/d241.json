@@ -1,0 +1,25 @@
+{
+ "emoji": "🪐",
+ "en": {
+  "question": "Why do you think Saturn has rings?",
+  "explain": "Saturn's rings are made of billions of tiny pieces of ice and rock, and each piece travels around the planet like a tiny moon. From far away they look like one smooth ring, but up close they are lots and lots of little bits. Scientists think the rings may have come from an old moon or icy object that broke apart.",
+  "tryIt": "Get a big bowl of dry rice or cereal and a small toy. Put the toy in the middle and gently spin the bowl. Look at the rice going round and round, just like Saturn's rings made of tiny bits!",
+  "wow": "Saturn's rings are very wide, but they are often only about 10 metres thick, which is thinner than a house is tall.",
+  "ask": "What did the rice look like when it spun around?",
+  "ask7": "Why do you think the tiny pieces of the rings don't crash into each other and fall onto Saturn?",
+  "word": "rings",
+  "wordMeaning": "lots of tiny bits of ice and rock that float around a planet in a flat circle."
+ },
+ "hu": {
+  "question": "Szerinted miért van gyűrűje a Szaturnusznak?",
+  "explain": "A Szaturnusz gyűrűi milliárdnyi apró jégdarabból és kőzetdarabból állnak, és mindegyik apró darab úgy kering a bolygó körül, mint egy kis hold. Messziről egyetlen sima gyűrűnek látszanak, de közelről sok-sok kicsi darabka. A tudósok szerint a gyűrűk egy régi holdból vagy jeges égitestből származhatnak, ami szétesett.",
+  "tryIt": "Keressetek egy nagy tálat száraz rizzsel vagy müzlivel, és tegyetek bele egy kis játékot a közepére. Óvatosan forgassátok meg a tálat, és nézzétek, ahogy a rizs körbe-körbe száguld, mint a Szaturnusz gyűrűinek apró darabkái!",
+  "wow": "A Szaturnusz gyűrűi nagyon szélesek, de gyakran csak körülbelül 10 méter vastagok, ami vékonyabb, mint egy ház magassága.",
+  "ask": "Hogy néztek ki a rizsszemek, amikor körbeforogtak?",
+  "ask7": "Szerinted miért nem ütköznek össze a gyűrű apró darabkái, és miért nem zuhannak a Szaturnuszra?",
+  "word": "gyűrű",
+  "wordMeaning": "sok apró jég- és kőzetdarab, ami lapos körben kering egy bolygó körül."
+ },
+ "forParent": "Saturn's rings are mostly water ice with some rock and dust, spread over a span of about 280,000 km but only tens of metres thick in most places. Cassini (2004-2017) showed they are made of countless particles orbiting in layers, and the rings are likely young, perhaps only 100 million years old.",
+ "model": "claude-haiku-5-5"
+}

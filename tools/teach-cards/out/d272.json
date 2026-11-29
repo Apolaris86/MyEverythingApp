@@ -1,0 +1,25 @@
+{
+ "emoji": "🔍",
+ "en": {
+  "question": "What does it mean to be curious?",
+  "explain": "Being curious means wanting to know more about something. When you wonder why the sky is blue or how a worm moves, that is curiosity. Curious people ask questions, look closely and try things out.",
+  "tryIt": "Pick one thing in the room, like a cup or a shoe. Look at it for 20 seconds and find three things you never noticed before. Tell me them.",
+  "wow": "Scientists think curiosity helps your brain grow, because every question makes new connections between brain cells.",
+  "ask": "What is one thing you are curious about right now?",
+  "ask7": "Why do you think asking questions helps us learn more than just being told the answer?",
+  "word": "curious",
+  "wordMeaning": "wanting to find out more about something you don't know yet."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy valaki kíváncsi?",
+  "explain": "Kíváncsinak lenni azt jelenti, hogy szeretnétek többet megtudni valamiről. Ha azon gondolkoztok, miért kék az ég, vagy hogyan mozog a giliszta, az már kíváncsiság. A kíváncsi emberek kérdeznek, figyelnek és kipróbálnak dolgokat.",
+  "tryIt": "Válasszatok ki egy dolgot a szobában, például egy poharat vagy egy cipőt. Nézzétek 20 másodpercig, és keressetek három dolgot, amit eddig sosem vettetek észre. Mesélitek el nekem?",
+  "wow": "A tudósok szerint a kíváncsiság segít az agyatoknak fejlődni, mert minden kérdés új kapcsolatokat hoz létre az agysejtek között.",
+  "ask": "Mi az, amire most kíváncsi vagy?",
+  "ask7": "Szerinted miért segít jobban a tanulásban, ha magunk kérdezünk, mint ha csak megmondják nekünk a választ?",
+  "word": "kíváncsi",
+  "wordMeaning": "olyan valaki, aki szeretne többet megtudni valamiről, amit még nem tud."
+ },
+ "forParent": "Curiosity is linked to learning and memory: neuroscience research suggests that when people are curious about a question, they retain related information better. Keep the tone playful, since young children often feel curious most when they can explore freely.",
+ "model": "claude-haiku-5-5"
+}

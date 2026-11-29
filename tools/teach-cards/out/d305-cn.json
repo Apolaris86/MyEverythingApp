@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Why do Chinese people say the family name first, before the given name?",
+  "explain": "In Chinese, the family name, called the surname, comes first, like Li or Wang. The name after it is the one your friends use, like Mei. Family is very important in Chinese culture, so the family name goes first, before the special name just for you.",
+  "tryIt": "Write your name on paper two ways: first name first, then family name first. Say both out loud. Which one sounds more like a Chinese name?",
+  "wow": "Hungarian names are also written with the family name first, like Kovács Anna. So you and Dad are already doing it the Chinese and Hungarian way!",
+  "ask": "Which way did you like saying your name?",
+  "ask7": "Why do you think families wanted the family name to come before the person's own name?",
+  "word": "surname",
+  "wordMeaning": "the family name that many people in one family share."
+ },
+ "hu": {
+  "question": "Miért írják a kínai neveknél előre a családnevet?",
+  "explain": "Kínaiul a családnév, vagyis a vezetéknév, van elöl, például Li vagy Wang. Utána jön a keresztnév, ami a barátaitok számára a te neved, például Mei. A családnak Kínában nagyon nagy szerepe van, ezért kerül előre a családnév.",
+  "tryIt": "Írjátok le a neveteket egy papírra kétféleképpen: előbb a keresztnév, aztán a családnév, majd fordítva. Mondjátok ki hangosan mindkettőt. Melyik hangzik jobban kínai névnek?",
+  "wow": "A magyar neveket is előre a családnévvel írjuk, például Kovács Anna. Tehát ti és Apa is ugyanazt csináljátok, mint a kínaiak!",
+  "ask": "Melyik sorrendben tetszett jobban kimondani a neveteket?",
+  "ask7": "Szerinted miért akarták a régi családok, hogy a családnév kerüljön előre?",
+  "word": "vezetéknév",
+  "wordMeaning": "az a név, amit egy családban sokan közösen viselnek."
+ },
+ "forParent": "Chinese names put the surname first, a custom that goes back thousands of years and reflects putting family and clan before the individual. Hungarian also puts the surname first in Hungarian-language writing, which makes a nice shared talking point.",
+ "zh": {
+  "chars": "姓名",
+  "pinyin": "xìngmíng",
+  "meaning": "full name (surname and given name)"
+ },
+ "model": "claude-haiku-5-5"
+}

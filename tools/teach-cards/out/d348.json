@@ -1,0 +1,25 @@
+{
+ "emoji": "🌺",
+ "en": {
+  "question": "Why do people wear red paper poppies around Remembrance Day?",
+  "explain": "Remembrance Day is on 11 November. It is a day to remember and thank people who served in wars. Red poppies were some of the first flowers to grow on the battlefields, so people wear them to remember. Today we will make our own poppy.",
+  "tryIt": "Use kids' scissors. Cut a red paper circle and cut it into four petals. Glue a small black paper circle in the middle, then tape a green paper strip or straw on the back as the stem.",
+  "wow": "Poppy seeds can wait in the soil for many years, and then bloom when the ground is dug up.",
+  "ask": "What colour did you choose for the middle?",
+  "ask7": "Why do you think a flower can be a good way to remember people?",
+  "word": "remembrance",
+  "wordMeaning": "thinking about people and thanking them, so they are not forgotten."
+ },
+ "hu": {
+  "question": "Miért hordanak az emberek november 11-e körül piros papírpipacsot?",
+  "explain": "November 11-e az emlékezés napja. Ilyenkor azokra emlékezünk és köszönetet mondunk, akik háborúban szolgáltak. A pipacsok voltak az egyik első virág, ami a csatatereken nőtt, ezért az emberek pipacsot viselnek, hogy emlékezzenek. Ma mi is készítünk egy saját pipacsot!",
+  "tryIt": "Használjatok gyerekollót! Vágjatok egy piros papírkört, és vágjátok négy szirmra. Ragasszatok a közepére egy kis fekete papírkört, a hátuljára pedig tapasszatok egy zöld papírcsíkot vagy szívószálat szárnak.",
+  "wow": "A pipacsmag sok évig is várhat a földben, aztán kivirágzik, amikor a talajt felássák.",
+  "ask": "Milyen színt választottatok a közepére?",
+  "ask7": "Szerinted miért lehet jó módja az emlékezésnek egy virág?",
+  "word": "emlékezés",
+  "wordMeaning": "gondolni valakikre és megköszönni nekik, hogy ne felejtsük el őket."
+ },
+ "forParent": "Remembrance Day (11 November) honours Australians who served in war, and the poppy comes from John McCrae's 1915 poem In Flanders Fields, inspired by poppies blooming on First World War battlefields. Keep the chat gentle and brief for young children.",
+ "model": "claude-haiku-5-5"
+}

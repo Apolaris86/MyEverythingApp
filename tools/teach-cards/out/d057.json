@@ -1,0 +1,25 @@
+{
+ "emoji": "🦷",
+ "en": {
+  "question": "Why do you think we lose our baby teeth?",
+  "explain": "Baby teeth are small and they are there to help you chew while you grow. When you are about six or seven, a grown-up tooth starts growing right under each baby tooth. The grown-up tooth pushes the baby tooth so its roots melt away, and then the baby tooth wiggles loose and falls out.",
+  "tryIt": "Wiggle your front teeth with your tongue or fingers. Count how many teeth you can wiggle a little, then feel for a big grown-up tooth at the back of your gums with a clean finger.",
+  "wow": "Your roots melt away! Your body breaks down the bottom of a baby tooth so it can come out with no pain, and the new tooth takes its place.",
+  "ask": "Which tooth do you think will come out next?",
+  "ask7": "Why do you think grown-up teeth are bigger than baby teeth?",
+  "word": "gums",
+  "wordMeaning": "the pink skin that holds your teeth in place in your mouth."
+ },
+ "hu": {
+  "question": "Szerintetek miért esnek ki a tejfogaink?",
+  "explain": "A tejfogak kicsik, és arra valók, hogy amíg nőtök, meg tudjátok rágni az ennivalót. Amikor körülbelül hatévesek vagytok, minden tejfog alatt elkezd nőni egy felnőtt fog. Az új fog eltolja a tejfogat, ezért a gyökere felszívódik, a tejfog kilazul, és kiesik.",
+  "tryIt": "Mozgassátok meg az elülső fogaitokat a nyelvetekkel vagy az ujjatokkal. Számoljátok meg, hány fog mozog egy kicsit, aztán tapogassátok meg tiszta ujjal az íny hátulját, ahol a nagy felnőtt fogak lapulnak.",
+  "wow": "A gyökerek felszívódnak! A szervezetetek lebontja a tejfog alját, hogy fájdalom nélkül kiessen, és az új fog átveszi a helyét.",
+  "ask": "Melyik fog eshet ki legközelebb szerinted?",
+  "ask7": "Szerinted miért nagyobbak a felnőtt fogak, mint a tejfogak?",
+  "word": "íny",
+  "wordMeaning": "a rózsaszínes bőr, ami a fogakat a szánkban tartja."
+ },
+ "forParent": "Children typically start losing baby teeth around age 6, and the permanent tooth develops beneath it. The root of the baby tooth is resorbed by cells called odontoclasts, which loosen it. Kids in Australia usually have their adult teeth in by about 12, with wisdom teeth later.",
+ "model": "claude-haiku-5-5"
+}

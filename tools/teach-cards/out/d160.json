@@ -1,0 +1,25 @@
+{
+ "emoji": "💐",
+ "en": {
+  "question": "How can we show Mum we love her, even when we don't say it out loud?",
+  "explain": "Love is a feeling inside us, but we can also show it with actions. A hug, a drawing, or helping with a job all say 'I love you' without words. Today is Mother's Day here in Australia, so it's a lovely day to try one kind thing for Mum.",
+  "tryIt": "Each of you picks one small kind action, like a big hug, a kiss on the cheek, or setting the table. Do it for Mum right now, then let her guess which one it was.",
+  "wow": "Hugs help our bodies make a feel-good chemical called oxytocin, which makes us feel calm and close to the people we love.",
+  "ask": "What's one thing Mum does that makes you smile?",
+  "ask7": "Why do you think doing something kind for someone can make us feel happy too?",
+  "word": "thoughtful",
+  "wordMeaning": "someone who notices what other people need and helps them."
+ },
+ "hu": {
+  "question": "Hogyan mutathatjuk meg anyukának, hogy szeretjük, akkor is, ha nem mondjuk ki hangosan?",
+  "explain": "A szeretet belül van, de tetteinkkel is meg tudjuk mutatni. Egy ölelés, egy rajz vagy egy segítség a házimunkában mind azt mondja: szeretlek. Ma Ausztráliában anyák napja van, ezért most különösen jó alkalom valami kedvesre.",
+  "tryIt": "Mindketten válasszatok ki egy kis kedves dolgot, például egy nagy ölelést, egy puszit vagy az asztal megterítését. Csináljátok meg most anyukának, aztán hadd találja ki, melyik volt.",
+  "wow": "Az ölelés segít nyugodtnak és közelinek érezni magunkat, mert a szervezetünk ilyenkor egy jó érzést keltő hormont, az oxitocint termeli.",
+  "ask": "Mi az, amitől anyukátok mosolyog?",
+  "ask7": "Szerinted miért leszünk mi is boldogabbak, ha valaki másnak kedveset teszünk?",
+  "word": "figyelmes",
+  "wordMeaning": "olyan ember, aki észreveszi, mire van szüksége másoknak, és segít nekik."
+ },
+ "forParent": "Mother's Day is the second Sunday in May in Australia, so 9 May 2027 is the day. Research on affection suggests small, everyday acts of kindness build family closeness as much as big gestures; oxytocin is involved in bonding, and the card simplifies that science for young children.",
+ "model": "claude-haiku-5-5"
+}

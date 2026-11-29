@@ -1,0 +1,25 @@
+{
+ "emoji": "🌏",
+ "en": {
+  "question": "Why do we respect other people's cultures, even when they do things differently from us?",
+  "explain": "A culture is the way a group of people live, like the food they eat, the games they play, the words they use and the holidays they celebrate. Every family has its own special ways, and that makes the world colourful. When we respect someone's culture, we show we care about them and want to learn, even if something is new or different.",
+  "tryIt": "Ask each girl to name one food, game or word that is special in your family, from Mum's side, Dad's side or your home here in Australia. Then say hello or thank you together in Mandarin, Hungarian and English.",
+  "wow": "There are more than 7,000 languages spoken in the world today, and many of them are spoken by only a few hundred people.",
+  "ask": "What is one special thing we do in our family that other families might not?",
+  "ask7": "Why do you think it feels nice when someone asks you about your special traditions instead of laughing at them?",
+  "word": "respect",
+  "wordMeaning": "showing that you value someone and treat them kindly, even when they are different from you."
+ },
+ "hu": {
+  "question": "Miért tiszteljük más emberek kultúráját, akkor is, ha máshogy csinálják a dolgokat, mint mi?",
+  "explain": "A kultúra az, ahogyan egy csoport emberei élnek: mit esznek, milyen játékokat játszanak, milyen szavakat használnak és milyen ünnepeket tartanak. Minden családnak vannak különleges szokásai, és ettől lesz színes a világ. Amikor tiszteljük valakinek a kultúráját, azt mutatjuk, hogy törődünk vele, és szeretnénk tanulni róla, még akkor is, ha valami új vagy más.",
+  "tryIt": "Kérjétek meg mindkét lányt, hogy mondjon egy ételt, játékot vagy szót, ami különleges a családotokban, akár anyu, akár apu oldaláról, akár az itteni, ausztráliai életetekből. Utána köszönjetek egymásnak együtt kínaiul, magyarul és angolul.",
+  "wow": "Ma a világon több mint 7000 nyelvet beszélnek, és sok közülük csak néhány száz ember beszéli.",
+  "ask": "Mi az egyik különleges dolog, amit a mi családunkban csinálunk, és más családok talán nem?",
+  "ask7": "Szerinted miért jó érzés, amikor valaki kérdez a különleges szokásainkról, ahelyett, hogy nevetne rajtuk?",
+  "word": "tisztelet",
+  "wordMeaning": "az, hogy megbecsülsz valakit és kedvesen bánsz vele, akkor is, ha más, mint te."
+ },
+ "forParent": "UNESCO estimates roughly 7,000 languages are spoken today, with many endangered, which is why respecting cultural differences matters. Mum can share a Chinese word such as 谢谢 (xièxie, thank you) in the chat to make the cultural corner personal.",
+ "model": "claude-haiku-5-5"
+}

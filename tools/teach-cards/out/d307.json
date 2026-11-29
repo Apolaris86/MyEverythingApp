@@ -1,0 +1,25 @@
+{
+ "emoji": "🤩",
+ "en": {
+  "question": "What does your body do when you feel really excited?",
+  "explain": "Excited is a big, happy feeling that makes your body buzz. Your heart can go fast, your tummy can flutter, and you might jump up and down. Your brain sends a quick message that says, something good is coming!",
+  "tryIt": "Ask each girl to stand up and count how many times she can jump on the spot in 10 seconds. Then sit down, take a breath, and check her heartbeat on her wrist or neck. Talk about how the body feels after jumping.",
+  "wow": "When you are excited, your brain releases a chemical called dopamine, which helps you feel happy and keen to do things. Scientists think it helps us get ready to act quickly.",
+  "ask": "Where did you feel excited in your body today?",
+  "ask7": "Why do you think your body feels fizzy and fast when something exciting is about to happen?",
+  "word": "excited",
+  "wordMeaning": "a happy, buzzy feeling when you are looking forward to something good."
+ },
+ "hu": {
+  "question": "Mit csinál a tested, amikor nagyon izgatott vagy?",
+  "explain": "Az izgatottság egy nagy, vidám érzés, ami felpezsdíti a testedet. A szíved gyorsabban dobog, a hasad kicsit bizsereg, és talán ugrálni is szeretnél. Az agyad gyorsan üzenetet küld, hogy valami jó fog történni!",
+  "tryIt": "Kérjétek meg mindkét lányt, hogy álljanak fel, és számolják meg, hányszor tudnak egy helyben ugrani 10 másodperc alatt. Utána üljetek le, vegyetek egy mély levegőt, és figyeljétek meg a szívverést a csuklón vagy a nyakon. Beszélgessetek arról, milyen érzés a test az ugrálás után.",
+  "wow": "Amikor izgatottak vagyunk, az agyunk dopamin nevű anyagot termel, ami boldoggá és lelkessé tesz minket. A tudósok szerint ez segít abban, hogy gyorsan tudjunk cselekedni.",
+  "ask": "Hol éreztél ma izgatottságot a testedben?",
+  "ask7": "Szerinted miért érzed úgy, hogy pezseg és gyorsabban dobog a tested, amikor valami izgalmas készül?",
+  "word": "izgatott",
+  "wordMeaning": "vidám, pezsgő érzés, amikor valami jóra várunk."
+ },
+ "forParent": "Excitement is a high-arousal positive emotion linked to the release of dopamine and adrenaline, which raise heart rate and alertness. Young children often cannot name it yet, so connecting it to a body sensation helps build emotional vocabulary.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🤧",
+ "en": {
+  "question": "Have you ever sneezed or had itchy eyes, and wondered why it happens?",
+  "explain": "Your body has a defence team called the immune system. Sometimes it gets confused and thinks something harmless, like pollen from a flower or peanuts in food, is a bad germ. So it sends out alarm signals, and that makes you sneeze, itch or go red. That mix-up is called an allergy.",
+  "tryIt": "Hold your hand near a flower or a grass blade and count how many times you sniff in 10 seconds. Then wash your hands and dry them well. Clean hands help keep little bits of pollen away from your face.",
+  "wow": "In spring, lots of plants release tiny grains of pollen into the air, so many people in Australia get hay fever. Your nose is clever: it tries to catch the pollen and push it out with a sneeze.",
+  "ask": "What do you think your body does when it sneezes?",
+  "ask7": "Why do you think a sneeze is your body's way of trying to protect you?",
+  "word": "allergy",
+  "wordMeaning": "when your body gets upset by something that is usually harmless, like pollen or a certain food."
+ },
+ "hu": {
+  "question": "Volt már rajtatok, hogy tüsszentettetek vagy viszkető volt a szemetek, és azon gondolkodtatok, miért?",
+  "explain": "A testetekben van egy védelmi csapat, az immunrendszer. Néha összezavarodik, és ártalmatlan dolgot, például virágport vagy mogyoróvajat, rossz kórokozónak néz. Ilyenkor riasztást küld: tüsszögtök, viszkettek vagy kipirosodtok. Ezt a zavart hívjuk allergiának.",
+  "tryIt": "Tartsatok a kezetekben egy fűszálat vagy egy virágot, és számoljátok meg tíz másodperc alatt, hányszor szippantotok. Utána mossatok kezet és töröljétek szárazra. A tiszta kéz segít, hogy a virágpor ne jusson az arcotokra.",
+  "wow": "Tavasszal sok növény apró virágporszemcséket szór a levegőbe, ezért Ausztráliában is sokan kapnak szénanáthát. Az orrotok okos: a tüsszentéssel próbálja kifújni a virágport.",
+  "ask": "Szerintetek mit csinál a testünk, amikor tüsszentünk?",
+  "ask7": "Szerintetek miért védi a testünket a tüsszentés?",
+  "word": "allergia",
+  "wordMeaning": "amikor a tested túlreagál valamit, ami általában ártalmatlan, például virágport vagy bizonyos ételt."
+ },
+ "forParent": "Allergies occur when the immune system mistakes a harmless substance (an allergen) for a threat and releases histamine, causing symptoms like sneezing, itching or hives. Spring pollen is a common trigger in Australia, and hay fever affects a large share of people; never let children handle food allergens or pollen as a test without medical guidance.",
+ "model": "claude-haiku-5-5"
+}

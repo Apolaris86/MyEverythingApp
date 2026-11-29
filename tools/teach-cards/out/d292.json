@@ -1,0 +1,25 @@
+{
+ "emoji": "🎐",
+ "en": {
+  "question": "What do you think makes a wind chime sing when the breeze blows?",
+  "explain": "When the wind pushes the chime, the hanging tubes or shells bump into each other. Each bump makes a sound, and the sound changes with the size of the tube. Bigger tubes make deeper, slower sounds, and smaller ones make higher, quicker sounds.",
+  "tryIt": "Make a quick wind chime with kids' scissors and string. Tie 3 or 4 spoons or cardboard tubes onto a stick or hanger, with different lengths. Hang it by a window or on the back step, then gently blow on it or wait for a breeze and listen.",
+  "wow": "The biggest wind chimes in the world are made of metal pipes, and some are so big that a whole park can hear them ring. Some people hang wind chimes to make music in spring, when Australian breezes often get stronger.",
+  "ask": "Which sound did you like best, the high one or the low one?",
+  "ask7": "Why do you think the longest tube makes the lowest sound?",
+  "word": "breeze",
+  "wordMeaning": "a gentle wind that moves things softly, like leaves and hanging chimes."
+ },
+ "hu": {
+  "question": "Szerintetek mitől szól a szélcsengő, amikor fúj a szél?",
+  "explain": "Amikor a szél meglöki a csengőt, a lógó csövek vagy kagylók egymáshoz koppannak. Minden koppanás egy hangot ad, és a hang attól függ, milyen hosszú a cső. A nagyobb cső mély, lassú hangot ad, a kisebb magas, gyors hangot.",
+  "tryIt": "Készítsetek gyorsan egy szélcsengőt gyerekollóval és zsinórral. Kössetek 3-4 kanalat vagy karton papírcsövet egy botra vagy fogasra, különböző hosszúságban. Akasszátok az ablak mellé vagy a teraszra, majd fújjatok rá óvatosan, vagy várjátok meg a szellőt, és figyeljetek!",
+  "wow": "A világ legnagyobb szélcsengőit fémcsövekből készítik, és van, amelyik akkora, hogy az egész parkban hallani lehet. Tavasszal sok helyen erősebben fújnak a szelek, ezért ilyenkor különösen szépen szólnak.",
+  "ask": "Melyik hang tetszett a legjobban, a magas vagy a mély?",
+  "ask7": "Szerintetek miért ad a leghosszabb cső a legmélyebb hangot?",
+  "word": "szellő",
+  "wordMeaning": "gyengéd szél, ami finoman mozgatja a leveleket és a lógó csengőket."
+ },
+ "forParent": "Wind chimes make sound because vibrating tubes or shells strike each other, and pitch depends mainly on length: longer tubes vibrate more slowly and sound lower. The 'biggest chimes' claim refers to large sculptural installations, so keep it loosely phrased.",
+ "model": "claude-haiku-5-5"
+}

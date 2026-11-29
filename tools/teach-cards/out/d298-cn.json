@@ -1,0 +1,30 @@
+{
+ "emoji": "🏺",
+ "en": {
+  "question": "Why do people call fine dishes and cups 'china'?",
+  "explain": "A long, long time ago, the very best smooth, shiny bowls and cups were made in China. People in faraway places loved them so much that they started calling the pretty dishes 'china' too. Today, lots of countries make porcelain, but the name stayed.",
+  "tryIt": "Find the shiniest cup or bowl in the kitchen. Tap it gently with a spoon and listen. Does it ring, or does it go thud? Then tap a plastic cup and compare!",
+  "wow": "Porcelain was made in China more than 1,000 years ago, and it was so special that traders carried it across long roads and seas.",
+  "ask": "Which cup or bowl did you like tapping best?",
+  "ask7": "Why do you think people far away wanted Chinese bowls so much?",
+  "word": "porcelain",
+  "wordMeaning": "a smooth, hard, shiny kind of clay that is baked very hot to make pretty dishes."
+ },
+ "hu": {
+  "question": "Miért hívják az emberek a finom tányérokat és csészéket „china”-nak?",
+  "explain": "Nagyon-nagyon régen a legszebb, sima és fényes tálakat és csészéket Kínában készítették. Messze élő emberek annyira szerették őket, hogy a szép tányérokat is „china”-nak kezdték nevezni. Ma sok országban készül porcelán, de a név megmaradt.",
+  "tryIt": "Keressetek a konyhában a legfényesebb csészét vagy tálat. Óvatosan koppintsatok rá egy kanállal, és figyeljetek! Csenget, vagy tompa a hangja? Aztán koppintsatok egy műanyag poharat, és hasonlítsátok össze!",
+  "wow": "A porcelánt Kínában már több mint 1000 éve készítették, és olyan különleges volt, hogy a kereskedők hosszú utakon és tengereken át vitték.",
+  "ask": "Melyik csészét vagy tálat koppintottad a legszívesebben?",
+  "ask7": "Szerinted miért akartak annyira a messzi emberek kínai tálakat?",
+  "word": "porcelán",
+  "wordMeaning": "sima, kemény, fényes agyag, amit nagyon forrón égetnek ki, hogy szép edények legyenek belőle."
+ },
+ "forParent": "Chinese potters were making high-fired porcelain by around the 7th to 9th centuries, and it was exported along the Silk Road and by sea, so 'china' became an English word for porcelain.",
+ "zh": {
+  "chars": "瓷器",
+  "pinyin": "cíqì",
+  "meaning": "porcelain (literally 'porcelain vessel'); China's name in Chinese is 中国 (Zhōngguó)"
+ },
+ "model": "claude-haiku-5-5"
+}

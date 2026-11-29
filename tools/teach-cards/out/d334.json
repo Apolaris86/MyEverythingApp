@@ -1,0 +1,25 @@
+{
+ "emoji": "👾",
+ "en": {
+  "question": "Could you make a friendly monster puppet out of things we already have at home?",
+  "explain": "A puppet is a toy you put on your hand to make it move and talk. You can make a monster from a paper bag or a cardboard tube, then draw big eyes and a silly mouth. Monsters can be friendly too, and yours can be as goofy as you like.",
+  "tryIt": "Take a paper bag or an empty toilet roll tube. Draw two big eyes, a nose and a toothy grin with a pen. Stick on scraps of paper, wool or stickers for fluffy hair. Put your hand inside and make your monster say hello!",
+  "wow": "Puppets have been used for thousands of years, and in Australia the Aboriginal people have told stories through shadows, dance and drawings for tens of thousands of years, long before puppets were common.",
+  "ask": "What is your monster's name, and what does it like to eat?",
+  "ask7": "Why do you think a puppet looks friendlier when it has big round eyes?",
+  "word": "puppet",
+  "wordMeaning": "a toy you move with your hand so it looks like it is talking or acting."
+ },
+ "hu": {
+  "question": "Készíthetnétek egy barátságos szörny bábut olyan dolgokból, amik otthon már megvannak?",
+  "explain": "A báb olyan játék, amit a kezetekre húztok, és így mozgatni, beszéltetni tudjátok. Szörnyet készíthettek papírzacskóból vagy egy wc-papír gurigából, aztán rajzoltok rá nagy szemeket és vicces szájat. A szörnyek is lehetnek barátságosak, a tiétek lehet bármilyen bolondos.",
+  "tryIt": "Vegyetek egy papírzacskót vagy egy üres wc-papír gurigát. Tollal rajzoljatok két nagy szemet, egy orrot és egy fogakkal teli vigyort. Ragasszatok rá papírdarabokat, gyapjút vagy matricákat bolyhos hajnak. Dugjátok bele a kezeteket, és köszöntsétek a szörnyeteket!",
+  "wow": "A bábjátékot évezredek óta használják, Ausztráliában pedig az őslakos népek tízezer évek óta meséltek árnyékjátékkal, tánccal és rajzokkal, jóval a bábok elterjedése előtt.",
+  "ask": "Mi a szörnyetek neve, és mit szeret enni?",
+  "ask7": "Szerinted miért tűnik barátságosabbnak a báb, ha nagy, kerek szemei vannak?",
+  "word": "báb",
+  "wordMeaning": "olyan játék, amit a kezetekre húzva úgy mozgatunk, mintha beszélne vagy cselekedne."
+ },
+ "forParent": "Puppetry is one of the oldest forms of storytelling, and Aboriginal and Torres Strait Islander peoples have shared stories through art, dance and shadow play for tens of thousands of years. Big round eyes make faces read as friendly and open to young children, so the girls may notice this on their own.",
+ "model": "claude-haiku-5-5"
+}

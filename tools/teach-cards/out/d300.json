@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What does it mean to show respect to someone?",
+  "explain": "Respect means treating someone the way you would like to be treated. It means listening when they talk, and being kind even when you disagree. Everyone deserves respect, even people who are very different from you.",
+  "tryIt": "Pick a family member. Say their name, then tell them one thing you like about them. Then listen quietly while they tell you one thing they like about you.",
+  "wow": "Respect is a word that comes from the Latin word 'respectus', which means to look back at something or look at it carefully. So respecting someone means taking a good, careful look at them.",
+  "ask": "Who is someone you respect, and why?",
+  "ask7": "Why do you think it is important to listen to someone even when you don't agree with them?",
+  "word": "respect",
+  "wordMeaning": "caring about someone's feelings and treating them kindly and fairly."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy tiszteletet mutatunk valakinek?",
+  "explain": "A tisztelet azt jelenti, hogy úgy bánunk valakivel, ahogy mi is szeretnénk, hogy bánjanak velünk. Azt jelenti, hogy figyelünk, amikor beszél, és kedvesek vagyunk akkor is, ha nem értünk egyet vele. Mindenki megérdemli a tiszteletet, még akkor is, ha nagyon más, mint ti.",
+  "tryIt": "Válasszatok ki egy családtagot. Mondjátok ki a nevét, aztán mondjatok egy dolgot, ami tetszik rajta. Utána figyeljetek csendben, amikor ő mond nektek egy dolgot, ami tetszik neki bennetek.",
+  "wow": "A tisztelet szó a latin 'respectus' szóból ered, ami azt jelenti, hogy valamire visszatekintünk, vagy alaposan megnézünk valamit. Valakit tisztelni tehát azt jelenti, hogy jól, figyelmesen ránézünk.",
+  "ask": "Ki az, akit tisztelsz, és miért?",
+  "ask7": "Szerinted miért fontos valakit meghallgatni akkor is, ha nem értesz vele egyet?",
+  "word": "tisztelet",
+  "wordMeaning": "az, hogy törődünk valaki érzéseivel, és kedvesen, igazságosan bánunk vele."
+ },
+ "forParent": "Respect is a core value taught in both Hungarian and Australian schools, and children often grasp it best through everyday behaviour like listening and taking turns. The Latin root respectus (looking back, regard) is accurate and makes a nice story for curious 7-year-olds.",
+ "model": "claude-haiku-5-5"
+}

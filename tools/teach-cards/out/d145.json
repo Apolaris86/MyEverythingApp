@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Where do birds go to get a drink and a splash on a hot day?",
+  "explain": "Birds need water to drink and to keep their feathers clean. A bird bath is a shallow dish of water that they can land on. Make one from a plant saucer and the birds in our garden can visit.",
+  "tryIt": "Find a plant saucer and put it on the grass or on a low wall in the shade. Fill it with a little fresh water, about 2 centimetres deep. Add a few pebbles or a stick so small birds can perch on the edge. Then sit back and watch for a minute!",
+  "wow": "Many Australian birds, like rainbow lorikeets and magpies, love to bathe. Some birds even dip and fluff their feathers again and again to stay clean.",
+  "ask": "Which bird would you like to see in our bird bath?",
+  "ask7": "Why do you think we need to change the water every day?",
+  "word": "shallow",
+  "wordMeaning": "not deep, so you can see the bottom and a bird can stand in it."
+ },
+ "hu": {
+  "question": "Hol isznak a madarak egy kis vizet és fürödnek egyet forró napon?",
+  "explain": "A madaraknak víz kell ahhoz, hogy igyanak és tisztán tartsák a tollaikat. A madárfürdő egy lapos tál víz, amire a madarak leszállhatnak. Egy virágcserép alátétéből is készíthetünk egyet, és a kertünk madarai eljöhetnek hozzá.",
+  "tryIt": "Keressetek egy virágcserép alátétet, és tegyétek a fűre vagy egy alacsony falra, árnyékos helyre. Öntsetek bele egy kevés friss vizet, kb. 2 centiméter magasan. Tegyetek bele néhány kavicsot vagy egy botot, hogy a kicsi madarak megkapaszkodhassanak a szélén. Aztán üljetek le egy percre, és figyeljétek, mi történik!",
+  "wow": "Sok ausztrál madár, például a szivárványlóri és a szarka szeret fürdeni. Néhány madár újra meg újra belemerül a vízbe, és borzolja a tollait, hogy tiszta maradjon.",
+  "ask": "Melyik madarat szeretnétek látni a madárfürdőnkben?",
+  "ask7": "Szerintetek miért kell minden nap friss vizet tenni bele?",
+  "word": "sekély",
+  "wordMeaning": "nem mély, így látszik az alja, és a madár meg tud állni benne."
+ },
+ "forParent": "Shallow, clean water in a plant saucer attracts small garden birds, but change it daily and scrub weekly to prevent mosquito larvae and disease spread. Place it near cover like shrubs so birds feel safe from cats and hawks.",
+ "model": "claude-haiku-5-5"
+}

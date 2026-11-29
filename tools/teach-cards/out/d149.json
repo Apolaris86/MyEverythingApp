@@ -1,0 +1,25 @@
+{
+ "emoji": "🎈",
+ "en": {
+  "question": "How does a balloon rocket zoom across the string when you let go?",
+  "explain": "When you blow up a balloon, the air inside is squeezed and wants to escape. When you let go, the air rushes out one way, and the balloon gets pushed the other way. This pushing is called thrust, and it's the same idea that sends real rockets into space.",
+  "tryIt": "Blow up a balloon, pinch the neck closed, and hold it on a long string tied across a room or hallway. Let go and watch it zoom! Then try again with a bigger or smaller balloon and see which goes farther.",
+  "wow": "Rockets work in space too, even though there is no air to push against. They push out hot gas, and the gas pushing back is what moves them forward.",
+  "ask": "Which way did the balloon zoom, and which way did the air go?",
+  "ask7": "Why do you think the balloon went faster when it was fuller of air?",
+  "word": "thrust",
+  "wordMeaning": "a push that moves something forward, like the air rushing out of a balloon."
+ },
+ "hu": {
+  "question": "Hogyan repül el a léggömb-rakéta a zsinóron, amikor elengeditek?",
+  "explain": "Amikor felfújod a léggömböt, a benne lévő levegő össze van szorítva, és ki akar jutni. Amikor elengeded, a levegő egyik irányba kiszalad, a léggömb pedig a másik irányba lök. Ezt a lökést hívjuk tolóerőnek, és ugyanez hajtja az igazi rakétákat is az űrbe.",
+  "tryIt": "Fújjatok fel egy léggömböt, csippentsétek össze a nyakát, és tartsátok egy hosszú zsinóron, amit átkötöttetek a szobán. Engedjétek el, és nézzétek, hogy zúg! Aztán próbáljátok ki egy nagyobb vagy kisebb léggömbbel is, és nézzétek meg, melyik megy messzebb.",
+  "wow": "A rakéták az űrben is működnek, pedig ott nincs levegő, amit eltolhatnának. Forró gázt lövellnek ki, és a gáz visszalökése viszi őket előre.",
+  "ask": "Melyik irányba repült a léggömb, és melyik irányba ment a levegő?",
+  "ask7": "Szerinted miért repült gyorsabban a léggömb, amikor több levegő volt benne?",
+  "word": "tolóerő",
+  "wordMeaning": "lökés, ami előre viszi a dolgot, mint a léggömbből kiáramló levegő."
+ },
+ "forParent": "Newton's third law explains the balloon: the escaping air pushes the balloon forward as hard as the balloon pushes the air back. Rockets in space work the same way, pushing out exhaust gas, not pushing against air.",
+ "model": "claude-haiku-5-5"
+}

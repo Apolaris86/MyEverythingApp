@@ -1,0 +1,25 @@
+{
+ "emoji": "🦗",
+ "en": {
+  "question": "Why do you think cicadas sing so loudly in summer?",
+  "explain": "Cicadas are insects that live in trees, and only the boys sing. They use special drum-like parts on their bodies to make a buzzing noise, and they sing to find a girl cicada and tell other boys to stay away. Summer is when it is hot, so they are most active then.",
+  "tryIt": "Put your hand on your throat and hum a long, low buzz. Feel the wobble? Now try tapping your fingers on a table really fast, like a drum. Which one feels more like a cicada?",
+  "wow": "Some cicadas can be heard from more than 100 metres away, and a few kinds are louder than a lawnmower!",
+  "ask": "Have you ever heard a cicada buzzing at the park or in a tree?",
+  "ask7": "Why do you think the cicadas sing mostly on hot days instead of cool days?",
+  "word": "cicada",
+  "wordMeaning": "a bug with big red or green eyes that lives in trees and makes a loud buzzing sound in summer."
+ },
+ "hu": {
+  "question": "Szerintetek miért énekelnek olyan hangosan a cikádák nyáron?",
+  "explain": "A cikádák rovarok, amelyek fákon élnek, és csak a hímek énekelnek. A testükön lévő speciális, dobszerű részekkel brummogó zajt csapnak, és így hívják a lányokat, miközben a többi hímet figyelmeztetik, hogy maradjanak távol. Nyáron van a legmelegebb, ezért akkor a legaktívabbak.",
+  "tryIt": "Tegyétek a kezeteket a torkotokra, és dünnyögjetek egy hosszú, mély brummogást. Érzitek a rezgést? Most doboljatok gyorsan az ujjatokkal az asztalon. Melyik hasonlít jobban a cikádára?",
+  "wow": "Egyes cikádák több mint 100 méterről is hallhatók, és néhány faj hangosabb, mint egy fűnyíró!",
+  "ask": "Hallottatok már cikádát brummogni a parkban vagy egy fán?",
+  "ask7": "Szerintetek miért énekelnek a cikádák inkább a forró napokon, mint a hűvösekben?",
+  "word": "cikáda",
+  "wordMeaning": "olyan rovar, amely fákon él, és nyáron hangosan zümmög."
+ },
+ "forParent": "Only male cicadas sing, using tymbals, ribbed membranes on their abdomen that buckle rapidly to produce the sound; the loudest Australian species can exceed 100 dB. Their activity rises with summer warmth, which is why the chorus is strongest on hot days.",
+ "model": "claude-haiku-5-5"
+}

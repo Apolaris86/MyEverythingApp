@@ -1,0 +1,25 @@
+{
+ "emoji": "👋",
+ "en": {
+  "question": "How do people say hello in different countries?",
+  "explain": "People say hello in lots of different ways. Many people shake hands or wave. In some countries, people bow a little, and in others they kiss on the cheek two or three times. Hungarians often say 'Szia!' to a friend and 'Jó napot!' to a grown-up.",
+  "tryIt": "Try three hellos with your sister: a wave, a little bow, and a high five. Which one makes you giggle the most?",
+  "wow": "In Tibet and parts of Mongolia, people sometimes stick out their tongue as a hello. It is a polite greeting that is very old.",
+  "ask": "Which hello would you like to try with your friends at school?",
+  "ask7": "Why do you think people in different places greet each other in different ways?",
+  "word": "greeting",
+  "wordMeaning": "the special words or actions we use when we meet someone."
+ },
+ "hu": {
+  "question": "Hogyan köszönnek az emberek a világ különböző országaiban?",
+  "explain": "Az emberek sokféleképpen köszönnek. Sokan kezet fognak vagy integetnek. Egyes országokban egy kicsit meghajolnak, máshol pedig kétszer-háromszor puszilják meg egymás arcát. Magyarul barátnak 'Szia!'-t, felnőttnek pedig 'Jó napot!'-ot mondunk.",
+  "tryIt": "Próbáljatok ki három köszönést a húgoddal: integetést, kis meghajlást és egy high fivet. Melyik nevettet meg titeket a legjobban?",
+  "wow": "Tibetben és Mongóliа egyes részein az emberek köszönésként kidugják a nyelvüket. Ez egy régi, udvarias üdvözlés.",
+  "ask": "Melyik köszönést szeretnéd kipróbálni az iskolai barátaiddal?",
+  "ask7": "Szerinted miért köszönnek másként az emberek különböző helyeken?",
+  "word": "köszönés",
+  "wordMeaning": "azok a szavak vagy mozdulatok, amelyeket akkor használunk, amikor valakivel találkozunk."
+ },
+ "forParent": "Greeting customs vary widely: handshakes, bows, cheek kisses, and nose rubs (Māori hongi) are all common. Hungarians use 'Szia' informally and 'Jó napot' formally, so the girls can practise both. Note that Mongolia is spelled without the accent in English; the Hungarian text contains a typo that should read 'Mongólia'.",
+ "model": "claude-haiku-5-5"
+}

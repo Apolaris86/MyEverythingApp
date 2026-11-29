@@ -1,0 +1,25 @@
+{
+ "emoji": "🐝",
+ "en": {
+  "question": "How do you think bees turn flower juice into honey?",
+  "explain": "Bees fly from flower to flower and sip a sweet juice called nectar with a long tongue. They carry it home in a special tummy, and mix it with their spit. Then they put the runny mix into wax cells in the hive and fan it with their wings until it becomes thick, sticky honey.",
+  "tryIt": "Get a spoon and a drop of honey (or syrup). Dip the spoon in and lift it slowly. Watch how the honey falls in a thick, slow ribbon. Now stir a little water into a small cup of honey and see how runny it gets!",
+  "wow": "To make just one jar of honey, bees may visit millions of flowers and fly the distance of around the world!",
+  "ask": "What is your favourite thing to put honey on?",
+  "ask7": "Why do you think the bees fan the honey with their wings?",
+  "word": "nectar",
+  "wordMeaning": "the sweet juice inside flowers that bees drink and turn into honey."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan változtatják a méhek a virágok édes levét mézzé?",
+  "explain": "A méhek virágról virágra repülnek, és egy hosszú nyelvükkel beszívják a virágok édes levét, amit nektárnak hívunk. Egy különleges kis hasukban viszik haza, és a nyáluktól keveréket csinálnak belőle. A kaptárban viaszcellákba teszik a folyós keveréket, és szárnyukkal legyezik, amíg sűrű, ragacsos méz nem lesz belőle.",
+  "tryIt": "Vegyetek egy kanalat és egy csepp mézet (vagy szirupot). Mártsátok bele a kanalat, és lassan emeljétek ki. Nézzétek, hogyan folyik a méz vastag, lassú szalagban! Most keverjetek egy kis vizet egy pohár mézbe, és figyeljétek meg, mennyire folyóssá válik!",
+  "wow": "Egyetlen üveg méz elkészítéséhez a méhek akár millió virágot is meglátogathatnak, és a Föld kerülete körüli útnak megfelelő távolságot repülhetnek!",
+  "ask": "Mire szeretsz a legjobban mézet kenni?",
+  "ask7": "Szerinted miért legyezik a méhek szárnyukkal a mézet?",
+  "word": "nektár",
+  "wordMeaning": "a virágok belsejében lévő édes lé, amit a méhek összegyűjtenek és mézzé alakítanak."
+ },
+ "forParent": "Bees add enzymes to nectar and fan it to evaporate water until it is about 17-18% water, which is why honey keeps so well. The 'million flowers' and 'trip around the world' figures are commonly quoted estimates, roughly one jar needing about two million flower visits and a total flight of around 55,000 km.",
+ "model": "claude-haiku-5-5"
+}

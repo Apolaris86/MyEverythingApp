@@ -1,0 +1,25 @@
+{
+ "emoji": "🏅",
+ "en": {
+  "question": "What makes you feel proud?",
+  "explain": "Feeling proud is a warm, happy feeling inside your tummy and chest. It comes when you work hard at something, like learning a new skill, or when you help someone and feel good about it. Proud feelings grow when you keep trying, even when something is tricky.",
+  "tryIt": "Make a quick 'I am proud' face in the mirror, then show it to each other. Next, each girl says one thing she did this week that she is proud of, and everyone gives a little clap.",
+  "wow": "Your brain can actually feel proud! Scientists have found that when we are proud of ourselves, a part of the brain linked to feeling good becomes more active.",
+  "ask": "What is one thing you did this week that made you smile inside?",
+  "ask7": "Why do you think it feels nicer to be proud of something you worked hard on, rather than something that was easy?",
+  "word": "proud",
+  "wordMeaning": "a happy, warm feeling you get when you did something good or worked hard."
+ },
+ "hu": {
+  "question": "Mitől érzed magad büszkének?",
+  "explain": "A büszkeség egy meleg, boldog érzés a hasadban és a mellkasodban. Akkor jön, amikor keményen dolgozol valamin, például megtanulsz valami újat, vagy amikor segítesz valakinek, és jól érzed magad tőle. A büszkeség akkor nő, ha kitartasz, még akkor is, ha valami nehéz.",
+  "tryIt": "Nézzetek a tükörbe, és csináljatok egy gyors \"büszke\" arcot, majd mutassátok meg egymásnak. Utána mindegyikőtök mondjon egy dolgot, amire az elmúlt héten büszke, és mindenki adjon neki egy kis tapsot.",
+  "wow": "Az agyad tényleg tud büszke lenni! A tudósok azt találták, hogy amikor büszkék vagyunk magunkra, az agyunknak a jó érzésekhez kapcsolódó része aktívabb lesz.",
+  "ask": "Mi az a dolog, amit ezen a héten csináltál, és belülről mosolyogtatott meg?",
+  "ask7": "Szerinted miért jobb büszkének lenni valamire, amiért keményen megdolgoztál, mint valamire, ami könnyű volt?",
+  "word": "büszke",
+  "wordMeaning": "egy meleg, boldog érzés, amit akkor kapsz, ha valami jót csináltál vagy keményen dolgoztál."
+ },
+ "forParent": "Pride is a self-conscious emotion linked to effort and achievement, and research by Tracy and Robins distinguishes it from the more fleeting 'hubristic' pride; the authentic kind is tied to specific effort. Brain imaging studies show reward-related regions activate during self-pride, though the finding is correlational and the card keeps the claim gentle.",
+ "model": "claude-haiku-5-5"
+}

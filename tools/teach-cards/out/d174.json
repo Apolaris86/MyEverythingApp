@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What does it mean to be honest?",
+  "explain": "Being honest means telling the truth, even when it's a little tricky. It also means not tricking people or pretending. When you are honest, people can trust you, and that makes friendships strong.",
+  "tryIt": "Play a quick 'Two Truths and a Lie' game. Each girl says two true things and one made-up thing about her day, and the others guess which one is the lie.",
+  "wow": "Lots of scientists study honesty, and research shows that most children start learning to tell lies around age two or three. Learning to be honest takes practice, just like learning to ride a bike.",
+  "ask": "Was it fun to guess the lie?",
+  "ask7": "Why do you think people feel scared to tell the truth sometimes, and what could help them feel brave?",
+  "word": "honest",
+  "wordMeaning": "telling the truth and not tricking anyone."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy őszinte valaki?",
+  "explain": "Az őszinteség azt jelenti, hogy igazat mondunk, akkor is, ha ez kicsit nehéz. Azt is jelenti, hogy nem hazudunk és nem teszünk úgy, mintha valami más lenne. Ha őszinték vagytok, az emberek megbíznak bennetek, és ettől erős lesz a barátság.",
+  "tryIt": "Játsszatok egy gyors 'Két igaz és egy hazugság' játékot! Mindkét lány mond el két igaz dolgot és egy kitalált dolgot a mai napjáról, a többiek pedig kitalálják, melyik a hazugság.",
+  "wow": "Sok tudós tanulmányozza az őszinteséget, és a kutatások szerint a legtöbb gyerek két-három éves korában kezd el először hazudni. Az őszinteséget tanulni kell, gyakorlással, ahogy a biciklizést is.",
+  "ask": "Jó volt kitalálni a hazugságot?",
+  "ask7": "Szerinted miért félnek néha az emberek attól, hogy igazat mondjanak, és mi segíthetne, hogy bátrabbak legyenek?",
+  "word": "őszinte",
+  "wordMeaning": "olyan valaki, aki igazat mond, és nem téveszt meg senkit."
+ },
+ "forParent": "Research on children's honesty (e.g., Victor Talwar and Kang Lee's work) shows lying emerges around ages 2-3 and grows with theory of mind, so honesty is a skill built gradually. Keeping the tone playful and supportive helps children feel safe admitting mistakes.",
+ "model": "claude-haiku-5-5"
+}

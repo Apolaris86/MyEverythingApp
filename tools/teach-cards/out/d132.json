@@ -1,0 +1,25 @@
+{
+ "emoji": "👂",
+ "en": {
+  "question": "What do you think makes someone a good listener?",
+  "explain": "A good listener looks at the person who is talking and waits for them to finish. They keep their hands and voice calm, and they try to understand how the other person feels. Listening is a skill, so you can practise it every day.",
+  "tryIt": "Take turns for one minute: one person tells a short story about their day while the other listens without talking. Then the listener says back one thing they heard, like 'You liked the swing at lunch!'",
+  "wow": "Scientists think listening well helps people feel safe and close, and it can even help a friend calm down when they are upset.",
+  "ask": "How did it feel when someone really listened to you?",
+  "ask7": "Why do you think it's hard to listen when you really want to say something?",
+  "word": "empathy",
+  "wordMeaning": "trying to understand how someone else feels."
+ },
+ "hu": {
+  "question": "Szerinted mitől lesz valaki jó hallgató?",
+  "explain": "A jó hallgató ránéz arra, aki beszél, és megvárja, míg befejezi. Nyugodtan ül vagy áll, és megpróbálja megérteni, hogy a másik hogyan érez. A figyelmes hallgatás ügyesség, amit minden nap gyakorolhattok.",
+  "tryIt": "Váltogassátok egymást egy percig: az egyik mesél egy rövid történetet a napjáról, a másik csak hallgat, és nem szól közbe. Utána a hallgató elmondja, mit hallott, például: „Tetszett a hinta az udvaron!”",
+  "wow": "A tudósok szerint a jó figyelem segít abban, hogy az emberek biztonságban és közel érezzék magukat egymáshoz, és akár a barátodnak is segíthet megnyugodni, ha szomorú.",
+  "ask": "Milyen volt, amikor valaki igazán meghallgatott téged?",
+  "ask7": "Szerinted miért nehéz hallgatni, ha nagyon szeretnél közbeszólni?",
+  "word": "empátia",
+  "wordMeaning": "az, amikor megpróbáljuk megérteni, hogy a másik ember hogyan érez."
+ },
+ "forParent": "Active listening, where the listener reflects back what they heard, is a well-studied skill linked to better child and family communication; the 'say it back' step in the try-it helps children practise empathy.",
+ "model": "claude-haiku-5-5"
+}

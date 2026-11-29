@@ -1,0 +1,25 @@
+{
+ "emoji": "🌼",
+ "en": {
+  "question": "Why did Australia choose the golden wattle as its national flower?",
+  "explain": "Golden wattle is a bushy plant that grows all over Australia, and it's one of the first to bloom after winter. Its fluffy yellow balls are really lots of tiny flowers squished together. Australians picked it in 1988 because it's special and everyone can spot it.",
+  "tryIt": "Look for something yellow and fluffy, like a wattle in a park, a picture, or a cotton ball. Count how many fluffy balls you can see, and if there's a real one, gently sniff it.",
+  "wow": "Wattle Day is on 1 September, and this year it's this Wednesday! People have been celebrating it since 1909.",
+  "ask": "What colour is the wattle, and what would you wear on Wattle Day?",
+  "ask7": "Why do you think a flower that blooms in winter and spring is a good symbol for a whole country?",
+  "word": "emblem",
+  "wordMeaning": "a special picture or thing that stands for something important, like a country."
+ },
+ "hu": {
+  "question": "Miért lett az aranyszínű akácia Ausztrália nemzeti virága?",
+  "explain": "Az aranyszínű akácia bokor, ami Ausztrália-szerte nő, és télen után az elsők között virágzik. Sárga, bolyhos golyói valójában rengeteg apró virág, szorosan egymás mellett. Az ausztrálok 1988-ban választották, mert különleges, és mindenki könnyen felismeri.",
+  "tryIt": "Keressetek valami sárga, bolyhos dolgot, például akácot a parkban, egy képen vagy egy vattagolyón. Számoljátok meg, hány bolyhos golyó van, és ha van igazi virág, óvatosan szagoljatok bele.",
+  "wow": "Szeptember 1. az Akácia-nap (Wattle Day), és ez a jövő szerdára esik! Az emberek 1909 óta ünneplik.",
+  "ask": "Milyen színű az akácia, és mit vennél fel az Akácia-napon?",
+  "ask7": "Szerinted miért jó egy olyan virág, ami télen és tavasszal nyílik, egy egész ország jelképének?",
+  "word": "jelkép",
+  "wordMeaning": "olyan dolog vagy kép, ami valami fontosat jelent, például egy országot."
+ },
+ "forParent": "Acacia pycnantha was adopted as Australia's national floral emblem in 1988 and is linked to Wattle Day on 1 September, when wattle season begins in the south-east. Wattle seeds were a food for Aboriginal and Torres Strait Islander peoples for many thousands of years.",
+ "model": "claude-haiku-5-5"
+}

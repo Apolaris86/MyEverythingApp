@@ -1,0 +1,25 @@
+{
+ "emoji": "🧭",
+ "en": {
+  "question": "Can we make our own compass that always shows us north?",
+  "explain": "A compass needle is a tiny magnet. The Earth is a giant magnet too, so the needle turns to line up with it. When the needle floats on water, it can spin freely and point north.",
+  "tryIt": "With an adult's help, rub a sewing needle 30 times in one direction along a fridge magnet. Then float it on a cork or a leaf in a bowl of room-temperature water and watch it settle.",
+  "wow": "The Earth's magnetic north pole is slowly wandering, moving tens of kilometres every year.",
+  "ask": "Which way did your needle point?",
+  "ask7": "Why do you think the needle still points north when you spin the bowl around?",
+  "word": "compass",
+  "wordMeaning": "a tool with a needle that always shows which way is north."
+ },
+ "hu": {
+  "question": "Készíthetünk saját iránytűt, ami mindig észak felé mutat?",
+  "explain": "Az iránytű tűje egy apró mágnes. Úgy fordul, hogy a Földhöz igazodjon, mert a Föld is egy óriási mágnes. Ha a tű vízen úszik, szabadon foroghat, és észak felé mutat.",
+  "tryIt": "Felnőtt segítségével dörzsöljétek a varrótűt 30-szor ugyanabba az irányba egy hűtőmágnesen. Aztán tegyétek egy parafadugóra vagy levélre, úsztassátok egy tál szobahőmérsékletű vízen, és figyeljétek, merre áll meg.",
+  "wow": "A Föld mágneses északi pólusa lassan vándorol, évente néhány tíz kilométert is elmozdul.",
+  "ask": "Merre mutatott a tű?",
+  "ask7": "Miért gondoljátok, hogy a tű akkor is észak felé mutat, amikor megforgatjuk a tálat?",
+  "word": "iránytű",
+  "wordMeaning": "olyan eszköz, amelynek tűje mindig megmutatja, merre van észak."
+ },
+ "forParent": "Stroking a steel needle with a magnet aligns its tiny magnetic domains, so it becomes a weak magnet that swings to Earth's magnetic field. The magnetic compass was invented in China, and Mum can teach the word 指南针 (zhǐnánzhēn, a needle that points south). Let an adult handle the needle and keep it away from little mouths.",
+ "model": "claude-haiku-5-5"
+}

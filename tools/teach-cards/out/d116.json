@@ -1,0 +1,25 @@
+{
+ "emoji": "🐣",
+ "en": {
+  "question": "Why do boys sprinkle girls with water at Easter in Hungary?",
+  "explain": "On Easter Monday in Hungary, boys visit the girls they know and sprinkle them with water or perfume. It is an old custom that is meant to bring good luck and health. The girls say thank you by giving the boys painted eggs or chocolate.",
+  "tryIt": "Fill a small cup with water and gently flick a few drops onto your hand. Count how many drops land on the table, then guess how many would land if you flicked twice as hard.",
+  "wow": "Long ago, people believed water brought beauty and health for the whole year, so a splash was a lucky wish.",
+  "ask": "What would you give a boy who sprinkled you?",
+  "ask7": "Why do you think water was special for spring celebrations long ago?",
+  "word": "custom",
+  "wordMeaning": "something people have done for a long time, passed down from grandparents to children."
+ },
+ "hu": {
+  "question": "Miért locsolják a fiúk Magyarországon húsvétkor a lányokat?",
+  "explain": "Húsvéthétfőn a fiúk meglocsolják az ismerős lányokat, általában vízzel vagy kölnivel. Ez egy régi szokás, ami szerencsét és egészséget hoz. A lányok cserébe piros tojással vagy csokival köszönik meg.",
+  "tryIt": "Töltsetek egy kis pohárba vizet, és óvatosan pöccintsetek pár cseppet a kezetekre. Számoljátok meg, hányan estek az asztalra, aztán tippeljétek meg, mi történik, ha kétszer olyan erősen pöccintetek!",
+  "wow": "Régen az emberek azt hitték, hogy a víz egész évre szépséget és egészséget ad, ezért a locsolás szerencsekívánság volt.",
+  "ask": "Te mit adnál annak a fiúnak, aki meglocsolt?",
+  "ask7": "Szerinted miért volt régen különleges a víz a tavaszi ünnepeken?",
+  "word": "szokás",
+  "wordMeaning": "valami, amit az emberek régóta így csinálnak, és nagyszülőktől gyerekekre száll."
+ },
+ "forParent": "Locsolkodás is practised on Easter Monday (húsvéthétfő), originally with water from a stream or well and a rhyme for a treat; today many boys use cologne. Easter 2027 falls on 28 March, so Monday 29 March is the day. Girls traditionally return the favour with decorated eggs or sweets.",
+ "model": "claude-haiku-5-5"
+}

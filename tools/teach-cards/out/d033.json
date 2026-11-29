@@ -1,0 +1,25 @@
+{
+ "emoji": "🫙",
+ "en": {
+  "question": "What is one wish you have for this new year?",
+  "explain": "A wish jar is a jar where you keep little notes with your wishes on them. Every time you think of a new wish, you write it on paper, fold it up and pop it in. Over the year you can open the jar and see how many wishes came true or how your ideas changed.",
+  "tryIt": "Find an empty jar or cup and some scrap paper. Each of you writes or draws one wish for 2027 on a small strip, folds it, and drops it in. Decorate the jar with stickers or a ribbon if you like.",
+  "wow": "In Australia, New Year's Eve is in the middle of summer, so many families celebrate outside, on the beach or in the park, watching fireworks when it is still light.",
+  "ask": "What did you draw or write for your wish?",
+  "ask7": "Why do you think it helps to write a wish down instead of just thinking it?",
+  "word": "wish",
+  "wordMeaning": "something you really want to happen, like a hope in your heart."
+ },
+ "hu": {
+  "question": "Mi a egyik kívánságod erre az új évre?",
+  "explain": "A kívánságos üveg egy olyan üveg, ahova kis cetlikre írt kívánságokat tesztek. Amikor új kívánságod támad, felírod egy papírra, összehajtod és beleteszed. Egész évben kinyithatjátok, és megnézhetitek, melyik kívánság vált valóra, vagy hogyan változtak az ötleteitek.",
+  "tryIt": "Keressetek egy üres üveget vagy poharat és egy kis papírt. Mindketten írjatok vagy rajzoljatok egy kívánságot 2027-re egy kis csíkra, hajtsátok össze és dobjátok be. Ha akarjátok, matricával vagy szalaggal díszíthetitek az üveget.",
+  "wow": "Ausztráliában szilveszter a nyár közepén van, ezért sok család kint ünnepel, a strandon vagy a parkban, és a tűzijátékot még világosban nézik.",
+  "ask": "Mit írtál vagy rajzoltál a kívánságodra?",
+  "ask7": "Szerinted miért segít, ha a kívánságot leírod, nem csak gondolod?",
+  "word": "kívánság",
+  "wordMeaning": "valami, amit nagyon szeretnél, hogy megtörténjen, mint egy remény a szívedben."
+ },
+ "forParent": "Wish jars are a simple tradition that helps children reflect on goals and gratitude; writing wishes down also builds early literacy and gives a natural way to revisit them at year's end.",
+ "model": "claude-haiku-5-5"
+}

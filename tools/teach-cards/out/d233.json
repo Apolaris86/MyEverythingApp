@@ -1,0 +1,25 @@
+{
+ "emoji": "🧑‍🚀",
+ "en": {
+  "question": "How do you think astronauts eat and sleep when they float around in space?",
+  "explain": "In space there is almost no gravity, so things float instead of falling down. Astronauts eat from packets and squeeze food from pouches, and they keep their drinks in bags with straws so nothing floats away. To sleep, they zip themselves into a sleeping bag tied to the wall so they don't drift around the room.",
+  "tryIt": "Hold a cup of water in one hand and a toy in the other, then let go of both at the same time. Watch which one falls and which one stays where you let go. Now pretend you are floating and try to sit with your legs crossed in the air!",
+  "wow": "Astronauts on the International Space Station see the sun rise and set about 16 times every day, because the station goes around the Earth so fast.",
+  "ask": "Would you like to eat your dinner from a squeezy pouch?",
+  "ask7": "Why do you think the astronauts need to tie their sleeping bags to the wall?",
+  "word": "gravity",
+  "wordMeaning": "the invisible pull that keeps things on the ground and makes them fall down."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan esznek és alszanak az űrhajósok, amikor az űrben lebegnek?",
+  "explain": "Az űrben majdnem nincs gravitáció, ezért a dolgok nem esnek le, hanem lebegnek. Az űrhajósok tasakokból esznek, a törölt ételt pedig tubusból nyomkodják ki, az italt pedig szívószállal ellátott zacskóban tartják, hogy ne szálljon el. Alvás előtt hálózsákba bújnak, amit a falhoz kötnek, hogy ne sodródjanak át a szobában.",
+  "tryIt": "Fogjatok egy pohár vizet az egyik kezetekbe, egy játékot a másikba, aztán engedjétek el mindkettőt egyszerre. Figyeljétek meg, melyik esik le, és melyik marad ott, ahol elengedtétek. Most tegyetek úgy, mintha lebegnétek, és próbáljatok keresztbe tett lábbal ülni a levegőben!",
+  "wow": "A Nemzetközi Űrállomáson tartózkodó űrhajósok naponta körülbelül 16-szor látják felkelni és lenyugodni a Napot, mert az állomás nagyon gyorsan kering a Föld körül.",
+  "ask": "Szeretnétek a vacsorátokat egy nyomkodós tasakból enni?",
+  "ask7": "Szerintetek miért kell az űrhajósoknak a hálózsákjukat a falhoz kötniük?",
+  "word": "gravitáció",
+  "wordMeaning": "az a láthatatlan húzóerő, ami a dolgokat a földre húzza, és leesnek."
+ },
+ "forParent": "On the ISS, astronauts are in continuous free fall around Earth, so they float; they sleep in sleeping bags fixed to walls and eat from pouches with drinking straws. The station orbits about every 90 minutes, giving roughly 16 sunrises a day.",
+ "model": "claude-haiku-5-5"
+}

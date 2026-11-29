@@ -1,0 +1,30 @@
+{
+ "emoji": "🎋",
+ "en": {
+  "question": "How fast do you think bamboo can grow?",
+  "explain": "Bamboo is a special kind of grass, and some types grow really, really fast. Some can grow almost one metre in a single day! That's taller than you, all in one day.",
+  "tryIt": "Find a plant or a tree near you and count its leaves. Come back tomorrow and count again. Did anything change?",
+  "wow": "Some bamboo can grow almost 1 metre in just one day, so you can almost watch it getting taller!",
+  "ask": "Would you like a bamboo plant in our garden?",
+  "ask7": "Why do you think bamboo needs to grow so fast?",
+  "word": "bamboo",
+  "wordMeaning": "a tall plant with hollow stems that is actually a very fast-growing grass."
+ },
+ "hu": {
+  "question": "Szerintetek milyen gyorsan tud nőni a bambusz?",
+  "explain": "A bambusz egyfajta különleges fű, és egyes fajtái nagyon gyorsan nőnek. Van, ami egy nap alatt majdnem egy métert is megnő. Az már magasabb nálatok, egyetlen nap alatt!",
+  "tryIt": "Keressetek a házban vagy a kertben egy növényt, és számoljátok meg a leveleit. Holnap nézzétek meg újra. Változott valami?",
+  "wow": "Egyes bambuszfajták egy nap alatt majdnem egy métert nőnek, így szinte látni lehet, ahogy nőnek!",
+  "ask": "Szeretnétek egy bambuszt a kertünkbe?",
+  "ask7": "Szerinted miért kell a bambusznak ilyen gyorsan nőnie?",
+  "word": "bambusz",
+  "wordMeaning": "egy magas növény, aminek üres a szára, és nagyon gyorsan nő."
+ },
+ "forParent": "Some giant timber and Moso bamboo species can grow up to about 90 cm in a day in warm, wet conditions, but growth rates vary widely by species and climate. Bamboo is a grass, not a true tree, and it grows from underground rhizomes.",
+ "zh": {
+  "chars": "竹子",
+  "pinyin": "zhúzi",
+  "meaning": "bamboo"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Why do you think birds build nests?",
+  "explain": "A nest is a cosy home for a bird's eggs and babies. It keeps the eggs warm and safe from wind, rain and hungry animals. Many birds, like magpies and wrens, spend days gathering sticks, grass and soft bits to make theirs.",
+  "tryIt": "Grab a cupped hand or a bowl. Look around the house or garden and find 3 soft or stringy things a bird might use, like a bit of wool, a leaf or a feather. Then sit them in the bowl and see if they hold together.",
+  "wow": "Some birds, like the weaver birds, can tie knots in grass to build hanging nests. Some baby birds, like the Australian magpie, learn their nest-building skills by watching and practising.",
+  "ask": "What would you use to build a nest?",
+  "ask7": "Why do you think a bird's nest has a soft lining inside?",
+  "word": "nest",
+  "wordMeaning": "a cosy home that a bird builds to keep its eggs and babies safe."
+ },
+ "hu": {
+  "question": "Szerintetek miért építenek fészket a madarak?",
+  "explain": "A fészek a madarak meleg és biztonságos otthona a tojásaiknak és a kicsinyeiknek. Megvédi őket a széltől, az esőtől és az éhes állatoktól. Sok madár, például a szarka és a csuszka, napokig gyűjti a gallyakat, a füvet és a puha anyagokat, hogy elkészítse a fészkét.",
+  "tryIt": "Fogjatok egy tálat vagy tegyétek a kezeteket egy csészébe. Keressetek a házban vagy a kertben 3 puha vagy szálas dolgot, amit egy madár használhatna, például egy kis gyapjút, egy levelet vagy egy tollat. Tegyétek a tálba, és nézzétek meg, összetartanak-e.",
+  "wow": "Egyes madarak, például a szövőmadarak, csomókat tudnak kötni a fűszálakból, így függő fészket építenek. Egyes madárkák, például az ausztrál szarka is, a figyelés és a gyakorlás útján tanulják meg a fészeképítést.",
+  "ask": "Mivel építenétek fészket?",
+  "ask7": "Szerintetek miért van a madárfészek belsejében puha bélés?",
+  "word": "fészek",
+  "wordMeaning": "a madár meleg otthona, amit a tojásainak és a kicsinyeinek épít."
+ },
+ "forParent": "Nest building is mostly instinctive, but many species refine it through practice, and weaver birds tie knots in grass strips to make hanging nests. Australian magpies and wrens are common local examples, and spring is peak breeding season here.",
+ "model": "claude-haiku-5-5"
+}

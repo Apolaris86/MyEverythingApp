@@ -1,0 +1,25 @@
+{
+ "emoji": "☀️",
+ "en": {
+  "question": "How could a stick help us tell the time without a clock?",
+  "explain": "The sun moves across the sky during the day, so a shadow moves too. A stick standing in the sun makes a shadow, and the shadow points to a different place as the hours go by. People used this kind of clock, called a sundial, for thousands of years.",
+  "tryIt": "Find a stick about as tall as a pencil and push it into soft dirt or sand outside, or stand it in a lump of playdough on a sunny patch. Draw a small line on the ground at the tip of its shadow, then come back in 15 minutes and see where the shadow has moved. Use kids' scissors to cut a paper strip if you want to mark the line.",
+  "wow": "In Australia, the sun is always in the north at midday, because we live in the southern half of the world. In Hungary, it's in the south at midday!",
+  "ask": "Which way did the shadow move?",
+  "ask7": "Why do you think the shadow moves even though the stick doesn't?",
+  "word": "shadow",
+  "wordMeaning": "a dark shape that appears when something blocks the sunlight."
+ },
+ "hu": {
+  "question": "Hogyan segíthet nekünk egy botocska abban, hogy óra nélkül megtudjuk, mennyi az idő?",
+  "explain": "A nap egész nap mozog az égen, ezért az árnyék is mozog. Ha egy botocska áll a napon, árnyékot vet, és az árnyék a órák múlásával más helyre mutat. Az emberek ilyen órát, úgynevezett napórát, évezredek óta használnak.",
+  "tryIt": "Keressetek egy ceruza hosszúságú botot, és nyomjátok puha földbe vagy homokba a kertben, vagy tegyétek gyurmába egy napos helyen. Rajzoljatok egy kis vonalat a föld árnyékának végére, aztán 15 perc múlva nézzétek meg, hová ment az árnyék. Ha szeretnétek, gyerekollóval vágjatok egy papírcsíkot a vonal jelölésére.",
+  "wow": "Ausztráliában dél körül a nap mindig északon van, mert a világ déli felén élünk. Magyarországon viszont dél körül délen jár!",
+  "ask": "Melyik irányba mozgott az árnyék?",
+  "ask7": "Szerinted miért mozog az árnyék, ha a botocska nem mozdul?",
+  "word": "árnyék",
+  "wordMeaning": "sötét folt, ami akkor keletkezik, ha valami eltakarja a napfényt."
+ },
+ "forParent": "A sundial works because Earth's rotation makes the sun appear to move across the sky, so a gnomon's shadow sweeps around the dial. In the southern hemisphere, midday sun is due north, which reverses the shadow direction compared with Hungary; the dial is only accurate to within a few minutes and needs adjusting for daylight saving.",
+ "model": "claude-haiku-5-5"
+}

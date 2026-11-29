@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "Why do you think people keep their promises, even when it's hard?",
+  "explain": "A promise is like a gift of trust. When you promise something, other people can count on you, and that makes them feel safe and happy. Keeping promises helps friends and families trust each other, even when it takes some effort.",
+  "tryIt": "Make a tiny promise together, like 'I'll give you a high five at breakfast tomorrow.' Shake on it, then see if you both keep it. Count the high fives!",
+  "wow": "Scientists who study children have found that even 3-year-olds can tell when a grown-up keeps a promise, and they trust that grown-up more afterwards.",
+  "ask": "What is a promise you kept this week?",
+  "ask7": "What do you think could go wrong if nobody ever kept their promises?",
+  "word": "trust",
+  "wordMeaning": "feeling sure that someone will be kind and do what they say."
+ },
+ "hu": {
+  "question": "Szerintetek miért tartják be az emberek az ígéreteiket, még akkor is, ha nehéz?",
+  "explain": "Az ígéret olyan, mint egy ajándék a bizalomból. Ha valamit megígértek, a többiek számíthatnak rátok, és ettől biztonságban és boldogan érzik magukat. Az ígéretek betartása segít, hogy a barátok és a családtagok megbízzanak egymásban, még akkor is, ha kis erőfeszítésbe kerül.",
+  "tryIt": "Ígérjetek meg együtt valami picit, például: 'Holnap reggelinél adok neked egy High five-ot.' Csapjátok össze a tenyeretek, aztán nézzük meg, mindketten betartjátok-e. Számoljátok meg a high fiveokat!",
+  "wow": "A gyerekekkel foglalkozó kutatók azt találták, hogy már a 3 évesek is észreveszik, ha egy felnőtt betartja az ígéretét, és utána jobban megbíznak benne.",
+  "ask": "Mi volt az az ígéret, amit ezen a héten betartottatok?",
+  "ask7": "Szerintetek mi történhetne, ha senki sem tartaná be az ígéreteit?",
+  "word": "bizalom",
+  "wordMeaning": "az az érzés, hogy biztosak vagytok benne, valaki kedves lesz hozzátok, és megteszi, amit mond."
+ },
+ "forParent": "Research on young children, including studies by Kathleen Rudolph and colleagues and work by Vanessa LoBue, shows that children as young as 3 track whether adults keep their promises and adjust their trust accordingly. Use this as a gentle opener for talking about reliability and honesty, and keep the tryIt light so it feels like play.",
+ "model": "claude-haiku-5-5"
+}

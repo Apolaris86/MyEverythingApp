@@ -1,0 +1,25 @@
+{
+ "emoji": "💪",
+ "en": {
+  "question": "Why do you think our bodies need us to move and run around every day?",
+  "explain": "Your heart is a muscle that pumps blood all around your body. When you run, jump or dance, your heart beats faster and gets stronger, and your muscles get stronger too. Moving also helps your brain feel happy and ready to learn.",
+  "tryIt": "Stand up and count how many times you can jump on the spot in 20 seconds. Then rest for 20 seconds, put your hand on your chest, and feel your heartbeat slow down.",
+  "wow": "Your heart beats about 100,000 times in a single day, and it keeps going even while you sleep.",
+  "ask": "What is your favourite way to move your body?",
+  "ask7": "Why do you think your heart beats faster after you run, and slows down when you rest?",
+  "word": "muscle",
+  "wordMeaning": "the part of your body that helps you move, pull and push."
+ },
+ "hu": {
+  "question": "Szerinted miért kell a testünknek, hogy minden nap mozogjunk és rohangáljunk?",
+  "explain": "A szíved egy izom, ami vért pumpál az egész testedben. Amikor futsz, ugrálsz vagy táncolsz, a szíved gyorsabban ver, és erősebb lesz, a izmaid is erősödnek. A mozgás az agyadnak is segít, hogy vidám legyen és szívesen tanuljon.",
+  "tryIt": "Állj fel, és számold meg, hányszor tudsz egy helyben ugrani 20 másodperc alatt. Utána pihenj 20 másodpercig, tedd a kezed a mellkasodra, és figyeld, ahogy lassul a szívverésed.",
+  "wow": "A szíved egyetlen nap alatt körülbelül 100 000-szer ver, és alvás közben is folyamatosan dolgozik.",
+  "ask": "Melyik a kedvenc módod arra, hogy mozgasd a tested?",
+  "ask7": "Szerinted miért gyorsul fel a szíved futás után, és miért lassul le pihenés közben?",
+  "word": "izom",
+  "wordMeaning": "a tested része, ami segít mozogni, húzni és tolni."
+ },
+ "forParent": "Regular physical activity strengthens the heart and muscles, supports bone growth and brain function, and helps sleep and mood. Australian guidelines recommend children aged 5 to 12 get at least 60 minutes of moderate to vigorous activity a day, and in winter indoor play or dancing counts too.",
+ "model": "claude-haiku-5-5"
+}

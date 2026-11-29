@@ -1,0 +1,25 @@
+{
+ "emoji": "🕸️",
+ "en": {
+  "question": "How do you think a spider builds its web without using hands?",
+  "explain": "Spiders make silk from their bottom, and it comes out as a very thin, sticky-or-smooth thread. First they make strong dry threads to make the frame, then they add spiral threads that are sticky to catch bugs. Spiders can even walk on their own silk because they know which threads are safe.",
+  "tryIt": "Take a piece of wool or string and stretch it between two chairs to make a web frame. Then tie a few loose loops across it, like a spider's spiral. Count how many threads you can make in one minute.",
+  "wow": "Some spider silk is stronger than steel of the same thickness, and spiders make seven different kinds of silk for different jobs.",
+  "ask": "Would you rather catch bugs or be a spider?",
+  "ask7": "Why do you think a spider needs a dry thread and a sticky thread in the same web?",
+  "word": "silk",
+  "wordMeaning": "a very thin, strong thread that spiders make from their bottom."
+ },
+ "hu": {
+  "question": "Szerinted hogyan szövi a pók a hálóját kezek nélkül?",
+  "explain": "A pók a potrohából húz ki selymet, ami nagyon vékony szál. Először erős, száraz szálakból csinál vázat, aztán ragadós, spirális szálakat old be, hogy elkapja a bogarakat. A pók még a saját hálóján is tud járni, mert tudja, melyik szál biztonságos.",
+  "tryIt": "Vegyetek egy darab fonalat vagy zsinórt, és feszítsétek ki két szék közé, így lesz a háló vázja. Aztán kössetek rá néhány laza hurkot, mint a pók spirális szálai. Számoljátok meg, hány szálat tudtok egy perc alatt készíteni.",
+  "wow": "Egyes pókselyem erősebb, mint ugyanolyan vastagságú acél, és a pókok hétféle selymet készítenek a különböző feladatokra.",
+  "ask": "Inkább elkapnál bogarakat, vagy inkább pók lennél?",
+  "ask7": "Szerinted miért kell egy pókhálóban száraz és ragadós szál is?",
+  "word": "selyem",
+  "wordMeaning": "nagyon vékony, erős szál, amit a pókok a potrohukból húznak ki."
+ },
+ "forParent": "Orb-weaving spiders produce several silk types from different glands: dry scaffolding silk and sticky capture spiral silk. They avoid their own sticky threads by walking on non-sticky lines and by coating the sticky threads with a special chemical, and some dragline silk rivals steel in strength for its weight.",
+ "model": "claude-haiku-5-5"
+}

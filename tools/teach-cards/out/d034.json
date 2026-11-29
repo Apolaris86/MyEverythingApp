@@ -1,0 +1,25 @@
+{
+ "emoji": "🌱",
+ "en": {
+  "question": "What would you like to get better at this year?",
+  "explain": "Getting better at something means practising a little bit every day. Your brain grows stronger each time you try, even when it feels tricky at first. Mistakes are part of learning, so they mean you are trying.",
+  "tryIt": "Pick one small skill, like skipping, counting to 100 or tying shoelaces. Try it three times right now, then notice how the third try feels different from the first.",
+  "wow": "When you learn something new, your brain makes new tiny connections between its cells. Scientists call this growing your brain, and it happens all your life.",
+  "ask": "What is one thing you would like to get better at?",
+  "ask7": "Why do you think practising a little each day works better than practising once for a very long time?",
+  "word": "practise",
+  "wordMeaning": "doing something again and again so you get better at it."
+ },
+ "hu": {
+  "question": "Mit szeretnétek jobban csinálni ebben az évben?",
+  "explain": "Valamiben jobbnak lenni úgy lehet, ha minden nap egy kicsit gyakoroltok. Az agyatok minden próbálkozással erősebb lesz, még akkor is, ha elsőre nehéznek tűnik. A hibák is a tanulás részei, úgyhogy ha hibáztok, az azt jelenti, hogy próbálkoztok.",
+  "tryIt": "Válasszatok ki egy kis ügyességet, például az ugrálókötelezést, a számolást 100-ig vagy a cipőfűzést. Próbáljátok ki háromszor most rögtön, aztán figyeljétek meg, hogy a harmadik próbálkozás másképp érződik, mint az első.",
+  "wow": "Amikor valami újat tanultok, az agyatokban apró új kapcsolatok jönnek létre a sejtek között. A tudósok ezt úgy hívják, hogy az agy növekszik, és ez egész életetekben történik.",
+  "ask": "Mi az, amiben szeretnél jobb lenni?",
+  "ask7": "Szerinted miért működik jobban, ha minden nap egy kicsit gyakorolsz, mint ha egyszer nagyon sokáig gyakorolsz?",
+  "word": "gyakorol",
+  "wordMeaning": "valamit újra és újra csinálni, hogy egyre jobban menjen."
+ },
+ "forParent": "Neuroplasticity means the brain forms and strengthens connections with repeated practice, and spaced, short practice tends to consolidate learning better than a single long session. Framing mistakes as part of learning supports a growth mindset in children.",
+ "model": "claude-haiku-5-5"
+}

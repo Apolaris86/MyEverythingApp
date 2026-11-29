@@ -1,0 +1,30 @@
+{
+ "emoji": "🇨🇳",
+ "en": {
+  "question": "How do you count to ten in Chinese?",
+  "explain": "Chinese people count with special number words, just like we say one, two, three. Yī means one, èr means two, sān means three, and it goes all the way up to shí, which means ten. Mum can teach you the words and you can count together!",
+  "tryIt": "Hold up your fingers and count to ten, then try again in Chinese: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Count your toys or books in Chinese too.",
+  "wow": "In Chinese, you can show numbers on your fingers, and some people hold up their hand in a different way than we do! Many Chinese people also use a special counting trick: one finger up is one, and so on.",
+  "ask": "Which Chinese number is your favourite to say?",
+  "ask7": "Why do you think it is useful to learn numbers in more than one language?",
+  "word": "shí",
+  "wordMeaning": "the Chinese word for the number ten."
+ },
+ "hu": {
+  "question": "Hogyan számolunk tízig kínaiul?",
+  "explain": "A kínaiak is használnak számneveket, ahogy mi mondjuk, hogy egy, kettő, három. Az yī az egy, az èr a kettő, a sān a három, és így tovább egészen a shí-ig, ami tíz. Anyu megtanít benneteket, és együtt számolhattok!",
+  "tryIt": "Tartsátok fel az ujjaitokat, és számoljatok tízig, aztán mondjátok kínaiul is: yī, èr, sān, sì, wǔ, liù, qī, bā, jiǔ, shí. Számoljátok meg kínaiul a játékaitokat vagy a könyveiteket is.",
+  "wow": "Kínában az ujjakkal is lehet számolni, és egyes emberek másképp tartják fel a kezüket, mint mi. Sokan egyszerűen így számolnak: egy ujj az egy, két ujj a kettő, és így tovább.",
+  "ask": "Melyik kínai szám a kedvenc, amit kimondani?",
+  "ask7": "Szerinted miért hasznos több nyelven is megtanulni a számokat?",
+  "word": "shí",
+  "wordMeaning": "a kínai szó a tízre."
+ },
+ "forParent": "Chinese numerals are a base-ten system, so 11 is shí yī and 20 is èr shí, which makes counting past ten easy. Finger counting differs by region: many Chinese people fold fingers starting from the thumb for 6 to 10 instead of the Western way, so ask the girls to try both.",
+ "zh": {
+  "chars": "十",
+  "pinyin": "shí",
+  "meaning": "ten"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🎄",
+ "en": {
+  "question": "How do people celebrate Christmas in different countries, and what do you know about Hungary's Jézuska?",
+  "explain": "Christmas is a special day for many families, but people celebrate it in lots of different ways. In Australia it is hot and summer, so many families have a barbecue and go to the beach. In Hungary, children get presents on 24 December, and many people believe the gifts come from baby Jesus, called Jézuska.",
+  "tryIt": "Look at a calendar or the globe on a table. Find Australia and Hungary, then point to where you think it is snowy at Christmas. Then tell me one food you would eat for a Christmas dinner!",
+  "wow": "In Australia, Christmas falls in summer, so Santa often wears shorts and sunglasses in pictures. Many Aussies have prawns or a cold pavlova for their Christmas lunch.",
+  "ask": "What is your favourite part of Christmas?",
+  "ask7": "Why do you think Christmas food is different in hot countries and cold countries?",
+  "word": "tradition",
+  "wordMeaning": "something families do again and again, like a special meal or a special song, because it is important to them."
+ },
+ "hu": {
+  "question": "Hogyan ünnepelik a karácsonyt különböző országokban, és mit tudtok a magyar Jézuskáról?",
+  "explain": "A karácsony sok családnak különleges ünnep, de sokféleképpen ünneplik. Ausztráliában most nyár van, ezért sok család grillezik és a tengerpartra megy. Magyarországon december 24-én kapják a gyerekek az ajándékokat, és sokan úgy hiszik, hogy azokat a Jézuska hozza.",
+  "tryIt": "Nézzetek meg egy térképet vagy a földgömböt. Keressétek meg Ausztráliát és Magyarországot, aztán mutassatok arra a helyre, ahol szerintetek karácsonykor havazik. Utána mondjatok egy ételt, amit karácsonyi vacsorára ennétek!",
+  "wow": "Ausztráliában a karácsony nyárra esik, ezért a Mikulás sokszor rövidnadrágban és napszemüvegben van a képeken. Sok ausztrál karácsonyi ebédre rákot vagy hideg pavlovát eszik.",
+  "ask": "Mi a kedvenc részed a karácsonyban?",
+  "ask7": "Szerinted miért más a karácsonyi étel a meleg és a hideg országokban?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit a családok újra és újra megcsinálnak, például egy különleges étel vagy dal, mert fontos nekik."
+ },
+ "forParent": "Christmas Eve is the main gift night in Hungary, when many families say the presents come from the Jézuska (Baby Jesus), while Australia's festive season falls in summer, so seafood, barbecues and beach trips are common. Keep the Santa-in-shorts fact light, as it is a popular image rather than a formal tradition.",
+ "model": "claude-haiku-5-5"
+}

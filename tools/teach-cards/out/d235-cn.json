@@ -1,0 +1,30 @@
+{
+ "emoji": "♟️",
+ "en": {
+  "question": "Have you ever seen a chess board with a river drawn across the middle?",
+  "explain": "Xiangqi is a game from China, sometimes called Chinese chess. Two players move their pieces on a board with lines that cross at points, not in squares. The main piece is the general, and the goal is to trap the other player's general so it cannot escape.",
+  "tryIt": "Draw a quick grid of 9 lines across and 10 lines down on paper, then put a small toy or coin on the crossing points. Move one toy like a rook: straight up, down, or sideways, as far as you like.",
+  "wow": "Xiangqi is very old, and people have been playing versions of it for more than a thousand years. Lots of Chinese families still play it in parks today!",
+  "ask": "Which piece would you like to be, and why?",
+  "ask7": "Why do you think the board has a river in the middle, and what might that stop the pieces from doing?",
+  "word": "chess",
+  "wordMeaning": "a game for two players who move pieces on a board to trap the other player's king."
+ },
+ "hu": {
+  "question": "Láttatok már sakktáblát, amin egy folyó húzódik a közepén?",
+  "explain": "A xiangqi egy kínai játék, amit kínai sakknak is hívnak. Két játékos mozgatja a bábuit egy táblán, ahol a vonalak keresztezik egymást, és nem négyzetekben vannak. A fő bábu a tábornok, és az a cél, hogy a másik játékos tábornokát csapdába ejtsük, hogy ne tudjon elmenekülni.",
+  "tryIt": "Rajzoljatok egy gyors rácsot papírra: 9 vonal vízszintesen és 10 függőlegesen. Tegyetek egy kis játékot vagy pénzérmét a keresztezési pontokra, aztán mozgassatok egyet egyenesen fel, le vagy oldalra, ameddig csak akartok.",
+  "wow": "A xiangqi nagyon régi játék, az emberek több mint ezer éve játszanak valamilyen változatát. Kínában ma is sok család játssza a parkokban!",
+  "ask": "Melyik bábu lennél szívesen, és miért?",
+  "ask7": "Szerinted miért van a táblának folyó a közepén, és mit akadályozhat meg a bábuknak?",
+  "word": "sakk",
+  "wordMeaning": "olyan játék két embernek, ahol bábukat mozgatnak a táblán, hogy a másik király csapdába kerüljön."
+ },
+ "forParent": "Xiangqi is a strategy board game from China with roots going back over a thousand years, played on a 9x10 grid with a river across the middle. Its pieces include a general, chariots, horses, cannons and soldiers, and it is still hugely popular in China today.",
+ "zh": {
+  "chars": "象棋",
+  "pinyin": "xiàngqí",
+  "meaning": "Chinese chess (xiangqi)"
+ },
+ "model": "claude-haiku-5-5"
+}

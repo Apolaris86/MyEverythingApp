@@ -1,0 +1,25 @@
+{
+ "emoji": "🛰️",
+ "en": {
+  "question": "Have you ever seen a star that moves across the night sky?",
+  "explain": "A satellite is an object that flies around a bigger object in space. The Moon is a natural satellite, because it goes around the Earth. People also build satellites and send them up on rockets, and they circle high above us.",
+  "tryIt": "Stand up and hold a ball in one hand. Walk in a slow circle around your sister while you hold the ball out, like a satellite going around the Earth. Then try it with a different toy.",
+  "wow": "There are thousands of human-made satellites orbiting Earth right now. Some of them help your phone and the weather app work!",
+  "ask": "What do you think goes around the Earth, besides the Moon?",
+  "ask7": "Why do you think a satellite needs to keep moving instead of just floating still?",
+  "word": "satellite",
+  "wordMeaning": "something that travels around a bigger object in space, like the Moon going around the Earth."
+ },
+ "hu": {
+  "question": "Láttatok már olyan csillagot, ami átmegy az égen éjszaka?",
+  "explain": "A műhold olyan tárgy, ami egy nagyobb égitest körül kering az űrben. A Hold egy természetes műhold, mert a Föld körül kering. Az emberek is építenek műholdakat, felviszik őket rakétával, és ezek magasan a fejünk felett keringenek.",
+  "tryIt": "Álljatok fel, fogjatok egy labdát az egyik kezetekbe. Lassan körbesétáltok a húgotok körül úgy, hogy a labdát kinyújtjátok, mint egy műhold, ami a Föld körül kering. Utána próbáljátok ki egy másik játékkal is!",
+  "wow": "Most is több ezer ember készítette műhold kering a Föld körül. Néhány közülük segít, hogy a telefonod és az időjárás-jelentés működjön!",
+  "ask": "Szerinted mi kering még a Föld körül a Hold mellett?",
+  "ask7": "Szerinted miért kell a műholdnak folyamatosan mozognia, és miért nem tud csak állva lebegni?",
+  "word": "műhold",
+  "wordMeaning": "olyan tárgy, ami egy nagyobb égitest körül kering az űrben, például a Hold a Föld körül."
+ },
+ "forParent": "Satellites follow orbits because their forward speed balances Earth's gravity, so they keep falling around the planet without landing. Over 10,000 active satellites are estimated to be in orbit, many for communications, GPS and weather monitoring.",
+ "model": "claude-haiku-5-5"
+}

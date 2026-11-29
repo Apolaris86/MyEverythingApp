@@ -1,0 +1,25 @@
+{
+ "emoji": "⚡",
+ "en": {
+  "question": "Why do we see lightning before we hear the thunder?",
+  "explain": "Lightning is super hot electricity zooming through the sky. Light travels so fast that it reaches our eyes almost straight away. Sound travels much slower, so the thunder arrives a little later, like a late guest.",
+  "tryIt": "Stand near a window or outside and clap your hands once while you watch a sunny spot on the ground. Then count how many claps happen before a bird flies past or a car drives by. Notice how the sight comes first, then the sound.",
+  "wow": "Lightning is about five times hotter than the surface of the Sun. It can heat the air around it so fast that the air bangs out, and that bang is the thunder.",
+  "ask": "Which came first today, the flash or the bang?",
+  "ask7": "Why do you think we count the seconds between a flash and a rumble to guess how far away a storm is?",
+  "word": "thunder",
+  "wordMeaning": "the loud rumbling sound that lightning makes when it heats the air."
+ },
+ "hu": {
+  "question": "Miért látjuk meg előbb a villámot, mint ahogy meghalljuk a mennydörgést?",
+  "explain": "A villám egy nagyon forró elektromos szikra, ami átcikázik az égen. A fény olyan gyorsan terjed, hogy szinte azonnal eléri a szemünket. A hang sokkal lassabban halad, ezért a mennydörgés kicsit később érkezik, mint egy késve érkező vendég.",
+  "tryIt": "Álljatok ablak közelébe vagy menjetek ki, és tapsoljatok egyet. Közben figyeljetek egy madarat vagy egy autót, és számoljátok meg, hány tapsot hallotok, mire elhalad. Vegyétek észre, hogy a látvány mindig előbb jön, mint a hang.",
+  "wow": "A villám majdnem ötször forróbb, mint a Nap felszíne. A körülötte lévő levegőt olyan gyorsan melegíti fel, hogy az hatalmasat durran, és ez a durranás a mennydörgés.",
+  "ask": "Ma melyik jött előbb, a villanás vagy a dörrenés?",
+  "ask7": "Szerinted miért számoljuk a másodperceket a villanás és a dörgés között, hogy megtudjuk, milyen messze van a vihar?",
+  "word": "mennydörgés",
+  "wordMeaning": "a hangos morajlás, amit a villám ment, amikor felmelegíti a levegőt."
+ },
+ "forParent": "Light reaches us almost instantly (about 300,000 km/s) while sound travels about 343 m/s in air, so the gap between flash and thunder lets you estimate distance (roughly 3 seconds per km). Lightning can reach about 30,000 K, around five times the Sun's surface temperature.",
+ "model": "claude-haiku-5-5"
+}

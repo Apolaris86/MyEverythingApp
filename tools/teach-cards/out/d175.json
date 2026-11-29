@@ -1,0 +1,25 @@
+{
+ "emoji": "🎵",
+ "en": {
+  "question": "How do lyrebirds copy sounds so well?",
+  "explain": "Lyrebirds are very good listeners. They copy the songs of other birds, and even sounds like chainsaws and camera clicks. They copy with a special voice box in their throat that can make many sounds at once.",
+  "tryIt": "Play a copy game! One of you makes a sound, like a clap, a tap or a whistle, and the other copies it exactly. Then swap turns.",
+  "wow": "Male superb lyrebirds in Australia can copy car alarms, camera shutters and even chainsaws, and they can mix lots of sounds into one song.",
+  "ask": "Which sound was the hardest to copy?",
+  "ask7": "Why do you think a lyrebird might want to copy the sounds of other birds?",
+  "word": "mimic",
+  "wordMeaning": "to copy a sound or action very closely."
+ },
+ "hu": {
+  "question": "Hogyan tudják a lírmadarak ilyen jól utánozni a hangokat?",
+  "explain": "A lírmadarak nagyon figyelmesen hallgatnak. Utánozzák más madarak énekét, sőt fűrészek vagy fényképezőgép kattanásának hangját is. Ehhez a torkukban van egy különleges hangképző szerv, ami sok hangot tud egyszerre adni.",
+  "tryIt": "Játsszunk másolós játékot! Az egyikőtök ad egy hangot, például tapsol, koppint vagy füttyent, a másik pedig pontosan utánozza. Utána cseréljetek!",
+  "wow": "Ausztráliában a déli lírmadár hímjei autóriasztót, fényképezőgép-zajt, sőt motoros fűrész hangját is képesek utánozni, és sok hangot egy dalba is összerakhatnak.",
+  "ask": "Melyik hangot volt a legnehezebb utánozni?",
+  "ask7": "Szerinted miért jó a lírmadárnak, hogy más madarak hangjait is tudja utánozni?",
+  "word": "utánoz",
+  "wordMeaning": "valamit pontosan úgy másol, ahogy hallja vagy látja."
+ },
+ "forParent": "Superb and Albert's lyrebirds mimic many sounds, mostly males learning from neighbours and practising during courtship displays. Their syrinx (lower voice box) is unusually complex, letting them produce two notes at once.",
+ "model": "claude-haiku-5-5"
+}

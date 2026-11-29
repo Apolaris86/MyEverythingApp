@@ -1,0 +1,30 @@
+{
+ "emoji": "🇨🇳",
+ "en": {
+  "question": "How do you say thank you and I love you in Chinese?",
+  "explain": "Chinese people speak Mandarin, and it has its own sounds and words, just like Hungarian and English do. Thank you is 谢谢, said 'xie xie', and I love you is 我爱你, said 'wo ai ni'. Mum can show you how to say them with a happy voice!",
+  "tryIt": "Ask Mum to say 谢谢 and 我爱你 slowly. Then you say them back, and try giving a hug or a high five each time you say thank you.",
+  "wow": "In Chinese, you can say 谢谢 many times in a day, and people say it for small things like passing the salt. Saying thank you is one of the first words many Chinese children learn.",
+  "ask": "Which word was easier to say, thank you or I love you?",
+  "ask7": "Why do you think people in every country have a special way to say thank you?",
+  "word": "thank you",
+  "wordMeaning": "words we say when someone does something kind for us, to show we are grateful."
+ },
+ "hu": {
+  "question": "Hogyan mondják kínaiul a köszönömet és a szeretlek-et?",
+  "explain": "A kínaiak mandarin nyelvet beszélnek, és ennek is megvannak a saját hangjai és szavai, ahogy a magyarnak és az angolnak is. A köszönöm kínaiul 谢谢, ejtsd: 'sie sie', a szeretlek pedig 我爱你, ejtsd: 'vo ai ni'. Anyu megmutathatja, hogyan kell vidáman mondani!",
+  "tryIt": "Kérjétek meg anyut, hogy lassan mondja a 谢谢 és a 我爱你 szavakat. Utána ti is mondjátok utána, és minden köszönömnél adjatok egy puszit vagy egy kis tapsot.",
+  "wow": "Kínaiul napjában sokszor mondhatjuk a 谢谢 szót, és kis dolgokért is használják, például amikor valaki odaadja a sót. Sok kínai gyerek ezt az egyik első szavát tanulja meg.",
+  "ask": "Melyik szót volt könnyebb kimondani, a köszönömöt vagy a szeretlek-et?",
+  "ask7": "Szerinted miért van minden országban külön szó a köszönömre?",
+  "word": "köszönöm",
+  "wordMeaning": "szavak, amiket akkor mondunk, ha valaki kedves velünk, hogy megmutassuk, hálásak vagyunk."
+ },
+ "forParent": "Mandarin uses 谢谢 (xiè xie) for thank you and 我爱你 (wǒ ài nǐ) for I love you; in everyday speech, Chinese families often show love through actions and food more than spoken words, so saying it aloud can feel special.",
+ "zh": {
+  "chars": "谢谢",
+  "pinyin": "xièxie",
+  "meaning": "thank you"
+ },
+ "model": "claude-haiku-5-5"
+}

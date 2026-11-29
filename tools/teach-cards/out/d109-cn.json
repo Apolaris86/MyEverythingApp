@@ -1,0 +1,30 @@
+{
+ "emoji": "📜",
+ "en": {
+  "question": "How did people in China invent paper?",
+  "explain": "Long ago, people in China wrote on bamboo strips and silk, which were heavy or expensive. Almost 2,000 years ago, a court official named Cai Lun mashed up tree bark, hemp and old rags into a soft mush, spread it thin and let it dry. That made paper, which was light and cheap to carry.",
+  "tryIt": "Tear a tissue or paper towel slowly and look at the rough edge. Can you see tiny threads? Those are plant fibres, the same kind Cai Lun used to make paper.",
+  "wow": "Before paper, many Chinese books were written on bamboo strips tied together with string. Paper later travelled along the Silk Road to many other countries.",
+  "ask": "What did you think paper was made from?",
+  "ask7": "Why do you think paper was better than bamboo strips for writing letters?",
+  "word": "fibre",
+  "wordMeaning": "a thin thread that plants are made of."
+ },
+ "hu": {
+  "question": "Hogyan találták ki a papírt Kínában?",
+  "explain": "Régen Kínában bambuszcsíkokra és selyemre írtak, ami nehéz vagy drága volt. Majdnem 2000 évvel ezelőtt egy Caj Lun nevű udvari tisztviselő fakéregből, kenderből és régi rongyokból puha pépet csinált, vékonyan kiterítette, és hagyta megszáradni. Így lett a papír, ami könnyű és olcsó volt.",
+  "tryIt": "Húzzatok ki lassan egy papírzsebkendőt vagy papírtörlőt, és nézzétek meg a szakadt szélét. Láttok apró szálakat? Azok növényi rostok, ugyanolyanokat használt Caj Lun is a papírkészítéshez.",
+  "wow": "A papír előtt sok kínai könyvet bambuszcsíkokra írtak, amiket zsinórral kötöttek össze. A papír később a Selyemúton keresztül más országokba is eljutott.",
+  "ask": "Mit gondoltatok, miből készül a papír?",
+  "ask7": "Szerintetek miért volt jobb a papír, mint a bambuszcsíkok a levelek írásához?",
+  "word": "rost",
+  "wordMeaning": "vékony szál, amiből a növények állnak."
+ },
+ "forParent": "Cai Lun is traditionally credited with the improved papermaking method reported to the Chinese court in 105 CE, using bark, hemp and rags. Archaeological finds show paper-like material in China from around the 2nd century BCE, so the story is a gradual development rather than a single invention.",
+ "zh": {
+  "chars": "造纸",
+  "pinyin": "zàozhǐ",
+  "meaning": "to make paper (papermaking)"
+ },
+ "model": "claude-haiku-5-5"
+}

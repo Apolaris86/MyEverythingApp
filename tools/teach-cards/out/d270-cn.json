@@ -1,0 +1,30 @@
+{
+ "emoji": "📜",
+ "en": {
+  "question": "Who was Confucius, and do you think he had something to say about being kind?",
+  "explain": "Confucius was a wise teacher who lived in China a very long time ago, more than 2,500 years back. He taught people to be kind, polite and fair to each other. He said that if you treat others with care, they will often treat you with care too.",
+  "tryIt": "Ask each girl to think of one kind thing someone did for them this week. Then give each other a small thank-you high five or a smile.",
+  "wow": "Confucius's ideas are still talked about today, and many Chinese children learn his sayings at school. People have been reading his teachings for over 2,000 years!",
+  "ask": "What is one kind thing you did today?",
+  "ask7": "Why do you think being kind to a friend can make you feel happy too?",
+  "word": "kind",
+  "wordMeaning": "caring about others and wanting to help them feel good."
+ },
+ "hu": {
+  "question": "Ki volt Konfuciusz, és szerinted mondott valamit arról, hogy milyen kedvesnek lenni?",
+  "explain": "Konfuciusz bölcs tanító volt, aki nagyon régen, több mint 2500 évvel ezelőtt élt Kínában. Azt tanította az embereknek, hogy legyenek kedvesek, udvariasak és igazságosak egymással. Azt mondta, ha másokkal gondoskodóan bánunk, ők is gyakran így bánnak velünk.",
+  "tryIt": "Kérjétek meg mindkét lányt, hogy gondoljon egy kedves dologra, amit valaki a héten tett érte. Utána adjatok egymásnak egy kis High five-ot vagy egy mosolyt köszönetként.",
+  "wow": "Konfuciusz tanításait ma is emlegetik, és sok kínai gyerek iskolában tanulja a mondásait. Az emberek több mint 2000 éve olvassák a tanításait!",
+  "ask": "Mi egy kedves dolog, amit ma tettél?",
+  "ask7": "Szerinted miért lehet az, hogy ha kedves vagy egy barátoddal, te is boldogabb leszel?",
+  "word": "kedves",
+  "wordMeaning": "olyan, aki törődik másokkal, és szeretné, hogy jól érezzék magukat."
+ },
+ "forParent": "Confucius (Kong Fuzi, c. 551-479 BCE) taught ren (benevolence or humaneness) and reciprocity, summed up in the saying 'do not do to others what you would not want done to yourself'; his teachings became the foundation of Confucianism and were studied for over two thousand years.",
+ "zh": {
+  "chars": "你好",
+  "pinyin": "nǐ hǎo",
+  "meaning": "hello"
+ },
+ "model": "claude-haiku-5-5"
+}

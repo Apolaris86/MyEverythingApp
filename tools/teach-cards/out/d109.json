@@ -1,0 +1,25 @@
+{
+ "emoji": "🇭🇺",
+ "en": {
+  "question": "Can you find Hungary on a map, and what do you think it's like there?",
+  "explain": "Hungary is a country in Europe, far away from Australia, so you have to fly for a very long time to get there. It is in the middle of Europe, with no sea, but lots of rivers and flat land. Hungarian is the language Daddy speaks, and people there eat yummy things like goulash.",
+  "tryIt": "Get a map or globe. Find Australia, then find Europe. Put your finger on Australia and slide it all the way to Hungary. Count how many big oceans you cross!",
+  "wow": "Hungary has one of the biggest lakes in Central Europe, Lake Balaton, and it is so big that people call it the Hungarian sea.",
+  "ask": "What is one thing you would like to see in Hungary?",
+  "ask7": "Why do you think a country with no sea might have lots of rivers and lakes?",
+  "word": "country",
+  "wordMeaning": "a big piece of land with its own people, rules and name."
+ },
+ "hu": {
+  "question": "Megtaláljátok a térképen Magyarországot, és szerintetek milyen ott?",
+  "explain": "Magyarország Európában van, messze Ausztráliától, ezért nagyon sokáig kell repülni oda. Közép-Európa közepén fekszik, tengere nincs, viszont sok folyó és szép, sík táj van. Apa is ezt a nyelvet beszéli, és ott finom dolgokat esznek, például gulyást.",
+  "tryIt": "Vegyetek elő egy térképet vagy gömböt. Keressétek meg Ausztráliát, aztán Európát. Tegyétek az ujjatokat Ausztráliára, és csúsztassátok el egészen Magyarországig. Számoljátok meg, hány nagy óceánon kell átmenni!",
+  "wow": "Magyarországon van Közép-Európa egyik legnagyobb tava, a Balaton, és olyan nagy, hogy sokan magyar tengernek hívják.",
+  "ask": "Mit szeretnétek ott látni?",
+  "ask7": "Szerintetek miért lehet sok folyó és tó egy olyan országban, aminek nincs tengere?",
+  "word": "ország",
+  "wordMeaning": "nagy földterület, aminek saját emberei, szabályai és neve van."
+ },
+ "forParent": "Hungary is a landlocked country in Central Europe with the Danube and Tisza rivers and Lake Balaton, the largest lake in Central Europe. Its language, Hungarian, is not Indo-European and is unrelated to most neighbouring languages, which makes it a fun thing to talk about.",
+ "model": "claude-haiku-5-5"
+}

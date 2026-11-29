@@ -1,0 +1,30 @@
+{
+ "emoji": "🍵",
+ "en": {
+  "question": "Why do you think people in China love drinking tea so much?",
+  "explain": "Tea is a very old drink in China. People have been growing and drinking it for thousands of years, and the story goes back to a legend about a farmer whose leaves blew into his hot water. Today, many families sip tea with meals, when they visit friends, and to welcome guests, just like we might share a biscuit.",
+  "tryIt": "Hold a cup of warm water (or pretend tea) and smell it. Now take a deep breath and say how it smells. Do you notice steam going up? Watch it rise and see where it goes.",
+  "wow": "China is where tea first started, and people there have been drinking it for more than 4,000 years!",
+  "ask": "What is your favourite drink at home?",
+  "ask7": "Why do you think a warm drink might feel nice on a cool autumn day?",
+  "word": "tradition",
+  "wordMeaning": "something families and communities do for a long time, again and again, because it is special to them."
+ },
+ "hu": {
+  "question": "Szerinted miért szeretnek annyira teát inni Kínában?",
+  "explain": "A tea Kínában nagyon régi ital. Az emberek már több ezer éve termesztik és isszák, és van egy mese is róla: egy földműves levelei véletlenül a forró vízbe hullottak. Ma sok család étkezés közben iszik teát, és vendégeket is teával fogadnak, ahogy mi talán egy kekszet kínálunk.",
+  "tryIt": "Fogjatok egy pohár meleg vizet (vagy képzeletbeli teát), és szagoljátok meg. Mondjátok el, milyen illata van. Figyeljétek meg a gőzt, ahogy felszáll!",
+  "wow": "Kínában kezdődött a tea története, és az emberek ott több mint 4000 éve isznak teát!",
+  "ask": "Mi a kedvenc italod otthon?",
+  "ask7": "Szerinted miért esik jól egy meleg ital egy hűvös őszi napon?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit a családok vagy a közösségek sokáig, újra és újra csinálnak, mert számukra különleges."
+ },
+ "forParent": "Tea originated in southwestern China and has been cultivated for thousands of years; the famous farmer legend (Shennong) is traditional, not historical. Offering and sipping tea is central to Chinese hospitality, and tea-drinking customs vary widely by region.",
+ "zh": {
+  "chars": "茶",
+  "pinyin": "chá",
+  "meaning": "tea"
+ },
+ "model": "claude-haiku-5-5"
+}

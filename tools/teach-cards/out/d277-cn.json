@@ -1,0 +1,30 @@
+{
+ "emoji": "🪁",
+ "en": {
+  "question": "Why do you think kites were first made in China?",
+  "explain": "People in China made kites more than two thousand years ago. They used light things like bamboo and silk, and the wind lifted them into the sky. Kites helped people send messages, measure distances, and just have fun.",
+  "tryIt": "Go outside on a windy spot, or stand near an open window. Hold up a strip of tissue paper or a ribbon and let it blow. Which way does the wind push it? Now run a few steps and see if it flies higher!",
+  "wow": "Long ago, some Chinese kites were flown high and used to send signals, and people even tied bamboo flutes to them so the wind made music in the sky.",
+  "ask": "Would you like to fly a kite at the park this spring?",
+  "ask7": "Why do you think a kite needs wind to fly, and what would happen on a day with no wind at all?",
+  "word": "kite",
+  "wordMeaning": "a light toy or frame with paper or cloth on it that flies high in the wind on a string."
+ },
+ "hu": {
+  "question": "Szerintetek miért készítettek először sárkányt Kínában?",
+  "explain": "Kínában már több mint kétezer évvel ezelőtt is készítettek sárkányokat. Könnyű dolgokat használtak, például bambuszt és selymet, és a szél felemelte őket az égbe. A sárkányokkal üzeneteket küldtek, távolságot mértek, és persze játszottak is velük.",
+  "tryIt": "Menjetek ki egy szeles helyre, vagy álljatok nyitott ablak elé. Tartsatok fel egy csík papírzsebkendőt vagy egy szalagot, és hagyjátok, hogy fújja a szél. Merre fújja? Most fussatok pár lépést, és nézzétek meg, magasabbra száll-e!",
+  "wow": "Régen egyes kínai sárkányokat magasra eresztettek, és jeleket adtak velük. Volt, hogy bambuszsípot kötöttek rájuk, így a szél zenélt az égen.",
+  "ask": "Szeretnétek sárkányt eregetni a parkban ezen a tavaszon?",
+  "ask7": "Szerintetek miért kell a sárkánynak szél, hogy repüljön, és mi történne, ha egyáltalán nem fújna a szél?",
+  "word": "sárkány",
+  "wordMeaning": "könnyű játék vagy keret papírral vagy vászonnal, ami zsinóron a szélben magasra száll."
+ },
+ "forParent": "Kites are over 2,000 years old in China, and the exact origin is debated; they are traditionally linked to the philosopher Mozi (around 470-391 BCE) and to early uses like signalling and measuring. Silk and bamboo were early materials, and paper kites came later after paper was invented.",
+ "zh": {
+  "chars": "风筝",
+  "pinyin": "fēng zheng",
+  "meaning": "kite"
+ },
+ "model": "claude-haiku-5-5"
+}

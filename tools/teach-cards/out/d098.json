@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Where do birds go when they fly far away?",
+  "explain": "Some birds fly to a new home when the weather changes. In autumn, when it gets cooler and food is harder to find, some birds fly to warmer places. When spring comes, they fly back home again. This is called migration.",
+  "tryIt": "Stand up, flap your arms like wings, and fly slowly around the room. Then stop and point to the place you think a swallow would fly to in winter. Point to the warmest spot in the house!",
+  "wow": "The Arctic tern flies from the very north of the world to the very south and back every year. That is the longest trip of any animal, almost as far as going to the moon and back.",
+  "ask": "Which bird do you think would like to fly the furthest?",
+  "ask7": "Why do you think birds fly to warm places instead of staying in the cold?",
+  "word": "migration",
+  "wordMeaning": "when animals travel a long way to find food or a better place to live, then come back later."
+ },
+ "hu": {
+  "question": "Hová mennek a madarak, amikor messzire repülnek?",
+  "explain": "Néhány madár új otthont keres, amikor megváltozik az időjárás. Őszen, amikor hidegebb lesz és nehezebb élelmet találni, a madarak melegebb helyekre repülnek. Tavasszal aztán visszatérnek otthonukba. Ezt hívják vándorlásnak.",
+  "tryIt": "Álljatok fel, csapkodjatok a karjaitokkal, mint a szárnyak, és lassan repüljetek körbe a szobában. Aztán álljatok meg, és mutassátok meg, hová repülne egy fecske télen. Mutassátok meg a házban a legmelegebb helyet!",
+  "wow": "A csérek a világ legészakibb részéből minden évben a legdélebbi részre repülnek, majd vissza. Ez a legnagyobb utazás minden állat között, majdnem akkora, mintha a Holdra mennénk és vissza.",
+  "ask": "Melyik madár repülne szerinted a legmesszebb?",
+  "ask7": "Szerinted miért repülnek a madarak meleg helyekre, ahelyett hogy a hidegben maradnának?",
+  "word": "vándorlás",
+  "wordMeaning": "amikor az állatok nagy utat tesznek meg, hogy élelmet vagy jobb élőhelyet találjanak, aztán később visszatérnek."
+ },
+ "forParent": "Many Australian birds, such as swallows and some honeyeaters, move north in autumn and winter, while Arctic terns make the longest known migration of any animal. Migration is a good way to show how seasons work in the southern hemisphere, where autumn is March to May.",
+ "model": "claude-haiku-5-5"
+}

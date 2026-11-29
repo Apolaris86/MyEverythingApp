@@ -1,0 +1,25 @@
+{
+ "emoji": "🎄",
+ "en": {
+  "question": "Shall we make our own Advent calendar to count the days until Christmas?",
+  "explain": "An Advent calendar has little windows or pockets, one for each day before Christmas. You open one each morning to find a surprise or a picture. Advent means 'coming' in Latin, so it's a countdown to Christmas Day.",
+  "tryIt": "Take a sheet of paper and fold it in half, then in half again, to make 8 or so boxes. Let each girl draw a small picture in one box, then cut a flap with kids' scissors. Hide a tiny treat or note inside each day's flap as you go.",
+  "wow": "In Australia, Christmas falls in summer, so many families eat cold prawns and go to the beach instead of sitting by a fire. Some Australian kids even get Advent calendars with chocolate, just like kids in snowy countries!",
+  "ask": "What picture would you draw behind your first window?",
+  "ask7": "Why do you think people count down the days to a special day instead of just waiting?",
+  "word": "countdown",
+  "wordMeaning": "counting backwards from a number of days or steps until something exciting happens."
+ },
+ "hu": {
+  "question": "Csináljunk közösen egy adventi naptárt, hogy számoljuk a napokat karácsonyig?",
+  "explain": "Az adventi naptárnak minden karácsony előtti napra van egy kis ablaka vagy zsebe. Minden reggel kinyitjátok az egyiket, és megtaláljátok a meglepetést vagy a képet. Az advent szó 'eljövetelt' jelent, vagyis karácsony visszafelé számlálását.",
+  "tryIt": "Vegyetek egy lap papírt, hajtsátok félbe, majd megint félbe, hogy legyen kb. 8 kis doboz. Mindkettőtök rajzoljon egy kis képet egy dobozba, aztán gyerekollóval vágjátok ki a fedőt. Minden napra rejtsetek egy apró kincset vagy cetlit a fedő alá.",
+  "wow": "Ausztráliában karácsony nyáron van, ezért sok család hideg rákot eszik, és a strandra megy, nem a kandalló mellé ül. Néha itt is kapnak a gyerekek csokis adventi naptárt, pont mint a havas országokban!",
+  "ask": "Milyen képet rajzolnál az első ablak mögé?",
+  "ask7": "Szerinted miért számolják az emberek a napokat egy különleges nap előtt, ahelyett hogy csak várnának?",
+  "word": "visszaszámlálás",
+  "wordMeaning": "számolás visszafelé, hogy hány nap vagy lépés van még egy izgalmas dologig."
+ },
+ "forParent": "Advent is the four weeks before Christmas, and the calendar tradition began in 19th-century German Lutheran households. Christmas falls in summer in Australia, so the family may enjoy adapting the card's imagery to beach or summer themes.",
+ "model": "claude-haiku-5-5"
+}

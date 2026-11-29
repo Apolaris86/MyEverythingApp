@@ -1,0 +1,30 @@
+{
+ "emoji": "🌌",
+ "en": {
+  "question": "Do you know the Chinese star story about a cowherd and a weaver girl who can only meet once a year?",
+  "explain": "Long ago, a kind cowherd named Niulang fell in love with a clever weaver girl named Zhinu, who was a princess of the sky. Her mum, the Queen of Heaven, pulled them apart with a river of stars, the Milky Way. Once a year, magpies fly up and make a bridge so they can meet.",
+  "tryIt": "Put two toys at opposite ends of the table. Pretend the table is the Milky Way. Slowly walk the toys towards each other, then stop and say 'magpie bridge!'",
+  "wow": "The two stars in the story, Vega and Altair, are really very far apart, many light years! Their light takes years to reach us.",
+  "ask": "Who were the two main characters in the story?",
+  "ask7": "Why do you think the magpies were chosen to build the bridge in the story?",
+  "word": "Milky Way",
+  "wordMeaning": "a huge, glowing band of stars that we can see across the night sky."
+ },
+ "hu": {
+  "question": "Ismeritek a kínai csillagmesét a Pásztorfiúról és a Szövőlányról, akik évente csak egyszer találkozhatnak?",
+  "explain": "Régen volt egy kedves pásztorfiú, Niulang, és egy ügyes szövőlány, Zhinü, aki az égi királynő lánya volt. Összeszerettek, de az anyukája egy csillagfolyóval, a Tejúttal választotta el őket. Évente egyszer, a kínai naptár hetedik hónapjának hetedik napján szarkák repülnek fel, és hidat építenek, hogy találkozhassanak.",
+  "tryIt": "Tegyetek két játékot az asztal két végére. Az asztal legyen a Tejút, és lassan tologassátok közelebb a játékokat egymáshoz. Aztán álljatok meg, és mondjátok: szarkahíd!",
+  "wow": "A történet két csillaga, a Vega és az Altair valójában nagyon messze van egymástól, sok fényévnyire! A fényük évekbe telik, mire elér hozzánk.",
+  "ask": "Ki volt a két főszereplő a mesében?",
+  "ask7": "Szerinted miért pont a szarkák építettek hidat a történetben?",
+  "word": "Tejút",
+  "wordMeaning": "egy hatalmas, fénylő csillagsáv, amit az éjszakai égbolton láthatunk."
+ },
+ "forParent": "The legend of Qixi (7th day of the 7th lunar month, often called the Chinese Valentine's Day) dates back over 2,000 years and appears in ancient poetry. In the story, Vega (Weaver Girl) and Altair (Cowherd) sit on opposite sides of the Milky Way, which is why the festival is linked to stargazing and romance.",
+ "zh": {
+  "chars": "牛郎织女",
+  "pinyin": "niú láng zhī nǚ",
+  "meaning": "the Cowherd and the Weaver Girl"
+ },
+ "model": "claude-haiku-5-5"
+}

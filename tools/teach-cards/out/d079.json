@@ -1,0 +1,25 @@
+{
+ "emoji": "🫧",
+ "en": {
+  "question": "Why are bubbles always round?",
+  "explain": "A bubble is a thin skin of soap water with air inside. The skin pulls itself tight, like a stretchy blanket wrapped around the air. A ball shape is the smallest shape that holds the most air with the least skin, so the bubble squeezes into a round ball.",
+  "tryIt": "Dip a pipe cleaner or a bent paper clip in some bubble mix or soapy water, then wave it gently in the air. Look at the bubbles it makes. Are any of them not perfectly round?",
+  "wow": "Bubbles are round because of surface tension, but when two bubbles touch, they flatten where they meet. Foam bubbles often end up shaped like tiny wobbly honeycomb walls!",
+  "ask": "What shape was your favourite bubble?",
+  "ask7": "Why do you think a bubble doesn't stay in a square shape, even when you blow it through a square hoop?",
+  "word": "surface",
+  "wordMeaning": "the outside skin or top layer of something, like the skin of a bubble."
+ },
+ "hu": {
+  "question": "Miért gömb alakúak mindig a buborékok?",
+  "explain": "A buborék egy vékony szappanos víz-hártya, amiben levegő van. A hártya magától összehúzódik, mint egy nyúlós takaró, ami a levegőt körbefogja. A gömb az a forma, ahol a legtöbb levegőt tudja a legkevesebb hártya bezárni, ezért a buborék gömbbé gömbölyödik.",
+  "tryIt": "Mártsatok egy tisztítópálcát vagy egy meggörbített gemkapcsot szappanos vízbe, aztán lassan lengessétek a levegőben. Nézzétek meg a buborékokat. Van köztük olyan, ami nem tökéletesen kerek?",
+  "wow": "A buborékok azért gömbölyűek, mert a felületi feszültség húzza össze őket. Ha két buborék összeér, a találkozási helyen lapossá válnak, a habban pedig gyakran apró, remegő méhsejt-falakat alkotnak!",
+  "ask": "Melyik volt a kedvenc buborékotok alakja?",
+  "ask7": "Szerinteti miért nem marad négyzet alakú a buborék akkor sem, ha egy négyzet alakú drótkeretből fújjátok ki?",
+  "word": "felület",
+  "wordMeaning": "valaminek a külső hártyája vagy felső rétege, mint a buborék bőre."
+ },
+ "forParent": "Bubble films pull into spheres because surface tension minimises surface area for a given volume of trapped air; in foams, adjacent bubbles meet at flat films at 120-degree angles, forming polyhedral cells.",
+ "model": "claude-haiku-5-5"
+}

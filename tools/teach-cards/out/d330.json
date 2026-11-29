@@ -1,0 +1,25 @@
+{
+ "emoji": "💓",
+ "en": {
+  "question": "What do you think happens in your body when you get a big fright?",
+  "explain": "When we feel scared, our brain sends a quick message to our body saying 'get ready!' Our heart beats faster and our breathing gets quicker, so our muscles get extra energy. This is called the fight-or-flight response, and it helps us react fast. When the scare is over, our body slowly calms down again.",
+  "tryIt": "Put your hand on your chest and count your heartbeats for 10 seconds. Then jump on the spot for 20 jumps and count again. Did your heart go faster?",
+  "wow": "Your heart can pump enough blood to fill a big bathtub... in about one day! And when you are scared, it can beat faster in just a second.",
+  "ask": "What did your heart feel like after the jumping?",
+  "ask7": "Why do you think our body gets ready to run or fight when we are scared, instead of staying still?",
+  "word": "adrenaline",
+  "wordMeaning": "a special body helper that gives us extra energy when we feel scared or excited."
+ },
+ "hu": {
+  "question": "Szerintetek mi történik a testetekben, amikor megijedtek?",
+  "explain": "Amikor megijedtek, az agyatok gyorsan üzen a testnek, hogy legyen készen! A szívetek gyorsabban ver, és gyorsabban lélegeztek, így az izmaitok extra energiát kapnak. Ezt hívjuk küzdj-vagy-fuss reakciónak, és segít gyorsan reagálni. Amikor a riadalom elmúlik, a testetek lassan megnyugszik.",
+  "tryIt": "Tegyétek a kezeteket a mellkasotokra, és számoljátok meg 10 másodpercig a szívveréseket. Aztán ugráljatok helyben 20-szor, és számoljátok újra. Gyorsabban ver most a szívetek?",
+  "wow": "A szívetek annyi vért pumpál egy nap alatt, hogy megtöltene egy nagy kádat! Félelem esetén pedig egy másodperc alatt is gyorsabban tud verni.",
+  "ask": "Milyen volt a szíveteknek az ugrálás után?",
+  "ask7": "Szerintetek miért készül fel a testünk arra, hogy fusson vagy védekezzen, ahelyett, hogy nyugodtan maradna?",
+  "word": "adrenalin",
+  "wordMeaning": "egy különleges testi segítő, ami extra energiát ad, amikor megijedünk vagy izgatottak vagyunk."
+ },
+ "forParent": "Fear triggers the sympathetic nervous system, which releases adrenaline (epinephrine) from the adrenal glands, raising heart rate and breathing. The heart pumps roughly 7,000 litres of blood per day, so the 'bathtub' comparison is a fair child-friendly estimate.",
+ "model": "claude-haiku-5-5"
+}

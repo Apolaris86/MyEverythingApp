@@ -1,0 +1,25 @@
+{
+ "emoji": "🏫",
+ "en": {
+  "question": "What do you think a school day is like for a child in Hungary?",
+  "explain": "Lots of kids in Hungary start school at about 8 o'clock and have lessons in Hungarian, maths and English. They have a break called a szünet, and often eat a warm lunch at school. Many Hungarian children finish their lessons early in the afternoon, then go to after-school club or home.",
+  "tryIt": "Look at your school timetable or lunchbox. Count how many lessons or breaks you have in one day, then guess how many a Hungarian child might have.",
+  "wow": "In Hungary, many schools have a special hot lunch called ebéd, and kids often sit with their class to eat it together.",
+  "ask": "What is your favourite part of your school day?",
+  "ask7": "Why do you think children in different countries have different school days?",
+  "word": "szünet",
+  "wordMeaning": "a break in the day when you can play, rest and have a snack."
+ },
+ "hu": {
+  "question": "Szerintetek milyen egy iskolai nap Magyarországon egy gyerek számára?",
+  "explain": "Sok magyar gyerek reggel nyolc óra körül kezdi az órákat. Magyarul tanulnak, matekot, és angolt is. Van szünet, amikor játszanak és uzsonnáznak, és sok iskolában meleg ebédet is esznek. Délután többnyire hamarabb vége van a tanításnak, aztán jöhet a napközi vagy a hazaérkezés.",
+  "tryIt": "Nézzétek meg az órarendeteket vagy az uzsonnás dobozotokat. Számoljátok meg, hány óra vagy szünet van egy nap! Aztán tippeljetek, hány lehet egy magyar gyereknek.",
+  "wow": "Magyarországon sok iskolában van meleg ebéd, az úgynevezett ebéd, és a gyerekek gyakran az osztályukkal együtt ülnek le enni.",
+  "ask": "Melyik része a legkedvesebb az iskolai napotoknak?",
+  "ask7": "Szerintetek miért más egy iskolai nap különböző országokban?",
+  "word": "szünet",
+  "wordMeaning": "az a rész a nap közben, amikor játszhattok, pihenhettek és uzsonnázhattok."
+ },
+ "forParent": "Hungarian primary schools usually start around 8am and many have a hot lunch, with a day that often ends by early afternoon, though schedules vary by school. Hungarian children learn in Hungarian, and many also start foreign language lessons early.",
+ "model": "claude-haiku-5-5"
+}

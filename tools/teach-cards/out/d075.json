@@ -1,0 +1,25 @@
+{
+ "emoji": "🎭",
+ "en": {
+  "question": "Who wants to make a funny mask with me today?",
+  "explain": "A mask covers your face so people can pretend to be someone else, like a dragon, a cat or a superhero. In Hungary, people wear masks at a party called Farsang, which comes before the quiet time of Lent. Today we make our own paper mask.",
+  "tryIt": "Fold a sheet of paper in half. Draw a mask shape on one half, like a cat or a monster, then cut it out with your kids' scissors, keeping the fold on the outside. Draw eyes, a nose and whiskers, then glue on feathers or strips of paper. Make two holes at the eyes and tie on some string or elastic so you can wear it.",
+  "wow": "In the town of Mohács, people wear big wooden masks at a festival called Busójárás to scare away winter. UNESCO, a world heritage group, put it on its special list of living traditions in 2009.",
+  "ask": "What animal or character did you make, and why?",
+  "ask7": "Why do you think people in different countries wear masks at parties?",
+  "word": "álarc",
+  "wordMeaning": "something you wear over your face so you look like someone or something else."
+ },
+ "hu": {
+  "question": "Ki szeretne velem ma vicces álarcot készíteni?",
+  "explain": "Az álarc eltakarja az arcodat, így úgy tehetsz, mintha valaki más lennél, például sárkány, macska vagy szuperhős. Magyarországon a farsangban az emberek álarcot viselnek, mielőtt beköszönt a csendesebb böjti idő. Ma mi is készítünk egy papír álarcot.",
+  "tryIt": "Hajtsatok félbe egy papírlapot. Rajzoljatok az egyik felére álarcformát, például macskát vagy szörnyet, majd a gyerekollóval vágjátok ki, úgy, hogy a hajtás kint maradjon. Rajzoljatok szemet, orrot és bajuszt, majd ragasszatok rá tollakat vagy papírcsíkokat. A szemeknél csináljatok két lyukat, és kössetek rá zsinórt vagy gumit, hogy fel tudjátok venni.",
+  "wow": "A mohácsi busójáráson az emberek nagy fa álarcokat viselnek, hogy elűzzék a telet. A 2009-ben az UNESCO a világ szellemi kulturális örökségének listájára vette.",
+  "ask": "Milyen állatot vagy figurát készítettél, és miért?",
+  "ask7": "Szerinted miért viselnek az emberek különböző országokban álarcot bulikon?",
+  "word": "álarc",
+  "wordMeaning": "olyan dolog, amit az arcodra teszel, hogy valaki vagy valami más legyél."
+ },
+ "forParent": "Farsang is the Hungarian carnival season that ends on Shrove Tuesday, so it finished on 9 February 2027; masks are still a fun craft now. Busójárás in Mohács is a famous mask festival that UNESCO recognised in 2009.",
+ "model": "claude-haiku-5-5"
+}

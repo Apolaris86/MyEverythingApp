@@ -1,0 +1,25 @@
+{
+ "emoji": "🌊",
+ "en": {
+  "question": "Why is the sea salty, when rivers are not?",
+  "explain": "Rain falls on land and slowly washes tiny bits of salt out of rocks. Rivers carry that salt down to the sea. The sea keeps the salt, because when water evaporates into the sky, the salt stays behind in the ocean.",
+  "tryIt": "Stir a spoon of salt into a glass of water until it disappears. Then taste a tiny drop from a clean spoon on your finger, with a grown-up watching. Is it salty? Now you know what the sea tastes like!",
+  "wow": "The sea holds so much salt that if you could take it all out and spread it on the land, it would make a layer over a hundred metres thick.",
+  "ask": "Would you like to swim in salty sea water or in a pool?",
+  "ask7": "Why do you think the sea doesn't get less salty when rivers keep bringing new salt in?",
+  "word": "evaporate",
+  "wordMeaning": "when water turns into invisible vapour and floats up into the air, leaving things like salt behind."
+ },
+ "hu": {
+  "question": "Miért sós a tenger, a folyók vize pedig nem?",
+  "explain": "Az eső a földre esik, és lassan kimossa a kis sószemcséket a kőzetekből. A folyók ezt a sót viszik le a tengerbe. A tenger megtartja a sót, mert amikor a víz felpárolog az égbe, a só a tengerben marad.",
+  "tryIt": "Keverjetek egy kanál sót egy pohár vízbe, amíg el nem tűnik. Aztán egy tiszta kanállal, felnőtt felügyeletével, kóstoljatok meg egy csepp vizet. Sós? Így ízlik a tenger!",
+  "wow": "A tengerben annyi só van, hogy ha az összes sót kivennénk és szétterítenénk a szárazföldön, több száz méter vastag réteg lenne belőle.",
+  "ask": "Szeretnétek sós tengervízben úszni, vagy inkább medencében?",
+  "ask7": "Szerinted miért nem lesz kevésbé sós a tenger, pedig a folyók folyamatosan új sót hoznak?",
+  "word": "felpárolog",
+  "wordMeaning": "amikor a víz láthatatlan gőzzé alakul, és felszáll a levegőbe, a só pedig ott marad."
+ },
+ "forParent": "Rivers carry dissolved salts (mainly sodium and chloride) from weathered rock to the ocean, and evaporation removes only pure water, so salt accumulates over millions of years. Seawater averages about 35 grams of salt per litre, and the figure of salt covering land to over 100 m is an often-cited estimate of the ocean's total salt content.",
+ "model": "claude-haiku-5-5"
+}

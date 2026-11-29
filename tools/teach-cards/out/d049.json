@@ -1,0 +1,25 @@
+{
+ "emoji": "🦩",
+ "en": {
+  "question": "Why do you think flamingos are pink?",
+  "explain": "Flamingos are not born pink. Baby flamingos are grey or white. They get their pink colour from the food they eat, like tiny shrimp and algae that have a natural pink-orange colour inside them.",
+  "tryIt": "Find something pink at home, like a strawberry, a pink crayon or a pink sock. Then find something orange, like a carrot. Which one looks more like a flamingo's colour?",
+  "wow": "A flamingo that eats less of the pink food slowly turns paler, and when it eats more it goes back to bright pink. Their feathers show what they ate lately!",
+  "ask": "What pink thing would you like to eat?",
+  "ask7": "Why do you think a zoo flamingo might lose its pink colour if it is not fed the right food?",
+  "word": "algae",
+  "wordMeaning": "tiny plant-like living things that float in water and give some animals their colour."
+ },
+ "hu": {
+  "question": "Szerinted miért rózsaszínűek a flamingók?",
+  "explain": "A flamingók nem rózsaszínűnek születnek. A kicsi flamingók szürkék vagy fehérek. A rózsaszín színt attól kapják, amit esznek, például apró rákoktól és algáktól, amelyekben természetes rózsaszín-narancssárga festék van.",
+  "tryIt": "Keressetek otthon valami rózsaszínt, például egy eperszemet, egy rózsaszín zsírkrétát vagy egy rózsaszín zoknit. Aztán keressetek valami narancssárgát, például egy répát. Melyik hasonlít jobban a flamingó színére?",
+  "wow": "Ha egy flamingó kevesebb rózsaszín ételt eszik, lassan halványabb lesz, ha többet eszik, újra élénk rózsaszín lesz. A tollaik megmutatják, mit ettek nemrég!",
+  "ask": "Milyen rózsaszín ételt szeretnél megkóstolni?",
+  "ask7": "Szerinted miért veszíthetné el a állatkerti flamingó a rózsaszín színét, ha nem a megfelelő eledelt kapja?",
+  "word": "alga",
+  "wordMeaning": "apró, növényhez hasonló élőlények, amelyek a vízben úsznak, és némelyik állatnak színt adnak."
+ },
+ "forParent": "Flamingo pink comes from carotenoid pigments in brine shrimp, blue-green algae and other small invertebrates they filter from water; captive birds need carotenoid-rich pellets or they fade. Chicks hatch grey or white and the colour develops over several months to years.",
+ "model": "claude-haiku-5-5"
+}

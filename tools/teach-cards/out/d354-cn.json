@@ -1,0 +1,30 @@
+{
+ "emoji": "🐐",
+ "en": {
+  "question": "Which animal year were you born in?",
+  "explain": "In China, each year is named after one of 12 animals, and the animals always come in the same order. This is called the Chinese zodiac. Every 12 years, the same animal comes back, so your birth year tells you your animal.",
+  "tryIt": "Say the 12 animals together in order: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog, pig. Then tap your head for the animal that matches your birth year, if you know it.",
+  "wow": "A famous legend says the animals raced across a river to meet the Jade Emperor, and the rat won by riding on the ox's back and jumping off just before the finish line.",
+  "ask": "Which animal do you think is yours?",
+  "ask7": "Why do you think people picked animals like these for the zodiac?",
+  "word": "zodiac",
+  "wordMeaning": "a set of 12 animals, each one standing for a year, that repeat again and again."
+ },
+ "hu": {
+  "question": "Melyik állatév alatt születtetek?",
+  "explain": "Kínában minden évnek egy állat a neve, és tizenkét állat van, mindig ugyanabban a sorrendben. Ezt hívják kínai horoszkópnak vagy állatövnek. Tizenkét évenként ugyanaz az állat tér vissza, ezért a születési évetekből kiderül, melyik állat a tietek.",
+  "tryIt": "Mondjátok el együtt a tizenkét állatot sorban: patkány, ökör, tigris, nyúl, sárkány, kígyó, ló, kecske, majom, kakas, kutya, disznó. Utána koppintsatok a fejetekre annál az állatnál, amelyik a születési évetekhez tartozik, ha tudjátok.",
+  "wow": "Egy híres legenda szerint az állatok átúsztak egy folyón, hogy találkozzanak a Jade Császárral. A patkány az ökör hátán ült, és a célvonal előtt ugrott le róla, így ő nyert.",
+  "ask": "Szerinted melyik állat a tiétek?",
+  "ask7": "Szerinted miért pont ezeket az állatokat választották ki?",
+  "word": "állatöv",
+  "wordMeaning": "tizenkét állat, amelyek közül minden év egyet képvisel, és sorban újra meg újra visszatérnek."
+ },
+ "forParent": "The Chinese zodiac uses a 12-year cycle of animals, and the animal changes at Lunar New Year (late January or February), so babies born in early January or the first weeks of February may belong to the previous year's animal. This year, 2027, is the Year of the Goat.",
+ "zh": {
+  "chars": "生肖",
+  "pinyin": "shēngxiào",
+  "meaning": "Chinese zodiac animal (the animal that stands for your birth year)"
+ },
+ "model": "claude-haiku-5-5"
+}

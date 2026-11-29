@@ -1,0 +1,25 @@
+{
+ "emoji": "🥦",
+ "en": {
+  "question": "Why do you think our bodies need vegetables to stay strong?",
+  "explain": "Our bodies are like little factories that never stop working. Vegetables give us vitamins and fibre, which help our eyes, skin and tummy work well. Eating a rainbow of different vegetables gives our body lots of different helpers.",
+  "tryIt": "Look at your plate or the fruit bowl and find three vegetables with different colours. Name each colour out loud, then point to the part of your body you think it helps.",
+  "wow": "Carrots get their orange colour from a substance that our body turns into vitamin A, which helps us see well in dim light.",
+  "ask": "Which vegetable is your favourite colour?",
+  "ask7": "Why do you think eating lots of different colours might be better than eating only one kind?",
+  "word": "vitamin",
+  "wordMeaning": "a tiny helper found in food that our body needs to stay healthy and grow."
+ },
+ "hu": {
+  "question": "Szerinted miért van szükségünk zöldségekre ahhoz, hogy erősek maradjunk?",
+  "explain": "A testünk olyan, mint egy apró gyár, ami sosem áll le. A zöldségek vitaminokat és rostokat adnak, amelyek segítenek a szemünknek, a bőrünknek és a hasunknak jól működni. Ha sokféle színű zöldséget ettek, a testünk sokféle segítőt kap.",
+  "tryIt": "Nézzetek meg a tányérotokat vagy a gyümölcsös tálat, és keressetek három különböző színű zöldséget. Mondjátok ki hangosan a színeket, aztán mutassatok arra a testrészre, amelyiknek szerintetek segít.",
+  "wow": "A sárgarépa narancssárga színét egy anyag adja, amelyet a szervezetünk A-vitaminná alakít. Ez segít, hogy jól lássunk halvány fényben is.",
+  "ask": "Melyik zöldség a kedvenc színed?",
+  "ask7": "Szerinted miért lehet jobb, ha sokféle színű zöldséget eszünk, nem csak egyfajtát?",
+  "word": "vitamin",
+  "wordMeaning": "apró segítő, ami az ételben van, és a testünknek kell ahhoz, hogy egészséges legyen és nőjön."
+ },
+ "forParent": "Vegetables supply vitamins, minerals and fibre; the colour of many vegetables comes from plant pigments, and beta-carotene in orange vegetables such as carrots is converted to vitamin A in the body. Eating a variety of colours is a simple, evidence-based message from Australian dietary guidelines.",
+ "model": "claude-haiku-5-5"
+}

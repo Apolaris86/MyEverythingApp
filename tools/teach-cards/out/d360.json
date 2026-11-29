@@ -1,0 +1,25 @@
+{
+ "emoji": "🌦️",
+ "en": {
+  "question": "How do you think grown-ups know what the weather will be tomorrow?",
+  "explain": "Weather people use special machines called weather satellites that float high above us in space. They also use lots of little weather stations on the ground that measure wind, rain and heat. A big computer puts all these clues together to make a good guess about tomorrow.",
+  "tryIt": "Go to a window or step outside and look at the sky for 30 seconds. Are there clouds? Are they white and fluffy, or grey and flat? Make a guess: will it be sunny or rainy tomorrow?",
+  "wow": "Weather forecasts are right most of the time for the next few days, but they get harder to guess the further ahead you look. That is because tiny changes in the air can grow into big changes later.",
+  "ask": "Did you see any clouds today?",
+  "ask7": "Why do you think a weather forecaster needs to know what is happening in many places at once?",
+  "word": "forecast",
+  "wordMeaning": "a smart guess about what the weather will be like in the future."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan tudják a felnőttek, milyen lesz holnap az időjárás?",
+  "explain": "Az időjárás-jelentést készítők speciális gépeket használnak, amelyeket műholdaknak hívnak. Ezek messze fent, a világűrben keringenek a Föld körül. A földön sok kis időjárási állomás is mér szelet, esőt és meleget. Egy nagy számítógép ezeket az infókat összerakja, és jól megbecsüli, milyen lesz holnap.",
+  "tryIt": "Menjetek az ablakhoz, vagy nézzetek ki az ajtón 30 másodpercig az égre. Vannak felhők? Fehérek és bolyhosak, vagy szürkék és laposak? Tippeljetek: holnap napos lesz vagy esős?",
+  "wow": "Az időjárás-jelentések a következő pár napra többnyire pontosak, de minél távolabbra néznek, annál nehezebb megjósolni. Ennek oka, hogy a levegő apró változásai később nagy változásokká nőhetnek.",
+  "ask": "Láttatok ma felhőket?",
+  "ask7": "Szerintetek miért kell az időjárás-előrejelzőnek sok helyen egyszerre tudnia, mi történik?",
+  "word": "előrejelzés",
+  "wordMeaning": "okos tipp arról, milyen lesz majd az időjárás."
+ },
+ "forParent": "Modern forecasts combine satellite images, ground stations, weather balloons and radar with supercomputer models, and they are most accurate for about 1 to 3 days ahead. In Australia, the Bureau of Meteorology issues the official forecasts.",
+ "model": "claude-haiku-5-5"
+}

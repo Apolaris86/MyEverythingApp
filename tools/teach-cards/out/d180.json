@@ -1,0 +1,25 @@
+{
+ "emoji": "👑",
+ "en": {
+  "question": "Shall we make a crown from leaves and flowers today?",
+  "explain": "A crown is a band that goes around your head. We can make one with a paper strip and stick leaves and flowers on it. Pick only things that have fallen or that you already have at home, and never eat or touch plants you don't know.",
+  "tryIt": "Cut a paper strip long enough to fit around your head, then tape the ends together. Stick on 3 or 4 leaves or petals with tape, overlapping them like scales. Put it on and do a royal wave!",
+  "wow": "In autumn, many leaves change colour because the green fades and hidden yellow and orange colours show through. Some Australian trees, like eucalyptus, keep their leaves green all year.",
+  "ask": "What colour leaves did you choose for your crown?",
+  "ask7": "Why do you think the leaves on some trees turn red or yellow before they fall?",
+  "word": "pigment",
+  "wordMeaning": "the colouring stuff inside a leaf or flower that makes it look a certain colour."
+ },
+ "hu": {
+  "question": "Készítsünk ma koronát levelekből és virágokból?",
+  "explain": "A korona egy szalag, amit a fejetekre tesztek. Papírcsíkból készíthetitek, és levelekat meg virágokat ragaszthattok rá. Csak olyan dolgot szedjetek, ami már leesett vagy otthon van, és soha ne egyetek vagy ne érintsetek ismeretlen növényt.",
+  "tryIt": "Vágjatok egy papírcsíkot, ami körbeér a fejeteken, aztán ragasszátok össze a végeit ragasztószalaggal. Ragasszatok rá 3-4 levelet vagy szirmot úgy, hogy kicsit átfedjék egymást, mint a halak pikkelyei. Tegyétek fel, és integessetek királyi módra!",
+  "wow": "Ősszel sok levél színt vált, mert a zöld szín kifakul, és a rejtett sárga és narancssárga színek láthatóvá válnak. Néhány ausztrál fa, például az eukaliptusz, egész évben zöld levelű marad.",
+  "ask": "Milyen színű leveleket választottatok a koronátokhoz?",
+  "ask7": "Szerinted miért lesznek egyes fák levelei pirosak vagy sárgák, mielőtt lehullanak?",
+  "word": "pigment",
+  "wordMeaning": "az a színező anyag a levélben vagy a virágban, ami miatt az adott színű lesz."
+ },
+ "forParent": "Autumn leaf colour comes from pigments such as carotenoids, which were present all along, while green chlorophyll breaks down as days shorten. Many Australian native trees are evergreen, so their leaves change little; always check plants for toxicity and allergies before letting children handle them, and avoid picking from parks or reserves.",
+ "model": "claude-haiku-5-5"
+}

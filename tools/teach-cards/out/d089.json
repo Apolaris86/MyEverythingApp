@@ -1,0 +1,25 @@
+{
+ "emoji": "🌀",
+ "en": {
+  "question": "What do you think makes a pinwheel spin when the wind blows?",
+  "explain": "Wind is moving air, and it pushes against the blades of the pinwheel. The blades are angled like a slide, so the push turns the middle around and around. The faster the wind, the faster it spins.",
+  "tryIt": "Using kids' scissors, cut a square of paper, cut from each corner almost to the middle, fold every other corner into the centre, and push a pin through the middle into a pencil eraser. Then blow gently on it or wave it in the air and watch it turn.",
+  "wow": "Wind turbines on Australian wind farms work in a similar way, with huge blades that turn in the breeze to make electricity.",
+  "ask": "Did your pinwheel spin faster when you blew hard or softly?",
+  "ask7": "Why do you think the blades need to be angled instead of lying flat?",
+  "word": "breeze",
+  "wordMeaning": "a gentle wind that moves the air around us."
+ },
+ "hu": {
+  "question": "Szerinted mitől pörög a szélforgó, amikor fúj a szél?",
+  "explain": "A szél mozgó levegő, és ez nekiszalad a szélforgó lapátjainak. A lapátok ferdén állnak, mint egy csúszda, ezért a lökés körbe-körbe forgatja a közepét. Minél erősebb a szél, annál gyorsabban pörög.",
+  "tryIt": "Gyerekollóval vágjatok ki egy négyzet alakú papírt, vágjatok minden sarkából majdnem a közepéig, hajtsátok be minden második sarkot a közepe felé, majd szúrjatok egy gombostűt a közepébe, és dugjátok egy ceruza radírjába. Aztán fújjátok meg óvatosan, vagy lengessétek a levegőben, és nézzétek, ahogy forog.",
+  "wow": "Az ausztrál szélerőművek óriási lapátjai hasonlóan működnek: a szellőben forognak, és áramot termelnek.",
+  "ask": "Gyorsabban pörgött a szélforgó, amikor erősen fújtatok, vagy amikor finoman?",
+  "ask7": "Szerinted miért kell a lapátoknak ferdén állniuk, és miért nem lehetnek laposan?",
+  "word": "szellő",
+  "wordMeaning": "egy gyengéd szél, ami mozgatja a körülöttünk lévő levegőt."
+ },
+ "forParent": "A pinwheel works because angled vanes catch the air and convert its push into rotation, the same principle as a windmill or turbine. Use a pin with a bead or pencil eraser so it turns freely, and note that the Australian summer is a good time for breezy afternoons to test it.",
+ "model": "claude-haiku-5-5"
+}

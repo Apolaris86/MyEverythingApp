@@ -1,0 +1,25 @@
+{
+ "emoji": "🚁",
+ "en": {
+  "question": "Which paper helicopter do you think will spin down the slowest?",
+  "explain": "When a paper helicopter falls, the air pushes up on its wings. The long wings make it turn and spin, so it drops slowly, like a little helicopter floating down. Changing the wing length changes how fast it falls.",
+  "tryIt": "Cut a strip of paper about 20 cm long and 5 cm wide with kids' scissors. Fold the bottom up about 5 cm, then cut two slits down from the top, and fold one wing one way and the other wing the opposite way. Drop it from a chair while the other one drops too, and watch them spin!",
+  "wow": "Some real seeds, like maple seeds, fall the same way, spinning like tiny helicopters so the wind can carry them far from the tree.",
+  "ask": "Which one spun the most times on the way down?",
+  "ask7": "Why do you think the spinning makes the helicopter fall more slowly?",
+  "word": "spinner",
+  "wordMeaning": "something that turns around and around in the air as it falls."
+ },
+ "hu": {
+  "question": "Szerintetek melyik papírhelikopter fog a leglassabban leereszkedni?",
+  "explain": "Amikor a papírhelikopter leesik, a levegő felfelé nyomja a szárnyait. A hosszú szárnyak miatt forog és pörög, ezért lassan száll lefelé, mint egy kis helikopter. Ha változtatjuk a szárnyak hosszát, az is változtatja, milyen gyorsan esik le.",
+  "tryIt": "Vágjatok ki egy kb. 20 cm hosszú, 5 cm széles papírcsíkot gyerekollóval. Hajtsátok fel az alját kb. 5 cm-re, majd vágjatok felülről két rést lefelé, és az egyik szárnyat az egyik irányba, a másikat az ellenkezőbe hajtsátok. Ejtsétek le egy székről, és nézzétek, hogyan pörög!",
+  "wow": "Vannak valódi magvak, például a juharmagok, amik ugyanígy esnek: úgy pörögnek, mint apró helikopterek, így a szél messzire viszi őket a fától.",
+  "ask": "Melyik pörgött le a legtöbbször útközben?",
+  "ask7": "Szerinted miért esik lassabban a helikopter, ha pörög?",
+  "word": "pörgettyű",
+  "wordMeaning": "olyan tárgy, ami a levegőben forogva, körbe-körbe pörögve esik le."
+ },
+ "forParent": "Maple samaras (the winged seeds of maple trees) autorotate as they fall, which slows their descent and spreads seeds away from the parent tree. Paper helicopters work the same way, so dropping two different wing lengths makes a simple fair test for the girls.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🌌",
+ "en": {
+  "question": "Have you ever seen the sky glow in pretty colours at night?",
+  "explain": "The southern lights, also called the aurora australis, are coloured lights that dance in the sky near the South Pole. They happen when tiny bits of energy from the Sun hit the air high above the Earth. The air glows green, pink and purple, like a giant light show.",
+  "tryIt": "Turn off the lights in one room and shine a torch at a white sheet of paper. Then put a red or green sweet wrapper over the torch and see how the colour changes.",
+  "wow": "The southern lights are best seen from Tasmania, the southern tip of New Zealand and Antarctica, and sometimes they can be seen from the far south of Australia on very strong nights.",
+  "ask": "What colour would you like the sky lights to be?",
+  "ask7": "Why do you think the lights only show up near the very top and bottom of the Earth?",
+  "word": "aurora",
+  "wordMeaning": "a glowing light in the sky made when energy from the Sun hits the air."
+ },
+ "hu": {
+  "question": "Láttatok már éjjel színes fényekkel világító eget?",
+  "explain": "A déli fény, más néven aurora australis, színes fény, ami a Déli-sark közelében táncol az égen. Akkor jön létre, amikor a Napból érkező apró energiarészecskék a Föld fölötti levegőbe csapódnak. A levegő zölden, rózsaszínen és lilán világít, mint egy óriási fényshow.",
+  "tryIt": "Oltsátok le a villanyt egy szobában, és világítsatok egy torchsal fehér papírlapra. Aztán tegyetek egy piros vagy zöld cukorkapapírt a lámpa elé, és figyeljétek meg, hogyan változik a szín.",
+  "wow": "A déli fényt legjobban Tasmániából, Új-Zéland déli csücskéből és az Antarktiszról lehet látni, néha pedig nagyon erős éjszakákon Ausztrália déli részéről is.",
+  "ask": "Milyen színű égi fényt szeretnétek látni?",
+  "ask7": "Szerintetek miért csak a Föld legtetején és legalján jelennek meg ezek a fények?",
+  "word": "aurora",
+  "wordMeaning": "fényes égi jelenség, amely akkor keletkezik, amikor a Napból érkező energia a levegőbe ütközik."
+ },
+ "forParent": "The aurora australis is caused by charged particles from the solar wind hitting oxygen and nitrogen in the upper atmosphere near the poles; oxygen gives green and red, nitrogen gives blue and purple. Best viewing in Australia is from Tasmania and the far south, usually during strong geomagnetic storms in spring and autumn.",
+ "model": "claude-haiku-5-5"
+}

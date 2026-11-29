@@ -1,0 +1,25 @@
+{
+ "emoji": "🍞",
+ "en": {
+  "question": "How does a toaster turn plain bread into crispy toast?",
+  "explain": "A toaster has thin wires inside that get very hot when electricity flows through them. The heat is so strong it turns the outside of the bread golden and crunchy. A timer and a little spring pop the bread up when it's done.",
+  "tryIt": "Put your hand near (not touching!) the side of a toaster that's cooled down, or just hold your palm a little above a warm toaster slot after it's been used. Then guess what you feel and why.",
+  "wow": "Inside a toaster, the wires can reach over 200 degrees Celsius, which is hot enough to toast bread in just a few minutes.",
+  "ask": "What's your favourite topping on toast?",
+  "ask7": "Why do you think the toaster has to stop by itself instead of toasting forever?",
+  "word": "element",
+  "wordMeaning": "the hot wire inside a toaster that gives out heat when electricity goes through it."
+ },
+ "hu": {
+  "question": "Hogyan lesz a sima kenyérből ropogós pirítós a kenyérpirítóban?",
+  "explain": "A kenyérpirítóban vékony drótok vannak, amelyek nagyon forróak lesznek, amikor áram folyik rajtuk keresztül. A hő annyira erős, hogy a kenyér külseje szépen aranybarna és ropogós lesz. Az időzítő és egy kis rugó kipattintja a kenyeret, amikor kész van.",
+  "tryIt": "Tegyétek a kezeteket a lehűlt kenyérpirító oldalához (de ne érintsétek meg!), vagy tartsátok a tenyeretek kicsit a még meleg nyílás fölé. Előbb tippeljetek, mit éreztek, aztán beszéljük meg, miért.",
+  "wow": "A kenyérpirítóban a drótok el tudják érni a 200 fok Celsiust is, ami elég forró ahhoz, hogy pár perc alatt megpirítsa a kenyeret.",
+  "ask": "Mi a kedvenc feltétetek a pirítóson?",
+  "ask7": "Szerinted miért kell a kenyérpirítónak magától leállnia, és miért nem pirít örökké?",
+  "word": "fűtőszál",
+  "wordMeaning": "a kenyérpirítóban lévő forró drót, ami hőt ad, amikor áram folyik rajta keresztül."
+ },
+ "forParent": "Toasters use nichrome resistance wire, which heats up when current passes through it because electrical resistance turns energy into heat. A spring-loaded lever and timer or thermostat control the cycle, and the bread is pushed down onto the element and released when toasting ends.",
+ "model": "claude-haiku-5-5"
+}

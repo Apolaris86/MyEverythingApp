@@ -1,0 +1,25 @@
+{
+ "emoji": "🦴",
+ "en": {
+  "question": "Why do you think we have bones inside our bodies?",
+  "explain": "Bones are like a strong frame that holds your body up, just like the poles in a tent. They protect soft parts, like your brain behind your skull and your heart and lungs inside your ribs. Bones also work with your muscles so you can run, jump and wave.",
+  "tryIt": "Make a fist and feel the bones in the back of your hand. Now wiggle your fingers and feel how they move. Can you find the bone at the top of your nose or the hard bump on your head?",
+  "wow": "Babies are born with about 300 bones, but adults have only 206. Some baby bones join together as we grow.",
+  "ask": "Which bone in your body do you like the most?",
+  "ask7": "What do you think would happen to your body if it had no bones at all?",
+  "word": "skeleton",
+  "wordMeaning": "all the bones in your body that together hold you up and keep you safe."
+ },
+ "hu": {
+  "question": "Szerintetek miért vannak csontjaink a testünkben?",
+  "explain": "A csontok olyan erős vázat alkotnak, ami tartja a testünket, mint a sátor rúdjai. Védik a puha részeket, például az agyat a koponyában, a szívet és a tüdőt a bordák között. A csontok az izmokkal együtt dolgoznak, így tudtok futni, ugrani és integetni.",
+  "tryIt": "Szorítsatok ökölbe, és tapintsátok meg a kézfejetek csontjait. Most mozgassátok az ujjaitokat, és figyeljétek meg, hogyan mozdulnak. Meg tudjátok találni az orrotok tetején lévő csontot?",
+  "wow": "A babák kb. 300 csonttal születnek, de a felnőtteknek csak 206 van. Néhány babacsont a növekedés során összeнő.",
+  "ask": "Melyik csontotokat szeretitek a legjobban?",
+  "ask7": "Szerintetek mi történne a testünkkel, ha egyáltalán nem lenne csontunk?",
+  "word": "csontváz",
+  "wordMeaning": "az összes csont a testedben, amelyek együtt tartanak és védenek téged."
+ },
+ "forParent": "Adults have 206 bones; babies have roughly 270 to 300, and some fuse as children grow, such as the skull plates and the sacrum. Bones also store minerals like calcium and make blood cells in the marrow.",
+ "model": "claude-haiku-5-5"
+}

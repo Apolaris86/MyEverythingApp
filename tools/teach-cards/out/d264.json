@@ -1,0 +1,25 @@
+{
+ "emoji": "📖",
+ "en": {
+  "question": "Can you make a book today that is so small it fits in your hand?",
+  "explain": "A book is just pages folded and stacked together, with a cover to keep them safe. You can make a mini book from one plain sheet of paper, with no glue and no tape. Every fold makes more pages, so one sheet can make eight tiny pages!",
+  "tryIt": "Take one sheet of plain paper. Fold it in half, then in half again, then once more the same way. Unfold it, cut only along the middle fold line with kids' scissors, then fold it back up into a little book and draw one picture on each page.",
+  "wow": "A paper sheet folded in half seven times makes 128 pages, but it becomes too thick to fold again! Try it with a paper towel and see how many folds you get.",
+  "ask": "What will you draw on your first page?",
+  "ask7": "Why do you think a book needs a cover, and what would happen to the pages without one?",
+  "word": "fold",
+  "wordMeaning": "bend paper over onto itself so one part sits on top of the other."
+ },
+ "hu": {
+  "question": "Készíthetnétek ma egy könyvet, ami elfér a kezetekben?",
+  "explain": "A könyv nem más, mint összehajtott és egymásra rakott lapok, borítóval a védelmükre. Egyetlen üres papírlapból is készíthettek egy kis könyvet, ragasztó és szalag nélkül. Minden hajtás új oldalakat csinál, így egy lapból nyolc apró oldal is lehet!",
+  "tryIt": "Vegyetek egy sima papírlapot. Hajtsátok félbe, aztán megint félbe, és még egyszer ugyanígy. Nyissátok ki, vágjatok csak a középső hajtásvonal mentén gyerekollóval, majd hajtsátok vissza kis könyvvé, és rajzoljatok minden oldalra egy képet.",
+  "wow": "Ha egy papírlapot hétszer hajtasz félbe, 128 oldal lesz belőle, de addigra már túl vastag ahhoz, hogy még egyszer be lehessen hajtani! Próbáljátok ki papírtörlővel, és nézzétek meg, hány hajtást bírtok!",
+  "ask": "Mit rajzolsz az első oldalra?",
+  "ask7": "Szerinted miért kell a könyvnek borító, és mi történne az oldalakkal borító nélkül?",
+  "word": "hajtás",
+  "wordMeaning": "az a vonal, ahol a papír egyik fele a másik fölé fordul."
+ },
+ "forParent": "A single sheet folded in half repeatedly doubles its layers each time, so three folds give eight pages and seven give 128 in theory, though in practice most people can only fold a sheet about seven or eight times. Cutting along the middle fold is safe with kids' scissors and makes the simple pamphlet-style book shown here.",
+ "model": "claude-haiku-5-5"
+}

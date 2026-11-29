@@ -1,0 +1,25 @@
+{
+ "emoji": "🐢",
+ "en": {
+  "question": "Have you ever had to wait for something a long, long time? How did it feel?",
+  "explain": "Patience means waiting calmly, even when waiting is hard. It is like a turtle: it moves slowly, but it keeps going and gets where it needs to go. When we practise patience, our bodies can relax and our minds can think about other fun things while we wait.",
+  "tryIt": "Hold your breath for as long as you can while counting slowly, then breathe out. Next, sit still with your hands in your lap and count to 20 without wiggling. Who was the most patient?",
+  "wow": "Some tortoises can live for more than 150 years, and in Australia the Murray River turtle grows and lives slowly in rivers. Patient animals can wait a very long time for their food.",
+  "ask": "What is one thing you find easy to wait for, and one thing that is hard?",
+  "ask7": "Why do you think waiting calmly might help us feel better than getting cross while we wait?",
+  "word": "patience",
+  "wordMeaning": "staying calm and kind while you wait for something."
+ },
+ "hu": {
+  "question": "Volt már olyan, hogy nagyon sokat kellett várnotok valamire? Milyen érzés volt?",
+  "explain": "A türelem azt jelenti, hogy nyugodtan tudunk várni, akkor is, ha nehéz. Olyan, mint a teknős: lassan mozog, de kitart, és eljut oda, ahová tart. Ha türelmesek vagyunk, a testünk megnyugszik, és közben más szép dolgokra is gondolhatunk.",
+  "tryIt": "Számoljatok lassan húszig, miközben mozdulatlanul ültök, kezeteket az ölє tegyétek. Ki bírta a legnyugodtabban? Utána próbáljátok ki, mennyi ideig bírtok lélegzet nélkül, de vigyázzatok, nem kell sokáig!",
+  "wow": "Egyes óriásteknősök több mint 150 évig is élhetnek. Ausztráliában a Murray folyóban élő teknősök is lassan nőnek és lassan élnek.",
+  "ask": "Mire tudsz könnyen várni, és mi az, amire nehéz?",
+  "ask7": "Szerinted miért segíthet, ha várakozás közben nyugodtak maradunk, és nem vagyunk dühösek?",
+  "word": "türelem",
+  "wordMeaning": "nyugodt és kedves maradás, miközben valamire várunk."
+ },
+ "forParent": "Patience is linked to self-regulation, a skill that grows with practice and supports emotional wellbeing. Turtles and tortoises are a gentle, memorable image for young children, and Murray River turtles are a real Australian example.",
+ "model": "claude-haiku-5-5"
+}

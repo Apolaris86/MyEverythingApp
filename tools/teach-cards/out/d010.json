@@ -1,0 +1,25 @@
+{
+ "emoji": "🌤️",
+ "en": {
+  "question": "Why is the sky blue on a sunny summer day?",
+  "explain": "Sunlight looks white, but it is really all the colours mixed together. When sunlight hits the air, the tiny bits of air bounce blue light around the sky more than the other colours. So blue light comes at our eyes from every direction, and the whole sky looks blue.",
+  "tryIt": "Shine a torch through a glass of water with a teaspoon of milk stirred in, in a dark room. Look at the side of the glass: the light looks bluish, and the light coming through the front looks orange. Or just look up and count how many shades of blue you can see!",
+  "wow": "At sunset the sky turns orange and red, because the light has to travel through much more air, so the blue gets bounced away and the red and orange reach us.",
+  "ask": "What colour is the sky where you are right now?",
+  "ask7": "Why do you think the sky looks different at sunset than at midday?",
+  "word": "scatter",
+  "wordMeaning": "when light bounces off tiny things in all directions, like a bouncy ball hitting lots of walls."
+ },
+ "hu": {
+  "question": "Miért kék az ég egy napos nyári napon?",
+  "explain": "A napfény fehérnek látszik, de valójában minden szín keveréke. Amikor a napfény a levegőbe ér, a levegő apró részecskéi a kék fényt szórják szét jobban az égen, mint a többi színt. Így a kék fény mindenfelől jön a szemünkbe, és az egész ég kéknek látszik.",
+  "tryIt": "Sötét szobában világítsatok egy zseblámpával egy pohár vízen, amibe egy teáskanál tejet kevertetek. Nézzétek oldalról a poharat: a fény kékesnek látszik, a másik oldalon pedig narancssárgának. Vagy nézzetek fel az égre, és számoljátok meg, hány árnyalatú kéket láttok!",
+  "wow": "Naplementekor az ég narancssárgává és pirossá válik, mert a fénynek sokkal több levegőn kell átjutnia. A kék fény ilyenkor szétszóródik, a piros és narancs pedig eljut hozzánk.",
+  "ask": "Milyen színű az ég most, ahol vagytok?",
+  "ask7": "Szerinted miért néz ki másképp az ég naplementekor, mint délben?",
+  "word": "szóródik",
+  "wordMeaning": "amikor a fény apró dolgokba ütközve minden irányba visszapattan, mint egy pattogó labda a falakról."
+ },
+ "forParent": "Rayleigh scattering: air molecules scatter short wavelengths (blue) far more than long ones (red), and the violet is absorbed partly by the upper atmosphere and our eyes' sensitivity, so the sky looks blue; at sunset, light crosses more air and the blue is scattered out of the direct beam.",
+ "model": "claude-haiku-5-5"
+}

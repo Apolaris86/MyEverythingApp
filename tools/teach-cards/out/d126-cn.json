@@ -1,0 +1,30 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Do you know who your great-grandparents were, and what they liked to do?",
+  "explain": "Qingming is a Chinese festival in early April, when families visit the graves of relatives who have died. They tidy the grave, bring flowers and fruit, and share a snack with their family. It is a way of saying, \"We still remember you and love you.\"",
+  "tryIt": "Make a quick family picture line: put the photos you have of relatives in a row on the floor, then say one nice thing about each person. If you have no photos, draw a picture of someone you love.",
+  "wow": "Qingming is also called Tomb-Sweeping Day, and many families fly kites or go for walks in the spring sunshine after they visit.",
+  "ask": "Which family member would you like to tell a story about?",
+  "ask7": "Why do you think families bring flowers and tidy the grave together?",
+  "word": "remember",
+  "wordMeaning": "to keep a person or a happy time in your mind, so you can think about it again."
+ },
+ "hu": {
+  "question": "Tudjátok, kik voltak a dédszüleitek, és mit szerettek csinálni?",
+  "explain": "A Csingming egy kínai ünnep áprilisban, amikor a családok elmennek a sírokhoz, ahol a meghalt rokonaik nyugszanak. Rendet raknak a sírnál, virágot és gyümölcsöt visznek, és együtt megesznek valami finomat. Így mondják: „Még emlékszünk rátok, és szeretünk titeket.”",
+  "tryIt": "Rakjatok ki egy sort a padlóra a képekből, amik megvannak a rokonokról, aztán mondjatok egy szép dolgot mindegyikükről. Ha nincs fénykép, rajzoljatok egy embert, akit szerettek.",
+  "wow": "A Csingmingot Sírseprés napjának is hívják, és sok család a látogatás után tavaszi napsütésben sárkányt ereget vagy sétálni megy.",
+  "ask": "Melyik családtagotokról szeretnétek mesélni?",
+  "ask7": "Szerinted miért viszik a családok együtt a virágot, és miért rendezik a sírt?",
+  "word": "emlékezni",
+  "wordMeaning": "valakit vagy egy szép időt a fejünkben tartani, hogy később újra eszünkbe jusson."
+ },
+ "forParent": "Qingming (Tomb-Sweeping Day, around 4-5 April) combines ancestor veneration with spring outings; in Australia many families visit cemeteries or hold a family meal instead, and the custom varies widely by region and family.",
+ "zh": {
+  "chars": "清明",
+  "pinyin": "Qīngmíng",
+  "meaning": "Clear and Bright, the festival of remembering ancestors in early April"
+ },
+ "model": "claude-haiku-5-5"
+}

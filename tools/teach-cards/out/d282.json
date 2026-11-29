@@ -1,0 +1,25 @@
+{
+ "emoji": "🚲",
+ "en": {
+  "question": "How do you think bike brakes stop the wheels from spinning?",
+  "explain": "When you squeeze the brake lever, pads press onto the wheel or a disc near the wheel. The rubbing makes friction, which slows the wheel down. The more you squeeze, the harder the pads rub and the faster you stop.",
+  "tryIt": "Rub your hands together fast for 10 seconds. Feel how warm they get? That warmth is friction, the same rubbing that helps bike brakes slow down.",
+  "wow": "Bike brakes get hot when you stop a lot, especially on long downhill rides. That heat is energy from your moving bike turning into warmth.",
+  "ask": "Did your hands feel warm when you rubbed them?",
+  "ask7": "Why do you think bike brakes work better when they are dry and clean?",
+  "word": "friction",
+  "wordMeaning": "the rubbing force that slows down or stops things when they touch and move against each other."
+ },
+ "hu": {
+  "question": "Szerinted hogyan állítják meg a kerékpár fékjei a kerék forgását?",
+  "explain": "Amikor meghúzod a fékkart, a fékbetétek a kerékhez vagy a kerék közelében lévő tárcsához nyomódnak. A súrlódás miatt a kerék lassul. Minél erősebben húzod meg, annál gyorsabban állsz meg.",
+  "tryIt": "Dörzsöljétek össze a kezeteket gyorsan 10 másodpercig. Érzitek, hogy melegek lettek? Ez a súrlódás, ugyanaz a dörzsölés, ami a kerékpár fékjeit is lassítja.",
+  "wow": "A kerékpár fékjei felmelegszenek, ha sokat fékezel, főleg hosszú lejtőn. Ez a mozgó kerékpár energiájából lesz meleg.",
+  "ask": "Melegek lettek a kezeitek, amikor dörzsöltétek?",
+  "ask7": "Szerinted miért működnek jobban a fékek, ha szárazak és tiszták?",
+  "word": "súrlódás",
+  "wordMeaning": "az a dörzsölő erő, ami lassítja vagy megállítja a dolgokat, amikor összeérnek és egymáson mozognak."
+ },
+ "forParent": "Bike brakes work by friction: rim brakes clamp the wheel rim and disc brakes clamp a rotor, converting kinetic energy into heat. Wet or dirty pads and rims reduce friction, which is why brakes feel weaker in rain.",
+ "model": "claude-haiku-5-5"
+}

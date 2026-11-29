@@ -1,0 +1,25 @@
+{
+ "emoji": "🐧",
+ "en": {
+  "question": "Who do you think lives in Antarctica, the icy land at the very bottom of the world?",
+  "explain": "Almost nobody lives there all year round. Scientists go there to study ice, weather and sea life, and they stay for a few months at a time. Lots of animals live there, like penguins, seals and whales, and they come and go with the seasons.",
+  "tryIt": "Look at a map or globe and find Australia. Now put your finger on the bottom of the globe, where Antarctica is. Count how many steps it takes to walk from your house to the park, then imagine walking all the way down there!",
+  "wow": "Emperor penguins can dive deeper than 500 metres and hold their breath for over 20 minutes while hunting for fish.",
+  "ask": "Would you like to visit Antarctica, or would you rather stay in the sunshine?",
+  "ask7": "Why do you think penguins live in Antarctica but kangaroos don't?",
+  "word": "scientist",
+  "wordMeaning": "a person who asks questions about the world and finds answers by looking, testing and counting."
+ },
+ "hu": {
+  "question": "Szerinted ki él Antarktiszon, a világ legdélebbi, jeges földrészén?",
+  "explain": "Szinte senki nem lakik ott egész évben. A tudósok azért mennek oda, hogy a jeget, az időjárást és a tengeri élőlényeket vizsgálják, és általában néhány hónapot maradnak. Sok állat él ott, például pingvinek, fókák és bálnák, és ők is a évszakok szerint jönnek-mennek.",
+  "tryIt": "Nézzétek meg a térképen vagy a földgömbön Ausztráliát! Keressétek meg a világ alján Antarktiszt is. Számoljátok meg a lépéseket a házotoktól a parkig, aztán képzeljétek el, hogy odáig kellene sétálni!",
+  "wow": "A császárpingvinek több mint 500 méter mélyre is le tudnak merülni, és több mint 20 percig is visszatarthatják a lélegzetüket, amíg halat keresnek.",
+  "ask": "Szeretnétek ellátogatni Antarktiszra, vagy inkább a napsütésben maradnátok?",
+  "ask7": "Szerinted miért élnek pingvinek Antarktiszon, de kenguruk nem?",
+  "word": "tudós",
+  "wordMeaning": "olyan ember, aki kérdéseket tesz fel a világról, és nézéssel, kísérlettel, számolással talál rá a válaszokra."
+ },
+ "forParent": "Antarctica has no permanent human population; research stations host scientists on rotating stays, with the population peaking in summer (December to February). Emperor penguins can dive over 500 metres and stay submerged for more than 20 minutes.",
+ "model": "claude-haiku-5-5"
+}

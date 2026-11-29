@@ -1,0 +1,25 @@
+{
+ "emoji": "🌫️",
+ "en": {
+  "question": "Have you ever seen a cloud sitting right on the ground, so everything looks grey and blurry?",
+  "explain": "Fog is a cloud that is sitting close to the ground. It is made of tiny, tiny drops of water floating in the air. On cold winter nights, the air near the ground cools down, and the water in the air turns into these little drops that we can see as fog.",
+  "tryIt": "Breathe onto a cold window or a cold glass from the fridge and watch the little cloud of mist appear. Then watch it disappear. That is tiny water drops, just like fog!",
+  "wow": "Fog can be so thick that you can't see your own hand, but it is made of water drops so small that millions of them fit in one raindrop.",
+  "ask": "What do you think fog looks like from up high in a plane?",
+  "ask7": "Why do you think fog often shows up on cold, still mornings instead of windy ones?",
+  "word": "fog",
+  "wordMeaning": "a cloud that sits low down, close to the ground, so it is hard to see far."
+ },
+ "hu": {
+  "question": "Volt már olyan, hogy a felhő lent a földön ült, és minden szürkének és homályosnak látszott?",
+  "explain": "A köd olyan felhő, ami közel van a földhöz. Apró, apró vízcseppekből áll, amik a levegőben lebegnek. Hideg téli éjszakákon a levegő a föld közelében lehűl, és a levegőben lévő víz ezekké a kis cseppekké alakul, amiket ködként látunk.",
+  "tryIt": "Leheljetek egy hideg ablakra, vagy egy hideg üvegre a hűtőből, és nézzétek, ahogy megjelenik a kis párafelhő. Aztán nézzétek, ahogy el is tűnik. Ezek is apró vízcseppek, mint a köd!",
+  "wow": "A köd olyan sűrű lehet, hogy nem látjátok a saját kezeteket, pedig apró vízcseppekből áll, és milliónyi fér el egyetlen esőcseppben.",
+  "ask": "Szerinted hogy néz ki a köd, ha fentről, repülőgépről nézzük?",
+  "ask7": "Szerinted miért jelenik meg gyakran a köd hideg, szélcsendes reggeleken, és nem szeles időben?",
+  "word": "köd",
+  "wordMeaning": "olyan felhő, ami alacsonyan, közel van a földhöz, ezért nehéz messzire látni benne."
+ },
+ "forParent": "Fog is a cloud at ground level, formed when air near the surface cools to its dew point, often on calm, humid nights; in Australia it is common in winter mornings in valleys and near coasts, and it burns off as the sun warms the ground.",
+ "model": "claude-haiku-5-5"
+}

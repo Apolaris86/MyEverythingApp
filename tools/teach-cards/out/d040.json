@@ -1,0 +1,25 @@
+{
+ "emoji": "🛁",
+ "en": {
+  "question": "Will it float or will it sink? Let's find out!",
+  "explain": "Some things are light for their size, so they float on water. Other things are heavy for their size, so they sink to the bottom. It's not only about weight, it's about how much space the thing takes up in the water.",
+  "tryIt": "Fill the sink or bath with a little water. Grab 4 things, like a sponge, a plastic cup, a metal spoon and a toy. Guess first, then drop each one in gently and watch!",
+  "wow": "A huge steel ship floats because its shape holds lots of air inside. A small steel ball sinks because it is solid metal.",
+  "ask": "Which thing surprised you the most?",
+  "ask7": "Why do you think the cup floats even though it is made of plastic, but a small stone sinks?",
+  "word": "float",
+  "wordMeaning": "to stay up on top of water instead of going down."
+ },
+ "hu": {
+  "question": "Úszik vagy elsüllyed? Nézzük meg!",
+  "explain": "Vannak dolgok, amik könnyűek a méretükhöz képest, ezért úsznak a vízen. Mások nehezek a méretükhöz képest, ezért az aljára süllyednek. Nem csak a súly számít, hanem az is, mennyi helyet foglal a víz alatt.",
+  "tryIt": "Töltsetek a mosogatóba vagy a kádba kevés vizet. Fogjatok 4 dolgot, például egy szivacsot, egy műanyag poharat, egy fém kanalat és egy játékot. Előbb tippeljetek, aztán óvatosan dobjátok be őket, és figyeljétek meg!",
+  "wow": "Egy hatalmas acélhajó azért úszik, mert alakjában sok levegő van. Egy kicsi acélgolyó azért süllyed, mert tömör fém.",
+  "ask": "Melyik dolog lepett meg a legjobban?",
+  "ask7": "Szerinted miért úszik a műanyag pohár, de a kis kő elsüllyed?",
+  "word": "úszik",
+  "wordMeaning": "a víz tetején marad, nem merül le."
+ },
+ "forParent": "Whether an object floats depends on its average density compared with water, so shape and trapped air matter as much as material. Kids often guess wrong with metal spoons versus plastic cups, which makes the prediction step fun.",
+ "model": "claude-haiku-5-5"
+}

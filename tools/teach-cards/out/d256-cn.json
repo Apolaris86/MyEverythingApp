@@ -1,0 +1,30 @@
+{
+ "emoji": "🧮",
+ "en": {
+  "question": "Have you ever seen a abacus? What do you think it is for?",
+  "explain": "An abacus is an old counting tool from China. It has beads on wires in a wooden frame. You slide the beads up and down to count and do sums, and people used it for hundreds of years before calculators.",
+  "tryIt": "Find 10 small things at home, like buttons or dried beans. Line them up in two rows of five. Slide them one by one as you count out loud, then count how many you have altogether.",
+  "wow": "Some people in China can still do very fast sums on an abacus, and it can be quicker than a calculator for certain jobs!",
+  "ask": "Would you like to have a go at counting on an abacus?",
+  "ask7": "Why do you think the beads are kept on wires instead of loose on the table?",
+  "word": "abacus",
+  "wordMeaning": "a counting frame with beads on wires that helps you add and take away."
+ },
+ "hu": {
+  "question": "Láttatok már abakuszt? Szerintetek mire való?",
+  "explain": "Az abakusz egy régi számoló eszköz Kínából. Fa keretben vannak rajta drótokra fűzött golyók. A golyókat fel-le tolva lehet számolni és összeadni, és emberek évszázadokon át használták, mielőtt lettek számológépek.",
+  "tryIt": "Keressetek otthon 10 kis dolgot, például gombokat vagy szárított babot. Rakjátok két sorba, öt-öt darabot. Tolgassátok őket egyenként, közben hangosan számoljatok, aztán nézzétek meg, hányan vagytok összesen.",
+  "wow": "Kínában vannak emberek, akik ma is nagyon gyorsan tudnak számolni abakuszon, és bizonyos feladatoknál gyorsabb, mint a számológép!",
+  "ask": "Szeretnétek kipróbálni, hogyan lehet számolni az abakuszon?",
+  "ask7": "Szerintetek miért fűzték a golyókat drótra, és nem hagyták lazán az asztalon?",
+  "word": "abakusz",
+  "wordMeaning": "számoló keret, amin golyók vannak drótokra fűzve, és ezekkel lehet összeadni meg kivonni."
+ },
+ "forParent": "The suanpan, a Chinese abacus with two upper beads and five lower beads per rod, was used for centuries in trade and is still taught in parts of Asia; mental abacus training is popular with children today.",
+ "zh": {
+  "chars": "算盘",
+  "pinyin": "suànpán",
+  "meaning": "abacus (Chinese counting frame)"
+ },
+ "model": "claude-haiku-5-5"
+}

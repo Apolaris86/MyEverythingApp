@@ -1,0 +1,25 @@
+{
+ "emoji": "🎨",
+ "en": {
+  "question": "Can you draw a pattern that repeats, like the patterns on a quilt or a rug?",
+  "explain": "A pattern is a shape or picture that you repeat again and again. Many countries have folk patterns, which are designs people made by hand for a long time. In Hungary, painted flowers and hearts are a famous folk pattern, and you can make your own version too.",
+  "tryIt": "Take a piece of paper and draw one simple shape, like a flower, a heart or a star. Copy it in a row across the page, then fill the next row. Use one or two colours only, and make each row the same.",
+  "wow": "Hungarian folk painters often painted tulips and roses on wooden furniture and plates, and the flowers were chosen because they meant good luck and joy.",
+  "ask": "Which shape did you choose to repeat, and why?",
+  "ask7": "Why do you think people liked patterns that repeat so much on their homes and clothes?",
+  "word": "pattern",
+  "wordMeaning": "a design where the same shapes or colours happen again and again in an order."
+ },
+ "hu": {
+  "question": "Tudtok-e rajzolni egy ismétlődő mintát, mint a takarókon vagy a szőnyegeken?",
+  "explain": "A minta olyan alak vagy kép, amit újra meg újra ismételsz. Sok országnak vannak népi mintái, vagyis olyan díszítések, amiket az emberek régóta kézzel készítenek. Magyarországon a festett virágok és szívek a híres népi minták, és ti is készíthettek a saját változatotokat.",
+  "tryIt": "Vegyetek egy papírt, és rajzoljatok egy egyszerű alakot, például virágot, szívet vagy csillagot. Másoljátok le egy sorban az egész lapon, aztán töltsétek ki a következő sort is. Csak egy-két színt használjatok, és minden sor legyen ugyanolyan!",
+  "wow": "A magyar népi festők gyakran tulipánokat és rózsákat festettek a fabútorokra és a tányérokra, mert ezeket a virágokat a szerencse és az öröm jelképének tartották.",
+  "ask": "Melyik alakot választottad az ismétléshez, és miért?",
+  "ask7": "Szerinted miért szerették az emberek ennyire az ismétlődő mintákat a házaikon és a ruháikon?",
+  "word": "minta",
+  "wordMeaning": "olyan díszítés, ahol ugyanazok az alakok vagy színek sorban újra és újra előfordulnak."
+ },
+ "forParent": "Hungarian folk painting (matyó and Kalocsa styles) uses tulips, roses and hearts, and many motifs carried symbolic meanings of luck, love and blessing. Keep the activity simple: repeating a motif in rows teaches pattern recognition, which links to early maths.",
+ "model": "claude-haiku-5-5"
+}

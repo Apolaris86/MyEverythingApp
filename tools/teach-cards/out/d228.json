@@ -1,0 +1,25 @@
+{
+ "emoji": "🚌",
+ "en": {
+  "question": "How do kids get to school in different countries?",
+  "explain": "Lots of kids walk, ride bikes or catch buses to school. In some places kids ride on boats, trains or even on the back of a donkey or an elephant. Where you live, the land and the weather help decide how you travel.",
+  "tryIt": "Look out the window or think about your own trip to school. Count how many ways of travel you can name in one minute, like walking, car, bus, scooter or train.",
+  "wow": "In the Netherlands, many kids ride bikes to school, and some cities have special bike lanes that are as wide as roads!",
+  "ask": "How do you get to school, and what is your favourite part of the trip?",
+  "ask7": "Why do you think kids in a very snowy place might travel differently from kids in a hot desert?",
+  "word": "transport",
+  "wordMeaning": "the ways we move from one place to another, like cars, buses, bikes or boats."
+ },
+ "hu": {
+  "question": "Hogyan jutnak el a gyerekek az iskolába különböző országokban?",
+  "explain": "Sok gyerek gyalog megy, biciklizik vagy buszra száll az iskolába. Van, ahol hajóval, vonattal, sőt szamáron vagy elefánton is utaznak. Az, hogy hogyan utaztok ti, attól is függ, hol laktok és milyen az idő.",
+  "tryIt": "Nézzetek ki az ablakon, vagy gondoljatok az iskolai útotokra. Egy perc alatt számoljátok meg, hányféleképpen tudtok utazni, például gyalog, autóval, busszal, rollerrel vagy vonattal.",
+  "wow": "Hollandiában sok gyerek biciklivel megy iskolába, és egyes városokban külön biciklisávok vannak, amelyek majdnem olyan szélesek, mint az utak!",
+  "ask": "Hogyan jutsz el az iskolába, és mi a kedvenc részed az útban?",
+  "ask7": "Szerinted miért utazhatnak másképp a gyerekek a nagyon havas helyeken, mint a forró sivatagban?",
+  "word": "közlekedés",
+  "wordMeaning": "az a mód, ahogyan egyik helyről a másikra jutunk, például autóval, busszal, biciklivel vagy hajóval."
+ },
+ "forParent": "Children's school travel varies widely by climate, distance and infrastructure; in the Netherlands and Denmark cycling is very common, while in parts of Kenya and India children may walk long distances or use boats or animals. In Australia, many children are driven to school, so this is a good chance to talk about other ways.",
+ "model": "claude-haiku-5-5"
+}

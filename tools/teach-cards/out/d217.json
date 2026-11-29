@@ -1,0 +1,25 @@
+{
+ "emoji": "🐾",
+ "en": {
+  "question": "Why is wombat poo shaped like cubes?",
+  "explain": "A wombat's gut is not equally stretchy all the way round. As the poo squeezes through, the squishy parts and firmer parts push it into square corners, like a little cube. Because it is dry and firm, it stays put on a rock instead of rolling away.",
+  "tryIt": "Squash a small ball of play dough into a cube with your hands. Put the cube and a round ball on the table, then tilt the table slightly. Which one rolls away?",
+  "wow": "A wombat can make around 80 to 100 cubes in one night, and it leaves them on rocks and logs to mark its home.",
+  "ask": "Which part of the cube surprised you most?",
+  "ask7": "Why do you think it helps a wombat that its poo doesn't roll away?",
+  "word": "elastic",
+  "wordMeaning": "something that stretches easily and then springs back to its usual shape."
+ },
+ "hu": {
+  "question": "Miért kocka alakú a vombat kakija?",
+  "explain": "A vombat belének a fala nem mindenhol ugyanolyan rugalmas. Ahogy a kaki átpréselődik rajta, a különböző részei sarkos, kocka alakot adnak neki. Mivel szilárd és száraz, a sziklán marad, és nem gurul el.",
+  "tryIt": "Gyúrjatok egy kis gyurmából kockát a kezetekkel. Tegyetek az asztalra egy kockát és egy golyót, aztán picit döntsétek meg az asztalt. Melyik gurul el?",
+  "wow": "A vombat egy éjszaka akár 80-100 kockát is készíthet, és sziklákon meg farönkökön hagyja őket, hogy megjelölje a területét.",
+  "ask": "Melyik része lepett meg legjobban a kockának?",
+  "ask7": "Szerinted miért jó a vombatnak, hogy a kakija nem gurul el?",
+  "word": "rugalmas",
+  "wordMeaning": "olyan dolog, ami könnyen megnyúlik, aztán visszaugrik az eredeti alakjába."
+ },
+ "forParent": "Wombat droppings are cube-shaped because the intestine stretches unevenly and the firm, dry faeces keeps its corners, a mechanism studied by researchers in 2018. Wombats leave the cubes on rocks and logs to mark territory, and the shape stops them rolling away.",
+ "model": "claude-haiku-5-5"
+}

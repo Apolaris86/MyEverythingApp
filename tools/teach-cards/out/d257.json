@@ -1,0 +1,25 @@
+{
+ "emoji": "🏅",
+ "en": {
+  "question": "If you could win a gold medal for one thing, what would it be?",
+  "explain": "At the Olympics, athletes race, jump and throw to show how fast and strong they can be. Medals are shiny prizes that say, well done, you tried your best. Today we will make our own paper medals and hold a tiny Olympics at home.",
+  "tryIt": "Cut a circle from paper using kids' scissors, draw a star on it, and tie a string or ribbon through a hole at the top. Then hold a 3-jump race across the room and give out gold, silver and bronze medals.",
+  "wow": "The first modern Olympic Games were held in Athens, Greece, in 1896, and the winners got a silver medal and an olive branch, not gold. Gold medals today are mostly made of silver with a thin layer of gold on top.",
+  "ask": "Which event was the most fun to win?",
+  "ask7": "Why do you think the Olympics give medals to the people who come second and third, too?",
+  "word": "medal",
+  "wordMeaning": "a flat shiny prize, often on a ribbon, given to show someone did well."
+ },
+ "hu": {
+  "question": "Ha egy aranyérmet nyerhetnél valamiben, mi lenne az?",
+  "explain": "Az olimpián a versenyzők futnak, ugranak és dobnak, hogy megmutassák, milyen gyorsak és erősek tudnak lenni. Az érmek csillogó díjak, amelyek azt mondják: szépen csináltad, a legjobbadat adtad. Ma mi is készítünk papírérmeket, és tartunk egy kis otthoni olimpiát.",
+  "tryIt": "Vágjatok ki egy kört papírból gyerekollóval, rajzoljatok rá egy csillagot, és fűzzetek át rajta egy zsinórt vagy szalagot. Aztán rendezzetek egy háromugrásos versenyt a szobában, és osszatok ki arany-, ezüst- és bronzérmet.",
+  "wow": "Az első újkori olimpiai játékokat 1896-ban rendezték Athénban, Görögországban, és a győztesek ezüstérmet és olajágat kaptak, nem aranyat. A mai aranyérmek nagyrészt ezüstből készülnek, és egy vékony aranyréteg van rajtuk.",
+  "ask": "Melyik versenyt volt a legjobb megnyerni?",
+  "ask7": "Szerinted miért kapnak érmet a második és a harmadik helyezettek is?",
+  "word": "érem",
+  "wordMeaning": "lapos, csillogó díj, általában szalagon, amit azért kap valaki, mert jól teljesített."
+ },
+ "forParent": "The first modern Games in 1896 gave silver medals to winners and bronze to runners-up, and gold medals only became standard in 1912. Today's gold medals must contain at least 92.5% silver and be plated with at least 6 grams of gold.",
+ "model": "claude-haiku-5-5"
+}

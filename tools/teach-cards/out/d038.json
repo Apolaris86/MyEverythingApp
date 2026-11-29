@@ -1,0 +1,25 @@
+{
+ "emoji": "🌧️",
+ "en": {
+  "question": "Where do you think rain comes from?",
+  "explain": "The sun warms up water in rivers, lakes and the sea, and it turns into a gas called water vapour that you can't see. That vapour rises up high, where it is cold, and it turns back into tiny drops that bunch together into clouds. When the drops get heavy enough, they fall down as rain.",
+  "tryIt": "Fill a glass with cold water from the fridge and watch the outside of the glass for a minute. The little drops that appear on the outside came from the air, which is full of invisible water vapour.",
+  "wow": "A single raindrop is very small, but a big fluffy cloud can hold enough water to fill millions of bathtubs.",
+  "ask": "What did you see on the outside of the glass?",
+  "ask7": "Why do you think clouds are often grey and heavy before it rains?",
+  "word": "evaporation",
+  "wordMeaning": "when water heats up and turns into an invisible gas that floats into the air."
+ },
+ "hu": {
+  "question": "Szerintetek honnan jön az eső?",
+  "explain": "A nap felmelegíti a vizet a folyókban, tavakban és a tengerben, és a víz láthatatlan gőzzé alakul. A gőz felszáll magasra, ahol hideg van, és apró cseppekké alakul, amelyek felhőket alkotnak. Amikor a cseppek elég nehézek lesznek, esőként lehullanak.",
+  "tryIt": "Töltsetek egy poharat hideg vízzel a hűtőből, és nézzétek egy percig a pohár külsejét. Az apró cseppek, amik megjelennek rajta, a levegőből származnak, ami tele van láthatatlan vízgőzzel.",
+  "wow": "Egy esőcsepp nagyon kicsi, de egy nagy, bolyhos felhő annyi vizet tud tartani, hogy millió kádat megtöltene.",
+  "ask": "Mit láttatok a pohár külsején?",
+  "ask7": "Szerintetek miért szürkék és nehezek gyakran a felhők, mielőtt esni kezd?",
+  "word": "párolgás",
+  "wordMeaning": "amikor a víz felmelegszik, és láthatatlan gőzzé alakul, ami felszáll a levegőbe."
+ },
+ "forParent": "The water cycle drives rain: solar heating causes evaporation, water vapour cools and condenses around dust particles into cloud droplets, and droplets merge until heavy enough to fall. The glass test shows condensation from moist air, not water leaking through the glass.",
+ "model": "claude-haiku-5-5"
+}

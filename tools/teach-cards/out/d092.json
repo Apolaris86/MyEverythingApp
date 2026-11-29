@@ -1,0 +1,25 @@
+{
+ "emoji": "🥶",
+ "en": {
+  "question": "Why do you think our teeth chatter and our arms get bumpy when we feel cold?",
+  "explain": "Your body wants to stay warm, like a cosy blanket. When you get cold, your muscles jiggle very fast, over and over, without you even trying. All that jiggling makes heat, and the heat warms you up a little.",
+  "tryIt": "Rub your hands together super fast for 10 seconds. Feel how warm they get! Then stop and notice how they cool down again.",
+  "wow": "Shivering can make your body produce a lot of extra heat, and it happens even when you are asleep under the covers if you get chilly.",
+  "ask": "How did your hands feel after rubbing them?",
+  "ask7": "Why do you think your body makes you shiver instead of just letting you feel cold?",
+  "word": "shiver",
+  "wordMeaning": "a quick, little shake of your muscles that helps make your body warmer."
+ },
+ "hu": {
+  "question": "Szerinted miért vacog a fogunk és lesz libabőrös a karunk, amikor fázunk?",
+  "explain": "A testetek szeretne melegen maradni, mint egy puha takaró. Amikor fáztok, az izmaitok nagyon gyorsan, újra és újra remegni kezdenek, akkor is, ha nem akarjátok. Ez a sok remegés hőt csinál, és az egy kicsit felmelegít titeket.",
+  "tryIt": "Dörzsöljétek össze a kezeteket 10 másodpercig nagyon gyorsan. Érezzétek, milyen melegek lettek! Aztán álljatok meg, és figyeljétek meg, hogyan hűlnek le újra.",
+  "wow": "A remegés nagyon sok extra hőt termelhet a testetekben, és akkor is előfordul, ha alszotok a takaró alatt, ha megfáztok.",
+  "ask": "Milyen volt a kezetek, miután összedörzsölted?",
+  "ask7": "Szerinted miért remeg a testünk ahelyett, hogy csak érezné a hideget?",
+  "word": "remegés",
+  "wordMeaning": "az izmok gyors, apró rázkódása, ami segít, hogy melegebb legyen a testünk."
+ },
+ "forParent": "Shivering is an involuntary muscle contraction controlled by the hypothalamus, which generates heat when core temperature drops. It can increase metabolic heat production several-fold, and it occurs during sleep too, though it is often less noticeable.",
+ "model": "claude-haiku-5-5"
+}

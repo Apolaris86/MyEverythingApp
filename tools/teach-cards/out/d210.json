@@ -1,0 +1,25 @@
+{
+ "emoji": "🐙",
+ "en": {
+  "question": "How do you think an octopus hides from a shark when it has no shell?",
+  "explain": "An octopus has special skin with tiny colour cells inside it. These cells can grow bigger or smaller, so the skin can change colour in a blink. Some octopuses can also change the bumps on their skin so they look like rocks or seaweed.",
+  "tryIt": "Stand in front of a mirror and make your face look surprised, then sleepy, then cross. Notice how your face changes just by moving your muscles, then pretend your skin is an octopus and change it again!",
+  "wow": "Octopuses can change colour in less than a second, and they can do it even when they are blind-looking in the dark, because their skin can sense light too.",
+  "ask": "What colour would you turn if you were an octopus on a sandy beach?",
+  "ask7": "Why do you think it helps an octopus to look like the rocks around it?",
+  "word": "camouflage",
+  "wordMeaning": "colours or shapes that help an animal blend in with what is around it so it is hard to see."
+ },
+ "hu": {
+  "question": "Szerinttetek hogyan bújik el a polip a cápa elől, ha nincs héja?",
+  "explain": "A polipnak különleges bőre van, benne apró színes sejtekkel. Ezek a sejtek nagyobbak vagy kisebbek lehetnek, ezért a bőr egy pillanat alatt színt vált. Egyes polipok a bőrükön lévő kis kiemelkedéseket is át tudják alakítani, így úgy néznek ki, mint a kövek vagy a algák.",
+  "tryIt": "Álljatok a tükör elé, és csináljatok először meglepett, aztán álmos, aztán mérges arcot. Figyeljétek meg, hogy az arcotok csak az izmok mozgatásától változik. Most képzeljétek el, hogy a bőrötök polip bőr, és próbáljátok meg újra!",
+  "wow": "A polipok kevesebb mint egy másodperc alatt képesek színt váltani, és a sötétben is érzékelik a fényt a bőrükkel.",
+  "ask": "Milyen színű lennél, ha polip lennél egy homokos tengerparton?",
+  "ask7": "Szerinttetek miért segít a polipnak, ha úgy néz ki, mint a körülötte lévő kövek?",
+  "word": "álcázás",
+  "wordMeaning": "olyan színek vagy formák, amelyek segítenek az állatnak beleolvadni a környezetébe, így nehéz észrevenni."
+ },
+ "forParent": "Octopuses use chromatophores, muscle-controlled pigment sacs, plus iridophores and papillae to change colour and texture, and many species are colour-blind yet still match backgrounds. Their skin also has light-sensitive opsins, which is why the wow fact is accurate.",
+ "model": "claude-haiku-5-5"
+}

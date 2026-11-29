@@ -1,0 +1,25 @@
+{
+ "emoji": "🦵",
+ "en": {
+  "question": "Have you ever had sore legs at night, even when you didn't do anything tiring?",
+  "explain": "Growing pains are aches in your legs, usually in the calves, thighs or behind the knees. They often happen in the evening or at night. Doctors aren't completely sure what causes them, but they are not harmful and they go away by morning.",
+  "tryIt": "Gently squeeze your calf muscle with your hand and say 'ouch, little ouch!' Then wiggle your toes and stretch your legs up to the ceiling like a starfish.",
+  "wow": "Growing pains are very common in children, and most kids who get them have no damage to their bones or muscles at all.",
+  "ask": "Where in your body would you feel a growing pain?",
+  "ask7": "Why do you think a good stretch or a warm bath might help sore legs feel better?",
+  "word": "muscle",
+  "wordMeaning": "the stretchy parts inside your body that help you move your arms and legs."
+ },
+ "hu": {
+  "question": "Volt már olyan, hogy éjjel fájt a lábatok, pedig nem csináltatok semmi fárasztót?",
+  "explain": "A növekedési fájdalom olyan láb fájdalom, ami általában a vádliban, a combban vagy a térdhajlatban jelentkezik. Gyakran este vagy éjjel jön. Az orvosok nem tudják pontosan, mi okozza, de nem ártalmas, és reggelre általában elmúlik.",
+  "tryIt": "Finoman nyomjátok meg a vádlitokat a kezetekkel, és mondjátok: 'Au, kicsi au!' Utána mozgassátok a lábujjaitokat, és nyújtózkodjatok fel a plafonig, mint egy csillag.",
+  "wow": "A növekedési fájdalom nagyon gyakori gyerekeknél, és a legtöbb gyereknek a csontjaiban és izmaiban semmi baj nincs.",
+  "ask": "A tested melyik részén éreznéd a növekedési fájdalmat?",
+  "ask7": "Szerinted miért segíthet egy jó nyújtózkodás vagy egy meleg fürdő, ha fáj a lábad?",
+  "word": "izom",
+  "wordMeaning": "a testetek belsejében lévő nyúlékony részek, amelyek segítenek mozogni a karjainkkal és lábainkkal."
+ },
+ "forParent": "Growing pains are common in children aged about 3 to 12, usually felt in both legs in the evening, and they are not linked to bone growth or damage. Persistent, one-sided, swollen or joint pain, or pain during the day, should be checked by a doctor.",
+ "model": "claude-haiku-5-5"
+}

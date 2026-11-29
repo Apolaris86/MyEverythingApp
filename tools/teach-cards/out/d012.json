@@ -1,0 +1,25 @@
+{
+ "emoji": "✈️",
+ "en": {
+  "question": "Why does a paper aeroplane stay up in the air instead of falling straight down?",
+  "explain": "When your plane moves forward, the air pushes up on its wings. That push is called lift. If the plane is folded nicely and throws smoothly, the lift is strong enough to keep it floating along for a while before gravity pulls it down.",
+  "tryIt": "Make a simple paper plane with kids' scissors or just folds: fold a sheet in half lengthways, then fold the top corners into the middle, then fold the wings down. Throw it gently, then throw it again with the nose pointing a little up and see which flies longer.",
+  "wow": "Paper planes can fly for more than 20 seconds, and in 2012 a team in Japan flew a paper plane for over 27 seconds indoors, with the record set by a plane called Suzumi-Kan with an enormous hall of help. A plane made from paper can fly farther than you think!",
+  "ask": "Which plane flew the furthest, and how did you throw it?",
+  "ask7": "Why do you think a plane flies better when its wings are flat and even?",
+  "word": "lift",
+  "wordMeaning": "the push of the air that holds a plane up in the sky."
+ },
+ "hu": {
+  "question": "Miért marad a papírrepülő a levegőben ahelyett, hogy egyenesen leesne?",
+  "explain": "Amikor a repülő előre mozog, a levegő felfelé nyomja a szárnyait. Ezt a felfelé tartó erőt hívjuk emelőerőnek. Ha szépen hajtogatjátok a repülőt, és simán dobjátok, az emelőerő elég erős ahhoz, hogy egy ideig lebegjen, mielőtt a gravitáció lehúzza.",
+  "tryIt": "Hajtsatok egy egyszerű papírrepülőt gyerek ollóval vagy csak hajtogatással: hajtsátok félbe a lapot hosszában, majd a felső sarkokat hajtsátok a közepéhez, végül a szárnyakat hajtsátok lefelé. Dobjátok óvatosan, aztán dobjátok úgy, hogy az orra kicsit felfelé nézzen, és nézzétek meg, melyik repül tovább!",
+  "wow": "A papírrepülők akár több mint 20 másodpercig is repülhetnek. 2012-ben egy japán csapat zárt térben több mint 27 másodpercig repült egy papírrepülővel.",
+  "ask": "Melyik repülő ment a legmesszebb, és hogyan dobtátok?",
+  "ask7": "Szerinted miért repül jobban a repülő, ha a szárnyai soknak és egyenletesnek tűnnek?",
+  "word": "emelőerő",
+  "wordMeaning": "a levegő felfelé tartó nyomása, ami a repülőt a magasban tartja."
+ },
+ "forParent": "The Japanese indoor record for a paper plane is often reported around 27 to 29 seconds, so the wow fact is approximate; the lift explanation is accurate for a simple glider. Keep the Hungarian \"emelőerő\" as the everyday equivalent of lift.",
+ "model": "claude-haiku-5-5"
+}

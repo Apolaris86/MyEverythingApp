@@ -1,0 +1,25 @@
+{
+ "emoji": "🕯️",
+ "en": {
+  "question": "Do you know what Advent is, and how people count down to Christmas?",
+  "explain": "Advent is the weeks before Christmas. In Hungary, families make a wreath of green branches and put four candles on it. Each Sunday of Advent, they light one more candle, so the light grows as Christmas gets closer.",
+  "tryIt": "Make a simple paper wreath: cut a circle from paper with kids' scissors, then stick on four paper candles. Each day, colour in one candle or point to one and count how many are left.",
+  "wow": "In Hungary, the candles on an Advent wreath are often bought from the shop, but many families still make their own wreath with fresh pine or fir branches, just like the ones that grow in Europe's cold forests.",
+  "ask": "How many candles would you light on the first Sunday?",
+  "ask7": "Why do you think families count down to Christmas with candles instead of just waiting?",
+  "word": "adventi koszorú",
+  "wordMeaning": "a round wreath of green branches with four candles, lit one by one before Christmas."
+ },
+ "hu": {
+  "question": "Tudjátok, mi az advent, és hogyan számolnak vissza a családok karácsonyig?",
+  "explain": "Az advent a karácsony előtti néhány hét. Magyarországon sok család zöld ágakból koszorút köt, és négy gyertyát tesz rá. Adventi vasárnaponként mindig eggyel több gyertyát gyújtanak meg, így a fény egyre erősebb lesz, ahogy közeledik a karácsony.",
+  "tryIt": "Készítsetek egy egyszerű papírkoszorút: a gyerekollóval vágjatok ki egy kört papírból, majd ragasszatok rá négy papírgyertyát. Minden nap színezzetek ki egyet, vagy mutassatok egyre, és számoljátok meg, hány maradt.",
+  "wow": "Magyarországon sokan a boltból veszik az adventi gyertyákat, de sok család még ma is saját koszorút köt friss fenyőágakból, ahogy azok Európa hideg erdeiben nőnek.",
+  "ask": "Hány gyertyát gyújtanátok meg az első vasárnapon?",
+  "ask7": "Szerinted miért számolnak a családok gyertyákkal a karácsonyig, és nem csak várnak?",
+  "word": "adventi koszorú",
+  "wordMeaning": "zöld ágakból font kerek koszorú négy gyertyával, amelyeket karácsony előtt egyesével gyújtanak meg."
+ },
+ "forParent": "Advent (from Latin adventus, arrival) begins four Sundays before Christmas, and the Hungarian wreath with its candles is a Catholic and Protestant tradition, with the candles lit one more each Sunday. In Australia it's summer, so the wreath's evergreen branches make a nice contrast with the heat.",
+ "model": "claude-haiku-5-5"
+}

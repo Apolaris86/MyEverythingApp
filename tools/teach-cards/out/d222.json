@@ -1,0 +1,25 @@
+{
+ "emoji": "🎨",
+ "en": {
+  "question": "Can you make a picture using only dots?",
+  "explain": "A dot painting is made of lots of tiny dots of paint instead of long lines. Your eye joins the dots together, so a bunch of dots can look like a flower, a fish or even a kangaroo. Cotton buds are perfect for dotting because the soft tip makes a neat round mark.",
+  "tryIt": "Get a few cotton buds, some paint or watercolours and a sheet of paper. Dip the tip in paint and press it lightly on the paper to make dots. Try making a dot sun, a dot tree or a dot kangaroo, and stop when it looks finished.",
+  "wow": "Some famous Aboriginal Australian artists paint with dots, and their dot art tells stories about country, animals and families. Many of these works are in galleries all over the world.",
+  "ask": "Which dot picture did you like making best?",
+  "ask7": "Why do you think the dots look like a whole picture when you step back from them?",
+  "word": "dot painting",
+  "wordMeaning": "a picture made by putting lots of small dots of colour close together."
+ },
+ "hu": {
+  "question": "Meg tudtok-e csinálni egy képet csak pöttyökből?",
+  "explain": "A pöttyfestés apró, kerek festékpöttyökből áll, nem hosszú vonalakból. A szemetek összekapcsolja a pöttyöket, így egy csomó pötty virágnak, halnak vagy akár kengurunak is kinézhet. A fültisztító pálcika hegye szép, kerek pöttyöt hagy, ezért tökéletes erre.",
+  "tryIt": "Vegyetek elő pár fültisztító pálcikát, festéket vagy akvarellt és egy papírlapot. Mártsátok a pálcika hegyét a festékbe, és óvatosan nyomjátok a papírra, így lesznek a pöttyök. Próbáljatok pöttyös napot, fát vagy kengurut rajzolni, és akkor hagyjátok abba, amikor kész van.",
+  "wow": "Néhány híres ausztrál őslakos művész pöttyökkel fest, és a pöttyös műveik a földről, az állatokról és a családokról mesélnek. Sok ilyen mű galériákban van szerte a világon.",
+  "ask": "Melyik pöttyös képet szeretted a legjobban csinálni?",
+  "ask7": "Szerinted miért látszik egész képnek, amikor hátrébb lépsz a pöttyöktől?",
+  "word": "pöttyfestés",
+  "wordMeaning": "olyan kép, amelyet sok kis, egymáshoz közeli színes pöttyből raktak ki."
+ },
+ "forParent": "Aboriginal dot painting developed in the 1971 Papunya Tula art movement, where artists used dots and symbols to share stories, and it is respectful to name the artists and their country when talking about it. Cotton buds give controlled, uniform dots, and the eye blends nearby dots into shapes, a principle used in pointillism too.",
+ "model": "claude-haiku-5-5"
+}

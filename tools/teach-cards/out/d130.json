@@ -1,0 +1,25 @@
+{
+ "emoji": "🥢",
+ "en": {
+  "question": "Why do some people eat with chopsticks instead of forks?",
+  "explain": "Chopsticks are two thin sticks that you hold in one hand. People in China, Japan and Korea have used them for thousands of years, because long ago they cooked food in small pieces so it was easy to pick up with sticks. Lots of families still eat this way every day, just like we use forks.",
+  "tryIt": "Grab two pencils or two kids' chopsticks and try picking up cereal pieces, grapes or pom-poms from a bowl. Which one is hardest to catch? Try a second time and see if it gets easier.",
+  "wow": "Chopsticks have been used in China for more than 3,000 years, and some of the oldest ones were found in old graves!",
+  "ask": "Which food was the trickiest to pick up?",
+  "ask7": "Why do you think people who cut their food into small pieces first might need fewer tools to eat?",
+  "word": "chopsticks",
+  "wordMeaning": "two thin sticks held together in one hand to pick up food."
+ },
+ "hu": {
+  "question": "Miért esznek egyesek evőpálcikával villa helyett?",
+  "explain": "Az evőpálcika két vékony pálca, amit az egyik kézben tartunk. Kínában, Japánban és Koreában évezredek óta használják, mert régen az ételt kis darabokra vágták, és ezeket könnyű volt pálcikával megfogni. Sok család ma is így eszik minden nap, ahogy mi villát használunk.",
+  "tryIt": "Fogjatok két ceruzát vagy két gyerek evőpálcikát, és próbáljatok meg pelyhet, szőlőszemet vagy pompomot felvenni egy tálból. Melyiket volt a legnehezebb megfogni? Próbáljátok meg másodszor is, és nézzétek meg, könnyebb-e!",
+  "wow": "Kínában több mint 3000 éve használnak evőpálcikát, és a legrégebbi példányok közül néhányat régi sírokban találtak!",
+  "ask": "Melyik étel volt a legnehezebb felvenni?",
+  "ask7": "Szerinted miért kell kevesebb eszköz, ha az ételt előre kis darabokra vágják?",
+  "word": "evőpálcika",
+  "wordMeaning": "két vékony pálca, amit egy kézben tartva veszünk fel vele az ételt."
+ },
+ "forParent": "Chopsticks date back over 3,000 years in China, with some of the oldest examples found in Shang-era tombs, and they spread across East Asia. Food was cut into bite-sized pieces in the kitchen, which made chopsticks practical and let families share dishes from one table.",
+ "model": "claude-haiku-5-5"
+}

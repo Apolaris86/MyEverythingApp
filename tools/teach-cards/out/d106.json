@@ -1,0 +1,25 @@
+{
+ "emoji": "🫠",
+ "en": {
+  "question": "Why do we get goosebumps when we feel cold or scared?",
+  "explain": "Tiny hairs on your skin stand up when you feel cold, scared or excited. Each hair sits in a little tube, and a tiny muscle pulls it upright. Animals with fur do this too, to make their fur fluffy and keep warm.",
+  "tryIt": "Hold one arm out and blow gently on it, or rub it with a cool hand. Look closely at the little bumps that pop up on your skin. Count how many you can see!",
+  "wow": "Humans have about five million hairs on their body, and most are so tiny and fine that we hardly notice them. Goosebumps are a leftover from when our furry ancestors fluffed up to stay warm.",
+  "ask": "Where did you get your goosebumps today?",
+  "ask7": "Why do you think a cat's fur stands up when it gets a fright?",
+  "word": "goosebumps",
+  "wordMeaning": "the little bumps that pop up on your skin when your tiny body hairs stand up."
+ },
+ "hu": {
+  "question": "Miért kapunk libabőrt, amikor fázunk vagy megijedünk?",
+  "explain": "A bőrünkön lévő apró szőrszálak felállnak, amikor fázunk, megijedünk vagy izgatottak vagyunk. Minden szőrszál egy kis hüvelyben ül, és egy pici izom felhúzza. A szőrös állatok is így csinálják, hogy a szőrük borzas legyen, és melegen tartsa őket.",
+  "tryIt": "Nyújtsátok ki az egyik karotokat, és finoman fújjatok rá, vagy dörzsöljétek hideg kézzel. Nézzétek meg közelről a kis dudorokat, amik a bőrötökön megjelennek. Számoljátok meg, hányat láttok!",
+  "wow": "Az embernek körülbelül ötmillió szőrszála van a testén, és a legtöbb olyan finom és apró, hogy alig vesszük észre. A libabőr a régi őseink maradványa, akik borzas szőrrel melegedtek.",
+  "ask": "Hol kaptatok ma libabőrt?",
+  "ask7": "Szerinted miért borzolódik fel a macska szőre, ha megijed?",
+  "word": "libabőr",
+  "wordMeaning": "az apró dudorok a bőrön, amikor a kis szőrszálak felállnak."
+ },
+ "forParent": "Goosebumps (piloerection) are triggered by the sympathetic nervous system via tiny arrector pili muscles, a reflex inherited from fur-covered ancestors. In humans it mainly serves as a weak, vestigial warming response.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🏯",
+ "en": {
+  "question": "Have you ever heard of a super long wall that goes over mountains in China?",
+  "explain": "The Great Wall of China is a very, very long wall built a long, long time ago to help protect people from enemies. It was built using stone, brick and earth, and it winds over hills and mountains. Lots of different groups of people built parts of it over many hundreds of years.",
+  "tryIt": "Make a wall out of blocks, books or cushions on the floor. Make it wiggle up and down like a mountain path, then take turns walking along the top of it very carefully, one foot in front of the other.",
+  "wow": "The Great Wall is so long that its pieces add up to more than 20,000 kilometres, though no one has measured every single bit exactly. Parts of it are still standing today!",
+  "ask": "Would you like to walk along a wall that goes over mountains?",
+  "ask7": "Why do you think people needed a wall to keep others out a long time ago?",
+  "word": "wall",
+  "wordMeaning": "a tall, strong barrier that stands up and keeps things in or out."
+ },
+ "hu": {
+  "question": "Hallottatok már arról a hatalmas, hosszú falról, ami Kínában hegyeken át húzódik?",
+  "explain": "A Kínai Nagy Fal egy nagyon-nagyon hosszú fal, amelyet régen építettek, hogy segítsen védeni az embereket az ellenségektől. Kőből, téglából és földből rakták, és dombokon, hegyeken kanyarog keresztül. Sok-sok száz éven át többféle nép építette a különböző részeit.",
+  "tryIt": "Építsetek falat a padlón kockákból, könyvekből vagy párnákból. Hullámzóan tegyétek, mint egy hegyi ösvény, aztán váltogatva óvatosan sétáljatok a tetején, egyik láb a másik elé.",
+  "wow": "A Nagy Fal olyan hosszú, hogy darabjai együtt több mint 20 000 kilométert tesznek ki, bár senki sem mérte ki pontosan minden egyes részét. Egyes részei a mai napig állnak!",
+  "ask": "Szeretnétek egy hegyeken átvezető falon sétálni?",
+  "ask7": "Szerintetek miért volt szükség régen falra, hogy mások ne jöhessenek be?",
+  "word": "fal",
+  "wordMeaning": "magas, erős akadály, ami kint tartja vagy bent tartja a dolgokat."
+ },
+ "forParent": "The Great Wall is not one continuous wall but many sections built by different dynasties, mainly Ming (1368-1644), over more than 2,000 years; total length is often quoted at about 21,000 km including all branches, though figures vary by survey.",
+ "zh": {
+  "chars": "长城",
+  "pinyin": "Chángchéng",
+  "meaning": "Great Wall (literally: long wall)"
+ },
+ "model": "claude-haiku-5-5"
+}

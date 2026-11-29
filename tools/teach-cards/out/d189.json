@@ -1,0 +1,25 @@
+{
+ "emoji": "🐧",
+ "en": {
+  "question": "How do you think penguins keep warm when it's freezing and windy in Antarctica?",
+  "explain": "Penguins have lots of short, tight feathers that trap warm air close to their bodies, like a cozy jacket. Under their skin they also have a thick layer of fat, called blubber, that keeps the heat in. Many penguins also huddle together in a big group, so they share their warmth.",
+  "tryIt": "Wrap a teddy bear or a small toy in a scarf or a tea towel, and wrap another toy in nothing. Put your hands on each one after a minute. Which one feels warmer, and why?",
+  "wow": "Emperor penguins huddle in crowds of thousands in Antarctica, and the birds on the outside take turns moving to the warm middle.",
+  "ask": "Would you rather wear a thick jacket or be in a big cuddle pile to stay warm?",
+  "ask7": "Why do you think the penguins on the outside of the huddle keep swapping places with the ones in the middle?",
+  "word": "huddle",
+  "wordMeaning": "when a group of animals or people squeeze close together to stay warm."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan melegszenek a pingvinek, amikor fagyos és szeles az Antarktiszon?",
+  "explain": "A pingvineknek sok rövid, szorosan álló tollú van, ami meleg levegőt zár a testük köré, mint egy puha kabát. A bőrük alatt vastag zsírréteg van, amit szalonnának hívnak, és ez megtartja a meleget. Sok pingvin nagy csoportban összebújik, így megosztják egymással a melegüket.",
+  "tryIt": "Csavarjatok egy plüssmacit vagy kis játékot sálba vagy konyharuhába, egy másik játékot pedig hagyjatok csupaszon. Egy perc múlva tapintsátok meg mindkettőt. Melyik lesz melegebb, és szerintetek miért?",
+  "wow": "A császárpingvinek több ezres tömegben bújnak össze az Antarktiszon, és a szélen állók sorban cserélnek a meleg közepére.",
+  "ask": "Inkább vastag kabátot vennél fel, vagy inkább bebújnál a nagy összebújós csoportba, hogy meleg legyen?",
+  "ask7": "Szerinted miért cserélgetnek helyet a pingvinek a csoport szélén és közepén?",
+  "word": "összebújik",
+  "wordMeaning": "amikor sok állat vagy ember szorosan egymás mellé húzódik, hogy melegen maradjon."
+ },
+ "forParent": "Emperor penguins huddle in Antarctic winter, rotating positions so no bird stays on the cold edge too long, and their dense feathers and subcutaneous fat provide insulation. Note that the Australian winter is when Antarctic winter is also at its peak, a nice link for Melbourne or Tasmania kids.",
+ "model": "claude-haiku-5-5"
+}

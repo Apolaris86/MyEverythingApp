@@ -1,0 +1,25 @@
+{
+ "emoji": "🦌",
+ "en": {
+  "question": "Do reindeer really live where it snows?",
+  "explain": "Yes! Reindeer live in the very cold northern parts of the world, where there is lots of snow and ice. Their thick coat is hollow inside, like a tiny straw full of air, so it keeps them warm like a cosy blanket. Their wide hooves spread out like snowshoes, so they don't sink into the snow.",
+  "tryIt": "Stand on one foot, then spread your toes and fingers as wide as you can, like a reindeer's hoof. Now put a scarf or a tea towel on your shoulders and notice how it keeps you warm. Which one feels more like a reindeer?",
+  "wow": "Female reindeer grow antlers too, which is unusual, because in most deer only the males have them.",
+  "ask": "What would you do first if you woke up in a snowy forest?",
+  "ask7": "Why do you think a reindeer needs hooves that spread out wide?",
+  "word": "hollow",
+  "wordMeaning": "empty on the inside, like a straw."
+ },
+ "hu": {
+  "question": "Tényleg ott élnek a rénszarvasok, ahol havazik?",
+  "explain": "Igen! A rénszarvasok a világ nagyon hideg, északi részein élnek, ahol sok a hó és a jég. Szőrük belül üreges, mint egy apró szívószál tele levegővel, ezért olyan meleg, mint egy puha takaró. A széles patáik szétterülnek, mint a hókarikák, így nem süllyednek bele a hóba.",
+  "tryIt": "Álljatok egy lábon, aztán terpesszétek szét az ujjaitokat, mint a rénszarvas patái. Most tegyetek egy kendőt vagy konyharuhát a vállatokra, és figyeljétek meg, hogy melegít. Melyik érzés hasonlít jobban a rénszarvasra?",
+  "wow": "A tehén rénszarvasok is növesztenek agancsot, ami szokatlan, mert a legtöbb szarvasnál csak a bikának van.",
+  "ask": "Mit csinálnátok először, ha egy havas erdőben ébrednétek?",
+  "ask7": "Szerintetek miért kell a rénszarvasnak ilyen szélesre terülő pata?",
+  "word": "üreges",
+  "wordMeaning": "belül üres, mint egy szívószál."
+ },
+ "forParent": "Reindeer (caribou in North America) are native to Arctic and subarctic regions of Eurasia and North America, living in tundra and boreal forest. Their hollow hair gives excellent insulation, and in most deer species only males grow antlers, while female reindeer also do.",
+ "model": "claude-haiku-5-5"
+}

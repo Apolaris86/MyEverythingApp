@@ -1,0 +1,25 @@
+{
+ "emoji": "🤧",
+ "en": {
+  "question": "Why do we cough and sneeze?",
+  "explain": "Your nose and throat have tiny hairs and sticky goo that catch dust, germs and tiny bits of stuff we breathe in. When something tickles or bothers them, your body pushes it out fast. A sneeze blows air out of your nose, and a cough blows air out of your mouth.",
+  "tryIt": "Take a tissue and gently tickle the inside of your nose with a soft feather or the end of the tissue. Notice how your nose wants to scrunch up, then say 'achoo' together!",
+  "wow": "A sneeze can shoot out air at over 150 kilometres an hour, which is faster than a car on a highway. Covering your sneeze with your elbow stops the spread of germs.",
+  "ask": "What made you want to sneeze today?",
+  "ask7": "Why do you think your body makes you cough when you have a tickle in your throat, instead of just waiting?",
+  "word": "germs",
+  "wordMeaning": "tiny living things, too small to see, that can make us feel poorly."
+ },
+ "hu": {
+  "question": "Miért köhögünk és tüsszentünk?",
+  "explain": "Az orrunkban és a torkunkban apró szőrszálak és ragacsos nyák van, ami felfogja a port, a kórokozókat és a levegővel belélegzett apró dolgokat. Ha valami csiklandozza vagy zavarja, a testünk gyorsan kilöki. A tüsszentéskor levegő tör ki az orrunkon, a köhögéskor a szánkon.",
+  "tryIt": "Vegyetek egy papírzsebkendőt, és óvatosan csiklandozzátok meg az orrotokat egy puha tollal vagy a zsebkendő sarkával. Figyeljétek meg, hogyan húzódik össze az orrotok, aztán mondjátok együtt: hapci!",
+  "wow": "Egy tüsszentés levegője akár 150 kilométer/órás sebességgel is kilöködhet, ami gyorsabb, mint egy autó az autópályán. Ha a könyökötökbe tüsszentetek, megakadályozzátok a kórokozók terjedését.",
+  "ask": "Mi miatt volt most kedved tüsszenteni?",
+  "ask7": "Szerinted miért köhögünk, ha a torkunkban csiklandozást érzünk, ahelyett, hogy csak várnánk?",
+  "word": "kórokozók",
+  "wordMeaning": "apró élőlények, amelyek túl kicsik ahhoz, hogy lássuk, de megbetegíthetnek minket."
+ },
+ "forParent": "Coughs and sneezes are reflexes that clear irritants and microbes from the airways, with sneezes sent out through the nose and coughs through the mouth. Sneeze speeds are often quoted around 150 km/h for adults, and covering with the elbow is the advice from Australian health authorities.",
+ "model": "claude-haiku-5-5"
+}

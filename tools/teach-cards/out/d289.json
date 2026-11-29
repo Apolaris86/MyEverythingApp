@@ -1,0 +1,25 @@
+{
+ "emoji": "🚢",
+ "en": {
+  "question": "How do you think a submarine knows when to go up and when to go down?",
+  "explain": "A submarine has big tanks inside its body. When the tanks fill with water, the submarine gets heavier and sinks. When the tanks are filled with air instead, it gets lighter and floats up.",
+  "tryIt": "Fill a bowl or sink with water. Place an empty plastic cup upside down so it floats, then press it under and let go. Notice how it wants to pop back up, just like a submarine's air makes it rise.",
+  "wow": "Some submarines can stay under the sea for months without coming up, because they make their own air and clean water on board.",
+  "ask": "Would you like to be inside a submarine? Why or why not?",
+  "ask7": "Why do you think a submarine needs to be heavier to sink, but lighter to float up?",
+  "word": "submerge",
+  "wordMeaning": "to go under the water."
+ },
+ "hu": {
+  "question": "Szerintetek honnan tudja a tengeralattjáró, hogy mikor kell lemerülnie és mikor felúsznia?",
+  "explain": "A tengeralattjárónak belül nagy tartályai vannak. Ha a tartályok vízzel telnek meg, a tengeralattjáró nehezebb lesz és lesüllyed. Ha levegővel telnek meg, könnyebb lesz és feljebb úszik.",
+  "tryIt": "Töltsetek vizet egy tálba vagy a mosogatóba. Tegyetek egy üres műanyag poharat fordítva a vízre, aztán nyomjátok a víz alá, majd engedjétek el. Figyeljétek meg, hogy mindig vissza akar pattanni fel, ahogy a tengeralattjáró levegője is felemeli.",
+  "wow": "Egyes tengeralattjárók hónapokig maradhatnak a víz alatt, mert a fedélzeten maguk állítanak elő levegőt és tisztítanak vizet.",
+  "ask": "Szeretnétek egy tengeralattjáróban lenni? Miért igen vagy miért nem?",
+  "ask7": "Szerintetek miért kell a tengeralattjárónak nehezebbnek lennie, hogy lemerüljön, de könnyebbnek, hogy felemelkedjen?",
+  "word": "merül",
+  "wordMeaning": "víz alá megy."
+ },
+ "forParent": "Submarines change their buoyancy by flooding or emptying ballast tanks, and they use pumps and control surfaces (diving planes) to steer depth. Modern nuclear submarines can stay submerged for months because they produce oxygen by electrolysis and scrub CO2 from the air.",
+ "model": "claude-haiku-5-5"
+}

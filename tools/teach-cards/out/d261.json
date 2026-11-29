@@ -1,0 +1,25 @@
+{
+ "emoji": "🎸",
+ "en": {
+  "question": "How does a guitar make music when you pluck a string?",
+  "explain": "When you pluck a guitar string, it wiggles back and forth very fast. These wiggles push the air around it, and the air carries them to your ears. Your ears hear the wiggles as sound, and the thicker or tighter the string, the higher or lower the note.",
+  "tryIt": "Find a rubber band and stretch it over an empty box or tissue box. Pluck it, then stretch it tighter and pluck again. Did the sound change?",
+  "wow": "A guitar string can wiggle more than 400 times in just one second when it plays a high note!",
+  "ask": "Which string sounded the highest when you plucked it?",
+  "ask7": "Why do you think a tighter string makes a higher sound?",
+  "word": "vibrate",
+  "wordMeaning": "to move quickly back and forth, like a wiggle that makes sound."
+ },
+ "hu": {
+  "question": "Hogyan szólal meg a gitár, amikor pengetitek a húrját?",
+  "explain": "Amikor megpendítetek egy gitárhúrt, az nagyon gyorsan oda-vissza rezeg. Ezek a rezgések megmozgatják a körülötte lévő levegőt, és a levegő eljuttatja őket a fületekig. A fületek a rezgéseket hangként hallja, és minél feszesebb vagy vékonyabb a húr, annál magasabb a hang.",
+  "tryIt": "Keressetek egy gumigyűrűt, és feszítsétek ki egy üres dobozra vagy papírdobozra. Pengessétek meg, aztán húzzátok jobban meg, és pengessétek újra. Változott a hang?",
+  "wow": "Egy gitárhúr magas hangnál egyetlen másodperc alatt több mint 400-szor is rezeghet!",
+  "ask": "Melyik húr szólt a legmagasabban, amikor megpendítetted?",
+  "ask7": "Szerinted miért lesz magasabb a hang, ha a húr feszesebb?",
+  "word": "rezeg",
+  "wordMeaning": "gyorsan oda-vissza mozog, és ettől hang keletkezik."
+ },
+ "forParent": "Guitar strings vibrate at a frequency set by length, tension and mass; the open A string vibrates at 440 Hz and high E at about 330 Hz, so tighter strings give higher pitches. The body of the guitar amplifies the vibration by moving air through the sound hole.",
+ "model": "claude-haiku-5-5"
+}

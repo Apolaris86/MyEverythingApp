@@ -1,0 +1,25 @@
+{
+ "emoji": "📏",
+ "en": {
+  "question": "How tall do you think you will be when you grow up?",
+  "explain": "Your bones are long and they grow bit by bit, mostly while you sleep. Your height depends a lot on your family, like how tall Mum and Dad are, and on eating well and getting lots of sleep. Most kids grow a few centimetres every year until their teens.",
+  "tryIt": "Stand with your back against the wall and have someone mark your height with a pencil or sticky note. Stand up tall, then measure again tomorrow. Did it change, or is it the same?",
+  "wow": "You were about 50 centimetres long when you were born, but you grew so fast that you are now much taller! Your spine is actually a bit longer in the morning than at night, because it gets squished a little when you stand all day.",
+  "ask": "Where did you put your height mark on the wall?",
+  "ask7": "Why do you think grown-ups stop getting taller, but your feet might keep growing a bit longer?",
+  "word": "height",
+  "wordMeaning": "how tall something is, from the bottom to the top."
+ },
+ "hu": {
+  "question": "Szerinted milyen magas leszel, amikor felnősz?",
+  "explain": "A csontjaid hosszúak, és apránként nőnek, főleg alvás közben. Hogy milyen magas leszel, az sokat függ a családodtól, például attól, milyen magas anyu és apu, meg attól, hogy jót eszel és elég alszol. A legtöbb gyerek minden évben pár centit nő, amíg tini nem lesz.",
+  "tryIt": "Álljatok neki a falnak, és valaki jelölje meg a magasságotokat ceruzával vagy egy ragasztós cetlivel. Álljatok egyenesen, aztán holnap mérjétek meg újra. Változott, vagy ugyanannyi?",
+  "wow": "Amikor megszülettél, körülbelül 50 centi hosszú voltál, de olyan gyorsan nőttél, hogy most sokkal magasabb vagy! A gerinced reggel valamivel hosszabb, mint este, mert egész nap állva a nyomás kicsit összenyomja.",
+  "ask": "Hová tetted a magasságod jelét a falon?",
+  "ask7": "Szerinted miért nem nőnek tovább a felnőttek, miközben a lábuk talán még egy kicsit tovább nőhet?",
+  "word": "magasság",
+  "wordMeaning": "az, hogy mennyire magas valami, alulról a tetejéig."
+ },
+ "forParent": "Adult height is roughly 60-80 percent genetic, with nutrition, sleep and health also mattering, and growth plates in the long bones close in the late teens. Spinal length changes by about 1 cm across the day due to disc hydration, which is a nice, true surprise for kids.",
+ "model": "claude-haiku-5-5"
+}

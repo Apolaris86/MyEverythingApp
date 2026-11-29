@@ -1,0 +1,25 @@
+{
+ "emoji": "🌀",
+ "en": {
+  "question": "Why do we feel dizzy when we spin around and around?",
+  "explain": "Inside your ears there are tiny tubes filled with fluid, and they tell your brain when you move. When you spin, the fluid keeps swirling for a little while after you stop. Your brain gets mixed messages, so the room seems to keep spinning.",
+  "tryIt": "Stand up tall, turn around slowly 5 times with your arms out, then stop and look at one spot on the wall. Notice how the room wobbles, then ask a grown-up to watch your eyes while you stare at a fixed point.",
+  "wow": "Your inner ear has three tiny loops called semicircular canals, and each one notices spinning in a different direction. Astronauts and gymnasts train their bodies so they feel less dizzy.",
+  "ask": "Did the room look like it was still moving after you stopped?",
+  "ask7": "Why do you think looking at one spot helps your body feel steady again?",
+  "word": "dizzy",
+  "wordMeaning": "when your head feels wobbly and the room seems to spin, even when you are standing still."
+ },
+ "hu": {
+  "question": "Miért szédülünk meg, ha sokat forgunk körbe-körbe?",
+  "explain": "A fülünkben vannak apró csövek, tele folyadékkal, és ezek mondják meg az agyunknak, hogy mozgunk. Amikor forogtok, a folyadék még egy kicsit kavarog, miután megálltok. Az agyatok összezavarodik, ezért úgy tűnik, mintha a szoba is forogna.",
+  "tryIt": "Álljatok egyenesen, és forogjatok lassan 5-ször, karral oldalra nyújtva. Aztán álljatok meg, és nézzetek egy pontot a falon. Figyeljétek meg, hogyan imbolyog a szoba, majd kérjétek meg anyukát vagy apukát, hogy nézze meg a szemeteket, miközben egy pontot bámultok.",
+  "wow": "A belső fülünkben három apró ív van, és mindegyik más irányú forgást érzékel. Az űrhajósok és a tornászok úgy gyakorolnak, hogy kevésbé szédüljenek meg.",
+  "ask": "Úgy látszott, mintha a szoba még mozogna, miután megálltatok?",
+  "ask7": "Szerinted miért segít, ha egy pontra nézünk, hogy a testünk újra stabil legyen?",
+  "word": "szédül",
+  "wordMeaning": "az a érzés, amikor a fejünk ingadozik, és úgy tűnik, mintha a szoba forogna, pedig állunk."
+ },
+ "forParent": "Dizziness after spinning comes from fluid in the semicircular canals of the inner ear continuing to move after rotation stops, creating a mismatch with vision. Fixing your gaze on a stationary point helps the brain reconcile the signals and settle the sensation.",
+ "model": "claude-haiku-5-5"
+}

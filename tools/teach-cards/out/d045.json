@@ -1,0 +1,25 @@
+{
+ "emoji": "🌊",
+ "en": {
+  "question": "Why do you think there are waves in the sea?",
+  "explain": "Waves are mostly made by wind blowing across the top of the water. The wind pushes the water up into little bumps, and the bumps travel along. The water itself mostly goes up and down in a circle, it doesn't travel all the way to the beach.",
+  "tryIt": "Fill a bowl or the bathtub with water. Blow gently across the top with a straw or your mouth and watch the little ripples. Then try a bigger blow and see how the waves change.",
+  "wow": "Some ocean waves can be taller than a house, and in a big storm they can travel thousands of kilometres across the sea before they reach a beach.",
+  "ask": "Did the water move to the other side of the bowl, or did the bumps move?",
+  "ask7": "Why do you think the waves at the beach get bigger when the wind is strong?",
+  "word": "ripple",
+  "wordMeaning": "a small wave that moves across the top of water, like when you blow on a bath."
+ },
+ "hu": {
+  "question": "Szerintetek miért vannak hullámok a tengerben?",
+  "explain": "A hullámokat többnyire a szél keltti, amikor átfúj a víz felszínén. A szél apró dudorokat tol a vízre, és ezek a dudorok továbbmennek. A víz maga többnyire fel-le mozog, körbe-körbe, nem utazik el egészen a partig.",
+  "tryIt": "Töltsetek egy tálba vizet, vagy használjátok a fürdőkádat. Fújjatok finoman egy szalmán át a víz felszínére, és nézzétek a kis hullámokat. Aztán fújjatok erősebben, és figyeljétek meg, hogyan változnak.",
+  "wow": "Egyes óceáni hullámok magasabbak lehetnek, mint egy ház, és nagy viharban több ezer kilométert utaznak a tengeren, mielőtt elérnék a partot.",
+  "ask": "A víz átment a tál másik oldalára, vagy a dudorok mentek át?",
+  "ask7": "Szerintetek miért lesznek nagyobbak a hullámok a strandon, ha erősen fúj a szél?",
+  "word": "hullám",
+  "wordMeaning": "a víz felszínén terjedő mozgás, ami dudorokként halad előre."
+ },
+ "forParent": "Most waves are wind-driven: wind transfers energy to the surface, and water particles move in roughly circular orbits, so energy travels while the water mostly stays in place. Wave height depends on wind speed, duration and fetch, and the largest ocean waves are typically storm-generated swells that can cross whole ocean basins.",
+ "model": "claude-haiku-5-5"
+}

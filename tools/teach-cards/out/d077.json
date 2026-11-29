@@ -1,0 +1,25 @@
+{
+ "emoji": "🦓",
+ "en": {
+  "question": "Why do zebras have stripes?",
+  "explain": "Scientists have a few ideas. One big idea is that stripes can confuse biting flies, like horseflies, which find zebras harder to land on. Stripes may also help zebras hide in a herd, because all the stripes look a little bit the same from far away.",
+  "tryIt": "Look at your stripy socks or a striped towel. Now close one eye and try to find one stripe on it, as fast as you can. Was it hard to pick out just one?",
+  "wow": "Every zebra has its own stripe pattern, like a fingerprint, and no two zebras have exactly the same stripes!",
+  "ask": "If you were a zebra, what would you want your stripes to do?",
+  "ask7": "Why do you think a zebra's stripes might help when a lot of zebras stand close together?",
+  "word": "camouflage",
+  "wordMeaning": "colours or patterns that help an animal blend in with what is around it."
+ },
+ "hu": {
+  "question": "Miért vannak csíkjai a zebráknak?",
+  "explain": "A tudósoknak több elméletük is van. Az egyik nagy ötlet az, hogy a csíkok összezavarják a szúnyogokhoz hasonló, csípő legyeket, például a lovaslegyeket, mert nehezebben tudnak rászállni a zebrára. A csíkok azt is segíthetik, hogy a csorda egyben maradjon, mert távolról a csíkok kicsit mind egyformának látszanak.",
+  "tryIt": "Nézzetek meg egy csíkos zoknit vagy egy csíkos törölközőt. Csukjátok be az egyik szemeteket, és próbáljatok meg gyorsan egyetlen csíkot megtalálni rajta. Nehéz volt egy csíkot kiválasztani?",
+  "wow": "Minden zebrának egyedi csíkmintázata van, mint az ujjlenyomat, és két zebrának sincs teljesen ugyanolyan csíkja!",
+  "ask": "Ha zebra lennél, mire használnád a csíkjaidat?",
+  "ask7": "Szerinted miért segíthetnek a csíkok, amikor sok zebra áll szorosan egymás mellett?",
+  "word": "álcázás",
+  "wordMeaning": "olyan szín vagy minta, ami segít az állatnak beleolvadni a környezetébe."
+ },
+ "forParent": "The leading hypotheses are fly deterrence (stripes reduce landing and biting by horseflies, supported by experiments with striped models) and social or predator confusion; the cause is still debated, and each zebra's stripe pattern is unique.",
+ "model": "claude-haiku-5-5"
+}

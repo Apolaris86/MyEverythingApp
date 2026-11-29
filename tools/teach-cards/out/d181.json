@@ -1,0 +1,25 @@
+{
+ "emoji": "😊",
+ "en": {
+  "question": "What do you think makes our bodies feel happy inside?",
+  "explain": "Your brain has tiny helpers called chemicals that carry happy messages around your body. Things like hugs, laughing with friends, playing outside and helping someone can make these messages zoom around. That's why a good hug can make your whole tummy feel warm.",
+  "tryIt": "Make a big smile, then hold it for 10 seconds. Now do a silly wiggle with your hands and feel your face relax. Did your mood change even a little?",
+  "wow": "Scientists have found that laughing with other people makes our brains release feel-good chemicals, so sharing a joke can really lift your mood.",
+  "ask": "What is one thing that always makes you smile?",
+  "ask7": "Why do you think being kind to someone can make you feel happy too?",
+  "word": "cheerful",
+  "wordMeaning": "feeling happy and bright inside, and showing it with a smile."
+ },
+ "hu": {
+  "question": "Szerinted mitől érzi magát jól a testünk belülről?",
+  "explain": "Az agyatokban vannak apró segítők, úgynevezett vegyi anyagok, amelyek boldog üzeneteket visznek szerte a testetekben. Ilyen dolgok, mint az ölelés, a barátokkal való nevetés, a játék a szabadban vagy egy másiknak való segítés, és ezek az üzenetek gyorsan száguldanak. Ezért lehet, hogy egy jó öleléstől melegség önti el a hasatokat.",
+  "tryIt": "Csináljatok nagy mosolyt, és tartsátok 10 másodpercig. Most csináljatok egy vicces rázkódást a kezetekkel, és figyeljétek, hogy az arcotok ellazul-e. Változott a hangulatotok akár csak egy kicsit?",
+  "wow": "A kutatók kimutatták, hogy ha más emberekkel együtt nevetünk, az agyunk jó érzést keltő vegyi anyagokat termel, ezért egy vicc megjavíthatja a kedvünket.",
+  "ask": "Mi az a dolog, ami mindig mosolyra fakaszt?",
+  "ask7": "Szerinted miért lehet az, hogy ha valakivel kedves vagy, te magad is boldognak érzed magad?",
+  "word": "vidám",
+  "wordMeaning": "olyan érzés, amikor belül jól érzed magad, és ez a mosolyodon is látszik."
+ },
+ "forParent": "Happiness involves brain chemicals such as dopamine, oxytocin and endorphins, which are released during play, laughter, touch and kindness. Research on laughter and social bonding supports the idea that shared positive moments boost mood, though feelings vary and the card keeps this simple.",
+ "model": "claude-haiku-5-5"
+}

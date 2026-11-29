@@ -1,0 +1,25 @@
+{
+ "emoji": "🎀",
+ "en": {
+  "question": "Do you know which three colours are on the Hungarian flag?",
+  "explain": "A kokárda is a little rosette made of ribbon, like a fancy bow with loops. Hungarians wear them on their coats on special days, and the colours are red, white and green, just like the flag. Our national day is 15 March, so we can make one together.",
+  "tryIt": "Cut three paper strips about as long as your hand, one red, one white, one green. Fold each strip into loops like a bow, then stack them on top of each other and fasten the middle with a little tape. Pin it on your jumper!",
+  "wow": "In Hungary, people have worn kokárdas for almost 200 years, since the revolution of 1848. Today they wear them on 15 March to remember that special day.",
+  "ask": "Which colour did you put on the top?",
+  "ask7": "Why do you think people wear something in their country's colours on a special day?",
+  "word": "kokárda",
+  "wordMeaning": "a round bunch of ribbons, folded like a flower, that people wear as a badge."
+ },
+ "hu": {
+  "question": "Tudjátok, milyen három szín van a magyar zászlón?",
+  "explain": "A kokárda egy kis szalagrózsa, mint egy díszes masni, sok hurkokkal. A magyarok ilyet tűznek a kabátjukra ünnepeken, és a színei ugyanazok, mint a zászlónké: piros, fehér és zöld. Március 15. a nemzeti ünnepünk, ezért most mi is készítünk egyet.",
+  "tryIt": "Vágjatok ki három papírcsíkot, amelyek kb. akkora, mint a kezetek: egy pirosat, egy fehéret és egy zöldet. Hajtsátok őket masnihoz hasonló hurkokra, majd tegyétek egymásra, és a közepét ragasszátok össze egy kis ragasztószalaggal. Tűzzétek fel a pulcsitokra!",
+  "wow": "Magyarországon közel 200 éve, 1848 óta viselnek kokárdát. Március 15-én ma is ezzel emlékeznek meg arról a különleges napról.",
+  "ask": "Melyik szín került a tetejére?",
+  "ask7": "Szerintetek miért viselnek az emberek egy ünnepen az országuk színeit?",
+  "word": "kokárda",
+  "wordMeaning": "szalagokból készült, virágra hasonlító jelvény, amit ruhára tűznek."
+ },
+ "forParent": "Hungary's national day on 15 March commemorates the 1848 revolution, and the kokárda (cockade) in red, white and green, the flag colours, has been worn as a patriotic badge since then. Making a simple paper version is a gentle, hands-on way to talk about it with children.",
+ "model": "claude-haiku-5-5"
+}

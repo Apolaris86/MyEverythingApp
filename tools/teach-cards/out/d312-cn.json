@@ -1,0 +1,30 @@
+{
+ "emoji": "🏔️",
+ "en": {
+  "question": "Have you ever been on a walk up a hill, and what did you see at the top?",
+  "explain": "The Double Ninth Festival is a Chinese holiday on the ninth day of the ninth month of the Chinese calendar. Nine is a lucky number, and two nines make a double lucky day. Families walk up hills together, eat special cakes, and show their love and respect for grandparents.",
+  "tryIt": "Find a small hill, a slope or a few steps with a grown-up nearby. Walk up slowly, count your steps, then look back and see how far you can see.",
+  "wow": "People have celebrated this festival for more than 2,000 years, and in 1989 China made it a special day to honour older people.",
+  "ask": "What was the best thing you saw from the top?",
+  "ask7": "Why do you think people chose a high place to think about and celebrate the older people in their family?",
+  "word": "chrysanthemum",
+  "wordMeaning": "a bright flower that blooms in autumn, and people like to give it to older family members on this day.\"}, \"hu\":{\"question\":\"Ti is mentetek már fel dombra, és mit láttatok fentről?\",\"explain\":\"A Kettős Kilences Ünnep egy kínai ünnep a kínai naptár kilencedik hónapjának kilencedik napján. A kilenc szerencsés szám, a két kilenc pedig dupla szerencse. A családok együtt sétálnak fel dombra, különleges süteményt esznek, és megmutatják, mennyire szeretik és tisztelik a nagyszülőket.\",\"tryIt\":\"Keressetek egy kis dombot, lejtőt vagy pár lépcsőfokot felnőtt kíséretében. Menjetek fel lassan, számoljátok a lépéseket, majd nézzetek vissza, és figyeljétek meg, meddig láttok el.\",\"wow\":\"Az embereke már több mint 2000 éve ünneplik ezt az ünnepet, és Kínában 1989-ben az idősek napjává tették.\",\"ask\":\"Mi volt a legszebb, amit fentről láttatok?\",\"ask7\":\"Szerintetek miért pont magas helyen gondolnak az emberek az idős családtagjaikra ezen a napon?\",\"word\":\"krizantém\",\"wordMeaning\":\"szép, színes őszi virág, amit ezen a napon sokan a nagyszülőknek adnak.\"},\"forParent\":\"Chongyang is on the ninth day of the ninth lunar month and dates back to ancient times, when people climbed high places and carried dogwood sprigs to ward off misfortune. In 1989 China designated it as Seniors' Day, so it now also honours older people; the date falls in October or early November on the Gregorian calendar.\",\"zh\":{\"chars\":\"重阳节\",\"pinyin\":\"Chóngyáng Jié\",\"meaning\":\"Double Ninth Festival (Double Yang Festival)\"}}"
+ },
+ "hu": {
+  "question": "x",
+  "explain": "x",
+  "tryIt": "x",
+  "wow": "x",
+  "ask": "x",
+  "ask7": "x",
+  "word": "x",
+  "wordMeaning": "x"
+ },
+ "forParent": "x",
+ "zh": {
+  "chars": "x",
+  "pinyin": "x",
+  "meaning": "x"
+ },
+ "model": "claude-haiku-5-5"
+}

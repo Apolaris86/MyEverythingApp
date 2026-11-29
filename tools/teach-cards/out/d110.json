@@ -1,0 +1,25 @@
+{
+ "emoji": "🫘",
+ "en": {
+  "question": "What does a bean need to grow into a plant?",
+  "explain": "A bean seed is like a tiny baby plant asleep inside a hard coat. When it gets water and warmth, it wakes up, drinks the water, and its root pushes down while a shoot pushes up. It needs light later to make its leaves green and strong.",
+  "tryIt": "Place a dry bean between a wet paper towel and the clear side of a jar, then tape it near a window. Draw what you see today, then check again in three days.",
+  "wow": "Some bean seeds can stay alive in the soil for many years and still sprout when conditions are right.",
+  "ask": "What do you think your bean will look like in three days?",
+  "ask7": "Why do you think the root grows down and the shoot grows up?",
+  "word": "sprout",
+  "wordMeaning": "when a seed wakes up and starts to grow into a plant."
+ },
+ "hu": {
+  "question": "Mire van szüksége a babnak ahhoz, hogy növény legyen belőle?",
+  "explain": "A babszem olyan, mint egy apró kisbaba növény, ami egy kemény héjban alszik. Ha vizet és meleget kap, felébred, megissza a vizet, a gyökere lefelé nő, a szára pedig felfelé. Később fényre is szüksége lesz, hogy zöld és erős levelei legyenek.",
+  "tryIt": "Tegyetek egy száraz babszemet egy nedves papírtörlő és egy befőttesüveg üveges fala közé, majd ragasszátok fel egy ablak közelébe. Rajzoljátok le, most hogy néz ki, aztán három nap múlva nézzétek meg újra.",
+  "wow": "Egyes babmagok évekig életben maradhatnak a földben, és ha jók a feltételek, még ilyenkor is kicsírázhatnak.",
+  "ask": "Szerinted három nap múlva hogy fog kinézni a babod?",
+  "ask7": "Szerinted miért nő a gyökér lefelé, a szár pedig felfelé?",
+  "word": "csírázik",
+  "wordMeaning": "amikor a mag felébred, és növénnyé kezd nőni."
+ },
+ "forParent": "Beans sprout within 3 to 7 days on damp paper at room temperature; the root (radicle) emerges first, geotropism sends it down, and the shoot turns toward light. Use untreated dried beans, since some commercial seeds are coated with fungicide.",
+ "model": "claude-haiku-5-5"
+}

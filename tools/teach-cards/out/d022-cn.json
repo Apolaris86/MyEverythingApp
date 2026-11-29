@@ -1,0 +1,30 @@
+{
+ "emoji": "🥟",
+ "en": {
+  "question": "Why do many Chinese families eat sweet rice balls called tangyuan around 21 to 22 December?",
+  "explain": "This day is called Dongzhi, the winter solstice. It is the turning point of the year, when the days start to get longer again. Families gather together and eat tangyuan, soft chewy rice balls in a warm sweet soup, because the word for reunion sounds a lot like the word for these round balls.",
+  "tryIt": "Find 4 small balls of playdough or scrunched-up scrap paper. Pretend they are tangyuan and share them out, one for each person in the room. Count together as you hand them out.",
+  "wow": "Today is the longest day of the year in Australia! In China, on this same day, the days start getting longer again.",
+  "ask": "Would you like to eat tangyuan with us?",
+  "ask7": "Why do you think a family might want to eat round food together on a special day?",
+  "word": "reunion",
+  "wordMeaning": "when people who have been apart come together again, like a big family dinner."
+ },
+ "hu": {
+  "question": "Miért esznek a kínai családok december környékén édes rizsgombócot, úgynevezett tangyuant?",
+  "explain": "Ezt a napot Dongzhinak hívják, ez a téli napforduló. Ilyenkor az év egyik fordulópontja van, és a nappalok újra hosszabbodni kezdenek. A családok összegyűlnek, és tangyuant esznek, puha, rágós rizsgombócot meleg, édes levesben. Azért, mert a „találkozás” szó hangzása nagyon hasonlít a gombócok nevéhez.",
+  "tryIt": "Keressetek 4 kis gyurmagombócot vagy összegyűrt papírgombócot. Tegyetek úgy, mintha tangyuan lennének, és osszátok szét mindenkinek egyet. Közben számoljatok együtt!",
+  "wow": "Ma Ausztráliában lesz az év leghosszabb napja! Kínában ugyanezen a napon kezdenek újra hosszabbodni a nappalok.",
+  "ask": "Ti is szeretnétek velünk tangyuant enni?",
+  "ask7": "Szerintetek miért jó, ha egy különleges napon mindenki együtt eszik valamit?",
+  "word": "találkozás",
+  "wordMeaning": "amikor azok, akik sokáig távol voltak egymástól, újra együtt lehetnek, például egy nagy családi vacsorán."
+ },
+ "forParent": "Dongzhi (the winter solstice) falls around 21 to 22 December and marks the shortest night in the Northern Hemisphere; in Australia it is the longest day. Tangyuan are eaten because their Mandarin name, tuanyuan (团圆), means reunion, and southern families often serve them in sweet soup, while northern families traditionally eat dumplings.",
+ "zh": {
+  "chars": "汤圆",
+  "pinyin": "tāngyuán",
+  "meaning": "sweet glutinous rice balls, eaten at Dongzhi"
+ },
+ "model": "claude-haiku-5-5"
+}

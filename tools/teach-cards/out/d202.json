@@ -1,0 +1,25 @@
+{
+ "emoji": "🌬️",
+ "en": {
+  "question": "What helps you calm down when you feel cross or worried?",
+  "explain": "When our body feels big feelings, our heart can beat fast and our tummy can feel wobbly. Slow breathing tells your body it is safe, so your heart slows down too. Hugging a teddy, listening to music or going for a walk can help as well.",
+  "tryIt": "Put one hand on your tummy. Breathe in slowly through your nose while counting to 3, then breathe out slowly through your mouth while counting to 3. Do it 3 times and notice how your tummy rises and falls.",
+  "wow": "Your heart can speed up or slow down based on your breathing, and you can change that just by choosing how fast you breathe.",
+  "ask": "What is one thing that makes you feel happy and calm?",
+  "ask7": "Why do you think a hug or a snuggle can make a worried feeling smaller?",
+  "word": "calm",
+  "wordMeaning": "feeling quiet, relaxed and peaceful inside, even when something was bothering you before."
+ },
+ "hu": {
+  "question": "Mi segít nektek megnyugodni, amikor mérgesek vagytok vagy aggódtok?",
+  "explain": "Amikor nagy érzések vannak bennünk, a szívünk gyorsabban ver, és a hasunk is furcsán érezheti magát. A lassú légzés azt mondja a testünknek, hogy minden rendben van, ezért a szívünk is lassul. Egy plüssmaci ölelése, a zene hallgatása vagy egy séta is segíthet.",
+  "tryIt": "Tegyétek a kezeteket a hasatokra. Lassan szívjátok be a levegőt az orron át, miközben háromig számoltok, majd lassan fújjátok ki a szájon át, szintén háromig számolva. Csináljátok meg háromszor, és figyeljétek meg, hogyan emelkedik és süllyed a hasatok.",
+  "wow": "A szívverésünk a légzéstől függően gyorsulhat vagy lassulhat, és ezt te magad is irányíthatod azzal, hogy milyen gyorsan lélegzel.",
+  "ask": "Mi az a dolog, ami boldoggá és nyugodttá tesz?",
+  "ask7": "Szerinted miért segít egy ölelés, hogy a szomorú vagy aggódó érzés kisebb legyen?",
+  "word": "megnyugszik",
+  "wordMeaning": "csendesebb, lazább lesz bent belül, akkor is, ha valami korábban zavarta."
+ },
+ "forParent": "Slow breathing with a longer exhale activates the parasympathetic nervous system and lowers heart rate, which is a useful, evidence-based calming tool for children. Keep the exercise short and playful, and remember that big feelings are normal and worth talking about.",
+ "model": "claude-haiku-5-5"
+}

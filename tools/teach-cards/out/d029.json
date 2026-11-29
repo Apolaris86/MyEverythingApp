@@ -1,0 +1,25 @@
+{
+ "emoji": "💧",
+ "en": {
+  "question": "Why do you think our bodies need water every day?",
+  "explain": "Our bodies are mostly water, like a big bag full of water. Water helps us move food around, keeps our blood flowing, and cools us down when we get hot. When we run, play or sweat, we lose some water, so we need to drink more to fill it back up.",
+  "tryIt": "Hold your hand flat and look at the skin on the back of it. Pinch it gently, let go, and watch how fast it goes back flat. Now drink a little water and try again. Does your skin look different?",
+  "wow": "Your body is about 60 percent water, and your brain is even more, about 75 percent! That's why a drink can help you think clearly.",
+  "ask": "What is your favourite drink when you are thirsty?",
+  "ask7": "Why do you think you feel tired or grumpy after playing hard on a hot summer day without a drink?",
+  "word": "hydrated",
+  "wordMeaning": "having enough water in your body to feel good and work well."
+ },
+ "hu": {
+  "question": "Szerinted miért kell a testünknek minden nap víz?",
+  "explain": "A testünk nagyrészt vízből áll, mint egy nagy zacskó tele vízzel. A víz segít elmozgatni az ételt, és folyamatosan áramoltatja a vért. Ha melegünk van, lehűt minket. Amikor futtok, játszotok vagy izzadtok, víz távozik belőletek, ezért többet kell innotok, hogy újra megteljen.",
+  "tryIt": "Tegyétek kinyújtott kézetek hátát felfelé, és csípjétek meg finoman a bőrt, majd engedjétek el. Nézzétek, milyen gyorsan simul vissza! Most igyatok egy kis vizet, és próbáljátok meg újra. Más lett a bőr?",
+  "wow": "A testetek körülbelül 60 százalékban víz, az agyatok pedig még ennél is több, körülbelül 75 százalékban. Ezért segít egy pohár víz, hogy tisztábban gondolkodjatok.",
+  "ask": "Mit iszol szívesen, amikor szomjas vagy?",
+  "ask7": "Szerinted miért vagy fáradt vagy morcos, ha forró nyári napon sokat játszol, és nem iszol?",
+  "word": "hidratált",
+  "wordMeaning": "olyan állapot, amikor elég víz van a testünkben ahhoz, hogy jól érezzük magunkat és jól működjünk."
+ },
+ "forParent": "The body is roughly 60 percent water, and the brain is about 75 percent water. Mild dehydration can affect mood, concentration and headaches in children, so offering water regularly, especially in the Australian summer heat, is a good habit.",
+ "model": "claude-haiku-5-5"
+}

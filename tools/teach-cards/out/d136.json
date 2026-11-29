@@ -1,0 +1,25 @@
+{
+ "emoji": "🌌",
+ "en": {
+  "question": "Have you ever looked up at the night sky and seen a faint, milky band of stars?",
+  "explain": "The Milky Way is our home galaxy. A galaxy is a huge group of stars held together by gravity, and our Sun is one of the stars in it. From inside the galaxy, we see its stars as a soft, cloudy band across the sky.",
+  "tryIt": "Dim the lights, step outside (or stand by a window) and look up for one minute. Count how many stars you can see, then guess how many more are hiding.",
+  "wow": "The Milky Way has more than 100 billion stars, and our Sun takes about 230 million years to travel once around the centre of it.",
+  "ask": "What do you think a star looks like when you are really close to it?",
+  "ask7": "Why do you think we can see the Milky Way as a band instead of single stars when we look one way across the sky?",
+  "word": "galaxy",
+  "wordMeaning": "a huge group of stars, gas and dust that float together in space."
+ },
+ "hu": {
+  "question": "Láttatok már éjszaka az égen egy halvány, tejszerű csíkot csillagokkal?",
+  "explain": "A Tejút a mi galaxisunk, vagyis a csillagok hatalmas csoportja, amelyet a gravitáció tart össze. A Nap is ebben a galaxisban van, egyike a csillagoknak. Belülről nézve a csillagok halvány, felhős csíknak látszanak az égen.",
+  "tryIt": "Oltsátok le a villanyt, menjetek ki egy percre (vagy álljatok az ablakhoz), és nézzetek fel az égre. Számoljátok meg, hány csillagot láttok, aztán tippeljetek, hány van még elrejtve!",
+  "wow": "A Tejútban több mint 100 milliárd csillag van, a Napunknak pedig körülbelül 230 millió évbe telik, hogy egyszer megkerülje a közepét.",
+  "ask": "Szerinted milyen lenne a csillag, ha nagyon közel mehetnénk hozzá?",
+  "ask7": "Szerinted miért látjuk a Tejutat csíknak, és nem egyenként külön csillagoknak, ha egy irányba nézünk az égen?",
+  "word": "galaxis",
+  "wordMeaning": "csillagok, gáz és por hatalmas csoportja, amely együtt lebeg az űrben."
+ },
+ "forParent": "The Milky Way is a barred spiral galaxy of roughly 100 to 400 billion stars; we see it as a band because we are inside its flat disc, and the Sun orbits the galactic centre roughly every 230 million years. In Australia's southern skies the galactic core is best seen in winter evenings, and the Southern Cross and the Magellanic Clouds are nearby.",
+ "model": "claude-haiku-5-5"
+}

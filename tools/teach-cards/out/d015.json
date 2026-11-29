@@ -1,0 +1,25 @@
+{
+ "emoji": "🧴",
+ "en": {
+  "question": "Why do we need sunscreen when we play outside in summer?",
+  "explain": "The sun sends out invisible rays called UV rays. They can get through to your skin and make it burn, like a sunburn that feels hot and red. Sunscreen is a cream that sits on your skin and helps block those rays, so your skin stays safe.",
+  "tryIt": "Put one hand on the table in a sunny spot and cover half of it with a book for one minute. Then look at the two halves. Do you see a difference in the shade and the light?",
+  "wow": "Your skin can notice sunlight, and it makes a special colour called melanin to help protect you. That's why some people get darker skin in the sun, and it's your body's own little shield.",
+  "ask": "Where do you put sunscreen on your body?",
+  "ask7": "Why do you think we should wear a hat and sunnies too, not just sunscreen?",
+  "word": "sunscreen",
+  "wordMeaning": "a cream you rub on your skin to help protect it from the sun's rays."
+ },
+ "hu": {
+  "question": "Miért kell napvédő krém, amikor nyáron kint játszunk?",
+  "explain": "A nap láthatatlan UV-sugarakat küld. Ezek átjutnak a bőrötökre, és leégést okozhatnak, ami forró és piros lesz. A napvédő krém a bőr felszínén marad, és segít kiszűrni ezeket a sugarakat, így a bőrötök biztonságban van.",
+  "tryIt": "Tegyétek a kezeteket az asztalra egy napos helyen, és takarjátok le az egyik felét egy könyvvel egy percre. Utána nézzétek meg a két felet. Látjátok a különbséget a fényben és az árnyékban?",
+  "wow": "A bőrötök képes érzékelni a napfényt, és a melanin nevű barna festékanyagot termeli, hogy megvédje magát. Ezért barnul a bőr a napon, és ez a test saját kis pajzsa.",
+  "ask": "Hol kened fel a napvédő krémet a testeden?",
+  "ask7": "Szerinted miért jó kalapot és napszemüveget is viselni, nem csak krémet kenni?",
+  "word": "napvédő krém",
+  "wordMeaning": "krém, amit a bőrre kenünk, hogy megvédje a nap sugaraitól."
+ },
+ "forParent": "UV radiation causes sunburn and long-term skin damage, and melanin is the skin's natural pigment that offers some protection. In Australia, SunSmart advice is to use SPF 50+ broad-spectrum sunscreen, reapply every two hours, and combine it with hats, shade and sunglasses.",
+ "model": "claude-haiku-5-5"
+}

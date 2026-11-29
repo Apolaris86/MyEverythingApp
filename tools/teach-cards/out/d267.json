@@ -1,0 +1,25 @@
+{
+ "emoji": "🏃",
+ "en": {
+  "question": "Why do your legs feel tired after you run really fast?",
+  "explain": "When you run, your muscles work very hard and need lots of energy. They use oxygen, which you breathe in, and sugar from the food you ate. When they work faster than your breathing and heart can keep up with, they get tired and you need to slow down and breathe hard to catch up.",
+  "tryIt": "Stand up and jump on the spot 10 times, then sit down. Put your hand on your chest or neck and feel your heart beating faster. Now count how many breaths you take in one minute.",
+  "wow": "Your heart beats about 100,000 times in a day, and it works harder when you run, pumping blood to your muscles.",
+  "ask": "How do you feel right now after jumping?",
+  "ask7": "Why do you think your breathing gets faster when you run?",
+  "word": "muscles",
+  "wordMeaning": "the stretchy parts inside your body that help you move."
+ },
+ "hu": {
+  "question": "Miért fáradtok el a lábatok, amikor nagyon gyorsan futtok?",
+  "explain": "Futás közben az izmaitok nagyon keményen dolgoznak, és sok energiára van szükségük. Oxigént használnak, amit belélegeztek, meg cukrot a kajából, amit ettetek. Ha az izmok gyorsabban dolgoznak, mint ahogy a légzés és a szív utol tudja érni, elfáradnak, és lassítanotok kell, hogy újra be tudjátok szedni a levegőt.",
+  "tryIt": "Ugorjatok helyben 10-szer, aztán üljetek le. Tegyétek a kezeteket a mellkasotokra, és érezzétek, hogy a szívetek gyorsabban ver. Most számoljátok meg, hányszor lélegeztek egy perc alatt.",
+  "wow": "A szívetek egy nap alatt körülbelül százezerszer dobban meg, és futás közben még többet dolgozik, mert vért pumpál az izmokhoz.",
+  "ask": "Hogy érzitek magatokat most, az ugrálás után?",
+  "ask7": "Szerinted miért lesz gyorsabb a légzésetek, amikor futtok?",
+  "word": "izmok",
+  "wordMeaning": "a testetek belsejében lévő rugalmas részek, amelyek segítenek mozogni."
+ },
+ "forParent": "Muscles burn sugar and oxygen to make movement; when demand outpaces breathing and circulation, lactic acid and CO2 build up and fatigue sets in. Heart rate and breathing rise during exercise to deliver more oxygen, and a resting heart beats roughly 100,000 times a day.",
+ "model": "claude-haiku-5-5"
+}

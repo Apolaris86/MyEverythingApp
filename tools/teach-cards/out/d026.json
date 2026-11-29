@@ -1,0 +1,25 @@
+{
+ "emoji": "❄️",
+ "en": {
+  "question": "Can you guess how a paper snowflake gets its pretty patterns, even though it's hot outside today?",
+  "explain": "Real snowflakes are made of tiny ice crystals with six sides. We can make a paper snowflake by folding paper and cutting shapes out of it. When we open it up, the cuts make a pattern that repeats, just like a real snowflake.",
+  "tryIt": "Fold a square piece of paper in half, then in half again, then once more into a triangle. Use kids' scissors to snip a few small shapes along the folded edges, then unfold it and see your snowflake!",
+  "wow": "No two real snowflakes are exactly the same, because each one grows in its own little path through the air.",
+  "ask": "What shape did you cut out first?",
+  "ask7": "Why do you think a snowflake has six sides instead of five or seven?",
+  "word": "pattern",
+  "wordMeaning": "a shape or design that repeats again and again."
+ },
+ "hu": {
+  "question": "Tudjátok, hogyan lesz szép mintája egy papírhópelyhnek, pedig ma kint meleg van?",
+  "explain": "Az igazi hópelyhek apró jégkristályokból állnak, és hat oldaluk van. Mi papírból is csinálhatunk hópelyhet: összehajtjuk a papírt, és kivágunk belőle alakzatokat. Amikor kinyitjuk, a vágások ismétlődő mintát rajzolnak ki, ahogy az igazi hópelyheknél is.",
+  "tryIt": "Hajtsatok össze egy négyzet alakú papírt félbe, aztán megint félbe, végül egy háromszöggé. Gyerekollóval vágjatok ki néhány kis formát a hajtott szélek mentén, majd nyissátok ki, és nézzétek meg a hópelyhet!",
+  "wow": "Egyetlen két igazi hópehely sincs teljesen egyforma, mert mindegyik a levegőn át a saját útját járja.",
+  "ask": "Milyen alakot vágtál ki először?",
+  "ask7": "Szerinted miért van a hópelyheknek hat ágú szerkezetük, és nem öt vagy hét?",
+  "word": "minta",
+  "wordMeaning": "olyan alak vagy díszítés, ami újra meg újra ismétlődik."
+ },
+ "forParent": "Real snowflakes have six-fold symmetry because water molecules bond into hexagonal ice crystals, and each flake's branches grow under slightly different conditions, so no two are identical. Folding paper into six sections (or three folds into a triangle, which gives six-fold mirror symmetry) recreates that pattern.",
+ "model": "claude-haiku-5-5"
+}

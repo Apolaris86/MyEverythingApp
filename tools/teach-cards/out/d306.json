@@ -1,0 +1,25 @@
+{
+ "emoji": "🪁",
+ "en": {
+  "question": "How do you think a kite stays up in the sky, even though it's heavier than a feather?",
+  "explain": "A kite flies because the wind pushes up under it, like a hand under a tray. The string holds it so it stays in the air. The tail helps it stay steady and not spin around.",
+  "tryIt": "Make a simple paper kite with a folded paper triangle, a straw spine and a bit of ribbon tail, using kids' scissors and tape. Then hold it up high in the breeze, or run with it outside, and watch it lift.",
+  "wow": "The first kites were flown in China thousands of years ago, and people used them to send messages and measure the wind.",
+  "ask": "What colour would you paint your kite?",
+  "ask7": "Why do you think a kite needs a tail to fly well?",
+  "word": "breeze",
+  "wordMeaning": "a gentle wind that moves air around you."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan marad a levegőben a sárkány, pedig nehezebb, mint egy toll?",
+  "explain": "A sárkány azért száll, mert a szél alulról felfelé nyomja, mint ahogy a tenyeredet nyomja fel a tálca. A zsinór tartja, hogy ne menjen el. A farka segít, hogy stabil maradjon és ne forogjon.",
+  "tryIt": "Készítsetek egy egyszerű papírsárkányt: hajtsatok egy papírháromszöget, tegyetek bele egy szívószál-gerincet, és a végére kössetek egy kis szalagot farknak. Gyerekollóval vágjatok, ragasztóval rögzítsetek. Aztán tartsátok magasba a szélben, vagy szaladjatok vele kint.",
+  "wow": "Az első sárkányokat több ezer éve Kínában repítették, és üzenetek küldésére, meg a szél mérésére is használták.",
+  "ask": "Milyen színt festenétek a sárkányotokra?",
+  "ask7": "Szerintetek miért kell a sárkánynak farok, hogy jól repüljön?",
+  "word": "szellő",
+  "wordMeaning": "lágy szél, ami finoman mozgatja a levegőt körülöttünk."
+ },
+ "forParent": "Kites need wind moving faster than the ground air, and the tail adds weight low down so the kite stays upright. Kites were developed in China over 2,000 years ago, and Mum can share the Chinese word 風箏 (fēngzheng) for kite.",
+ "model": "claude-haiku-5-5"
+}

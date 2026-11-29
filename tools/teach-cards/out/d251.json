@@ -1,0 +1,25 @@
+{
+ "emoji": "🌟",
+ "en": {
+  "question": "What does it mean to be responsible?",
+  "explain": "Being responsible means you look after your own things and your jobs, and you do them even when nobody is watching. It also means you tell the truth when you make a mistake, so people can trust you. When you feed the pet or put your shoes away, you are being responsible.",
+  "tryIt": "Pick one small job you can do right now, like putting your cup in the sink or tidying one toy. Do it, then give yourself a big thumbs up.",
+  "wow": "Owls are often called the responsible ones of the bird world, because some owl parents stay with their babies and look after them for many months. Some Australian owls, like the powerful owl, do this too.",
+  "ask": "What is one job you can do all by yourself?",
+  "ask7": "Why do you think people trust someone who says sorry when they make a mistake?",
+  "word": "responsible",
+  "wordMeaning": "when you take care of your own jobs and choices, and you own up to what you do."
+ },
+ "hu": {
+  "question": "Mit jelent felelősnek lenni?",
+  "explain": "Felelősnek lenni azt jelenti, hogy vigyáztok a saját dolgaitokra és a feladataitokra, akkor is, ha senki nem figyel. Azt is jelenti, hogy megmondjátok az igazat, ha hibáztok, így az emberek megbízhatnak bennetek. Ha megetetitek az állatot, vagy elrakjátok a cipőteket, ti is felelősek vagytok.",
+  "tryIt": "Válasszatok egy kis feladatot, amit most meg tudtok csinálni, például tegyétek a poharat a mosogatóba, vagy rakjatok rendet egy játékot. Csináljátok meg, aztán adjatok magatoknak egy nagy hüvelykujjat!",
+  "wow": "A baglyokat gyakran a madarak felelősségteljes családtagjainak nevezik, mert néhány bagolyszülő hónapokig vigyáz a kicsinyeire. Ausztráliában a nagy szarvasbagoly is így tesz.",
+  "ask": "Melyik feladatot tudjátok már egyedül megcsinálni?",
+  "ask7": "Szerinted miért bíznak meg jobban az emberek abban, aki bocsánatot kér, ha hibázik?",
+  "word": "felelős",
+  "wordMeaning": "olyan valaki, aki gondoskodik a saját dolgairól és döntéseiről, és vállalja, amit tett."
+ },
+ "forParent": "Responsibility is a skill that grows with practice, and young children learn it best through small, real jobs and honest mistakes handled calmly. Owl parenting facts are used here as a gentle, memorable example; powerful owls are a native Australian species, though not all owl species stay with their young for long.",
+ "model": "claude-haiku-5-5"
+}

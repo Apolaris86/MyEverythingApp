@@ -1,0 +1,25 @@
+{
+ "emoji": "🛁",
+ "en": {
+  "question": "Why do some things float on water and others sink?",
+  "explain": "Things float when they are light for their size, like a boat that is mostly air inside. Things sink when they are heavy for their size, like a stone. Water pushes up on everything in it, and if that push is strong enough, the thing floats.",
+  "tryIt": "Grab a bowl of water from the sink and find 3 things: a leaf, a spoon, and a small toy. Guess which will float, then try them one by one.",
+  "wow": "A huge steel ship floats because its shape holds lots of air, even though steel on its own would sink like a rock.",
+  "ask": "Which thing surprised you most?",
+  "ask7": "Why do you think a big heavy boat can float, but a small pebble sinks?",
+  "word": "float",
+  "wordMeaning": "to stay up on top of water instead of going under."
+ },
+ "hu": {
+  "question": "Miért úsznak vagy lebegnek egyes dolgok a vízen, mások meg elsüllyednek?",
+  "explain": "A dolgok akkor úsznak, ha könnyűek a méretükhöz képest, mint a csónak, amelynek a belseje többnyire levegő. Akkor süllyednek el, ha nehezek a méretükhöz képest, mint egy kő. A víz minden benne lévő dolgot felfelé nyom, és ha ez a nyomás elég erős, a dolog felúszik.",
+  "tryIt": "Hozzatok egy tál vizet a konyhából, és keressetek 3 dolgot: egy levelet, egy kanalat és egy kis játékot. Tippeljetek, melyik úszik, aztán próbáljátok ki sorban.",
+  "wow": "Egy hatalmas acélhajó azért úszik, mert a formája sok levegőt zár magába, pedig az acél önmagában úgy süllyedne, mint a kő.",
+  "ask": "Melyik dolog lepett meg a legjobban?",
+  "ask7": "Szerinted miért tud úszni egy nagy, nehéz csónak, miközben egy kis kavics elsüllyed?",
+  "word": "úszik",
+  "wordMeaning": "a víz tetején marad, nem merül el benne."
+ },
+ "forParent": "Floating depends on density and buoyancy: an object floats if its average density, including trapped air, is less than water's. Shape matters as much as material, which is why steel ships float while a steel nail sinks.",
+ "model": "claude-haiku-5-5"
+}

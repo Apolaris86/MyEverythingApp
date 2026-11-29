@@ -1,0 +1,30 @@
+{
+ "emoji": "👋",
+ "en": {
+  "question": "How do you say hello in Mum's language, Chinese?",
+  "explain": "Chinese people say hello in lots of ways. The most common everyday hello is 你好, which sounds like nǐ hǎo. You can say it to a friend, a teacher or a shopkeeper. Mum can show you how to say it with a big smile!",
+  "tryIt": "Mum says 你好 (nǐ hǎo) and waves. Now you say it back, first in a soft voice, then in a big, loud voice. Then say it in a funny robot voice!",
+  "wow": "In Chinese, the word 你好 is made of two characters: 你 means you, and 好 means good. So hello really means something like 'you are good'!",
+  "ask": "Which hello did you like saying best, soft, loud or robot?",
+  "ask7": "Why do you think people in different countries have different words for hello?",
+  "word": "hello",
+  "wordMeaning": "a friendly word we say when we first meet someone or see them."
+ },
+ "hu": {
+  "question": "Hogyan mondjuk a sziát kínaiul, anyu nyelvén?",
+  "explain": "A kínaiak sokféleképpen köszönnek. A leggyakoribb köszönés a 你好, ejtsd: nǐ hǎo. Mondhatjátok barátnak, tanárnak vagy a boltosnak is. Anyu megmutatja, hogyan kell mosolyogva mondani!",
+  "tryIt": "Anyu azt mondja: 你好 (nǐ hǎo), és int. Most ti mondjátok vissza, először halk hangon, aztán nagyon hangosan. Végül mondjátok robot hangon is!",
+  "wow": "A 你好 szó két jelből áll: a 你 azt jelenti, hogy te, a 好 pedig azt, hogy jó. Szó szerint tehát azt jelenti: 'te jó vagy'!",
+  "ask": "Melyik köszönés tetszett a legjobban: a halk, a hangos vagy a robot?",
+  "ask7": "Szerinted miért van más szó a köszönésre különböző országokban?",
+  "word": "köszönés",
+  "wordMeaning": "barátságos szó, amit akkor mondunk, amikor valakivel először találkozunk vagy meglátjuk."
+ },
+ "forParent": "Nǐ hǎo is the most common everyday greeting in Mandarin; the characters literally mean 'you' and 'good', though the greeting is not a literal sentence. Chinese also uses time-specific greetings and, traditionally, asking 'have you eaten?' as a sign of care.",
+ "zh": {
+  "chars": "你好",
+  "pinyin": "nǐ hǎo",
+  "meaning": "hello (literally 'you good')"
+ },
+ "model": "claude-haiku-5-5"
+}

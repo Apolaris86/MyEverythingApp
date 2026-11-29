@@ -1,0 +1,25 @@
+{
+ "emoji": "🐓",
+ "en": {
+  "question": "What do you think a farm in Hungary looks like, and what animals might live there?",
+  "explain": "Many farms in Hungary have chickens, geese, pigs and cows. Farmers get up early to feed the animals and check on them. Some Hungarian farms grow wheat, sunflowers and corn in big fields, just like some farms here in Australia.",
+  "tryIt": "Pick a toy animal and act out a farm morning: say 'cock-a-doodle-doo', then pretend to scatter some seeds for the chickens. Then swap roles and let the other girl be the farmer.",
+  "wow": "Hungary is famous for its sunflower fields, and in summer they turn their faces to follow the sun across the sky.",
+  "ask": "Which farm animal would you like to visit?",
+  "ask7": "Why do you think farmers in Hungary need to get up so early?",
+  "word": "farmer",
+  "wordMeaning": "a person who grows food or looks after animals on a farm."
+ },
+ "hu": {
+  "question": "Milyen lehet egy farm Magyarországon, és milyen állatok élhetnek ott?",
+  "explain": "Sok magyar farmon vannak tyúkok, libák, disznók és tehenek. A gazdák korán kelnek, hogy megetessék az állatokat és megnézzék őket. Néhány magyar farmon búzát, napraforgót és kukoricát termesztenek nagy táblákon, ahogy Ausztráliában is sok farmon.",
+  "tryIt": "Válasszatok egy játékállatot, és játsszátok el egy farmi reggelt: mondjátok, hogy 'kukurikú', aztán tegyetek ki pár magot a tyúkoknak. Utána cseréljetek szerepet, és legyen a másik lány a gazda.",
+  "wow": "Magyarország híres a napraforgó mezőiről, és nyáron a virágok a nap felé fordulnak, ahogy az az égen végighalad.",
+  "ask": "Melyik farmi állatot szeretnéd meglátogatni?",
+  "ask7": "Szerinted miért kell a magyar gazdáknak ilyen korán kelniük?",
+  "word": "gazda",
+  "wordMeaning": "olyan ember, aki termeszt valamit, vagy állatokat gondoz a farmon."
+ },
+ "forParent": "Hungary has a long farming tradition on the Great Hungarian Plain, growing wheat, maize and sunflowers, and many small family farms keep poultry, pigs and cattle. Sunflowers do track the sun when young, though mature heads mostly face east, so the wow fact is a simplification worth keeping gentle.",
+ "model": "claude-haiku-5-5"
+}

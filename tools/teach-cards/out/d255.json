@@ -1,0 +1,25 @@
+{
+ "emoji": "🌙",
+ "en": {
+  "question": "How far away do you think the Moon is from us?",
+  "explain": "The Moon is very far away, about 384,000 kilometres. If you could drive a car there at highway speed, it would take many, many days! Even so, the Moon is our closest neighbour in space.",
+  "tryIt": "Stand at one end of the room and look at the Moon in your mind. Now walk slowly to the other end, counting your steps. Walking all the way to the Moon would take about 384,000 of these walks across the room, so guess how many times you'd go across the room!",
+  "wow": "The Moon is moving away from Earth by about 3.8 centimetres every year, roughly the speed your fingernails grow.",
+  "ask": "Would you rather visit the Moon or the Sun?",
+  "ask7": "Why do you think the Moon looks bigger when it is low in the sky?",
+  "word": "distance",
+  "wordMeaning": "how far it is from one place to another."
+ },
+ "hu": {
+  "question": "Szerintetek milyen messze van tőlünk a Hold?",
+  "explain": "A Hold nagyon messze van, körülbelül 384 000 kilométerre. Ha autóval mennénk oda autópályás sebességgel, sok-sok napig tartana az út! Mégis ez a legközelebbi szomszédunk az űrben.",
+  "tryIt": "Álljatok a szoba egyik végébe, és képzeljétek el, hogy a Hold ott van. Most lassan sétáljatok át a szoba másik végébe, és számoljátok a lépéseket. Ahhoz, hogy eljussatok a Holdig, körülbelül 384 000-szer kellene átmenni a szobán. Tippeljetek, hányszor mennétek át!",
+  "wow": "A Hold évente körülbelül 3,8 centimétert távolodik a Földtől, nagyjából annyi sebességgel, ahogy a körmötök nő.",
+  "ask": "Te melyik helyre utaznál szívesebben, a Holdra vagy a Napra?",
+  "ask7": "Szerinted miért tűnik nagyobbnak a Hold, amikor alacsonyan van az égen?",
+  "word": "távolság",
+  "wordMeaning": "az, hogy milyen messze van egyik hely a másiktól."
+ },
+ "forParent": "The Moon's average distance is about 384,400 km and it recedes roughly 3.8 cm per year, measured by laser ranging from Apollo-era reflectors. The 'bigger near the horizon' effect is the Moon illusion, not a true size change.",
+ "model": "claude-haiku-5-5"
+}

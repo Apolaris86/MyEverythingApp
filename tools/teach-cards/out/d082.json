@@ -1,0 +1,25 @@
+{
+ "emoji": "🫧",
+ "en": {
+  "question": "Can you guess how we could make a bubble as big as you?",
+  "explain": "A bubble is a thin, stretchy skin of soapy water with air inside. A big bubble needs a stretchy skin that doesn't pop fast, so we add a little glycerin or a squeeze of washing-up liquid and a bit of sugar syrup. Stretch the skin slowly and the bubble can grow very big.",
+  "tryIt": "Mix 1 cup of water, 2 tablespoons of washing-up liquid and 1 teaspoon of sugar in a bowl, stir gently, and let it sit for 5 minutes. Bend a pipe cleaner into a big loop with a handle, dip it in, and wave it slowly through the air to make giant bubbles.",
+  "wow": "Giant bubbles can be made as big as a person, and some bubble makers have made bubbles longer than a car!",
+  "ask": "Which bubble was your favourite, the big one or the tiny one?",
+  "ask7": "Why do you think moving the loop slowly makes a bigger bubble than moving it fast?",
+  "word": "bubble",
+  "wordMeaning": "a ball of air wrapped in a thin, stretchy skin of soapy water."
+ },
+ "hu": {
+  "question": "Ki tudja kitalálni, hogyan csinálhatnánk akkora buborékot, mint ti?",
+  "explain": "A buborék egy vékony, nyúlós szappanos víz-hártya, benne levegővel. Egy nagy buborékhoz erős, nyúlós hártya kell, ami nem pukken ki gyorsan, ezért egy kis mosogatószert és egy kis cukros szirupot is teszünk a vízbe. Ha lassan húzzuk a hártyát, a buborék nagyra nőhet.",
+  "tryIt": "Keverjetek össze egy csésze vizet, 2 evőkanál mosogatószert és 1 teáskanál cukrot egy tálban, majd hagyjátok állni 5 percig. Hajlítsatok egy tisztítópálcát nagy hurokká nyéllel, mártsátok bele, és lassan lengessétek a levegőben, hogy óriás buborékok legyenek.",
+  "wow": "Óriásbuborékot akkorát is lehet csinálni, mint egy ember, és van, akinek a buborékja hosszabb lett, mint egy autó!",
+  "ask": "Melyik buborék tetszett jobban, a nagy vagy a picike?",
+  "ask7": "Szerinted miért lesz nagyobb buborék, ha a hurkot lassan mozgatjuk, mint ha gyorsan?",
+  "word": "buborék",
+  "wordMeaning": "levegő-gömb, amit vékony, nyúlós szappanos víz-hártya fog körül."
+ },
+ "forParent": "Giant bubbles work best with a glycerin or sugar-and-detergent mix, which keeps the film from drying and popping quickly; the record for a single giant bubble is a bubble wrapped in a loop-and-string setup. Use only kids' pipe cleaners and keep the mix away from the eyes.",
+ "model": "claude-haiku-5-5"
+}

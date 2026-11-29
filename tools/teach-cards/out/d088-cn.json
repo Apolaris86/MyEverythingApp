@@ -1,0 +1,30 @@
+{
+ "emoji": "🦁",
+ "en": {
+  "question": "What is the difference between a lion dance and a dragon dance?",
+  "explain": "Both are happy dances from China, often done at New Year and other celebrations. A lion dance has one lion costume with two dancers inside, and it has a big round head and a furry body. A dragon dance has a long, bendy dragon with many dancers holding up poles, and it snakes around the street.",
+  "tryIt": "Stand up and make a lion face: big eyes, wiggly fingers as claws, and a roar! Then make a long dragon by holding hands in a line and weaving around the room together.",
+  "wow": "In a lion dance, the lion's head is often made of paper, bamboo and cloth, and the lion can blink and nod its head. Some lion dancers even climb on tall poles and stools!",
+  "ask": "Would you rather be a lion or a dragon in the dance?",
+  "ask7": "Why do you think dancers make lots of noise with drums and cymbals during these dances?",
+  "word": "dragon",
+  "wordMeaning": "a big, magical animal in Chinese stories that brings good luck."
+ },
+ "hu": {
+  "question": "Mi a különbség az oroszlántánc és a sárkánytánc között?",
+  "explain": "Mindkettő vidám kínai tánc, és gyakran újévkor vagy más ünnepeken táncolják. Az oroszlántáncban egy oroszlánjelmezt két táncos visz, nagy, kerek fejjel és bolyhos testtel. A sárkánytáncban egy hosszú, kanyargó sárkányt sok táncos tart rudakon, és az egész utcán végigkígyózik.",
+  "tryIt": "Álljatok fel, és csináljatok oroszlánarcot: nagy szemek, lógó ujjak karomnak, és egy hangos morgás! Utána fogjátok egymás kezét, állítsatok sort, és kanyarogjatok együtt a szobában, mint egy sárkány.",
+  "wow": "Az oroszlántáncban az oroszlán feje gyakran papírból, bambuszból és textilből készül, és az oroszlán tud pislogni és bólintani. Egyes táncosok még magas rudakra és székekre is felmásznak!",
+  "ask": "Te melyik szeretnél lenni a táncban, oroszlán vagy sárkány?",
+  "ask7": "Szerinted miért csinálnak a táncosok ilyen sok zajt dobokkal és cintányérokkal ezeken a táncokon?",
+  "word": "sárkány",
+  "wordMeaning": "egy nagy, varázslatos állat a kínai mesékben, ami szerencsét hoz."
+ },
+ "forParent": "Lion dances (wushi, southern style) use a two-person lion costume and are often performed with drums and cymbals to chase away bad luck, while dragon dances use a long multi-person dragon carried on poles, popular in both southern and northern China.",
+ "zh": {
+  "chars": "舞狮",
+  "pinyin": "wǔ shī",
+  "meaning": "lion dance"
+ },
+ "model": "claude-haiku-5-5"
+}

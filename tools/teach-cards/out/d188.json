@@ -1,0 +1,25 @@
+{
+ "emoji": "🌤️",
+ "en": {
+  "question": "What can you do when you feel worried?",
+  "explain": "Worried feelings are normal, and everybody gets them sometimes. When you feel worried, your body can feel tight or your tummy can feel funny. Taking slow, deep breaths helps your body calm down, and talking to someone you trust helps your worry feel smaller.",
+  "tryIt": "Put one hand on your tummy and one on your chest. Breathe in slowly through your nose while counting to 3, then breathe out slowly through your mouth while counting to 4. Do it 3 times and notice how your body feels.",
+  "wow": "When you breathe out slowly, your heart slows down a little. Your body has a built-in calm-down button, and it is your breath!",
+  "ask": "What does your body feel like when you are worried?",
+  "ask7": "Why do you think talking to someone you trust can make a worry feel smaller?",
+  "word": "calm",
+  "wordMeaning": "feeling quiet and relaxed inside, not rushing or shaking."
+ },
+ "hu": {
+  "question": "Mit tehettek, ha aggódtok?",
+  "explain": "Az aggódás néha mindenkivel előfordul, és ez teljesen rendben van. Amikor aggódtok, lehet, hogy szorít a mellkasotok, vagy furcsán érzitek a hasatokat. Ha lassan, mélyen lélegeztek, a testetek megnyugszik, és ha beszéltek valakivel, akit megbíztok, a gond kisebbnek tűnik.",
+  "tryIt": "Tegyétek az egyik kezeteket a hasatokra, a másikat a mellkasotokra. Lassan lélegezzetek be az orron át, közben számoljatok 3-ig, aztán lassan fújjátok ki a szájon át, közben számoljatok 4-ig. Csináljátok meg 3-szor, és figyeljétek meg, hogy érzi magát a testetek.",
+  "wow": "Amikor lassan kifújjátok a levegőt, a szívetek is kicsit lassabban ver. A testetekben van egy beépített nyugtató gomb, és ez a lélegzetetek!",
+  "ask": "Milyen a tested, amikor aggódsz?",
+  "ask7": "Szerinted miért segít, ha beszélsz valakivel, akiben megbízol, és ettől a gond kisebbnek tűnik?",
+  "word": "nyugalom",
+  "wordMeaning": "csendes, lazult érzés belül, amikor nem kapkodsz és nem remegsz."
+ },
+ "forParent": "Slow breathing with a longer exhale activates the parasympathetic nervous system and can lower heart rate, which is why it is a useful calming tool for children. Naming feelings and talking to a trusted adult are well-supported ways to reduce worry, and it is worth reassuring the girls that worry is common and manageable.",
+ "model": "claude-haiku-5-5"
+}

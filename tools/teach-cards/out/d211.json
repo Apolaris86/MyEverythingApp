@@ -1,0 +1,25 @@
+{
+ "emoji": "🧠",
+ "en": {
+  "question": "How do you think your brain remembers things, like your friends' names?",
+  "explain": "Your brain is full of tiny cells called neurons that talk to each other with little electric signals. When you learn something new, the cells make new connections, like paths in a garden. The more you practise or repeat something, the stronger the path gets, so it's easier to find again later.",
+  "tryIt": "Look at these 5 things for 10 seconds: a spoon, a sock, a pencil, a cup, a shoe. Cover them and say as many as you can. Then look again and see what you missed.",
+  "wow": "Your brain uses about 20 percent of your body's energy, even though it's only about 2 percent of your weight. That's a lot of work for something so small!",
+  "ask": "What is one thing you remember really well from school or from holidays?",
+  "ask7": "Why do you think it helps to say something out loud or practise it again and again?",
+  "word": "memory",
+  "wordMeaning": "the part of your brain that keeps the things you have learned or seen so you can think of them later."
+ },
+ "hu": {
+  "question": "Szerinted hogyan emlékszik az agyunk a dolgokra, például a barátaink nevére?",
+  "explain": "Az agyunkban nagyon apró sejtek vannak, úgynevezett idegsejtek, amelyek apró elektromos jelekkel beszélnek egymással. Amikor valami újat tanulunk, új kapcsolatok keletkeznek közöttük, mint az utak egy kertben. Minél többször gyakorlunk vagy ismétlünk valamit, annál erősebb lesz az út, és annál könnyebben megtaláljuk később.",
+  "tryIt": "Nézzetek meg 10 másodpercig 5 dolgot: egy kanalat, egy zoknit, egy ceruzát, egy bögrét és egy cipőt. Takarjátok le, és mondjátok el, amennyit tudtok. Aztán nézzétek meg újra, és nézzétek meg, mit hagytatok ki.",
+  "wow": "Az agyad a testedben lévő energia körülbelül 20 százalékát használja, pedig csak a súlyod körülbelül 2 százaléka. Ez sok munka egy ilyen kicsi szervnek!",
+  "ask": "Melyik dolgot emlékszel nagyon jól az iskolából vagy a nyaralásból?",
+  "ask7": "Szerinted miért segít, ha valamit hangosan elmondasz, vagy újra és újra gyakorolsz?",
+  "word": "emlékezet",
+  "wordMeaning": "az agynak az a része, amely megőrzi azt, amit tanultunk vagy láttunk, hogy később eszünkbe juthasson."
+ },
+ "forParent": "Memory forms through synaptic strengthening (long-term potentiation) and is supported by repetition and retrieval practice, which is why quizzing yourself works better than rereading. The brain uses roughly 20 percent of resting body energy despite being about 2 percent of body mass.",
+ "model": "claude-haiku-5-5"
+}

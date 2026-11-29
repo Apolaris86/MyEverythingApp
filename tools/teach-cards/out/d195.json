@@ -1,0 +1,25 @@
+{
+ "emoji": "🤒",
+ "en": {
+  "question": "When someone in our family feels sick, what are some ways we can help them feel better?",
+  "explain": "When your body is sick, it needs rest, water and extra care to fight the germs that make you poorly. Being kind helps too, because a hug or a drawing can make a sick person smile. Doctors and nurses know how to help, and we can help by being quiet, gentle and patient.",
+  "tryIt": "Pretend you are a nurse for one minute. Fetch a pillow, a cup of water and a blanket for your teddy, then tell it a calm story. Notice how good it feels to help.",
+  "wow": "Your body makes a little bit of extra heat when you have a fever, and that heat helps your body fight the germs. That is why resting and drinking water is so important.",
+  "ask": "What is one kind thing you could do for someone who feels poorly?",
+  "ask7": "Why do you think resting helps your body get better faster?",
+  "word": "patient",
+  "wordMeaning": "being calm and kind while you wait for someone to get better."
+ },
+ "hu": {
+  "question": "Mit tehetünk, ha valaki a családban beteg, hogy jobban érezze magát?",
+  "explain": "Amikor a tested beteg, pihenésre, vízre és extra törődésre van szüksége, hogy megküzdjön a kórokozókkal. A kedvesség is segít, mert egy ölelés vagy egy rajz mosolyt csalhat a beteg arcára. Az orvosok és a nővérek tudják, hogyan segítsenek, mi pedig csendesen, gyengéden és türelmesen segíthetünk.",
+  "tryIt": "Egy percre legyetek ápolónők! Hozzatok egy párnát, egy pohár vizet és egy takarót a plüssmacinak, aztán meséljetek neki nyugodtan. Figyeljétek meg, milyen jó érzés segíteni.",
+  "wow": "Lázas állapotban a tested egy kicsit több hőt termel, és ez a hő segít legyőzni a kórokozókat. Ezért fontos a pihenés és az, hogy sok vizet igyunk.",
+  "ask": "Mi az a kedves dolog, amit tehetnél valakiért, aki rosszul érzi magát?",
+  "ask7": "Szerinted miért segít a pihenés abban, hogy a ttested gyorsabban meggyógyuljon?",
+  "word": "türelmes",
+  "wordMeaning": "nyugodt és kedves, amíg valaki meggyógyul."
+ },
+ "forParent": "Fever is part of the immune response, as higher body temperature slows many germs and helps white blood cells work. Winter in Australia brings colds and flu, so rest, fluids and gentle comfort are the most useful home care; see a doctor if symptoms are severe or persist.",
+ "model": "claude-haiku-5-5"
+}

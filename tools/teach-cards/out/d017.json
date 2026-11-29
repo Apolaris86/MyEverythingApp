@@ -1,0 +1,25 @@
+{
+ "emoji": "☀️",
+ "en": {
+  "question": "Why does the sun stay up so late in summer?",
+  "explain": "The sun doesn't really move across the sky. Earth spins like a top, and it also leans a little, like a tilted ball. In summer, our half of Earth leans towards the sun, so the sun stays in the sky for longer.",
+  "tryIt": "Grab a ball and a torch. Put a sticky dot on the top of the ball and shine the torch on it. Now tilt the top of the ball towards the torch and see how much more of the ball gets light.",
+  "wow": "In Australia, the longest day of the year is around 21 December, and Sydney gets almost 15 hours of daylight! Earth is actually closest to the sun in January, so distance isn't the reason for summer.",
+  "ask": "What time do you think it gets dark tonight?",
+  "ask7": "Why do you think the days are short in winter, when our side of Earth leans away from the sun?",
+  "word": "tilt",
+  "wordMeaning": "when something leans a little to one side instead of standing straight up."
+ },
+ "hu": {
+  "question": "Miért marad a nap ilyen sokáig fent nyáron?",
+  "explain": "A nap valójában nem mozog át az égen. A Föld pörög, mint a búgócsiga, és egy kicsit dől is, mint egy megdöntött labda. Nyáron a mi felünk a nap felé dől, ezért a nap tovább marad az égen.",
+  "tryIt": "Fogjatok egy labdát és egy zseblámpát. Ragasszatok egy kis matricát a labda tetejére, és világítsátok meg a lámpával. Most döntsétek meg a labda tetejét a lámpa felé, és nézzétek meg, mennyivel több fény jut rá.",
+  "wow": "Ausztráliában az év leghosszabb napja körülbelül december 21-e, és Sydneyben majdnem 15 óra a nappali fény! A Föld valójában januárban van a legközelebb a naphoz, tehát nem a távolság miatt van a nyár.",
+  "ask": "Szerinted mikor fog este sötétedni ma?",
+  "ask7": "Szerinted miért rövidek a napok télen, amikor a mi felünk a naptól dől el?",
+  "word": "dőlés",
+  "wordMeaning": "amikor valami egy kicsit az egyik oldalra hajlik, és nem áll teljesen egyenesen."
+ },
+ "forParent": "Daylight length depends on Earth's 23.4 degree axial tilt, not on Earth-sun distance (Earth is closest to the sun around early January). At Sydney the summer solstice gives roughly 14.5 to 15 hours of daylight.",
+ "model": "claude-haiku-5-5"
+}

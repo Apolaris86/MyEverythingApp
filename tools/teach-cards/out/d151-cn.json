@@ -1,0 +1,30 @@
+{
+ "emoji": "🐛",
+ "en": {
+  "question": "Do you know what silk is, and where it comes from?",
+  "explain": "Silk is a very soft, shiny thread. It comes from tiny caterpillars called silkworms. A silkworm spins a thread from its mouth and wraps it around itself to make a little cocoon, like a cosy blanket, before it turns into a moth.",
+  "tryIt": "Feel the softest piece of cloth you can find at home, like a scarf or a pillowcase. Close your eyes and guess: is it silk, cotton or wool? Then rub it gently on your cheek and tell me how it feels.",
+  "wow": "One silkworm cocoon can be made from one thread that is over a kilometre long! People have been making silk in China for about 5,000 years.",
+  "ask": "Would you like to wear something made of silk?",
+  "ask7": "Why do you think the silkworm needs to wrap itself in a cocoon?",
+  "word": "cocoon",
+  "wordMeaning": "a soft case that a caterpillar spins around itself to keep safe while it changes."
+ },
+ "hu": {
+  "question": "Tudjátok, mi a selyem, és honnan származik?",
+  "explain": "A selyem nagyon puha, fényes fonal. Apró hernyóktól, úgynevezett selyemhernyóktól származik. A selyemhernyó a szájából húz ki egy szálat, és becsavarja magát vele, így kis gubót készít, mint egy meleg takaró, mielőtt lepkévé változik.",
+  "tryIt": "Keressetek otthon a legpuhább ruhadarabot, például egy sálat vagy egy párnahuzatot. Csukott szemmel tippeljétek meg: selyem, pamut vagy gyapjú? Aztán óvatosan simítsátok az arcotokhoz, és meséljétek el, milyen érzés.",
+  "wow": "Egyetlen selyemgubó szála akár egy kilométernél is hosszabb lehet! Kínában körülbelül 5000 éve készítenek selymet.",
+  "ask": "Szeretnétek olyan ruhát viselni, ami selyemből készült?",
+  "ask7": "Szerintetek miért kell a selyemhernyónak becsavarnia magát egy gubóba?",
+  "word": "gubó",
+  "wordMeaning": "egy puha tok, amelyet a hernyó maga köré sző, hogy biztonságban legyen, amíg átalakul."
+ },
+ "forParent": "Silk is produced by the domesticated silkworm (Bombyx mori), whose larva spins a single filament up to roughly 800 to 1,500 metres from its cocoon. Sericulture began in China, traditionally dated to about 3,000 BCE with legends of Empress Leizu, and the silk trade later gave the Silk Road its name.",
+ "zh": {
+  "chars": "丝绸",
+  "pinyin": "sī chóu",
+  "meaning": "silk fabric"
+ },
+ "model": "claude-haiku-5-5"
+}

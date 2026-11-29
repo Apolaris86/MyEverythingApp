@@ -1,0 +1,25 @@
+{
+ "emoji": "👁️",
+ "en": {
+  "question": "Why do you think we blink so much, even when we don't notice?",
+  "explain": "Blinking is a quick closing and opening of your eyelids. Each blink spreads a thin layer of wet liquid called tears over your eyes, like a windscreen wiper. This keeps your eyes clean, wet and comfy, so they can see well.",
+  "tryIt": "Stare at a clock or a picture on the wall and count how many times you blink in 20 seconds. Then talk to each other for 20 seconds and count again. Which number is bigger?",
+  "wow": "You blink about 15 to 20 times every minute, which adds up to thousands of blinks in a single day. Most of the time you don't even notice!",
+  "ask": "Did you blink more when you were talking or when you were staring?",
+  "ask7": "Why do you think your eyes need to be wet to see well?",
+  "word": "blink",
+  "wordMeaning": "a quick closing and opening of your eyes."
+ },
+ "hu": {
+  "question": "Szerinted miért pislogunk ennyit, akkor is, ha nem vesszük észre?",
+  "explain": "A pislogás az, amikor a szemhéjunk gyorsan lecsukódik és újra kinyílik. Minden pislogásnál egy vékony, nedves folyadék, a könnyfilm, szétterül a szemünkön, mint egy autó szélvédőjén az ablaktörlő. Így a szemünk tiszta, nedves és kényelmes marad, és jól tud látni.",
+  "tryIt": "Nézzetek egy órát vagy egy képet a falon, és számoljátok meg 20 másodperc alatt, hányszor pislogtok. Utána 20 másodpercig beszélgessetek, és újra számoljatok. Melyik szám a nagyobb?",
+  "wow": "Percenként körülbelül 15-20-szor pislogunk, ami egy nap alatt több ezer pislogást jelent. A legtöbbet észre sem vesszük!",
+  "ask": "Többet pislogtál beszélgetés közben, vagy amikor bámultál?",
+  "ask7": "Szerinted miért kell a szemünknek nedvesnek lennie ahhoz, hogy jól lássunk?",
+  "word": "pislogás",
+  "wordMeaning": "amikor a szemünket gyorsan lecsukjuk és újra kinyitjuk."
+ },
+ "forParent": "Adults blink roughly 15 to 20 times a minute, and blink rate drops when we concentrate on screens or tasks, which is why the staring test works. Blinking spreads the tear film, which protects the cornea and keeps vision clear.",
+ "model": "claude-haiku-5-5"
+}

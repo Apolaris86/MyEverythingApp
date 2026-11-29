@@ -1,0 +1,25 @@
+{
+ "emoji": "🥕",
+ "en": {
+  "question": "Why do you think our bodies need vitamins?",
+  "explain": "Vitamins are tiny helpers that our bodies need to stay healthy and strong. Each vitamin has its own job, like helping our eyes see or helping our bones grow. We get most vitamins from the food we eat, especially fruit and vegetables.",
+  "tryIt": "Look in the fridge or fruit bowl and find three different coloured foods, like an orange, a green bean and a red apple. Say one thing you think each one might help your body do.",
+  "wow": "Carrots help you see in the dark because they have vitamin A, but carrots don't actually give you x-ray eyes! Your body turns vitamin A into something that helps your eyes work well.",
+  "ask": "What is your favourite fruit or vegetable?",
+  "ask7": "Why do you think eating a rainbow of different colours might be good for our bodies?",
+  "word": "vitamin",
+  "wordMeaning": "a tiny special helper in food that keeps our body healthy and strong."
+ },
+ "hu": {
+  "question": "Szerintetek miért van szükségünk vitaminokra?",
+  "explain": "A vitaminok apró segítők, amikre a testünknek szüksége van, hogy egészségesek és erősek maradjunk. Mindegyik vitaminnak más a dolga, például az egyik a szemünknek segít, a másik a csontjainknak. A legtöbb vitamint az ételekből kapjuk, különösen a gyümölcsökből és a zöldségekből.",
+  "tryIt": "Nézzetek meg a hűtőben vagy a gyümölcstálban három különböző színű ételt, például egy narancsot, egy zöld babot és egy piros almát. Mondjátok el, szerintetek melyik mit segíthet a testünknek.",
+  "wow": "A sárgarépa segít a sötétben látni, mert A-vitamin van benne, de attól nem lesz röntgenszemetek! A szervezetetek a A-vitamint olyasmivé alakítja, ami segít a szemetek jól működni.",
+  "ask": "Melyik a kedvenc gyümölcsötök vagy zöldségetek?",
+  "ask7": "Szerintetek miért jó, ha sokféle színű ételt eszünk?",
+  "word": "vitamin",
+  "wordMeaning": "egy apró, különleges segítő az ételben, ami egészségessé és erőssé teszi a testünket."
+ },
+ "forParent": "Vitamins are micronutrients the body needs in small amounts for functions like vision (vitamin A), bone health (vitamin D, which Australian children get from sunlight in winter, though supplements are a GP decision), and immunity (vitamin C). A varied diet of colourful fruit and vegetables covers most needs.",
+ "model": "claude-haiku-5-5"
+}

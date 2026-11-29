@@ -1,0 +1,25 @@
+{
+ "emoji": "📞",
+ "en": {
+  "question": "When you call Grandma on the phone, where does your voice go?",
+  "explain": "When you talk, your voice makes tiny wiggles in the air. The phone turns those wiggles into tiny electric signals or light pulses. These travel along wires, under the ocean, or through the sky to another phone, which turns them back into your voice.",
+  "tryIt": "Cup your hands around your mouth and say 'hello' softly. Then put your palm on your throat and say 'hello' again. Feel the buzz? That buzz is your voice wiggling the air and your body!",
+  "wow": "Some phone calls from Australia travel through undersea cables stretching thousands of kilometres across the ocean, sometimes faster than you can blink.",
+  "ask": "Who would you like to call first?",
+  "ask7": "Why do you think a phone needs to change your voice into a different kind of signal before it can travel far?",
+  "word": "signal",
+  "wordMeaning": "a message sent in a special way, like a wiggle, a light flash or a beep, so it can travel to someone."
+ },
+ "hu": {
+  "question": "Amikor telefonáltok a nagymamával, hová megy a hangotok?",
+  "explain": "Amikor beszéltek, a hangotok apró rezgéseket kelt a levegőben. A telefon ezeket a rezgéseket apró elektromos jelekké vagy fényimpulzusokká alakítja. Ezek vezetékeken, az óceán alatti kábeleken vagy a levegőn át érkeznek a másik telefonhoz, ahol visszaalakulnak hanggá.",
+  "tryIt": "Tegyétek a kezeteket a szátok elé, és halkan mondjátok: 'szia'. Aztán tegyétek a tenyereteket a torkotokra, és mondjátok újra. Érzitek a zümmögést? Az a hangotok rezgése!",
+  "wow": "Ausztráliából néhány telefonhívás víz alatti kábeleken utazik, több ezer kilométeren át az óceánon, és gyorsabb, mint ahogy egy pillantás.",
+  "ask": "Kit hívnátok fel először?",
+  "ask7": "Szerintetek miért kell a telefonnak a hangotokat más fajta jellé alakítania, mielőtt messzire elutazhat?",
+  "word": "jel",
+  "wordMeaning": "üzenet, amit különleges módon küldünk, például rezgéssel, fényvillanással vagy hanggal, hogy eljusson valakihez."
+ },
+ "forParent": "Phones convert sound into electrical or optical signals that travel over copper or fibre-optic cables, undersea cable links and radio/satellite networks, then convert back to sound. Most international calls from Australia use undersea fibre-optic cables, and signals travel near light speed, so the delay is barely noticeable.",
+ "model": "claude-haiku-5-5"
+}

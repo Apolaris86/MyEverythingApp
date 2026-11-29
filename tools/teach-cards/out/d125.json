@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What can you do when you feel left out?",
+  "explain": "Sometimes friends play a game and you feel like nobody asked you to join. That feeling is normal, and everyone has it sometimes. You can say, \"Can I play too?\", or find another friend to play with, or ask a grown-up to help you.",
+  "tryIt": "Make a little 'feelings face' with your hands. Show a happy face, then a left-out face, then a brave face. Pick one brave thing you could say or do this week.",
+  "wow": "Feeling left out actually lights up some of the same brain areas as a small physical hurt, so your brain is working hard to tell you something matters. Talking about it helps it feel smaller.",
+  "ask": "Have you ever felt left out? What helped you feel better?",
+  "ask7": "Why do you think it can feel easier to ask a friend to join in than to wait for them to ask you?",
+  "word": "include",
+  "wordMeaning": "to invite someone in so they are part of the fun."
+ },
+ "hu": {
+  "question": "Mit tehetsz, ha úgy érzed, kimaradtál valamiből?",
+  "explain": "Néha a barátaid játszanak egy játékot, és úgy érzed, senki nem hívott meg. Ez az érzés normális, és mindenkivel előfordul. Mondhatod azt, hogy \"Játszhatok én is?\", vagy kereshetsz egy másik barátot, akivel játszhatsz, vagy kérhetsz segítséget egy felnőttől.",
+  "tryIt": "Csinálj egy kis \"érzés-arcot\" a kezeiddel. Mutass egy boldog arcot, aztán egy magányos arcot, végül egy bátor arcot. Válassz ki egy bátor dolgot, amit ezen a héten mondhatsz vagy tehetsz.",
+  "wow": "A kimaradás érzése ugyanazokat az agyterületeket aktiválja, mint egy kis fizikai sérülés, tehát az agyad jelzi, hogy ez fontos. Ha beszélgetsz róla, az érzés kisebbnek tűnhet.",
+  "ask": "Volt már olyan, hogy kimaradtál valamiből? Mi segített, hogy jobban legyen?",
+  "ask7": "Szerinted miért könnyebb megkérni egy barátot, hogy csatlakozzon hozzánk, mint megvárni, hogy minket hívjon?",
+  "word": "meghívni",
+  "wordMeaning": "úgy hívni valakit, hogy ő is részese legyen a játéknak."
+ },
+ "forParent": "Feeling excluded activates overlapping brain regions with physical pain, which is why it stings; research on children shows that being asked to join in and having one trusted friend are strong protective factors.",
+ "model": "claude-haiku-5-5"
+}

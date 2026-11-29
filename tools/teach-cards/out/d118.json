@@ -1,0 +1,25 @@
+{
+ "emoji": "🎁",
+ "en": {
+  "question": "Why do people give each other gifts?",
+  "explain": "A gift is a way to say 'I was thinking of you' or 'I care about you'. People give gifts on birthdays, at Christmas, or just because they want to make someone smile. The best gifts often show that the giver really knows and loves the other person.",
+  "tryIt": "Pick a small thing from around the house, like a pencil, a sticker or a hair tie. Wrap it in a tissue or paper, then give it to someone in the family and say one nice thing about them.",
+  "wow": "In many cultures, giving a gift is a special way to show thanks, and some people even believe a gift is something to share with others. Giving can make the giver feel happy too, and scientists have found that kind acts can boost our mood.",
+  "ask": "What is a gift you have loved getting?",
+  "ask7": "Why do you think it can feel nice to give someone something even when it is not their birthday?",
+  "word": "generous",
+  "wordMeaning": "happy to share or give things to other people."
+ },
+ "hu": {
+  "question": "Miért adunk egymásnak ajándékot?",
+  "explain": "Az ajándék azt jelenti, hogy gondolunk valakire, vagy szeretjük őt. Születésnapon, karácsonykor vagy csak azért adunk ajándékot, hogy valaki mosolyogjon. A legjobb ajándék gyakran azt mutatja, hogy a másik ember igazán ismert és szeretett.",
+  "tryIt": "Keressetek otthon egy kis dolgot, például egy ceruzát, matricát vagy hajgumit. Csomagoljátok be egy papírzsebkendőbe vagy papírba, aztán adjátok oda valakinek a családból, és mondjatok róla egy kedves dolgot.",
+  "wow": "Sok kultúrában az ajándékadás a hála különleges kifejezése, és van, aki úgy gondolja, hogy az ajándékot másokkal is meg kell osztani. Az adakozás a adónak is örömet okozhat, és a kutatók szerint a kedves tettek javítják a hangulatunkat.",
+  "ask": "Melyik ajándékot szerettétek a legjobban kapni?",
+  "ask7": "Szerinted miért jó érzés valakinek ajándékot adni akkor is, ha nem a születésnapja van?",
+  "word": "nagylelkű",
+  "wordMeaning": "olyan ember, aki szívesen oszt meg másokkal dolgokat, vagy ad nekik valamit."
+ },
+ "forParent": "Gift-giving is a near-universal social custom that builds bonds and reciprocity, and research links generous acts to higher wellbeing in both giver and receiver. Keep the tone light, since for some families gifts are tight on budget, so emphasise thoughtfulness over price.",
+ "model": "claude-haiku-5-5"
+}

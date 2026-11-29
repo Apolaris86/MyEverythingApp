@@ -1,0 +1,25 @@
+{
+ "emoji": "🦘",
+ "en": {
+  "question": "How do baby animals learn to do the things they need to survive?",
+  "explain": "Many baby animals learn by watching and copying their mums and dads. A baby kangaroo, called a joey, stays in its mum's pouch for months and then hops out to try things. Some animals, like baby birds, also practise a lot, so their wings and legs get strong.",
+  "tryIt": "Pretend to be a baby animal. Copy a grown-up's action, like hopping, flapping your arms, or wiggling your nose. Then swap roles and let them copy you!",
+  "wow": "A joey is only the size of a jelly bean when it is born, and it climbs into its mum's pouch all by itself.",
+  "ask": "Which animal would you like to copy and why?",
+  "ask7": "Why do you think a baby kangaroo needs to watch its mum before it hops out of the pouch?",
+  "word": "copy",
+  "wordMeaning": "to do something the same way someone else does it."
+ },
+ "hu": {
+  "question": "Hogyan tanulnak meg a kisállatok mindent, amit az élethez tudniuk kell?",
+  "explain": "Sok kisállat a szüleit figyelve és utánozva tanul. A kenguru kölyke, a joey, hónapokig az anyja tasakjában marad, aztán kiugrik és kipróbál dolgokat. Néhány állat, például a kismadarak, sokat gyakorol, így erősödnek a szárnyaik és a lábaik.",
+  "tryIt": "Játsszatok kisállatot! Utánozzatok egy felnőtt mozdulatot, például ugrálást, szárnycsapkodást vagy orrunk rángatását. Aztán cseréljetek, és hagyjátok, hogy ti utánozzatok engem!",
+  "wow": "A joey születésekor csak egy babszem nagyságú, és egyedül mászik be az anyja tasakjába.",
+  "ask": "Melyik állatot szeretnétek utánozni, és miért?",
+  "ask7": "Szerintetek miért kell a kenguru kölykének megfigyelnie az anyját, mielőtt kiugrik a tasakból?",
+  "word": "utánoz",
+  "wordMeaning": "valamit ugyanúgy csinál, ahogy valaki más csinálja."
+ },
+ "forParent": "Many marsupials, including kangaroos, are born very underdeveloped and spend months in the pouch before leaving, and young animals learn survival skills largely through observation, play and practice. Joeys are about 2 cm long at birth, roughly the size of a jelly bean.",
+ "model": "claude-haiku-5-5"
+}

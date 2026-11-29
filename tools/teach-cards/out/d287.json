@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Why do you think magpies swoop at people in spring?",
+  "explain": "In spring, magpies have baby birds in their nests. Mum and Dad magpies want to keep their babies safe, so they fly close to people who come near the tree. It is not because they are mean. They are just being brave protectors.",
+  "tryIt": "Stand up tall, put your arms up like wings and walk slowly past a tree or a bush. Then walk away quietly. Did anyone make a sound or move fast? Magpies hate sudden moves!",
+  "wow": "Only the male magpies usually swoop, and they mostly do it for about six weeks while the babies are small. Most magpies never swoop at all.",
+  "ask": "Would you rather see a magpie or a kookaburra in a tree?",
+  "ask7": "Why do you think magpies pick a tree to build a nest high up?",
+  "word": "protect",
+  "wordMeaning": "to keep someone or something safe from harm."
+ },
+ "hu": {
+  "question": "Szerinted miért csipkedik a szarka tavasszal az embereket?",
+  "explain": "Tavasszal a szarkáknak kicsi fiókáik vannak a fészekben. Az apa és az anya szarka meg akarja védeni a kicsinyeit, ezért közel repül azokhoz, akik a fa közelébe mennek. Nem azért teszik, mert rosszak. Csak bátran vigyáznak a babáikra.",
+  "tryIt": "Álljatok magasra, tárjátok szét a karjaitokat, mint a szárnyak, és lassan sétáljatok el egy fa vagy bokor mellett. Utána csendben menjetek tovább. Hallottatok valami hangot, vagy gyorsan mozogtatok? A szarkák nem szeretik a hirtelen mozdulatokat!",
+  "wow": "Általában csak a hím szarkák csipkednek, és főleg mintegy hat hétig, amíg a fiókák kicsik. A legtöbb szarka soha nem csipkedik meg az embereket.",
+  "ask": "Melyik szeretnél jobban látni egy fán: szarkát vagy kookaburrát?",
+  "ask7": "Szerinted miért épít a szarka fészket magasan a fa tetejére?",
+  "word": "véd",
+  "wordMeaning": "valakit vagy valamit megóv a bajtól."
+ },
+ "forParent": "Australian magpies (Cracticus tibicen) swoop mainly during the spring breeding season, roughly August to October, when males defend nests with chicks. Swooping is usually aimed at people nearby, and most birds only do it for about six weeks; wearing sunglasses or a hat, and walking away calmly, helps.",
+ "model": "claude-haiku-5-5"
+}

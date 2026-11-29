@@ -1,0 +1,30 @@
+{
+ "emoji": "💚",
+ "en": {
+  "question": "Have you ever seen something shiny and green that felt smooth and cool? Do you know what jade is?",
+  "explain": "Jade is a hard, smooth stone that comes in lovely greens, and sometimes white or lavender. In China, people have loved jade for thousands of years, and they carve it into jewellery, little animals and beautiful bowls. Many Chinese people believe jade brings luck, calm and good friends.",
+  "tryIt": "Find something smooth at home, like a clean spoon, a glass or a polished pebble. Close your eyes, hold it, and notice how cool and smooth it feels. Then say one word that describes it.",
+  "wow": "Jade is so hard that it was used for tools long before metal was, and some very old jade carvings are over 5,000 years old!",
+  "ask": "What colour would you choose for a jade ring?",
+  "ask7": "Why do you think people keep special things like jade for a long time and pass them down to their children?",
+  "word": "jade",
+  "wordMeaning": "a smooth, hard stone, often green, that people carve into pretty things."
+ },
+ "hu": {
+  "question": "Volt már olyan zöld, fényes, sima és hűvös dolgot a kezetekben, mint a jáde? Tudjátok, mi az a jáde?",
+  "explain": "A jáde egy kemény, sima kő, ami szép zöld színű, de néha fehér vagy halvány lila is lehet. Kínában már évezredek óta szeretik, és ékszereket, kis állatokat és szép tálakat faragnak belőle. Sok kínai ember úgy hiszi, hogy a jáde szerencsét, nyugalmat és jó barátokat hoz.",
+  "tryIt": "Keressetek otthon valami sima dolgot, például egy tiszta kanalat, egy poharat vagy egy csiszolt kavicsot. Csukjátok be a szemeteket, fogjátok meg, és figyeljétek meg, milyen hűvös és sima. Utána mondjatok egy szót, ami leírja.",
+  "wow": "A jáde olyan kemény, hogy az emberek már régen szerszámnak használták, jóval a fém előtt, és néhány nagyon régi jáde faragás több mint 5000 éves!",
+  "ask": "Milyen színű jáde gyűrűt választanál?",
+  "ask7": "Szerinted miért őrzik az emberek évekig az ilyen különleges dolgokat, és miért adják tovább a gyerekeiknek?",
+  "word": "jáde",
+  "wordMeaning": "egy sima, kemény kő, gyakran zöld színű, amiből szép dolgokat faragnak."
+ },
+ "forParent": "Jade in Chinese culture refers mainly to nephrite and jadeite; it has been valued since the Neolithic period (over 5,000 years ago), and was linked to virtue, and Confucian ideas of moral character.",
+ "zh": {
+  "chars": "玉",
+  "pinyin": "yù",
+  "meaning": "jade; also a symbol of beauty and goodness"
+ },
+ "model": "claude-haiku-5-5"
+}

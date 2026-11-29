@@ -1,0 +1,25 @@
+{
+ "emoji": "🚗",
+ "en": {
+  "question": "How do electric cars go without any petrol?",
+  "explain": "An electric car uses a big battery, like a giant version of the batteries in your torch. The battery stores electricity, and the electricity powers a motor that turns the wheels. No petrol is burned, so there is no smoke from the back of the car.",
+  "tryIt": "Hold your hands together and rub them fast for 10 seconds. Feel the warmth? Your muscles turned the energy from food into movement and heat, just like a car turns battery energy into movement. Now guess: what does the car's battery need to get energy back?",
+  "wow": "An electric car motor can turn about 90 percent of its battery energy into movement, while a petrol car uses only about a quarter or a third of its fuel energy to move the car.",
+  "ask": "Would you like to ride in an electric car, or would you like to see one plugged in to charge?",
+  "ask7": "Why do you think electric cars are quiet when they drive past you?",
+  "word": "battery",
+  "wordMeaning": "a box that stores electricity so it can be used later."
+ },
+ "hu": {
+  "question": "Hogyan mennek az elektromos autók benzin nélkül?",
+  "explain": "Az elektromos autóban egy nagy akkumulátor van, ami olyan, mint egy óriási elem a lámpátokban. Az akkumulátor tárolja az áramot, az áram pedig egy motort hajt, ami forgatja a kerekeket. Nem égetnek el benzint, ezért nem jön füst a kocsi hátuljából.",
+  "tryIt": "Dörzsöljétek össze a tenyeretekben a kezeteket 10 másodpercig, gyorsan! Érzitek a meleget? Az izmaitok az ételből kapott energiát mozgássá és hővé alakították, ahogy az autó akkumulátora is mozgássá alakítja az energiát. Most tippeljetek: mire van szüksége az akkumulátornak, hogy újra energiát kapjon?",
+  "wow": "Az elektromos autó motorja az akkumulátor energiájának körülbelül 90 százalékát tudja mozgássá alakítani, míg a benzinesek üzemanyag-energiájuknak csak mintegy negyedét-harmadát használják fel a mozgásra.",
+  "ask": "Szeretnétek elektromos autóban utazni, vagy szeretnétek látni, ahogy töltik?",
+  "ask7": "Szerintetek miért csendesek az elektromos autók, amikor elhaladnak mellettetek?",
+  "word": "akkumulátor",
+  "wordMeaning": "olyan doboz, ami eltárolja az áramot, hogy később is fel lehessen használni."
+ },
+ "forParent": "Electric cars convert roughly 85-90 percent of battery energy to wheel motion, versus about 20-30 percent for petrol engines; they are quiet mainly because there is no combustion engine, though tyre and wind noise remain. Australia's EV sales are growing steadily but remain a small share of new cars.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🐜",
+ "en": {
+  "question": "How do ants work together without a boss telling them what to do?",
+  "explain": "Ants talk to each other by touching antennae and by leaving smells on the ground. When one ant finds food, it leaves a special smell trail, and other ants follow it. Each ant does its own job, like carrying, digging or looking after the babies, and together they get big things done.",
+  "tryIt": "Put a few crumbs of food (or a small piece of fruit) near a footpath or a tree where you see ants. Watch for one minute: how many ants come? Do they all walk the same way?",
+  "wow": "Some ant colonies have millions of ants, and they can carry things many times heavier than themselves. In Australia, bull ants can give a sting that hurts a lot, so look but don't touch!",
+  "ask": "What did you notice about the ants when you watched them?",
+  "ask7": "Why do you think it helps the ants to follow the same smell trail instead of each ant searching alone?",
+  "word": "colony",
+  "wordMeaning": "a big family of ants that lives and works together in one nest."
+ },
+ "hu": {
+  "question": "Hogyan dolgoznak együtt a hangyák úgy, hogy nincs főnökük, aki megmondja nekik, mit tegyenek?",
+  "explain": "A hangyák úgy beszélnek egymással, hogy megérintik a csápjaikat, és szagot hagynak a földön. Ha egy hangya élelmet talál, szagnyomot hagy maga után, és a többi hangya követi. Mindegyik hangya a saját munkáját végzi, például cipel, ás vagy a kicsikre vigyáz, és együtt nagy dolgokat visznek véghez.",
+  "tryIt": "Tegyetek néhány morzsát vagy egy kis gyümölcsdarabot ahhoz a járdához vagy fához, ahol hangyákat láttok. Figyeljétek meg egy percig: hány hangya jön? Mind ugyanazon az úton jár?",
+  "wow": "Egyes hangyatelepeken millió hangya él, és sokszor nehezebb dolgokat is képesek elcipelni, mint saját magukat. Ausztráliában a bikahangyák csípése nagyon fáj, ezért nézzétek csak, de ne érintsétek meg!",
+  "ask": "Mit vettetek észre, amikor a hangyákat figyeltétek?",
+  "ask7": "Szerinted miért segít a hangyáknak, hogy ugyanazt a szagnyomot követik, ahelyett hogy mindegyik egyedül keresgélne?",
+  "word": "hangyaboly",
+  "wordMeaning": "sok hangya nagy családja, amely egy fészekben él és dolgozik együtt."
+ },
+ "forParent": "Ants coordinate through pheromone trails and antennal contact, and colonies division of labour is driven by age and need rather than a leader. Bull ants (Myrmecia) in Australia have a painful sting, so the card warns against touching them.",
+ "model": "claude-haiku-5-5"
+}

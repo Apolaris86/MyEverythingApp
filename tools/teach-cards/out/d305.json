@@ -1,0 +1,25 @@
+{
+ "emoji": "🌴",
+ "en": {
+  "question": "What do you think life is like for children who live in a rainforest village?",
+  "explain": "Many rainforest villages are far from big cities, deep among tall trees. People there often grow their own food, like bananas and cassava, and fetch water from rivers or wells. Children help with chores, and they often walk to school along forest paths.",
+  "tryIt": "Close your eyes and listen for 30 seconds. Count how many different sounds you hear, like birds, wind or a fridge humming. Tell me your number!",
+  "wow": "Rainforests cover only a small part of Earth's land, but they are home to more than half of all the plant and animal kinds on land.",
+  "ask": "Would you like to walk to school through a forest, or take a bus?",
+  "ask7": "Why do you think rainforest villages often grow bananas and other fruit that like warm, wet weather?",
+  "word": "rainforest",
+  "wordMeaning": "a warm, wet forest with lots of tall trees, where it rains a lot all year."
+ },
+ "hu": {
+  "question": "Szerintetek milyen lehet az élet a esőerdei falvakban élő gyerekeknek?",
+  "explain": "Sok esőerdei falu messze van a nagy városoktól, magas fák között. Az emberek gyakran maguk termesztik az ételt, például banánt és manióka. Vizet folyóból vagy kútból hoznak. A gyerekek segítenek otthon, és sokan erdei ösvényeken sétálnak iskolába.",
+  "tryIt": "Csukjátok be a szemeteket, és 30 másodpercig figyeljetek a hangokra. Számoljátok meg, hány különböző hangot hallotok, például madarakat, szelet vagy a hűtő zúgását. Mondjátok meg, mennyi lett!",
+  "wow": "Az esőerdők a Föld szárazföldjének csak kis részét borítják, mégis a szárazföldi növény- és állatfajok több mint felének ad otthont.",
+  "ask": "Szeretnétek erdőn át sétálni az iskolába, vagy inkább busszal mennétek?",
+  "ask7": "Szerintetek miért termesztenek az esőerdei falvakban sok olyan gyümölcsöt, amely a meleg, nedves időt szereti?",
+  "word": "esőerdő",
+  "wordMeaning": "meleg, nedves erdő sok magas fával, ahol egész évben sokat esik az eső."
+ },
+ "forParent": "Rainforest villages, such as those in the Amazon, Papua New Guinea and Central Africa, rely on farming, foraging and fishing, and many communities are now connected to schools and health services. Rainforests cover about 6% of Earth's land yet hold over half of its known land species, according to the WWF and FAO.",
+ "model": "claude-haiku-5-5"
+}

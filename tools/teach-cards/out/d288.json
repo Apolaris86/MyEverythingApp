@@ -1,0 +1,25 @@
+{
+ "emoji": "🧴",
+ "en": {
+  "question": "How does your skin protect you every day?",
+  "explain": "Your skin is like a stretchy coat that covers your whole body. It keeps germs and dirt out, so they can't easily get inside you. It also keeps water in, so you don't dry up like a raisin.",
+  "tryIt": "Put your hand flat on the table. Lift one finger and press it down again, then look at the skin. Can you see tiny lines and wrinkles? Count how many fingers you can wiggle!",
+  "wow": "Your skin is the biggest organ in your body. If you laid it out flat, it could cover about two bed sheets!",
+  "ask": "Where on your body is your skin the thickest, do you think?",
+  "ask7": "Why do you think your skin gets a scab when you scrape your knee, and what is it doing for you?",
+  "word": "protect",
+  "wordMeaning": "to keep something safe from harm."
+ },
+ "hu": {
+  "question": "Hogyan védi meg a bőrötök minden nap?",
+  "explain": "A bőrötök olyan, mint egy nyúlékony kabát, ami az egész testeteket betakarja. Kint tartja a baktériumokat és a koszt, hogy ne juthassanak könnyen be a testetekbe. Bent tartja a vizet is, így nem száradtok ki, mint egy aszalt szilva.",
+  "tryIt": "Tegyétek a kezeteket laposan az asztalra. Emeljetek fel egy ujjat, majd nyomjátok le újra, és nézzétek meg a bőrt. Látjátok a apró ráncokat? Számoljátok meg, hány ujjal tudtok mozgatni!",
+  "wow": "A bőr a test legnagyobb szerve. Ha kiterítenétek, körülbelül két ágyneműt tudna betakarni!",
+  "ask": "Szerintetek hol a legvastagabb a bőrünk?",
+  "ask7": "Szerintetek miért keletkezik sebhely, amikor összekarcolod a térdedet, és mit csinál ez neked?",
+  "word": "véd",
+  "wordMeaning": "megóv valamit attól, hogy baja essen."
+ },
+ "forParent": "The skin has an outer layer (epidermis) that acts as a barrier against microbes and water loss, and it is the body's largest organ. Scabs form from clotted blood and protect the wound while new skin grows underneath.",
+ "model": "claude-haiku-5-5"
+}

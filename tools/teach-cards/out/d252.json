@@ -1,0 +1,25 @@
+{
+ "emoji": "🌱",
+ "en": {
+  "question": "How does a tiny seed turn into a big plant?",
+  "explain": "A seed is like a tiny baby plant asleep inside a coat. When it gets water and warmth, it wakes up and sends a little root down into the soil. Then a green shoot pokes up towards the light, and it keeps growing into a plant.",
+  "tryIt": "Put a few dry beans or lentils in a small cup of water and leave them overnight. Next day, feel the soft, puffy seeds and look for a tiny crack in the coat.",
+  "wow": "Some seeds can wait in the ground for many years before they wake up, and a few ancient seeds have even sprouted after hundreds of years.",
+  "ask": "What do you think a seed needs to grow?",
+  "ask7": "Why do you think a seed needs water before it can wake up, but a plant in the sun needs both water and light?",
+  "word": "sprout",
+  "wordMeaning": "the first little shoot that comes out of a seed when it starts to grow."
+ },
+ "hu": {
+  "question": "Hogyan változik az apró magból nagy növény?",
+  "explain": "A mag olyan, mint egy apró kisbaba növény, ami egy kabátban alszik. Ha kap vizet és meleget, felébred, és egy kis gyökeret küld le a földbe. Aztán egy zöld hajtás bújik ki a fényre, és így lesz belőle növény.",
+  "tryIt": "Tegyetek néhány száraz babszemet vagy lencsét egy kis pohár vízbe, és hagyjátok egész éjszakára. Reggel tapintsátok meg a puha, duzzadt magokat, és keressetek rajtuk apró repedést a héjon.",
+  "wow": "Néhány mag évekig is várhat a földben, mielőtt felébred, és már ősi magvak is kicsíráztak több száz év után.",
+  "ask": "Szerintetek mire van szüksége a magnak, hogy nőni tudjon?",
+  "ask7": "Szerintetek miért kell a magnak víz, mielőtt felébred, a napon álló növénynek pedig víz és fény is kell?",
+  "word": "csíra",
+  "wordMeaning": "az első apró hajtás, ami kibújik a magból, amikor elkezd nőni."
+ },
+ "forParent": "Seeds need water, oxygen and suitable warmth to germinate; light is needed later for photosynthesis, not for germination in most seeds. Viable seeds of Silene stenophylla were regenerated after about 32,000 years in Siberian permafrost, and date palm seeds from Masada sprouted after about 2,000 years.",
+ "model": "claude-haiku-5-5"
+}

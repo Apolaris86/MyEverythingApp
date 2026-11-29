@@ -1,0 +1,25 @@
+{
+ "emoji": "🏰",
+ "en": {
+  "question": "How could we build a tall castle using only cardboard boxes and paper cups?",
+  "explain": "A castle stays up when its walls are strong and its base is wide and flat. Stacking boxes side by side and tipping the wide ones at the bottom makes a sturdy tower. Taping the joins helps the walls hold each other up.",
+  "tryIt": "Gather 6 cups or small boxes and some tape, with kids' scissors only if you need to trim. Build the tallest tower you can in 5 minutes, using the wide ones at the bottom. Then add a paper flag on top and count how many cups it took.",
+  "wow": "The Great Wall of China was built over many centuries and is so long it stretches for thousands of kilometres across mountains and deserts.",
+  "ask": "Which part of your castle did you make first?",
+  "ask7": "Why do you think the wide cups at the bottom help the tower stand up better than narrow ones?",
+  "word": "fortress",
+  "wordMeaning": "a strong building with thick walls that keeps people safe from attack."
+ },
+ "hu": {
+  "question": "Hogyan építhetnénk magas kastélyt csak kartondobozokból és papírpoharakból?",
+  "explain": "A kastély akkor áll meg, ha a falai erősek, az alja pedig széles és sík. Ha a dobozokat egymás mellé rakjátok, és az alsó, széles darabokat fektetve tesszük, erős torony lesz belőle. A ragasztószalag segít, hogy a falak egymást tartsák.",
+  "tryIt": "Keressetek 6 poharat vagy kis dobozt, és egy kis ragasztószalagot. Kis ollót csak akkor használjatok, ha valamit le kell vágni. Építsetek 5 perc alatt a lehető legmagasabb tornyot, az alján a széles darabokkal. Utána tegyetek a tetejére egy papírzászlót, és számoljátok meg, hány pohár kellett.",
+  "wow": "A Kínai Nagy Fal évszázadok alatt épült, és olyan hosszú, hogy ezer kilométereken át húzódik hegyeken és sivatagokon keresztül.",
+  "ask": "Melyik részét építettétek elsőnek a kastélynak?",
+  "ask7": "Szerinted miért tartja jobban a tornyot a széles pohár az alján, mint a keskeny?",
+  "word": "erőd",
+  "wordMeaning": "erős, vastag falú épület, ami megvédi az embereket a támadástól."
+ },
+ "forParent": "Wide, low bases lower the centre of mass, so towers stay stable; the Great Wall of China (built and rebuilt from about the 7th century BC to the 17th century AD) is a good link for Mum to share, and the Hungarian 'erőd' keeps the vocabulary bilingual.",
+ "model": "claude-haiku-5-5"
+}

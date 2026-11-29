@@ -1,0 +1,25 @@
+{
+ "emoji": "🐰",
+ "en": {
+  "question": "Why do rabbits have such long ears?",
+  "explain": "A rabbit's ears are like big radios that catch sounds from far away. They also help the rabbit cool down, because blood flows through the ears and the warm air can leave through them. Long ears help a rabbit hear a fox sneaking up, so it can hop away fast.",
+  "tryIt": "Cup one hand behind your ear and listen to the room for 10 seconds. Then count how many sounds you heard. Now try again with both hands over your ears. Which way heard more?",
+  "wow": "A rabbit can turn each ear on its own, like having two little satellite dishes. Some rabbits can even move their ears to point at a sound behind them.",
+  "ask": "Which sound did you hear the most?",
+  "ask7": "Why do you think a rabbit needs to hear danger coming so well?",
+  "word": "camouflage",
+  "wordMeaning": "colours or shapes that help an animal blend in with its surroundings so it is hard to see."
+ },
+ "hu": {
+  "question": "Miért olyan hosszúak a nyulak fülei?",
+  "explain": "A nyúl füle olyan, mint egy nagy rádió, ami messziről is felfogja a hangokat. A fülei segítenek abban is, hogy a nyúl kihűljön, mert a vér átfolyik rajtuk, és a meleg levegő kiszállhat rajtuk keresztül. A hosszú fül segít hallani, ha róka settenkedik közelben, így a nyúl gyorsan elugorhat.",
+  "tryIt": "Tegyétek a kezeteket a fülünk mögé, és 10 másodpercig figyeljétek a szobát. Számoljátok meg, hány hangot hallottatok. Most próbáljátok újra úgy, hogy a két kezetekkel befogjátok a fületeket. Melyik módban hallottatok többet?",
+  "wow": "A nyúl minden fülét külön tudja mozgatni, mintha két kis műholdas antennája lenne. Egyes nyulak a hátuk mögötti hang felé is be tudják fordítani a füleiket.",
+  "ask": "Melyik hangot hallottátok a legtöbbször?",
+  "ask7": "Szerinted miért kell a nyúlnak nagyon jól hallania, ha veszély közeledik?",
+  "word": "álcázás",
+  "wordMeaning": "olyan szín vagy alak, ami segít egy állatnak beleolvadni a környezetébe, hogy nehéz legyen meglátni."
+ },
+ "forParent": "Rabbit ears act as thermoregulators as well as hearing aids, with large surface area and blood vessels that release heat. Many wild rabbits, such as European rabbits introduced to Australia, rely on their hearing to detect predators like foxes and wedge-tailed eagles.",
+ "model": "claude-haiku-5-5"
+}

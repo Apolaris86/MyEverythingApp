@@ -1,0 +1,25 @@
+{
+ "emoji": "👑",
+ "en": {
+  "question": "If you were a princess or a king for one day, what would your crown look like?",
+  "explain": "A crown is a band that sits on your head, and it can be decorated with anything you like. People have worn crowns for a very long time to show they are special on a day. Today we will make a birthday crown from paper, and you get to choose every colour and shape.",
+  "tryIt": "Cut a strip of coloured paper long enough to go around your head with a little overlap, and staple or tape the ends together. Cut 3 or 5 triangle points along one edge with kids' scissors, then decorate with stickers, glitter glue, or drawings. Wear it for a happy birthday parade around the house!",
+  "wow": "In Australia, the Queen's crown and royal jewels were once shown in a famous old tradition, but many modern crowns are built to be light enough for a person to wear for hours.",
+  "ask": "What colour and shape did you choose for your crown?",
+  "ask7": "Why do you think people chose gold and jewels for crowns long ago?",
+  "word": "decorate",
+  "wordMeaning": "to add pretty things to something to make it look nicer."
+ },
+ "hu": {
+  "question": "Ha egy napig hercegnő vagy király lehetnél, milyen lenne a koronád?",
+  "explain": "A korona egy pánt, amit a fejedre teszel, és bármivel díszítheted, amivel csak szeretnéd. Az emberek nagyon régóta viselnek koronát, hogy egy különleges napon látszódjon, hogy ünnepelnek. Ma papírból készítünk egy születésnapi koronát, és minden színt és formát ti választhattok.",
+  "tryIt": "Vágjatok egy csíkot színes papírból, ami körbeér a fejeteken, egy kicsit átfedve, és a végeit ragasszátok vagy tűzőzzétek össze. Gyerekollóval vágjatok 3 vagy 5 háromszög alakú csúcsot az egyik szélére, majd díszítsétek matricákkal, csillogó ragasztóval vagy rajzokkal. Vegyétek fel, és menjünk egy vidám születésnapi felvonulásra a lakásban!",
+  "wow": "Ausztráliában a királynő koronáját és ékszereit régi hagyomány szerint mutatják meg, de a mai koronákat úgy készítik, hogy könnyűek legyenek, és egy ember órákig viselhesse őket.",
+  "ask": "Milyen színt és formát választottál a koronádhoz?",
+  "ask7": "Szerinted miért választottak régen az emberek aranyat és ékköveket a koronákhoz?",
+  "word": "díszít",
+  "wordMeaning": "szép dolgokat ad valamihez, hogy szebb legyen."
+ },
+ "forParent": "Crowns have been used as symbols of rank and celebration for thousands of years across many cultures, and paper crowns are a classic, low-cost party craft. The Australian monarch's crown is kept in the Tower of London, so the wow fact about its weight is kept general and true for modern light crowns.",
+ "model": "claude-haiku-5-5"
+}

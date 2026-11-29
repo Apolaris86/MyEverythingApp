@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Why do you think people in China like the colour red so much?",
+  "explain": "In China, red is a lucky colour. It is the colour of happiness, good luck and celebrations. People wear red and hang red decorations at New Year and weddings, and they give red envelopes with money inside to children.",
+  "tryIt": "Find something red in your house or your bag. Now find something gold or yellow too. Which one looks more like a party to you? Tell Mum or Dad why.",
+  "wow": "Red envelopes called hongbao are often given at Chinese New Year, and the money inside is wrapped in red paper for good luck.",
+  "ask": "What red thing do you like best?",
+  "ask7": "Why do you think a bright, warm colour like red might make people feel happy and hopeful?",
+  "word": "lucky",
+  "wordMeaning": "when good things happen to you, and people hope for good things to come to you."
+ },
+ "hu": {
+  "question": "Szerinted miért szeretik annyira a pirosat Kínában?",
+  "explain": "Kínában a piros szerencsés szín. A boldogság, a szerencse és az ünneplés színe. Újévkor és esküvőkön piros díszeket akasztanak ki, a gyerekeknek pedig piros borítékban pénzt adnak.",
+  "tryIt": "Keressetek valami pirosat a házatokban vagy a táskátokban. Aztán keressetek valami aranyosat vagy sárgát is. Melyik néz ki jobban úgy, mint egy buli? Mondjátok el anyunak vagy apunak, miért.",
+  "wow": "A piros borítékot, amelyben pénz van, hongbaónak hívják, és kínai újévkor adják, a pénzt pedig piros papírba csomagolják a szerencséért.",
+  "ask": "Melyik piros dolog tetszik a legjobban?",
+  "ask7": "Szerinted miért lehet, hogy egy meleg, élénk szín, mint a piros, boldoggá és reménykedővé tesz embereket?",
+  "word": "szerencsés",
+  "wordMeaning": "olyan, amikor jó dolgok történnek veled, és az emberek jó dolgokat kívánnak neked."
+ },
+ "forParent": "Red (hong) symbolises luck, joy and prosperity and is central to Chinese New Year, weddings and red envelopes (hongbao) containing money, traditionally given by elders to children.",
+ "zh": {
+  "chars": "红色",
+  "pinyin": "hóngsè",
+  "meaning": "red (colour)"
+ },
+ "model": "claude-haiku-5-5"
+}

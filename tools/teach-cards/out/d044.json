@@ -1,0 +1,25 @@
+{
+ "emoji": "🌬️",
+ "en": {
+  "question": "How does a fan keep us cool when it's hot outside?",
+  "explain": "A fan doesn't make the air colder. It moves the air around, and moving air feels cooler on our skin. Sweat on our skin cools us down, and the breeze helps the sweat dry faster.",
+  "tryIt": "Hold a book or a paper plate in front of your face and flap it fast for 20 seconds. Then stop and feel your cheeks. Do you feel the breeze?",
+  "wow": "In very hot, dry places, fans can make people feel several degrees cooler, even though the room is the same temperature.",
+  "ask": "Where do you like to sit when the fan is on?",
+  "ask7": "Why do you think a fan feels cool even when the air in the room is still warm?",
+  "word": "breeze",
+  "wordMeaning": "a gentle wind that you can feel on your skin."
+ },
+ "hu": {
+  "question": "Hogyan hűt minket a ventilátor, amikor kint meleg van?",
+  "explain": "A ventilátor nem teszi hidegebbé a levegőt. Mozgatja a levegőt, és a mozgó levegő hűvösebbnek érződik a bőrünkön. A bőrünkön lévő izzadság hűt minket, a szellő pedig gyorsabban megszárítja.",
+  "tryIt": "Tartsatok egy könyvet vagy egy papírtányért az arcotok elé, és 20 másodpercig gyorsan legyezgessetek vele. Aztán álljatok meg, és érezzétek az arcotokat. Érzitek a szellőt?",
+  "wow": "Nagyon forró, száraz helyeken a ventilátor több fokkal hűvösebbnek érezteti az embereket, pedig a szoba hőmérséklete ugyanaz marad.",
+  "ask": "Hol szeretsz ülni, amikor be van kapcsolva a ventilátor?",
+  "ask7": "Szerinted miért érződik hűvösnek a ventilátor levegője akkor is, ha a szobában még meleg van?",
+  "word": "szellő",
+  "wordMeaning": "enyhe szél, amit a bőrünkön érezhetünk."
+ },
+ "forParent": "Fans cool people by speeding up evaporation of sweat from the skin, not by lowering air temperature. In very dry heat this effect is strong, but in humid conditions fans help less, and above about 35°C they can only bring the body a little relief, so water and shade still matter most.",
+ "model": "claude-haiku-5-5"
+}

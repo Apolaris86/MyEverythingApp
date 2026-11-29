@@ -1,0 +1,25 @@
+{
+ "emoji": "💻",
+ "en": {
+  "question": "How do you think a computer knows what to do when we press a button?",
+  "explain": "A computer follows a list of tiny steps called instructions, one step at a time. Someone wrote those steps, like a recipe. The computer is very fast, so it can do millions of steps in one second.",
+  "tryIt": "Play Simon Says with the girls. Give one step at a time, like 'hop once', 'touch your nose', 'spin around'. Then try a two-step command, and see if they can follow it exactly.",
+  "wow": "A computer can do billions of steps in just one second! Your brain works more slowly than that, but it can do things a computer cannot, like feeling happy.",
+  "ask": "Which instruction was the hardest to follow?",
+  "ask7": "Why do you think a computer needs every step to be written down, instead of just knowing what we mean?",
+  "word": "instruction",
+  "wordMeaning": "a small step that tells a machine exactly what to do."
+ },
+ "hu": {
+  "question": "Szerintetek honnan tudja a számítógép, mit kell csinálnia, amikor megnyomunk egy gombot?",
+  "explain": "A számítógép apró lépésekből álló utasításokat követ, egyesével. Valaki megírta ezeket a lépéseket, mint egy recept. A számítógép nagyon gyors, ezért egy másodperc alatt milliónyi lépést tud megcsinálni.",
+  "tryIt": "Játsszatok Simon mondja-t a lányokkal. Adjatok egyszerre egy lépést, például 'ugorjatok egyet', 'érintsétek meg az orrotokat', 'forogjatok meg'. Aztán próbáljatok ki két lépéses utasítást, és nézzétek meg, pontosan követik-e.",
+  "wow": "A számítógép egy másodperc alatt milliárd lépést is megtehet! Az agyatok lassabban dolgozik, de olyasmire is képes, amire a számítógép nem, például arra, hogy boldog legyen.",
+  "ask": "Melyik utasítást volt a legnehezebb követni?",
+  "ask7": "Szerintetek miért kell a számítógépnek minden lépést leírva kapnia, ahelyett hogy csak tudná, mire gondolunk?",
+  "word": "utasítás",
+  "wordMeaning": "egy apró lépés, ami pontosan megmondja a gépnek, mit csináljon."
+ },
+ "forParent": "Computers run programs, which are sequences of machine instructions executed by the processor billions of times per second on modern chips. Simon Says is a good analogy because the computer, like the child, acts only on exact commands.",
+ "model": "claude-haiku-5-5"
+}

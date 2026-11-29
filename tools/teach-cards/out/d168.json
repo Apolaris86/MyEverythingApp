@@ -1,0 +1,25 @@
+{
+ "emoji": "🐶",
+ "en": {
+  "question": "Why do you think dogs wag their tails?",
+  "explain": "A dog's tail is a bit like a voice. When a dog wags its tail, it is often saying 'I'm happy to see you!' or 'I feel friendly.' A fast, big wag usually means excitement, while a slow, low wag can mean the dog is unsure or a little worried.",
+  "tryIt": "Stand still and wiggle your bottom and hips like a happy dog. Then stand very still with your arms by your sides. Ask each other: which one looks friendlier?",
+  "wow": "Dogs often wag more to the right when they feel happy and more to the left when they feel nervous. Scientists have found this in studies of dogs.",
+  "ask": "What does your dog, or a dog you know, do when it is happy?",
+  "ask7": "Why do you think a dog might wag its tail slowly when it meets a new dog?",
+  "word": "wag",
+  "wordMeaning": "to move something quickly from side to side, like a happy dog's tail."
+ },
+ "hu": {
+  "question": "Szerintetek miért csóválják a kutyák a farkukat?",
+  "explain": "A kutya farka olyan, mint egy hang. Amikor a kutya csóválja a farkát, gyakran azt mondja: \"Örülök, hogy látlak!\" vagy \"Barátságos vagyok.\" Egy gyors, nagy csóválás általában izgatottságot jelent, a lassú, lenti csóválás pedig azt, hogy a kutya bizonytalan vagy kicsit ideges.",
+  "tryIt": "Álljatok egyenesen, és mozgassátok a csípőtöket és a popsitokat, mint egy boldog kutya. Utána álljatok nagyon mozdulatlanul, karral a test mellett. Kérdezzétek meg egymástól: melyik látszik barátságosabbnak?",
+  "wow": "Kutatások szerint a kutyák többnyire jobbra csóválják a farkukat, ha örülnek, és balra, ha idegesek. Tudósok figyelték meg ezt kutyákon.",
+  "ask": "Mit csinál a kutyátok vagy egy kutya, akit ismertek, amikor boldog?",
+  "ask7": "Szerintetek miért csóválhat lassan a kutya a farkát, amikor egy új kutyussal találkozik?",
+  "word": "csóválni",
+  "wordMeaning": "gyorsan oldalra-oldalra mozgatni valamit, például a boldog kutya farkát."
+ },
+ "forParent": "Tail-wagging is a social signal, and research (Quaranta et al., 2007) found dogs tend to wag more to the right when relaxed or happy and more to the left when seeing a threatening or unfamiliar stimulus. Wag speed and height also carry meaning, so it is best to present it as a clue, not a rule.",
+ "model": "claude-haiku-5-5"
+}

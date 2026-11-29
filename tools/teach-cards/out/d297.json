@@ -1,0 +1,25 @@
+{
+ "emoji": "🌊",
+ "en": {
+  "question": "Have you ever noticed the sea looks different at the beach at different times of the day?",
+  "explain": "Tides are the sea going up and down. The Moon's gentle pull on the Earth makes the ocean bulge towards it, so the water rises high on the beach, then slowly drops back down. This happens about two times a day.",
+  "tryIt": "Pour a little water into a bowl and tilt it slowly from side to side. Watch how the water slides up one edge and down the other, like a tide going in and out.",
+  "wow": "The Moon pulls on the water on the side of Earth facing it and on the far side too, so there are two high tides every day!",
+  "ask": "Would you like to build a sandcastle close to the water or far up the beach?",
+  "ask7": "Why do you think the sandcastle near the water might get washed away when the tide comes in?",
+  "word": "tide",
+  "wordMeaning": "the sea rising up and falling down again, over and over."
+ },
+ "hu": {
+  "question": "Észrevettétek már, hogy a tenger máskor néz ki a strandon, mint máskor?",
+  "explain": "Az árapály az, amikor a tenger felmegy és lemegy. A Hold lassan húzza a Földet, ezért a víz a Hold felé kicsit kidudorodik, így a part mentén magasra emelkedik, aztán lassan visszahúzódik. Ez nagyjából napi kétszer történik meg.",
+  "tryIt": "Öntsetek egy kis vizet egy tálba, és lassan billentsétek jobbra-balra. Figyeljétek meg, hogy a víz az egyik szélen felcsúszik, a másikon lecsúszik, mint az árapály, ami be- és kimegy.",
+  "wow": "A Hold a Föld azon oldalán lévő vizet is húzza, amelyik felé néz, és a túloldali vizet is, ezért naponta kétszer van dagály!",
+  "ask": "Hol építenétek homokvárat, közel a vízhez vagy messze fent a parton?",
+  "ask7": "Szerinted miért sodorhatja el az apálykor a víz a vízhez közel épített homokvárat?",
+  "word": "árapály",
+  "wordMeaning": "a tenger felemelkedése és visszahúzódása újra meg újra."
+ },
+ "forParent": "Tides are mainly caused by the Moon's gravity, with the Sun adding a smaller effect; the Moon's pull creates bulges on both sides of Earth, giving roughly two high tides a day. In Australia, tide times vary by location and are published by state marine or port authorities.",
+ "model": "claude-haiku-5-5"
+}

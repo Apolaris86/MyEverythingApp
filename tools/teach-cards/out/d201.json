@@ -1,0 +1,25 @@
+{
+ "emoji": "🏰",
+ "en": {
+  "question": "Could we build a fort big enough for all three of us to sit inside?",
+  "explain": "A blanket fort works because the blankets hold each other up. When you lay one blanket over two chairs, it makes a roof, and the blanket's weight pulls down and presses on the chairs. The chairs push back up, so the roof stays in place. Strong shapes like triangles and arches help too.",
+  "tryIt": "Grab one blanket and two chairs. Drape the blanket over the chairs and gently tug the middle. Feel how the chairs push back against the blanket.",
+  "wow": "Blankets and sheets are soft, but when they lie across things they can hold up a roof. Engineers use the same idea of pushing and pulling forces when they build bridges.",
+  "ask": "What part of your fort do you like best?",
+  "ask7": "Why do you think the fort stays up when the chairs push back?",
+  "word": "force",
+  "wordMeaning": "a push or a pull that can move something or hold it still."
+ },
+ "hu": {
+  "question": "Építhetnénk egy erődöt, amiben mind a hárman elférünk?",
+  "explain": "A takarós vár azért áll meg, mert a takarók tartják egymást. Ha egy takarót két székre terítesz, az lesz a tető. A takaró súlya lefelé húzza a székeket, a székek pedig visszanyomnak, így a tető a helyén marad. A háromszög és az ív alakzatok is segítenek.",
+  "tryIt": "Fogjatok egy takarót és két széket. Terítsétek a takarót a székekre, és finoman húzzátok meg a közepét. Érezzétek, ahogy a székek visszanyomnak.",
+  "wow": "A takaró és a lepedő puha, de ha két dolog között feszül, tetőt is tud tartani. A mérnökök hidakat ugyanezzel az elvvel építenek.",
+  "ask": "Melyik részét szereted legjobban a várnak?",
+  "ask7": "Szerinted miért marad állva a vár, amikor a székek visszanyomnak?",
+  "word": "erő",
+  "wordMeaning": "egy tolás vagy húzás, ami mozgathat valamit, vagy a helyén tarthatja."
+ },
+ "forParent": "A blanket fort stays up through simple structural forces: the fabric spreads load and the supports push back in compression. Keep the fort low and supported on stable furniture, with no heavy objects on top and no climbing.",
+ "model": "claude-haiku-5-5"
+}

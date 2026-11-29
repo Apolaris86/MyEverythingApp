@@ -1,0 +1,25 @@
+{
+ "emoji": "🌞",
+ "en": {
+  "question": "Why do some people have freckles, like the little brown dots on a nose?",
+  "explain": "Freckles are tiny clusters of colour in your skin. Skin has a colour maker called melanin, and some people's skin makes extra melanin in small spots when the sun shines on it. Freckles are more common in people who have fair skin and who get a lot of sun. They are not dirt, and they can't wash off.",
+  "tryIt": "Look at your arm or your nose in a mirror. Count how many spots you can see. Then guess: would more sun make more spots or fewer? Hold your hand in the sunshine for a moment, then check the colour of your skin in the shade.",
+  "wow": "Freckles often get darker and more noticeable in summer, because the sun makes the skin's colour maker work harder. In winter they often fade a bit.",
+  "ask": "How many freckles did you count, and where are they?",
+  "ask7": "Why do you think your skin needs a hat or sunscreen when you play outside in summer?",
+  "word": "melanin",
+  "wordMeaning": "the stuff in your skin that gives it colour and helps protect it from the sun."
+ },
+ "hu": {
+  "question": "Miért van néha szeplő valakinek, például egy kis barna pötty az orrán?",
+  "explain": "A szeplő apró, egymáshoz közel álló színes foltocska a bőrödön. A bőrödben van egy színfesték, a melanin, és néhány embernek a napon néhány helyen több melanin keletkezik. A szeplő gyakoribb azoknál, akiknek világos a bőrük, és sokat vannak a napon. Nem piszok, és nem lehet lemosni.",
+  "tryIt": "Nézz bele a tükörbe, és nézd meg a karodat vagy az orrodat. Számold meg, hány szeplőt látsz! Aztán tippelj: ha több napot kapnak, lesz több vagy kevesebb pötty? Tartsd egy pillanatra a kezed a napfényben, aztán nézd meg árnyékban is.",
+  "wow": "A szeplők nyáron gyakran sötétebbek és jobban láthatók, mert a nap miatt a bőr színfestéke jobban dolgozik. Télen sokszor kicsit halványabbak.",
+  "ask": "Hány szeplőt számoltál meg, és hol vannak?",
+  "ask7": "Szerinted miért kell nyáron kalap vagy napvédő krém, amikor kint játszol?",
+  "word": "melanin",
+  "wordMeaning": "a bőrödben lévő anyag, ami színt ad a bőrnek, és segít megvédeni a naptól."
+ },
+ "forParent": "Freckles are clusters of melanocytes with raised melanin production in response to UV exposure, and they are strongly influenced by genetics (MC1R variants). They tend to fade in winter and darken in summer, which is a useful, safe moment to discuss sun protection in Australia's UV-strong summer.",
+ "model": "claude-haiku-5-5"
+}

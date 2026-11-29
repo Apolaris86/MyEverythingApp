@@ -1,0 +1,25 @@
+{
+ "emoji": "🔴",
+ "en": {
+  "question": "Why do you think Mars looks red in the night sky?",
+  "explain": "Mars is covered in dust and rock that contain iron. Iron slowly rusts, just like an old bike left out in the rain. That rust gives the whole planet its red colour.",
+  "tryIt": "Find something red at home, like an apple or a red toy. Then find something rusty, like an old tin or a metal tap. Look closely at both and say what colour you see.",
+  "wow": "Mars has the biggest volcano in the solar system, called Olympus Mons. It is about three times taller than Mount Everest!",
+  "ask": "What red thing did you find in the house?",
+  "ask7": "Why do you think rust needs air and water to form?",
+  "word": "rust",
+  "wordMeaning": "a reddish-brown crust that forms on iron when it mixes with air and water."
+ },
+ "hu": {
+  "question": "Szerinted miért piros a Mars a éjszakai égen?",
+  "explain": "A Mars porral és kőzettel van borítva, amiben vas van. A vas lassan rozsdásodik, ahogy egy régi kerékpár is, ha esőben marad. Ez a rozsda adja a bolygó piros színét.",
+  "tryIt": "Keressetek otthon valami pirosat, például almát vagy piros játékot. Aztán keressetek valami rozsdásat, például egy régi dobozt vagy egy fémcsapot. Nézzétek meg mindkettőt közelről, és mondjátok meg, milyen színt láttok.",
+  "wow": "A Marson van a Naprendszer legnagyobb vulkánja, az Olympus Mons. Közel háromszor magasabb, mint a Everest!",
+  "ask": "Milyen piros dolgot találtatok a házban?",
+  "ask7": "Szerinted miért kell a rozsdának levegő és víz ahhoz, hogy kialakuljon?",
+  "word": "rozsda",
+  "wordMeaning": "vörösesbarna réteg, ami a vason keletkezik, ha levegővel és vízzel érintkezik."
+ },
+ "forParent": "Mars gets its colour from iron oxide (rust) in its fine dust and rocks, and the surface is oxidised over billions of years. Olympus Mons is about 22 km high, roughly 2.5 to 3 times Everest's height above sea level.",
+ "model": "claude-haiku-5-5"
+}

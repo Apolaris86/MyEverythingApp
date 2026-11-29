@@ -1,0 +1,25 @@
+{
+ "emoji": "🤐",
+ "en": {
+  "question": "How does a zip close up a jacket so neatly?",
+  "explain": "A zip is a row of tiny teeth on each side. A little slider runs up the middle, and as it moves, it pushes each left tooth into a right tooth, like fingers linking together. When you pull the slider back down, the teeth let go and the gap opens again.",
+  "tryIt": "Hold your two hands together with your fingers pointing out, then slide them together one finger at a time, like the teeth of a zip. Then pull them apart the same way. Can you do it fast?",
+  "wow": "The first zips were used on boots, not clothes, and they were called hookless fasteners. The name 'zip' came later, from the zipping sound they make.",
+  "ask": "Which zip have you got on your clothes or bag today?",
+  "ask7": "Why do you think the teeth need to be so small and even for the zip to work well?",
+  "word": "slider",
+  "wordMeaning": "the little metal part that you pull up or down to join or split the two sides of a zip."
+ },
+ "hu": {
+  "question": "Hogyan zárja össze a cipzár szépen a kabátot?",
+  "explain": "A cipzárnak két oldalán apró fogai vannak. Egy kis csúszka megy végig középen, és ahogy mozog, minden bal oldali fogat egy jobb oldali fog közé nyom, mint amikor az ujjaitok összefonódnak. Ha visszahúzzátok a csúszkát, a fogak elengedik egymást, és a rés újra kinyílik.",
+  "tryIt": "Tartsátok össze a két kezeteket, ujjaitok kifelé mutassanak, aztán egyesével csúsztassátok össze az ujjaitokat, mint a cipzár fogait. Utána húzzátok szét ugyanúgy. Meg tudjátok csinálni gyorsan?",
+  "wow": "Az első cipzárakat nem ruhákon, hanem csizmákon használták, és kapcsolócsatnak hívták. A 'cipzár' nevet később kapták, a zizegő hangjukról.",
+  "ask": "Melyik cipzár van ma a ruháitokon vagy a táskátokon?",
+  "ask7": "Szerinted miért kell a fogaknak ilyen kicsinek és egyenletesnek lenniük, hogy a cipzár jól működjön?",
+  "word": "csúszka",
+  "wordMeaning": "az a kis fémrész, amit felhúzva vagy lehúzva összekapcsolod vagy szétnyitod a cipzár két oldalát."
+ },
+ "forParent": "The zip was patented in the United States in 1913 by Whitcomb Judson as a boot fastener, and Gideon Sundback improved it into the modern interlocking-teeth design. The word 'zip' was popularised by B.F. Goodrich for rubber boots in the 1920s.",
+ "model": "claude-haiku-5-5"
+}

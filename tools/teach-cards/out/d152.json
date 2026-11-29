@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Why do people give flowers to their mums on Mother's Day?",
+  "explain": "Flowers are bright and pretty, so they show we love someone. Today we will make our own flower card for Mum, and she can keep it on the table. Every petal you make is a little hug from you!",
+  "tryIt": "Fold a sheet of paper in half. Using kids' scissors, cut out 5 petals from coloured paper, glue them in a circle on the card, and add a yellow circle in the middle. Write Mum's name on the front, then count your petals together.",
+  "wow": "Sunflowers turn to follow the sun across the sky when they are young. Some flowers even open in the morning and close again at night.",
+  "ask": "What colour did you choose for your petals?",
+  "ask7": "Why do you think flowers have bright colours instead of plain green?",
+  "word": "petal",
+  "wordMeaning": "one of the soft, coloured parts that make up the outside of a flower."
+ },
+ "hu": {
+  "question": "Miért szoktunk virágot adni az anyukánknak anyák napján?",
+  "explain": "A virágok szépek és színesek, ezért megmutatják, hogy szeretünk valakit. Ma mi is készítünk egy virágos kártyát anyukának, és ő az asztalon tarthatja. Minden szirom egy kis ölelés tőletek!",
+  "tryIt": "Hajtsatok egy papírlapot félbe. Gyerekollóval vágjatok ki öt szirmot színes papírból, ragasszátok őket körbe a kártyán, a közepére pedig tegyetek egy sárga kört. Írjátok rá anyu nevét, aztán együtt számoljátok meg a szirmokat!",
+  "wow": "A fiatal napraforgók a nap járásával együtt fordítják a fejüket az égen. Vannak virágok, amelyek reggel kinyílnak, este pedig becsukódnak.",
+  "ask": "Milyen színt választottatok a szirmoknak?",
+  "ask7": "Szerinted miért színesek a virágok, és miért nem zöldek egyszerűen?",
+  "word": "szirom",
+  "wordMeaning": "a virág puha, színes része, amelyek együtt alkotják a virág szélét."
+ },
+ "forParent": "Mother's Day (Anyák napja) is celebrated in Hungary on the first Sunday of May, which is 2 May 2027, while Australia marks it on the second Sunday of May (9 May 2027). Young sunflowers track the sun east to west during the day, and many flowers open and close with light and temperature.",
+ "model": "claude-haiku-5-5"
+}

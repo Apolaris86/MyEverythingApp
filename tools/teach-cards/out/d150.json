@@ -1,0 +1,25 @@
+{
+ "emoji": "☄️",
+ "en": {
+  "question": "What do you think a comet is?",
+  "explain": "A comet is a big ball of ice, dust and rock that travels around the Sun. When it gets close to the Sun, the ice warms up and turns to gas, and that gas and dust stream out behind it, making a glowing tail. Comets are like dirty snowballs from far out in space.",
+  "tryIt": "Grab a cotton ball or a handful of dry sand and a little torch or lamp. Squeeze the cotton ball or sand into a lump, then shine the light on it from one side. Watch the shadow and guess where a tail would go if the light was the Sun.",
+  "wow": "Some comets have tails that are millions of kilometres long, even though the comet itself is often only a few kilometres wide. Halley's Comet can be seen from Earth about every 76 years.",
+  "ask": "Would you like to see a comet in the sky?",
+  "ask7": "Why do you think a comet's tail always points away from the Sun, even when the comet is moving?",
+  "word": "comet",
+  "wordMeaning": "a lump of ice and dust from far away in space that grows a glowing tail when it comes near the Sun."
+ },
+ "hu": {
+  "question": "Szerintetek mi is az üstökös?",
+  "explain": "Az üstökös egy nagy jégből, porból és kőzetből álló gömb, ami a Nap körül utazik. Amikor közel ér a Naphoz, a jég felmelegszik és gázzá változik, és ez a gáz meg a por kifelé áramlik mögötte, így fényes csóvát alkot. Az üstökös olyan, mint egy piszkos hógolyó, ami nagyon messziről érkezik.",
+  "tryIt": "Vegyetek elő egy vattagolyót vagy egy marék száraz homokot, meg egy kis zseblámpát. Gyúrjátok össze a vattát vagy a homokot egy csomóvá, aztán világítsatok rá az egyik oldalról. Nézzétek meg az árnyékot, és tippeljetek, merre lenne a farka, ha a lámpa a Nap lenne!",
+  "wow": "Egyes üstökösök csóvája több millió kilométer hosszú, pedig maga az üstökös gyakran csak néhány kilométer széles. A Halley-üstököst nagyjából 76 évente lehet látni a Földről.",
+  "ask": "Szeretnétek egyszer üstököst látni az égen?",
+  "ask7": "Szerintetek miért mutat az üstökös csóvája mindig a Naptól elfelé, még akkor is, ha az üstökös mozog?",
+  "word": "üstökös",
+  "wordMeaning": "távoli űrbeli jég- és porgolyó, ami a Naphoz közeledve fényes csóvát növeszt."
+ },
+ "forParent": "Comets are icy remnants from the early Solar System, mostly in the Kuiper Belt and Oort Cloud. Their tails are pushed away from the Sun by solar radiation and solar wind, so they point away from it regardless of the comet's direction of travel.",
+ "model": "claude-haiku-5-5"
+}

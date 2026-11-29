@@ -1,0 +1,30 @@
+{
+ "emoji": "🇨🇳",
+ "en": {
+  "question": "Did you know the Chinese word for 'mum' and the word for 'horse' sound almost the same, but the way you say them is different?",
+  "explain": "In Chinese, the way your voice goes up, down or stays flat changes what a word means. These ups and downs are called tones. Mandarin has four main tones, plus a light neutral one, so one sound can mean four different things.",
+  "tryIt": "Say 'ma' like a happy question going up, then say it flat like a plain 'ma', then say it dipping down and back up. Can you hear how the same sound changes? Try it together, and make the girls copy you.",
+  "wow": "Chinese has been written for over 3,000 years, and the tones are part of why many words have so many different characters, even though they sound alike.",
+  "ask": "Which tone was the hardest for you to say?",
+  "ask7": "Why do you think Chinese speakers need tones but English speakers can use stress and pitch in a different way?",
+  "word": "tone",
+  "wordMeaning": "the way your voice goes up, down or stays the same when you say a word."
+ },
+ "hu": {
+  "question": "Tudjátok, hogy a kínai 'ma' szó hangmagassága változtatja meg a jelentését?",
+  "explain": "Kínaiul a hang emelkedése, süllyedése vagy egyenes marada megváltoztatja, mit jelent a szó. Ezeket hangsúlyoknak, úgynevezett tónusoknak hívjuk. A mandarin nyelvben négy fő tónus van, meg egy halk semleges, így ugyanaz a hang négyféle jelentést is kaphat.",
+  "tryIt": "Mondjátok ki a 'ma' szót úgy, mintha kérdeznétek, fel-felemelve a hangot. Aztán lapos hangon, majd leereszkedve és visszafelé emelkedve. Hallátok, hogyan változik ugyanaz a hang? Próbáljátok együtt, és utánozzátok a szüleiteket!",
+  "wow": "A kínai írás több mint 3000 éve létezik, és a tónusok miatt sok szónak van más-más írásjele, pedig ugyanúgy hangzanak.",
+  "ask": "Melyik tónus volt a legnehezebb nektek?",
+  "ask7": "Szerintetek miért van szükség a tónusokra kínaiul, míg magyarul és angolul nincsenek ilyenek?",
+  "word": "tónus",
+  "wordMeaning": "az a mód, ahogy a hangunk felmegy, lemegy vagy egyenes marad, amikor egy szót mondunk."
+ },
+ "forParent": "Mandarin has four tones plus a neutral tone; the syllable 'ma' means mother, hemp, horse, or scold depending on tone. Tones are a feature of the language's grammar and vocabulary, and Chinese has used a character script for over 3,000 years.",
+ "zh": {
+  "chars": "妈妈",
+  "pinyin": "māma",
+  "meaning": "mum (mother)"
+ },
+ "model": "claude-haiku-5-5"
+}

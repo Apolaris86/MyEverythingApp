@@ -1,0 +1,25 @@
+{
+ "emoji": "👅",
+ "en": {
+  "question": "How does your tongue help you talk?",
+  "explain": "Your tongue is a strong, bendy muscle inside your mouth. When you talk, it moves up, down, and side to side, and it touches your teeth and the roof of your mouth. This shapes the air from your lungs into different sounds, like T, L and S.",
+  "tryIt": "Say 'la la la' slowly, then say 'ta ta ta'. Put your fingers gently on your chin and feel your tongue move. Then try saying 'sssss' and notice where your tongue is.",
+  "wow": "Your tongue is made of many muscles that cross and wrap around each other. That's why it can move in so many different shapes!",
+  "ask": "Which sound was the hardest to say?",
+  "ask7": "Why do you think a baby learns to talk before it can tie its shoelaces?",
+  "word": "muscle",
+  "wordMeaning": "a part of your body that helps you move, like your arm or your tongue."
+ },
+ "hu": {
+  "question": "Hogyan segít a nyelvetek abban, hogy beszéljetek?",
+  "explain": "A nyelv egy erős, hajlékony izom a szátok belsejében. Beszéd közben fel, le és oldalra mozog, és hozzáér a fogakhoz meg a szájpadláshoz. Így formálja a tüdőből jövő levegőt különböző hangokká, például T, L és Sz hanggá.",
+  "tryIt": "Mondjátok lassan, hogy 'la la la', aztán hogy 'ta ta ta'. Finoman tegyétek az ujjatokat az államokra, és érezzétek, ahogy a nyelv mozog. Aztán mondjátok, hogy 'sssss', és figyeljétek meg, hol van most a nyelv.",
+  "wow": "A nyelv sok izomból áll, amelyek keresztezik és körbetekerik egymást. Ezért tud ennyi különböző formát felvenni!",
+  "ask": "Melyik hang volt a legnehezebb kimondani?",
+  "ask7": "Szerinted miért tanul meg a baba beszélni hamarabb, mint cipőfűzőt kötni?",
+  "word": "izom",
+  "wordMeaning": "a testetek olyan része, amely segít mozogni, például a kar vagy a nyelv."
+ },
+ "forParent": "The tongue is one of the most flexible muscles in the body, made of intersecting muscle fibres, and it works with the lips, teeth, palate and vocal folds to produce speech sounds. Fine motor control of speech develops well before fine hand skills like tying laces, which is why toddlers talk first.",
+ "model": "claude-haiku-5-5"
+}

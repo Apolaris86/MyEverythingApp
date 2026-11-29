@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Why do people have different skin colours?",
+  "explain": "Skin has a natural colouring called melanin. It works like a tiny sunscreen that helps protect our skin from the sun. People who lived for a long time in places with lots of strong sun often have more melanin, so their skin is darker, and people from places with less strong sun often have less, so their skin is lighter.",
+  "tryIt": "Hold your arm out and look at the colour of your skin. Now look at each other's arms and at Mum's and Dad's. Count how many different skin shades you can find in your family, then give each one a colour name.",
+  "wow": "Almost all skin colour differences come from a small set of genes, and every person on Earth shares almost exactly the same DNA. Skin colour changes slowly over many generations, and it can even change a little when you spend more time in the sun.",
+  "ask": "Which skin colour in our family is your favourite?",
+  "ask7": "Why do you think people whose ancestors lived near the equator might need more melanin than people whose ancestors lived far north or south?",
+  "word": "melanin",
+  "wordMeaning": "the natural colour in our skin that helps protect it from the sun."
+ },
+ "hu": {
+  "question": "Miért különböző színű a bőrünk?",
+  "explain": "A bőrünkben van egy természetes színanyag, amit melaninnak hívnak. Ez olyan, mint egy apró napvédő, ami segít megvédeni a bőrt a naptól. Akiknek a családja sokáig erős napsütéses helyen élt, azoknak több melanin van a bőrükben, ezért sötétebb a bőrük. Akiknek a családja kevésbé erős napfényes helyen élt, azoknak kevesebb van, ezért világosabb a bőrük.",
+  "tryIt": "Nyújtsátok ki a karotokat, és nézzétek meg a bőrötök színét. Most nézzétek meg egymás karját, és Anyu és Apu karját is. Számoljátok meg, hányféle árnyalat van a családotokban, és adjatok nevet mindegyiknek!",
+  "wow": "A bőrszín különbségeket szinte mindig néhány gén okozza, és a Földön élő embereknek majdnem pontosan ugyanaz a DNS-ük. A bőrszín lassan változik, sok nemzedék alatt, és egy kicsit akkor is változhat, ha sokat vagytok a napon.",
+  "ask": "Melyik bőrszín a kedvenced a családunkban?",
+  "ask7": "Szerinted miért lehet, hogy azoknak, akiknek az ősei az Egyenlítő közelében éltek, több melaninra van szükségük, mint azoknak, akiknek az ősei messze északon vagy délen?",
+  "word": "melanin",
+  "wordMeaning": "a bőrünk természetes színanyaga, ami segít megvédeni a bőrt a naptól."
+ },
+ "forParent": "Skin colour is mainly determined by melanin, and variation among people reflects adaptation to UV levels over many generations, with a few genes having the largest effect. Human genetic variation is small overall, and skin colour does not divide people into biologically distinct groups.",
+ "model": "claude-haiku-5-5"
+}

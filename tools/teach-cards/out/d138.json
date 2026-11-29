@@ -1,0 +1,25 @@
+{
+ "emoji": "🎭",
+ "en": {
+  "question": "How could we make a shadow puppet show using just a torch and our hands?",
+  "explain": "A shadow is made when something blocks the light. When you hold a puppet between a light and a wall, the puppet blocks the light and makes a dark shape on the wall. Move the puppet closer or further from the light and the shadow gets bigger or smaller.",
+  "tryIt": "Turn off the lights, shine a torch on the wall, and make a bunny with your hands. Then try a dog, a bird and a crocodile. Which shape looks the biggest on the wall?",
+  "wow": "Shadow puppetry is one of the oldest kinds of storytelling, with some shows in Asia going back more than a thousand years. Chinese shadow puppets, called pi ying xi, were often made from thin cut leather or paper.",
+  "ask": "Which animal shadow did you like best?",
+  "ask7": "Why do you think the shadow gets bigger when the puppet moves closer to the wall?",
+  "word": "shadow",
+  "wordMeaning": "a dark shape that appears when something blocks the light."
+ },
+ "hu": {
+  "question": "Hogyan tudnánk árnyékbáb-előadást csinálni csak egy zseblámpával és a kezetekkel?",
+  "explain": "Árnyék akkor keletkezik, amikor valami eltakarja a fényt. Ha a bábút a fény és a fal közé tartod, a báb eltakarja a fényt, és sötét alakot rajzol a falra. Ha közelebb viszed a bábút a fényhez, az árnyék nagyobb lesz, ha messzebb, kisebb.",
+  "tryIt": "Oltsátok le a villanyt, világítsatok a falra zseblámpával, és formáljatok kezetekkel nyulat. Utána próbáljatok kutyát, madarat és krokodilt. Melyik alak látszik a legnagyobbnak a falon?",
+  "wow": "Az árnyékbábozás az egyik legrégebbi mesélési forma, Ázsiában vannak több mint ezer éves előadások. A kínai árnyékbábokat, a pi ying xit, gyakran vékonyra vágott bőrből vagy papírból készítették.",
+  "ask": "Melyik állat árnyéka tetszett a legjobban?",
+  "ask7": "Szerinted miért lesz nagyobb az árnyék, amikor a báb közelebb kerül a falhoz?",
+  "word": "árnyék",
+  "wordMeaning": "sötét alak, ami akkor jelenik meg, amikor valami eltakarja a fényt."
+ },
+ "forParent": "Shadow puppetry (Chinese pi ying xi, Indonesian wayang kulit, Turkish karagöz) is a centuries-old tradition; Chinese leather puppets date back over a thousand years. Shadow size depends on the distance between light, object and wall, which is a good hands-on lesson in light and geometry.",
+ "model": "claude-haiku-5-5"
+}

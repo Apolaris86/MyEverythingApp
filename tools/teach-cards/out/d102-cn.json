@@ -1,0 +1,30 @@
+{
+ "emoji": "🏺",
+ "en": {
+  "question": "Who were the Terracotta Warriors, and why are there thousands of them?",
+  "explain": "Over 2,000 years ago, a Chinese emperor named Qin Shi Huang wanted soldiers to guard him in the next life. So his workers made an army of clay soldiers, horses and chariots, and buried them near his tomb. Each soldier has a different face, so it looks like a real army standing in lines.",
+  "tryIt": "Stand up and make your face look like a soldier who is very serious, then one who is very happy. Ask each other: which face did you make? Then draw a quick face on paper that looks brave.",
+  "wow": "Archaeologists found the army in 1974 when farmers were digging a well, and they have found more than 8,000 soldiers so far.",
+  "ask": "If you were an emperor, what would you want your guards to look like?",
+  "ask7": "Why do you think the makers gave every soldier a different face instead of making them all the same?",
+  "word": "emperor",
+  "wordMeaning": "the most powerful ruler of a large country, like a king who rules over many lands."
+ },
+ "hu": {
+  "question": "Kik voltak a Terrakotta harcosok, és miért van belőlük több ezer?",
+  "explain": "Több mint 2000 évvel ezelőtt egy Csin Si Huang nevű császár azt akarta, hogy katonák vigyázzanak rá a következő életben is. Ezért a munkások agyagból készítettek katonákat, lovakat és harci kocsikat, és eltemették őket a sírja közelében. Minden katonának más az arca, ezért úgy néz ki, mintha egy igazi sereg állna sorokban.",
+  "tryIt": "Álljatok fel, és csináljatok olyan arcot, mintha nagyon komoly katonák lennétek, aztán olyat, mintha nagyon vidámak lennétek. Kérdezzétek meg egymástól: melyik arcot csináltad? Aztán rajzoljatok papírra egy bátor katona arcát.",
+  "wow": "A sereget 1974-ben találták meg, amikor parasztok kutat ástak, és eddig több mint 8000 katonát tártak fel.",
+  "ask": "Ha te lennél a császár, milyennek szeretnéd, hogy kinézzenek az őreid?",
+  "ask7": "Szerinted miért adtak a készítők minden katonának más arcot, ahelyett hogy mindegyik ugyanolyan lett volna?",
+  "word": "császár",
+  "wordMeaning": "a legerősebb uralkodó egy nagy országban, olyan, mint egy király, aki sok földet irányít."
+ },
+ "forParent": "The terracotta army was buried around 210 BCE with Qin Shi Huang, China's first emperor, and was rediscovered in 1974 near Xi'an. Excavations have uncovered over 8,000 figures, and each face was modelled individually, though only some have been fully restored.",
+ "zh": {
+  "chars": "兵马俑",
+  "pinyin": "bīng mǎ yǒng",
+  "meaning": "terracotta soldiers and horses (clay figures buried with the emperor)"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🪲",
+ "en": {
+  "question": "Why do beetles have hard shells?",
+  "explain": "A beetle's hard shell is like a little suit of armour. It protects the beetle's soft body from bumps, bites and sharp bits of sticks. The shell is made of a strong material called chitin, which is also in the skin of bugs. Many beetles even keep their wings folded safely under the shell.",
+  "tryIt": "Hold a hard shell, like a walnut or an empty snail shell, and a soft thing, like a grape. Gently tap each one on the table. Which one would keep a squishy body safer?",
+  "wow": "Beetles make up about 40 percent of all named insect species, so there are more kinds of beetles than any other group of animals on Earth.",
+  "ask": "Would you like a hard shell like a beetle, or would you rather keep your own skin? Why?",
+  "ask7": "Why do you think a beetle needs its shell more when it is small and slow?",
+  "word": "armour",
+  "wordMeaning": "a hard covering that keeps a body safe from hurt."
+ },
+ "hu": {
+  "question": "Miért van a bogaraknak kemény páncéljuk?",
+  "explain": "A bogár kemény páncélja olyan, mint egy kis lovagi páncél. Megvédi a puha testét az ütésektől, a harapásoktól és a hegyes ágaktól. A páncél egy erős anyagból, a kitinből készül, ami a rovarok bőrében is megvan. Sok bogár a szárnyait is biztonságban tartja a páncél alatt, összehajtva.",
+  "tryIt": "Fogjatok egy kemény dolgot, például egy diót vagy egy üres csigaházat, meg egy puha dolgot, például egy szem szőlőt. Óvatosan koppintsatok mindkettőt az asztalon. Melyik védené jobban a puha testet?",
+  "wow": "A nevezett rovarfajok körülbelül 40 százaléka bogár, ezért a Földön több bogárfaj van, mint bármilyen más állatcsoportból.",
+  "ask": "Szeretnél egy bogárhoz hasonló kemény páncélt, vagy inkább megtartanád a saját bőrödet? Miért?",
+  "ask7": "Szerinted miért van a bogárnak a páncélra nagyobb szüksége kicsi és lassú korában?",
+  "word": "páncél",
+  "wordMeaning": "kemény borítás, ami megvédi a testet a sérüléstől."
+ },
+ "forParent": "Beetles (order Coleoptera) have forewings hardened into elytra that protect the membranous hind wings and abdomen, with the exoskeleton made largely of chitin. Beetles make up roughly 40 percent of described insect species, though exact counts vary as new species are still being named.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🌈",
+ "en": {
+  "question": "What makes each of us different, and what makes us special?",
+  "explain": "Every person has their own fingerprints, their own favourite things, and their own way of thinking. Our bodies and brains are a bit different too, and that's a good thing. Being different doesn't make anyone better or worse; it just makes each person unique.",
+  "tryIt": "Look at each other's hands and fingertips with a magnifying glass or just your eyes. Can you find a fingerprint loop, a swirl, or an arch? Then each of you says one thing that only you like.",
+  "wow": "Even identical twins, who share the same DNA, have different fingerprints. Fingerprints form before we are born, from tiny pushes and pulls inside the womb.",
+  "ask": "What is one thing that makes you special?",
+  "ask7": "Why do you think it would be boring if everyone liked exactly the same things?",
+  "word": "unique",
+  "wordMeaning": "one of a kind, there is nobody else exactly like it."
+ },
+ "hu": {
+  "question": "Mi teszi mindannyiunkat különbözővé, és mi teszi őket különlegessé?",
+  "explain": "Mindenkinek saját ujjlenyomata van, saját kedvenc dolgai és a saját gondolkodásmódja. A testünk és az agyunk is kicsit más, és ez jó dolog. A különbözőség nem teszi senkit jobbá vagy rosszabbá, csak egyedivé.",
+  "tryIt": "Nézzétek meg egymás ujjbegyeit nagyítóval vagy szabad szemmel. Találtok egy hurkot, egy spirált vagy egy ívet? Utána mindegyikőtök mond egy dolgot, amit csak ő szeret.",
+  "wow": "Még az egypetéjű ikreknek is más az ujjlenyomatuk, pedig ugyanaz a DNS-ük. Az ujjlenyomat már a születés előtt kialakul, a méhen belüli apró nyomásokból és húzásokból.",
+  "ask": "Mi az egyik dolog, ami téged különlegessé tesz?",
+  "ask7": "Szerinted miért lenne unalmas, ha mindenki pontosan ugyanazokat a dolgokat szeretné?",
+  "word": "egyedi",
+  "wordMeaning": "olyan, mint nincs még egy, senki más nem pontosan ilyen."
+ },
+ "forParent": "Fingerprints form in the womb from pressure and growth patterns, so even identical twins differ; this makes a gentle, concrete entry point for talking about individuality.",
+ "model": "claude-haiku-5-5"
+}

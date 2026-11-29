@@ -1,0 +1,25 @@
+{
+ "emoji": "🎆",
+ "en": {
+  "question": "Why does a new year start on 1 January?",
+  "explain": "The Earth takes one whole year to travel all the way around the Sun. People picked 1 January as the start of the year a long time ago, and we all agreed to use it. It's a human choice, not something the Earth does on a special day.",
+  "tryIt": "Stand up, hold a cushion as the Sun, and walk slowly in a big circle around it. Count your steps. Each trip around is one year, and you can start your count wherever you like!",
+  "wow": "Long ago, many countries started the new year in spring, and the Romans once began it in March. Our 1 January calendar came from Julius Caesar in ancient Rome.",
+  "ask": "Where were you when the new year started this year?",
+  "ask7": "Why do you think people needed to agree on one day to start the year?",
+  "word": "calendar",
+  "wordMeaning": "a list of days, weeks and months that tells us what day it is."
+ },
+ "hu": {
+  "question": "Miért kezdődik az új év január 1-jén?",
+  "explain": "A Föld egy év alatt egyszer körbemegy a Nap körül. Az emberek régen választottak egy napot az év kezdetének, és mindenki ezt használja. Ez emberi döntés, nem valami, amit a Föld különleges napon csinál.",
+  "tryIt": "Álljatok fel, fogjatok egy párnát Napnak, és lassan sétáljatok körbe rajta egy nagy körben. Számoljátok a lépéseket. Minden körbeérés egy év, és a számolást bárhonnan kezdhetitek!",
+  "wow": "Régen sok országban tavasszal kezdődött az új év, a rómaiak pedig márciusban. A mi január 1-jei naptárunk Julius Caesarhoz, az ókori Rómához nyúlik vissza.",
+  "ask": "Hol voltatok, amikor idén elkezdődött az új év?",
+  "ask7": "Szerinte miért kellett az embereknek megegyezniük egy napban, amikor az év kezdődik?",
+  "word": "naptár",
+  "wordMeaning": "olyan lista, amely megmutatja a napokat, a heteket és a hónapokat, hogy tudjuk, melyik nap van."
+ },
+ "forParent": "The Gregorian calendar, used worldwide, starts the year on 1 January, a date set by Julius Caesar's Julian calendar reform in 46 BC. Many cultures still have other new year dates, such as Chinese New Year, which falls in late January or February, and Mum can mention it as a fun comparison.",
+ "model": "claude-haiku-5-5"
+}

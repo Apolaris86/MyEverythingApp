@@ -1,0 +1,25 @@
+{
+ "emoji": "🏙️",
+ "en": {
+  "question": "What do you think makes a city different from a village?",
+  "explain": "A village is small, with fewer houses, shops and people, and everyone often knows each other. A city is much bigger, with lots of buildings, busy roads, trains and many, many people. Both are places where people live together.",
+  "tryIt": "Look out the window or at a picture book. Count how many houses, cars or shops you can see in one minute. Then guess: would a village have more or fewer?",
+  "wow": "Sydney, one of Australia's biggest cities, has more than 5 million people living in it, while many Australian villages have only a few hundred.",
+  "ask": "Would you like to live in a city or a village? Why?",
+  "ask7": "Why do you think cities have so many tall buildings, while villages usually have small houses?",
+  "word": "village",
+  "wordMeaning": "a small place where people live together, with fewer houses and people than a town or city."
+ },
+ "hu": {
+  "question": "Szerintetek mi teszi a várost másmilyenné, mint a falut?",
+  "explain": "A falu kicsi, kevesebb ház, bolt és ember van benne, és sokan ismerik egymást. A város sokkal nagyobb, sok épület, forgalmas utca, vonat és nagyon sok ember van benne. Mindkettő olyan hely, ahol az emberek együtt élnek.",
+  "tryIt": "Nézzetek ki az ablakon, vagy lapozzatok egy képeskönyvet. Egy perc alatt számoljátok meg, hány házat, autót vagy boltot láttok. Aztán tippeljetek: vajon egy faluban több vagy kevesebb lenne?",
+  "wow": "Sydney, Ausztrália egyik legnagyobb városa, több mint 5 millió embernek ad otthont, miközben sok ausztrál falunak csak néhány száz lakosa van.",
+  "ask": "Szeretnétek városban vagy faluban lakni? Miért?",
+  "ask7": "Szerintetek miért van a városokban sok magas épület, a falvakban pedig általában kisebb házak?",
+  "word": "falu",
+  "wordMeaning": "kis hely, ahol emberek élnek együtt, kevesebb házzal és emberrel, mint egy városban."
+ },
+ "forParent": "Australia's Australian Bureau of Statistics classes places by population and density, so there is no single cut-off between a village and a city, which makes this a good open-ended chat. Sydney's greater area is over 5 million people; many rural localities have well under 1,000 residents.",
+ "model": "claude-haiku-5-5"
+}

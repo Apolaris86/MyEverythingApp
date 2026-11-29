@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Why do kookaburras laugh?",
+  "explain": "Kookaburras don't laugh because they are happy. Their loud call tells other birds, 'This is our patch!' The whole family sings together, so the neighbours know the spot is already taken.",
+  "tryIt": "Stand in a line and take turns doing one big 'ha-ha-ha' each, like a little choir. Which one of you sounds the most like a kookaburra?",
+  "wow": "Laughing kookaburras are some of the biggest kingfishers in the world, and many of them live in Australian gardens and parks.",
+  "ask": "What kind of laugh do you like best?",
+  "ask7": "Why do you think it helps a bird if its neighbours know where its territory ends?",
+  "word": "territory",
+  "wordMeaning": "the area where an animal lives and that it guards from others."
+ },
+ "hu": {
+  "question": "Miért nevetnek a kookaburrák?",
+  "explain": "A kookaburrák nem azért nevetnek, mert vidámak. A hangos kacagásuk azt mondja a többi madárnak: ez a mi területünk! A család együtt énekel, így a szomszédok is tudják, hogy a hely már foglalt.",
+  "tryIt": "Álljatok sorba, és mindenki mondjon egy nagy 'ha-ha-ha' nevetést, egymás után, mint egy kis kórus. Melyikőtök hangja hasonlít a legjobban a kookaburráéra?",
+  "wow": "A nevető kookaburrák a világ egyik legnagyobb jégmadarai, és sok közülük Ausztrália kertjeiben és parkjaiban él.",
+  "ask": "Te milyen nevetést szeretsz a legjobban?",
+  "ask7": "Szerinted miért jó egy madárnak, ha a szomszédai tudják, hol végződik a területe?",
+  "word": "terület",
+  "wordMeaning": "az a hely, ahol egy állat él, és amelyet másoktól megvéd."
+ },
+ "forParent": "Kookaburra laughing is mainly territorial and family-bonding: the chorus is strongest at dawn and dusk and helps keep neighbouring groups apart. Kookaburras are kingfishers, but they hunt mostly on land for insects, lizards and small snakes.",
+ "model": "claude-haiku-5-5"
+}

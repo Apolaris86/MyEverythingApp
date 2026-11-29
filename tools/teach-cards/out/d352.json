@@ -1,0 +1,25 @@
+{
+ "emoji": "🛗",
+ "en": {
+  "question": "How does an escalator know how to climb all by itself?",
+  "explain": "An escalator is a set of steps that loops round and round, like a conveyor belt. A motor turns a big wheel at the top and pulls the steps along. Each step has its own little wheels that ride on tracks, so it stays flat at the bottom and flattens out again at the top.",
+  "tryIt": "Put a toy car or a teddy on a flat tray or a book, then slowly push it along a rolling pencil or a rolled-up towel. Watch how the thing moving underneath carries your toy along.",
+  "wow": "Escalator steps stay flat only on the way up and down, then they fold under and come back along the bottom of the loop, out of sight.",
+  "ask": "Have you ever stood on an escalator? Did it feel fast or slow?",
+  "ask7": "Why do you think the steps need little wheels instead of just being flat boards?",
+  "word": "escalator",
+  "wordMeaning": "a moving staircase that carries people up or down."
+ },
+ "hu": {
+  "question": "Hogyan tudja a mozgólépcső magától felvinni az embereket?",
+  "explain": "A mozgólépcső olyan lépcsőfokokból áll, amelyek körbe-körbe mennek, mint egy szállítószalag. Egy motor forgat egy nagy kereket fent, és az húzza a lépcsőfokokat. Minden lépcsőfoknak van kis kereke, ami sínen gurul, ezért alul lapos, fent pedig újra lapos lesz.",
+  "tryIt": "Tegyetek egy játékautót vagy plüssmacit egy lapos tálcára vagy könyvre, aztán lassan toljátok egy legurított törölközőn vagy ceruzán. Nézzétek, hogyan viszi előre a játékot az, ami alatta mozog.",
+  "wow": "A mozgólépcső lépcsőfokai csak fel- és lemenet közben laposak, aztán hátul begördülnek, és a lánc alján, szem elől rejtve térnek vissza.",
+  "ask": "Álltatok már mozgólépcsőn? Gyorsnak vagy lassúnak éreztétek?",
+  "ask7": "Szerinted miért kellenek a lépcsőfokoknak kis kerekek, és miért nem sima deszkák?",
+  "word": "mozgólépcső",
+  "wordMeaning": "olyan mozgó lépcső, ami embereket visz felfelé vagy lefelé."
+ },
+ "forParent": "Escalators run on a continuous chain loop driven by a motor and drive sprocket, with step wheels riding on fixed tracks that keep each step level in the flat sections. Many escalators use a handrail that moves at the same speed as the steps.",
+ "model": "claude-haiku-5-5"
+}

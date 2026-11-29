@@ -1,0 +1,25 @@
+{
+ "emoji": "💛",
+ "en": {
+  "question": "What makes our family special?",
+  "explain": "Every family is special, but for different reasons. Some families have lots of laughter, some have traditions, and some speak more than one language. Our family is special because we all care for each other and mix lots of ideas, languages and food from different places.",
+  "tryIt": "Each person says one thing they love about the family. Then give a family high-five, or a hug, whichever you like best.",
+  "wow": "Scientists who study families have found that kids often feel happier and more sure of themselves when they know family stories, like how their parents first met or where their grandparents were born.",
+  "ask": "What is your favourite thing we do together?",
+  "ask7": "Why do you think sharing family stories might make a family feel closer?",
+  "word": "special",
+  "wordMeaning": "something that is very important to you and different from other things."
+ },
+ "hu": {
+  "question": "Mitől különleges a mi családunk?",
+  "explain": "Minden család különleges, de mindegyik más okból. Vannak családok, ahol sokat nevetnek, vannak, ahol vannak régi szokások, és vannak, akik több nyelven beszélnek. A mi családunk azért különleges, mert mindannyian vigyázunk egymásra, és sok különböző ötlet, nyelv és étel keveredik nálunk.",
+  "tryIt": "Mindenki mond egy dolgot, amit szeret a családban. Utána adjatok egy családi tenyérütést vagy egy ölelést, amelyik jobban tetszik.",
+  "wow": "A családokat kutató tudósok azt találták, hogy a gyerekek gyakran boldogabbak és magabiztosabbak, ha ismerik a családi történeteket, például azt, hogyan ismerkedtek meg a szüleik, vagy hol születtek a nagyszüleik.",
+  "ask": "Mit csinálunk együtt, ami a legjobban tetszik neked?",
+  "ask7": "Szerinted miért segíthet a családi történetek megosztása abban, hogy közelebb érezzük magunkat egymáshoz?",
+  "word": "különleges",
+  "wordMeaning": "olyasmi, ami nagyon fontos számodra, és más dolgoktól eltérő."
+ },
+ "forParent": "Research on family narratives (for example, Marshall Duke and Robyn Fivush's work on family stories) links knowing intergenerational stories with children's self-esteem and resilience, so the wow fact is a fair summary, though the effect is modest and varies.",
+ "model": "claude-haiku-5-5"
+}

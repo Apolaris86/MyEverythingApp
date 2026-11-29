@@ -1,0 +1,25 @@
+{
+ "emoji": "🌿",
+ "en": {
+  "question": "How can we be good friends to nature?",
+  "explain": "Nature is all the living things around us, like plants, birds, bugs and water. Good friends look after each other, and we can do that too. Small things, like not dropping rubbish and saving water, help animals and plants stay happy.",
+  "tryIt": "Go outside or look out a window and find 3 living things, like a plant, a bug or a bird. Say one nice thing you could do to help each one. Then pick up one piece of rubbish if you see any.",
+  "wow": "Bees help make about one in every three bites of food we eat, because they carry pollen from flower to flower. Some Australian native bees are tiny and don't sting at all!",
+  "ask": "What living thing did you find first?",
+  "ask7": "Why do you think plants and animals need each other to stay healthy?",
+  "word": "nature",
+  "wordMeaning": "all the plants, animals, water and land that living things need, made by the world itself and not by people."
+ },
+ "hu": {
+  "question": "Hogyan lehettek jó barátai a természetnek?",
+  "explain": "A természet minden élő dolog körülöttünk, például a növények, a madarak, a bogarak és a víz. A jó barátok vigyáznak egymásra, és ti is tudtok vigyázni a természetre. Kis dolgok, például hogy nem dobtok el szemetet és spóroltok a vízzel, segítenek az állatoknak és a növényeknek.",
+  "tryIt": "Menjetek ki, vagy nézzetek ki az ablakon, és keressetek 3 élőlényt, például egy növényt, egy bogarat vagy egy madarat. Mondjatok minden egyiknek egy kedves dolgot, amivel segíthetnétek. Aztán szedjetek fel egy kis szemetet, ha látotok.",
+  "wow": "A méhek segítenek megtermelni az általunk megevett étel nagyjából minden harmadik falatját, mert virágról virágra viszik a virágport. Néhány ausztrál őshonos méh nagyon apró, és egyáltalán nem csíp!",
+  "ask": "Melyik élőlényt találtad meg elsőként?",
+  "ask7": "Szerinted miért van szükségük a növényeknek és az állatoknak egymásra ahhoz, hogy egészségesek maradjanak?",
+  "word": "természet",
+  "wordMeaning": "minden növény, állat, víz és föld, amire az élőlényeknek szükségük van, és amit maga a világ hozott létre, nem az emberek."
+ },
+ "forParent": "Pollinators such as bees are estimated to help pollinate roughly a third of the food crops people eat, and Australia has over 1,500 native bee species, most of which are stingless or rarely sting. Spring is a good season to talk about this, as flowers and bees are active.",
+ "model": "claude-haiku-5-5"
+}

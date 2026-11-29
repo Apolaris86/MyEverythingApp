@@ -1,0 +1,25 @@
+{
+ "emoji": "🐢",
+ "en": {
+  "question": "How do baby turtles know which way to go to find the sea?",
+  "explain": "When baby turtles hatch from their eggs in the sand, they crawl towards the brightest, widest sky over the water. Normally that is the moon and stars reflecting on the sea. They also feel the slope of the beach and the warm sand under them, so they know which way is down to the water.",
+  "tryIt": "Lie on the floor with a torch or lamp at one end of the room. Crawl like a baby turtle, slowly, from the other end towards the light. Then try again with the light turned off. Which way do you go when it is dark?",
+  "wow": "Baby turtles often crawl at night, and bright city lights can confuse them, so they crawl the wrong way. Some Australian councils turn off beach lights during turtle nesting season to help them.",
+  "ask": "Would you rather crawl or hop to the sea?",
+  "ask7": "Why do you think a baby turtle goes towards the brightest sky instead of the darkest one?",
+  "word": "hatch",
+  "wordMeaning": "to come out of an egg."
+ },
+ "hu": {
+  "question": "Honnan tudják a kis teknősök, merre kell menni, hogy megtalálják a tengert?",
+  "explain": "Amikor a kis teknősök kibújnak a tojásból a homokban, a legvilágosabb, legnyitottabb égbolt felé másznak, ami a víz felett van. Ez általában a hold és a csillagok fénye, ami a tengeren tükröződik. Érzik a homok lejtését és melegét is, így tudják, merre van lefelé a víz felé.",
+  "tryIt": "Feküdjetek le a padlóra egy zseblámpával vagy lámpával a szoba egyik végén. Lassan mászkáljatok, mint egy kis teknős, a szoba másik végéből a fény felé. Aztán próbáljátok meg újra, de a lámpát kapcsoljátok le. Merre mentek, amikor sötét van?",
+  "wow": "A kis teknősök gyakran éjjel másznak, és a városi fények összezavarhatják őket, így rossz irányba indulnak. Ausztráliában néhány település éjszaka lekapcsolja a strandi lámpákat a teknősök fészkelési idejében, hogy segítsen nekik.",
+  "ask": "Szeretnél inkább mászni vagy ugrálni a tengerig?",
+  "ask7": "Szerinted miért a legvilágosabb égbolt felé indul a kis teknős, és nem a legsötétebb felé?",
+  "word": "kikel",
+  "wordMeaning": "amikor a tojásból kibújik a kicsi állat."
+ },
+ "forParent": "Hatchling sea turtles orient mainly by the brightest horizon (usually the sea reflecting moon and starlight) and by beach slope, and artificial light can misdirect them. Many Australian councils dim or shield beach lights during the nesting season, roughly November to March.",
+ "model": "claude-haiku-5-5"
+}

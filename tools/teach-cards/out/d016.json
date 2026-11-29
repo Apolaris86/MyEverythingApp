@@ -1,0 +1,25 @@
+{
+ "emoji": "🧊",
+ "en": {
+  "question": "Why do you think ice turns into water when it gets warm?",
+  "explain": "Ice is water that has gone very cold, so its tiny bits are packed tightly and stay in one spot. When it gets warm, the tiny bits get energy and start wiggling around, so they spread apart and the ice becomes liquid water.",
+  "tryIt": "Get two ice cubes from the freezer. Put one on a plate in the sun or near a sunny window, and leave the other on a plate in the shade. Guess which one melts first, then check after a few minutes.",
+  "wow": "Ice can melt even when it is below zero outside, as long as the sun is shining on it. Sunshine warms the ice a little bit, even on a cold day.",
+  "ask": "Which ice cube melted faster, the sunny one or the shady one?",
+  "ask7": "Why do you think a cold drink with ice cubes stays cold for longer than a drink without ice?",
+  "word": "melt",
+  "wordMeaning": "to change from a solid, like ice, into a liquid, like water, when it gets warm."
+ },
+ "hu": {
+  "question": "Szerinted miért lesz a jégből víz, amikor melegebb lesz?",
+  "explain": "A jég olyan víz, amely nagyon hideg lett, ezért az apró részecskéi szorosan egymás mellett vannak, és egy helyben maradnak. Amikor melegszik, az apró részecskék energiát kapnak, elkezdenek mozogni, szétterülnek, és a jég folyékony vízzé válik.",
+  "tryIt": "Vegyetek ki két jégkockát a fagyasztóból. Tegyétek az egyiket egy tányérra a napra vagy egy napos ablak mellé, a másikat pedig árnyékba. Tippeljetek, melyik olvad meg először, aztán néhány perc múlva nézzétek meg!",
+  "wow": "A jég akkor is olvadhat, ha kint fagypont alatt van, ha a nap süti. A napfény a hideg napokon is kicsit melegíti a jeget.",
+  "ask": "Melyik jégkocka olvadt gyorsabban, a napos vagy az árnyékos?",
+  "ask7": "Szerinted miért marad hidegebb tovább az a üdítő, amelybe jégkockát tettünk, mint az, amelybe nem?",
+  "word": "olvad",
+  "wordMeaning": "szilárd dologból, például jégből, folyékony dologgá, például vízzé változik meleg hatására."
+ },
+ "forParent": "Melting is a phase change: water molecules gain kinetic energy and break out of the fixed crystal lattice, so ice at 0°C absorbs heat without warming until it has fully melted (latent heat). Sunlight can melt ice even below freezing because it warms the surface directly.",
+ "model": "claude-haiku-5-5"
+}

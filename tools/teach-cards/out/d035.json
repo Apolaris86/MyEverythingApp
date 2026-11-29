@@ -1,0 +1,25 @@
+{
+ "emoji": "🦈",
+ "en": {
+  "question": "Why do you think sharks never seem to stop swimming?",
+  "explain": "Most sharks have to keep moving so water flows over their gills, which take in oxygen. Swimming keeps the water moving through their mouths and gills, so they can breathe. Some sharks can pump water over their gills while resting, but many big sharks need to keep swimming all the time.",
+  "tryIt": "Hold your hand flat and move it through the air like a fin. Now move it slowly, then fast. Notice how the air pushes back on your hand.",
+  "wow": "Some sharks, like the great white, can smell a single drop of blood in a huge swimming pool's worth of water.",
+  "ask": "If you were a shark, would you want to swim all day? Why?",
+  "ask7": "Why do you think a shark might need to stop swimming sometimes, even though most sharks keep moving?",
+  "word": "gills",
+  "wordMeaning": "the body parts fish and sharks use to take oxygen from water so they can breathe."
+ },
+ "hu": {
+  "question": "Szerinted miért úszik folyton a cápa, sosem áll meg?",
+  "explain": "A legtöbb cápának mozognia kell, hogy víz áramoljon át a kopoltyúin. A kopoltyú az a része a testének, amivel a víz oxigénjét veszi ki, hogy lélegezni tudjon. Az úszás tartja mozgásban a vizet a szájában és a kopoltyúiban, így tud lélegezni.",
+  "tryIt": "Tartsátok szét a tenyeretek, mint egy uszonyt, és mozgassátok a levegőben lassan, aztán gyorsan. Figyeljétek meg, hogyan nyomja vissza a levegő a kezeteket!",
+  "wow": "Egyes cápák, például a nagy fehér cápa, egy csepp vért is meg tudnak érezni egy hatalmas medencényi vízben.",
+  "ask": "Ha cápa lennél, szeretnél egész nap úszni? Miért?",
+  "ask7": "Szerinted miért kell néha egy cápának megállnia, pedig a legtöbb folyton mozog?",
+  "word": "kopoltyú",
+  "wordMeaning": "az a testrész, amivel a halak és a cápák a vízből veszik ki az oxigént, hogy lélegezhessenek."
+ },
+ "forParent": "Many sharks are ram ventilators that must swim to breathe, while some (like nurse and wobbegong sharks) pump water over their gills and can rest on the sea floor. Great whites have a very strong sense of smell, so the blood example is a common, accurate story.",
+ "model": "claude-haiku-5-5"
+}

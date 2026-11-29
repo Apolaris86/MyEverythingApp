@@ -1,0 +1,25 @@
+{
+ "emoji": "🌞",
+ "en": {
+  "question": "Why do the days feel so short in winter?",
+  "explain": "The Earth spins around like a top, and it also leans a little bit. In winter, our part of the Earth leans away from the sun, so the sun is up for less time each day. That means shorter days and longer nights.",
+  "tryIt": "Grab a torch and a ball, or any round thing. Shine the torch straight at the ball, then tilt the ball away from the torch. Look how much of the ball gets light and how much is in the shadow.",
+  "wow": "In Australia, the shortest day of the year is around 21 June, and in Sydney the sun is up for only about 10 hours that day. In summer it's almost 14 hours!",
+  "ask": "Do you like the long summer evenings or the cosy winter nights more?",
+  "ask7": "Why do you think it's warmer in summer when the sun is up longer, and why does the tilt matter?",
+  "word": "tilt",
+  "wordMeaning": "when something leans a little bit to one side, not straight up."
+ },
+ "hu": {
+  "question": "Miért tűnnek olyan rövidnek a napok télen?",
+  "explain": "A Föld úgy forog, mint egy búgócsiga, és egy kicsit megdőlve is áll. Télen a mi részünk a nap felé helyezkedik el ferdén, ezért a nap rövidebb ideig van fent. Így a napok rövidebbek, az esték pedig hosszabbak.",
+  "tryIt": "Vegyetek egy zseblámpát és egy labdát. Világítsátok meg egyenesen a labdát, aztán döntsétek egy kicsit a labdát a lámpától. Nézzétek meg, mennyi rész van fényben és mennyi árnyékban.",
+  "wow": "Ausztráliában az év legrövidebb napja körülbelül június 21-e, és Sydneyben ezen a napon a nap csak mintegy 10 órát van fent. Nyáron majdnem 14 órát!",
+  "ask": "Jobban szeretitek a hosszú nyári estéket, vagy a meleg téli estéket?",
+  "ask7": "Szerintetek miért melegebb nyáron, amikor a nap tovább süt, és miért számít a dőlés?",
+  "word": "dőlés",
+  "wordMeaning": "amikor valami egy kicsit oldalra hajlik, nem egyenesen áll."
+ },
+ "forParent": "Seasons come from the Earth's 23.4 degree axial tilt, not distance from the sun; in June the southern hemisphere is tilted away, so Australian winter days are shortest around 21 June.",
+ "model": "claude-haiku-5-5"
+}

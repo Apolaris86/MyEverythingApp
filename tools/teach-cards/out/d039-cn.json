@@ -1,0 +1,30 @@
+{
+ "emoji": "🐼",
+ "en": {
+  "question": "Where do giant pandas live in the world?",
+  "explain": "Giant pandas live in the mountains of central China. They live in forests of bamboo, which is their favourite food. Pandas are shy, so they like quiet, misty mountain homes where they can climb trees and nap.",
+  "tryIt": "Count to 20 slowly while you hold your breath... no wait, instead: stand up tall, then slowly curl up into a ball like a sleepy panda and count to five. Then stretch out like a panda in a tree!",
+  "wow": "Pandas spend up to 12 hours a day eating bamboo, because it is not very full of energy, so they have to eat a lot.",
+  "ask": "Would you like to climb a tall bamboo tree like a panda?",
+  "ask7": "Why do you think pandas live high in the mountains where it is cool and misty?",
+  "word": "bamboo",
+  "wordMeaning": "a tall, fast-growing plant with hollow stems that pandas love to eat."
+ },
+ "hu": {
+  "question": "Hol élnek a óriáspandák a világon?",
+  "explain": "Az óriáspandák Kína középső hegyeiben élnek. Bambuszerdőkben laknak, mert a bambusz a kedvenc eledelük. A pandák félénkek, ezért szeretik a csendes, ködös hegyi otthonukat, ahol fára mászhatnak és szundíthatnak.",
+  "tryIt": "Guggoljatok le szorosan, mint egy álmos panda, és számoljatok el ötig! Aztán nyújtózkodjatok ki, mint a panda a fán!",
+  "wow": "A pandák napi tizenkét órát töltenek bambuszevéssel, mert a bambusz nem nagyon ad sok energiát, ezért rengeteget kell enniük.",
+  "ask": "Szeretnél egy magas bambuszfára mászni, mint a panda?",
+  "ask7": "Szerinted miért élnek a pandák magasan a hegyekben, ahol hűvös és ködös van?",
+  "word": "bambusz",
+  "wordMeaning": "magas, gyorsan növő növény üreges szárral, amit a pandák nagyon szeretnek enni."
+ },
+ "forParent": "Giant pandas live mainly in the mountains of Sichuan, Shaanxi and Gansu provinces in central China, and are now listed as vulnerable rather than endangered thanks to habitat protection. Bamboo makes up over 99 percent of their diet, and they eat for most of the day because it is low in nutrients.",
+ "zh": {
+  "chars": "熊猫",
+  "pinyin": "xióngmāo",
+  "meaning": "panda (literally 'bear cat')"
+ },
+ "model": "claude-haiku-5-5"
+}

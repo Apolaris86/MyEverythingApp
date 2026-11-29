@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Why do you think flowers smell nice?",
+  "explain": "Flowers make a sweet smell to call bees and butterflies over. The insects land on the flower to get a sugary drink called nectar. While they visit, they carry a bit of pollen to the next flower, which helps new seeds grow.",
+  "tryIt": "Find a flower or a leaf at home (or in the garden) and hold it close to your nose. Sniff slowly, then tell me one word that describes the smell. If there's no flower, rub a mint leaf or sniff an orange peel.",
+  "wow": "Some flowers, like the corpse flower, smell a bit like rotting meat so that flies visit them instead of bees. In Australia, some wattle flowers smell sweet and fluffy and are full of bees in spring!",
+  "ask": "Which smell did you like best?",
+  "ask7": "Why do you think a flower would want bees to visit it?",
+  "word": "nectar",
+  "wordMeaning": "a sweet, sugary drink that flowers make for insects."
+ },
+ "hu": {
+  "question": "Szerinted miért szagolnak jól a virágok?",
+  "explain": "A virágok édes illatot árasztanak, hogy odacsalogassák a méheket és a pillangókat. A rovarok a virágra szállnak, hogy igyanak egy cukros italt, amit nektárnak hívunk. Közben egy kis virágport visznek a következő virágra, ettől nőnek új magok.",
+  "tryIt": "Keressetek otthon vagy a kertben egy virágot vagy egy levelet, és óvatosan szagoljatok bele. Lassan szippantsatok, aztán mondjatok egy szót, ami leírja az illatot. Ha nincs virág, dörzsöljetek meg egy menta levelet, vagy szagoljatok narancshéjat.",
+  "wow": "Van olyan virág, például a hullavirág, ami rothadó húsra emlékeztető szagot áraszt, hogy legyek látogassák. Ausztráliában néhány akácvirág édes illatú és tele van méhekkel tavasszal!",
+  "ask": "Melyik illat tetszett a legjobban?",
+  "ask7": "Szerinted miért akarja a virág, hogy a méhek meglátogassák?",
+  "word": "nektár",
+  "wordMeaning": "édes, cukros ital, amit a virágok a rovaroknak termelnek."
+ },
+ "forParent": "Flower scent is a signal to pollinators, and many scents are made by volatile oils; some plants, like the corpse flower (Amorphophallus titanum), smell of decay to attract flies and beetles. Australian wattles (Acacia) are famous for their sweet spring pollen and bee visits.",
+ "model": "claude-haiku-5-5"
+}

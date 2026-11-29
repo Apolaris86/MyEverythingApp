@@ -1,0 +1,25 @@
+{
+ "emoji": "🐟",
+ "en": {
+  "question": "Why do you think fish have scales?",
+  "explain": "Scales are small, thin plates that cover a fish's skin, a bit like tiny roof tiles. They keep out germs and stop the fish getting hurt when it bumps into rocks or other fish. Scales also help the fish slide smoothly through the water so it can swim fast.",
+  "tryIt": "Look at a fish picture or a fish at the shop, or pull a little on your own arm skin and feel how smooth it is. Then run your hand over the fish picture and say which way feels smoothest.",
+  "wow": "Some fish have scales that grow new rings each year, just like a tree. Scientists can count the rings to guess how old the fish is!",
+  "ask": "Would you like to be covered in scales, or do you like your soft skin?",
+  "ask7": "Why do you think a fish that lives in a fast river might need smoother scales than a fish that lives in a still pond?",
+  "word": "scales",
+  "wordMeaning": "small, thin, hard plates that cover and protect a fish's skin."
+ },
+ "hu": {
+  "question": "Szerintetek miért vannak a halaknak pikkelyei?",
+  "explain": "A pikkelyek kicsi, vékony lemezek, amelyek a hal bőrét borítják, kicsit olyan, mint a kis cserépfedél a tetőn. Megvédik a halat a kórokozóktól, és attól, hogy megsérüljön, ha köves helyhez vagy más halhoz ütközik. A pikkelyek azt is segítik, hogy a hal simán siklson a vízben, és gyorsan tudjon úszni.",
+  "tryIt": "Nézzetek meg egy halat a képen vagy a boltban, vagy húzzátok végig az ujjatokat a saját karotokon, és figyeljétek meg, milyen sima. Aztán simítsátok végig a kézetekkel a hal képét, és mondjátok meg, melyik irányban érzitek a legsimábbnak.",
+  "wow": "Egyes halak pikkelyein minden évben új gyűrűk nőnek, mint a fa évgyűrűi. A tudósok ezeket megszámolhatják, hogy kitalálják, hány éves a hal!",
+  "ask": "Szeretnétek pikkelyekkel borítva lenni, vagy jobban szeretitek a puha bőrötöket?",
+  "ask7": "Szerintetek miért kell simább pikkelyeknek lennie egy gyors folyóban élő halnak, mint egy csendes tóban élőnek?",
+  "word": "pikkely",
+  "wordMeaning": "apró, vékony, kemény lemez, ami a hal bőrét borítja és védi."
+ },
+ "forParent": "Fish scales are dermal structures that protect the skin and reduce friction in water; many bony fish show growth rings (annuli) that are used to estimate age, similar to tree rings. Scale shape and smoothness vary between species and habitats.",
+ "model": "claude-haiku-5-5"
+}

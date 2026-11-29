@@ -1,0 +1,25 @@
+{
+ "emoji": "🎄",
+ "en": {
+  "question": "How do families get ready for Christmas in different countries?",
+  "explain": "Lots of families get ready for Christmas, but they do it in different ways. In Australia, many families go to the beach or have a barbecue because it is summer. In Germany, people visit Christmas markets and bake sweet biscuits. In Mexico, kids break open a star-shaped piñata full of sweets.",
+  "tryIt": "Get a piece of paper and draw a Christmas tree. Then draw one thing your family does to get ready, like baking, decorating or going to the beach. Show each other your pictures.",
+  "wow": "In Japan, many families eat a bucket of fried chicken for Christmas dinner, and they often order it weeks in advance!",
+  "ask": "What is your favourite thing we do to get ready for Christmas?",
+  "ask7": "Why do you think families in different countries celebrate Christmas in different ways?",
+  "word": "tradition",
+  "wordMeaning": "something families do again and again, like a special way to celebrate."
+ },
+ "hu": {
+  "question": "Hogyan készülnek a családok karácsonyra különböző országokban?",
+  "explain": "Sok család készül karácsonyra, de mindenhol máshogy csinálják. Ausztráliában sok család a tengerpartra megy vagy grillezik, mert itt most nyár van. Németországban karácsonyi vásárokat látogatnak meg, és finom süteményeket sütnek. Mexikóban a gyerekek csillag alakú piñatát törnek szét, tele édességgel.",
+  "tryIt": "Vegyetek egy papírt, és rajzoljatok egy karácsonyfát. Aztán rajzoljatok egy dolgot, amit a családotok csinál a karácsonyi készülődés alatt, például sütés, díszítés vagy strandolás. Mutassátok meg egymásnak a rajzokat!",
+  "wow": "Japánban sok család karácsonyi vacsorára sült csirkét eszik, és ezt gyakran hetekkel előre rendelik meg!",
+  "ask": "Mi a kedvenc dolgod, amit karácsonyi készülődés közben csinálunk?",
+  "ask7": "Szerinted miért ünneplik a karácsonyt a különböző országokban máshogy?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit a családok újra és újra megcsinálnak, például egy különleges ünneplési mód."
+ },
+ "forParent": "Christmas customs vary widely: Japan's fried chicken tradition started with a 1970s KFC marketing campaign, and Mexico's piñata is linked to Las Posadas. Australian Christmas falls in summer, which shapes beach and barbecue celebrations.",
+ "model": "claude-haiku-5-5"
+}

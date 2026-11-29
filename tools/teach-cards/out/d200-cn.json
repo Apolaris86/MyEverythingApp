@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Why do lots of people in China think the number 8 is lucky?",
+  "explain": "In Chinese, the word for eight sounds a lot like the word for wealth, or getting rich. So people think 8 brings good luck and money. That's why you might see lots of 8s on phone numbers, car plates, or at weddings and parties.",
+  "tryIt": "Count together from 1 to 20 using your fingers. Then hold up 8 fingers and say a happy wish for the year, like 'I hope we have fun!' Give each other a high five for the lucky number.",
+  "wow": "Some people paid a lot of money for phone numbers with lots of 8s, and the Beijing Summer Olympics opening ceremony started on 8 August 2008 at 8 seconds past 8 pm!",
+  "ask": "What is your favourite number, and why do you like it?",
+  "ask7": "Why do you think people like a number that sounds like a word for something good?",
+  "word": "lucky",
+  "wordMeaning": "when good things seem to happen to you, and you feel happy about it."
+ },
+ "hu": {
+  "question": "Miért gondolják sokan Kínában, hogy a 8-as szám szerencsét hoz?",
+  "explain": "A kínai nyelvben a nyolc szava nagyon hasonlít a gazdagság szavához, vagyis ahhoz, hogy valaki meggazdagszik. Ezért az emberek azt hiszik, hogy a 8 szerencsét és pénzt hoz. Ezért lehet sok 8-ast látni telefonszámokon, autórendszámokon, esküvőkön és bulikon.",
+  "tryIt": "Számoljatok együtt ujjal 1-től 20-ig. Aztán mutassatok fel 8 ujjat, és mondjatok egy jó kívánságot az évre, például: 'Remélem, sok örömünk lesz!' Utána adjatok egymásnak egy high fivét a szerencsés számra.",
+  "wow": "Volt, aki sok pénzt fizetett olyan telefonszámért, amelyben sok 8-as volt, a 2008-as pekingi nyári olimpia megnyitója pedig 2008. augusztus 8-án, este 8 óra 8 perc 8 másodperckor kezdődött!",
+  "ask": "Melyik a kedvenc számotok, és miért szeretitek?",
+  "ask7": "Szerinted miért szeretik az emberek azt a számot, amelynek a neve olyan szóra hasonlít, ami valami jót jelent?",
+  "word": "szerencse",
+  "wordMeaning": "amikor jó dolgok történnek veled, és ettől jól érzed magad."
+ },
+ "forParent": "In Mandarin, 8 (bā) sounds like 发 (fā, prosperity), so it is considered lucky; the 2008 Beijing Olympics opened at 8:08 pm on 8/8/2008. Cantonese speakers similarly link it to prosperity.",
+ "zh": {
+  "chars": "发财",
+  "pinyin": "fācái",
+  "meaning": "to get rich, to prosper"
+ },
+ "model": "claude-haiku-5-5"
+}

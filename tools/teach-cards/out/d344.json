@@ -1,0 +1,25 @@
+{
+ "emoji": "⛑️",
+ "en": {
+  "question": "Why do we wear a helmet when we ride our bike?",
+  "explain": "Your head holds your brain, and your brain is very soft, like jelly. If you fall on a hard road, your head can bump hard. A helmet is a hard shell with soft padding inside that takes the bump, so your brain stays safe.",
+  "tryIt": "Put a soft toy on the floor and a pillow next to it. Drop a small ball onto each one from the same height. Which one bounces less? Talk about how padding soaks up the bump.",
+  "wow": "Your brain is about as soft as a bowl of firm jelly, but it is protected by a skull that is strong enough to hold up against many bumps. Helmets add extra protection for the times the skull is not enough.",
+  "ask": "Where do you like to ride your bike or scooter?",
+  "ask7": "Why do you think a helmet has a hard outside and soft inside?",
+  "word": "helmet",
+  "wordMeaning": "a hard hat that protects your head when you ride, play or do sports."
+ },
+ "hu": {
+  "question": "Miért kell bicikliközben sisakot viselnetek?",
+  "explain": "A fejetekben van az agyatok, és az agy nagyon puha, mint a zselé. Ha kemény útra estek, a fejetek erősen beleütközhet valamibe. A sisak kemény héj, belül puha habszivacs van, ami felfogja az ütést, így az agyatok biztonságban marad.",
+  "tryIt": "Tegyetek a földre egy plüssállatot és mellé egy párnát. Ejtsetek mindkettőre egy kis labdát ugyanolyan magasról. Melyiken pattan kevesebbet? Beszéljétek meg, hogy a puha anyag hogyan nyeli el az ütést.",
+  "wow": "Az agyatok körülbelül olyan puha, mint egy tál sűrű zselé, mégis erős koponya védi. A sisak extra védelmet ad arra az esetre, ha a koponya már nem elég.",
+  "ask": "Hol szeretsz biciklizni vagy rollerezni?",
+  "ask7": "Szerinteti miért van a sisaknak kemény külseje és puha belseje?",
+  "word": "sisak",
+  "wordMeaning": "kemény kalap, ami védi a fejet, amikor biciklizel, játszol vagy sportolsz."
+ },
+ "forParent": "Helmets reduce the risk of serious head injury in cycling falls; in Australia helmets are compulsory for cyclists and most scooter riders, so this is a good everyday habit to reinforce.",
+ "model": "claude-haiku-5-5"
+}

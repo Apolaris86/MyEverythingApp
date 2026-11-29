@@ -1,0 +1,25 @@
+{
+ "emoji": "🚩",
+ "en": {
+  "question": "What do the colours on a flag mean?",
+  "explain": "Every country picks its own colours for its flag. Some colours stand for things the country loves, like green for nature or red for brave hearts. Often a flag's colours tell a story about the people who live there.",
+  "tryIt": "Look at the colours in your room or your school bag. Pick your favourite colour and tell each other one thing that colour makes you think of.",
+  "wow": "Australia's flag has a blue background with the Southern Cross stars, which you can see at night in the southern sky. Hungary's flag is red, white and green, and each colour is a bit different in meaning in different stories.",
+  "ask": "Which colour on a flag do you like best, and why?",
+  "ask7": "Why do you think a country might choose green for its flag?",
+  "word": "symbol",
+  "wordMeaning": "something that stands for a big idea, like a heart standing for love."
+ },
+ "hu": {
+  "question": "Mit jelentenek a zászlók színei?",
+  "explain": "Minden ország maga választja ki a zászlaja színeit. Egyes színek olyan dolgokat jelképeznek, amiket az ország szeret, például a zöld a természetet. Gyakran a zászló színei az emberekről mesélnek.",
+  "tryIt": "Nézzétek meg a szobátok vagy az iskolatáskátok színeit. Válasszatok egy kedvenc színt, és mondjátok el egymásnak, mire gondoltok, ha meglátjátok.",
+  "wow": "Az ausztrál zászló kék alapon van, és rajta a Déli Kereszt csillagai láthatók, amiket éjszaka a déli égbolton is lehet látni. A magyar zászló piros, fehér és zöld, és a színeknek más-más jelentése lehet a különböző történetekben.",
+  "ask": "Melyik színt szeretitek a zászlón a legjobban, és miért?",
+  "ask7": "Szerinted miért választhat egy ország zöldet a zászlajára?",
+  "word": "jelkép",
+  "wordMeaning": "olyan dolog, ami egy nagy gondolatot jelent, mint ahogy a szív a szeretetet."
+ },
+ "forParent": "Flag colours are chosen by each nation and often carry symbolic meanings, though official explanations vary; for example, Australia's Southern Cross is visible in the southern night sky and Hungary's red, white and green are traditionally linked to blood, faithfulness and hope, the meanings differing by source.",
+ "model": "claude-haiku-5-5"
+}

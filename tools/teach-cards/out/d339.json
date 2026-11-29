@@ -1,0 +1,25 @@
+{
+ "emoji": "🌌",
+ "en": {
+  "question": "What do you think space is made of?",
+  "explain": "Space is mostly empty, with nothing like air or water in most of it. Scientists think it has tiny bits of gas and dust floating around, and it also has stars, planets and moons. Space is so big that the empty parts are much bigger than the parts with things in them.",
+  "tryIt": "Take a big cup of water and a handful of rice. Pour the rice in slowly and see how much space there is between the grains. Then say, 'Space is like the gaps between the rice!'",
+  "wow": "Some parts of space are so empty that there is only about one atom of gas in a whole box the size of a room. Your body has more stuff in it than that!",
+  "ask": "Would you like to float in space or walk on the Moon?",
+  "ask7": "Why do you think space feels so empty when there are so many stars in it?",
+  "word": "dust",
+  "wordMeaning": "tiny, tiny bits of stuff that are too small to see easily, floating in the air or in space."
+ },
+ "hu": {
+  "question": "Szerintetek miből áll a világűr?",
+  "explain": "A világűr nagyrészt üres, nincs benne levegő vagy víz a legtöbb helyen. A tudósok szerint apró gázdarabkák és porszemek lebegnek benne, és vannak benne csillagok, bolygók és holdak is. Az űr annyira nagy, hogy az üres részei sokkal nagyobbak, mint azok, ahol valami van.",
+  "tryIt": "Vegyetek egy nagy pohár vizet és egy marék rizst. Lassan öntsétek bele a rizst, és nézzétek meg, mennyi hely van a szemek között. Aztán mondjátok: 'Az űr olyan, mint a rizsszemek közti rések!'",
+  "wow": "Az űrnek vannak olyan részei, ahol egy szobányi térfogatban csak körülbelül egyetlen atom gáz van. A testetekben ennél sokkal több minden van!",
+  "ask": "Szeretnél az űrben lebegni, vagy a Holdon sétálni?",
+  "ask7": "Szerintetek miért tűnik az űr ilyen üresnek, pedig annyi csillag van benne?",
+  "word": "porszem",
+  "wordMeaning": "nagyon apró anyagdarabka, amit nehéz észrevenni, és a levegőben vagy az űrben lebeg."
+ },
+ "forParent": "Interstellar and intergalactic space is extremely sparse, with roughly one hydrogen atom per cubic centimetre or less in many regions, mostly hydrogen and helium plus cosmic dust. The 'one atom per room' comparison is a common approximation; the rice-and-cup activity illustrates gaps, not actual density.",
+ "model": "claude-haiku-5-5"
+}

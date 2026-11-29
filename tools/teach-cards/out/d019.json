@@ -1,0 +1,25 @@
+{
+ "emoji": "🧊",
+ "en": {
+  "question": "What happens to water when it gets really, really cold?",
+  "explain": "Water turns into ice and becomes hard. When water freezes, it takes up a little more space, so ice is a bit bigger than the water it came from. When ice warms up, it melts back into water.",
+  "tryIt": "Tonight, put a small waterproof toy in a cup of water and freeze it overnight. Tomorrow, try to rescue it by gently rubbing the ice with your fingers, or leave it on a plate in the shade. Guess how long it will take first!",
+  "wow": "Ice floats because it is lighter than liquid water. That's why ice cubes bob around in your drink, and why icebergs float in the sea.",
+  "ask": "Which toy did you choose to rescue?",
+  "ask7": "Why do you think the ice melts faster in the sun than in the shade?",
+  "word": "melt",
+  "wordMeaning": "to slowly change from solid ice into water when it gets warm."
+ },
+ "hu": {
+  "question": "Mi történik a vízzel, ha nagyon-nagyon hideg lesz?",
+  "explain": "A víz jéggé válik, és megkeményedik. Amikor a víz megfagy, kicsit több helyet foglal el, ezért a jég egy kicsit nagyobb lesz, mint a víz, amiből lett. Ha a jég melegedni kezd, visszaolvad vízzé.",
+  "tryIt": "Este tegyetek egy kis vízhatlan játékot egy pohár vízbe, és tegyétek a fagyasztóba éjszakára. Holnap próbáljátok kiszabadítani: óvatosan dörzsöljétek ujjatokkal a jeget, vagy tegyétek egy tányérra az árnyékba. Előbb tippeljetek, mennyi idő alatt sikerül!",
+  "wow": "A jég azért úszik a vízen, mert könnyebb a folyékony víznél. Ezért úszkálnak a jégkockák az italodban, és ezért úsznak az jéghegyek a tengeren.",
+  "ask": "Melyik játékot fagyasztottátok be?",
+  "ask7": "Szerinted miért olvad gyorsabban a jég a napon, mint az árnyékban?",
+  "word": "olvad",
+  "wordMeaning": "ha a jég melegben lassan vízzé változik."
+ },
+ "forParent": "Water expands by about 9 percent when it freezes, which is why ice floats and why pipes can burst in winter. Use a waterproof plastic toy, and keep the ice in shade on a summer day so it melts slowly enough for the girls to watch.",
+ "model": "claude-haiku-5-5"
+}

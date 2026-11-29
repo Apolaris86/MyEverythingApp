@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Have you ever seen a pattern with big colourful flowers on a tablecloth or a dress?",
+  "explain": "Hungarian folk patterns are pretty designs that grandmas and grandpas made by hand for hundreds of years. The Matyó people, from a village in Hungary, are famous for bright flowers stitched on cloth. Each village had its own colours and flowers, so you could tell where someone came from just by looking.",
+  "tryIt": "Grab a piece of paper and a crayon. Draw one big flower in the middle, then fill the space around it with dots, leaves or little hearts. Use bright colours, just like the Matyó embroidery!",
+  "wow": "Matyó embroidery is so famous that people in Hungary still wear the flowery patterns on special days, like weddings and festivals.",
+  "ask": "What colours did you use in your flower?",
+  "ask7": "Why do you think people in each village picked different colours and flowers for their patterns?",
+  "word": "embroidery",
+  "wordMeaning": "pictures or patterns made by stitching coloured thread onto cloth."
+ },
+ "hu": {
+  "question": "Láttatok már olyan mintát, tele színes virágokkal, egy asztalterítőn vagy egy ruhán?",
+  "explain": "A magyar népi minták szép díszítések, amiket nagymamák és nagypapák kézzel készítettek évszázadokon át. A matyó asszonyok, egy magyarországi faluból, híresek a élénk színű virágokról, amiket a vászonra hímeztek. Minden faluban más színeket és virágokat használtak, ezért egy mintából ki lehetett találni, honnan származik valaki.",
+  "tryIt": "Vegyetek elő egy papírt és egy zsírkrétát. Rajzoljatok egy nagy virágot a közepére, aztán töltsétek ki a körülötte lévő részt pöttyökkel, levelekkel vagy kis szívecskékkel. Használjatok élénk színeket, mint a matyó hímzésen!",
+  "wow": "A matyó hímzés annyira híres, hogy Magyarországon ma is viselik a virágos mintákat ünnepi alkalmakon, például esküvőkön és fesztiválokon.",
+  "ask": "Milyen színeket használtatok a virághoz?",
+  "ask7": "Szerintetek miért választottak az emberek minden faluban más színeket és virágokat a mintáikhoz?",
+  "word": "hímzés",
+  "wordMeaning": "színes fonállal vászonra öltött minták vagy képek."
+ },
+ "forParent": "Matyó embroidery comes from the Matyó community near Mezőkövesd in northeastern Hungary, known for bold red, blue and yellow flowers on black or white cloth, and it is still worn at festivals and weddings today. Hungarian folk patterns vary by region, and the Matyó style is one of the most recognised.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🌾",
+ "en": {
+  "question": "How do you think people grow the rice we eat?",
+  "explain": "Rice is a grass that grows in fields. Farmers often flood the fields with water so the young plants can grow tall and strong. When the rice grains turn golden, farmers cut the plants and the grains are cleaned and dried before we cook them.",
+  "tryIt": "Look in your kitchen for a bag or box of rice. Pour a little into your hand and count how many grains you can see. Then guess how many grains would fill a whole bowl!",
+  "wow": "Over half of all the people in the world eat rice every day. Some rice plants can grow more than one metre tall!",
+  "ask": "What did you think rice came from before today?",
+  "ask7": "Why do you think farmers need lots of water to grow rice, but wheat farmers often don't?",
+  "word": "paddy",
+  "wordMeaning": "a wet field where rice plants grow in shallow water."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan termesztik az emberek azt a rizst, amit megeszünk?",
+  "explain": "A rizs egy fűféle, ami földeken nő. A gazdák gyakran vízzel árasztják el a földeket, hogy a fiatal növények magasra és erősre nőjenek. Amikor a szemek aranysárgák lesznek, a gazdák levágják a növényeket, és a szemeket megtisztítják és megszárítják, mielőtt megfőzzük őket.",
+  "tryIt": "Keressetek a konyhában egy zacskó vagy doboz rizst. Öntsetek egy kevés szemet a tenyeretekbe, és számoljátok meg, hányat láttok! Aztán tippeljetek, hány szem férne el egy egész tálban!",
+  "wow": "A világ népességének több mint a fele minden nap eszik rizst. Egyes rizsnövények egy méternél is magasabbra nőnek!",
+  "ask": "Mit gondoltatok, honnan származik a rizs, mielőtt ma beszélgettünk róla?",
+  "ask7": "Szerintetek miért kell sok víz a rizstermesztéshez, a búzatermesztéshez viszont gyakran nem?",
+  "word": "rizsföld",
+  "wordMeaning": "nedves föld, ahol a rizsnövények sekély vízben nőnek."
+ },
+ "forParent": "Rice is grown mainly in Asia, and paddy fields are flooded for much of the growing season, which suppresses weeds and suits the crop. Roughly half the world's population relies on rice as a staple food, and Australia grows rice in the Murrumbidgee and Murray irrigation areas of New South Wales and Riverina.",
+ "model": "claude-haiku-5-5"
+}

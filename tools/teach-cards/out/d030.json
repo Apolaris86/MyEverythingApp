@@ -1,0 +1,25 @@
+{
+ "emoji": "🎆",
+ "en": {
+  "question": "How do fireworks make all those bright colours?",
+  "explain": "Fireworks have tiny bits of special metal powders inside. When they burn high in the sky, each metal glows its own colour, a bit like each crayon has its own colour. Strontium makes red, and copper makes blue.",
+  "tryIt": "Grab a torch and a clear cup of water. Shine the torch through the cup, then hold a red, green and blue coloured plastic bag in front of the light, one at a time. Notice how the light changes colour.",
+  "wow": "Blue is the hardest firework colour to make, because it needs very special chemicals.",
+  "ask": "What colour would you choose for your own firework?",
+  "ask7": "Why do you think fireworks need metal powders to make colours?",
+  "word": "chemical",
+  "wordMeaning": "a special kind of stuff that can change how things burn or look."
+ },
+ "hu": {
+  "question": "Hogyan készítenek a tűzijátékok ilyen szép színeket?",
+  "explain": "A tűzijátékokban apró, különleges fémporok vannak. Amikor magasan a levegőben égnek, minden fém a saját színével világít, ahogy minden zsírkrétának is megvan a maga színe. A stroncium piros, a réz pedig kék színt ad.",
+  "tryIt": "Fogjatok egy elemlámpát és egy átlátszó pohár vizet. Világítsatok át a poháron, majd tartsatok a fény elé egy piros, egy zöld és egy kék színes műanyag zacskót, egyet-egyet. Figyeljétek meg, hogyan változik a fény színe.",
+  "wow": "A kék a legnehezebben előállítható tűzijáték-szín, mert ehhez nagyon különleges vegyszerek kellenek.",
+  "ask": "Milyen színű tűzijátékot választanátok?",
+  "ask7": "Szerintetek miért kell fémporokat használni ahhoz, hogy a tűzijáték színes legyen?",
+  "word": "vegyszer",
+  "wordMeaning": "olyan különleges anyag, ami megváltoztathatja, hogyanég vagy hogyan néz ki valami."
+ },
+ "forParent": "Colours come from metal salts that give off specific light when heated: strontium for red, sodium for yellow, barium for green and copper for blue. Blue is hardest because copper compounds must stay intact at high temperature without producing light from other elements.",
+ "model": "claude-haiku-5-5"
+}

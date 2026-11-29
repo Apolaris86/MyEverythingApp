@@ -1,0 +1,25 @@
+{
+ "emoji": "🦆",
+ "en": {
+  "question": "How can a platypus find its dinner when its eyes are closed?",
+  "explain": "When a platypus hunts under water, it shuts its eyes, ears and nose. Instead, it uses its bill like a super-sensitive finger. The bill can feel tiny electric signals made by the muscles of worms and shrimps hiding in the mud.",
+  "tryIt": "Close your eyes. Have a sibling or Mum or Dad put a small toy, like a spoon or a sock, into your hand. Feel it all over and guess what it is before you open your eyes.",
+  "wow": "A platypus bill has thousands of tiny sensors in it, and it can find food in muddy water without ever seeing it.",
+  "ask": "What did you guess when your eyes were closed?",
+  "ask7": "Why do you think the platypus needs a bill that can feel things instead of eyes when it is hunting in dark, muddy water?",
+  "word": "sensor",
+  "wordMeaning": "a special part of the body or a machine that can feel or notice something, like heat, touch or electricity."
+ },
+ "hu": {
+  "question": "Hogyan talál kaját a kacsacsőrű emlős, ha behunyja a szemét?",
+  "explain": "Amikor a kacsacsőrű emlős a víz alatt vadászik, behunyja a szemét, a fülét és az orrát. Helyette a csőrét használja, ami olyan, mint egy nagyon érzékeny ujj. A csőr érzi a férgek és garnélák izmai által keltett apró elektromos jeleket, akik az iszapban rejtőznek.",
+  "tryIt": "Csukjátok be a szemeteket. Egy testvér, anya vagy apa tegyen a kezetekbe egy kis játékot, például egy kanalat vagy egy zoknit. Tapogassátok meg mindenfelől, és tippeljetek, mi az, mielőtt kinyitjátok a szemeteket.",
+  "wow": "A kacsacsőrű emlős csőrében több ezer apró érzékelő van, és zavaros vízben is meg tudja találni a kaját anélkül, hogy látná.",
+  "ask": "Mire tippeltetek, amikor csukva volt a szemetek?",
+  "ask7": "Szerinted miért van a kacsacsőrű emlősnek inkább érző csőrre szüksége, mint szemre, amikor sötét, zavaros vízben vadászik?",
+  "word": "érzékelő",
+  "wordMeaning": "olyan kis rész a testben vagy egy gépben, ami észreveszi a dolgokat, például az érintést, a meleget vagy az elektromosságot."
+ },
+ "forParent": "Platypuses have electroreceptors and mechanoreceptors in their bill, and they hunt with eyes, ears and nostrils closed underwater, detecting prey by touch and electric fields. Adults have no teeth and grind food in cheek pouches with gravel.",
+ "model": "claude-haiku-5-5"
+}

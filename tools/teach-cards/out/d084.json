@@ -1,0 +1,25 @@
+{
+ "emoji": "🦋",
+ "en": {
+  "question": "How does a caterpillar turn into a butterfly?",
+  "explain": "A caterpillar eats and eats until it is big and full. Then it hangs itself up and wraps itself in a hard case called a chrysalis. Inside, its body melts into goop and rebuilds itself into a butterfly.",
+  "tryIt": "Look at a picture of a butterfly and a caterpillar together. Count how many legs and wings each one has, then guess which one will grow into the other.",
+  "wow": "Inside the chrysalis, a caterpillar's body turns almost to liquid, and special cells gather up to build the wings and legs of the butterfly.",
+  "ask": "Would you like to be a caterpillar or a butterfly, and why?",
+  "ask7": "Why do you think the caterpillar needs to eat so much before it goes into its chrysalis?",
+  "word": "chrysalis",
+  "wordMeaning": "the hard case a caterpillar makes around itself while it changes into a butterfly."
+ },
+ "hu": {
+  "question": "Hogyan változik a hernyóból pillangó?",
+  "explain": "A hernyó eszik és eszik, amíg nagyra nem nő és tele nem lesz. Ekkor egy kemény tokot szövi maga köré, és felakasztja magát. A tokban a teste félig folyóssá válik, és pillangóvá épül át.",
+  "tryIt": "Nézzétek meg együtt egy pillangó és egy hernyó képét. Számoljátok meg, hány lábuk és szárnyuk van, aztán tippeljetek, melyikből lesz a másik!",
+  "wow": "A bábban a hernyó teste majdnem folyadékká válik, és speciális sejtek gyűlnek össze, hogy kiépítsék a pillangó szárnyait és lábait.",
+  "ask": "Szeretnétek hernyó lenni vagy pillangó, és miért?",
+  "ask7": "Szerinted miért kell a hernyónak annyit ennie, mielőtt bábba bújik?",
+  "word": "báb",
+  "wordMeaning": "az a kemény burok, amit a hernyó szőr maga köré, miközben pillangóvá változik."
+ },
+ "forParent": "Complete metamorphosis: inside the chrysalis, larval tissues are broken down and imaginal discs (clusters of cells that were dormant in the caterpillar) use those nutrients to build adult structures. Summer in Australia is a good time to spot caterpillars on milkweed or passionfruit vines.",
+ "model": "claude-haiku-5-5"
+}

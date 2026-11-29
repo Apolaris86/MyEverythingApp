@@ -1,0 +1,25 @@
+{
+ "emoji": "🥤",
+ "en": {
+  "question": "How tall a tower can you build with paper cups, and what makes it fall over?",
+  "explain": "A tower is strongest when the cups are stacked with their bottoms in the middle and the bottoms of each cup sitting on the rim of the one below. A wide, flat base keeps it steady, like a wobbly table with four legs versus one. If the top gets too heavy or the stack leans, it tips over.",
+  "tryIt": "Grab 6 paper cups from the kitchen. Stack them into a tower as fast as you can, then try again slowly and carefully. Count how many cups you got before it wobbled. Then build a wide base first, with 3 cups side by side, and stack on top to see if it gets taller.",
+  "wow": "Architects and engineers use the same idea of a wide base and strong shapes when they build very tall buildings, like the skyscrapers in Sydney and Melbourne.",
+  "ask": "Which tower was your tallest, and how many cups did it have?",
+  "ask7": "Why do you think a wide bottom makes a tower harder to knock over?",
+  "word": "balance",
+  "wordMeaning": "keeping something steady so it does not fall over."
+ },
+ "hu": {
+  "question": "Milyen magas tornyot tudtok építeni papírpoharakból, és mi miatt dőlhet el?",
+  "explain": "A torony akkor a legerősebb, ha a poharakat úgy rakjátok egymásra, hogy az alsó pohár szája a felsőé alá kerüljön. Egy széles, lapos alap segít, hogy stabil legyen, mint egy asztal négy lábbal. Ha a tetején túl nehéz lesz, vagy ferdén áll, eldől.",
+  "tryIt": "Hozzatok ki a konyhából 6 papírpoharat. Rakjátok egymásra tornyot a lehető leggyorsabban, aztán még egyszer, lassan és óvatosan. Számoljátok meg, hányat tudtok egymásra tenni, mielőtt megingott. Utána építsetek elöl szélesebb alapot 3 pohárból egymás mellé, és arra rakjatok még.",
+  "wow": "Az építészek és a mérnökök ugyanezt az elvet használják, amikor nagyon magas épületeket építenek, például a Sydney-i és a Melbourne-i felhőkarcolókat: széles alap és erős forma.",
+  "ask": "Melyik volt a legmagasabb tornyotok, és hány pohár volt benne?",
+  "ask7": "Szerinted miért nehezebb felborítani a tornyot, ha széles az alja?",
+  "word": "egyensúly",
+  "wordMeaning": "az, hogy valami stabilan áll, és nem esik fel."
+ },
+ "forParent": "Stacking cups works because a wider base lowers the centre of mass, so the tower resists tipping. Paper cups are light and forgiving, which makes this a safe, low-cost engineering activity for young children.",
+ "model": "claude-haiku-5-5"
+}

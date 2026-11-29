@@ -1,0 +1,25 @@
+{
+ "emoji": "💭",
+ "en": {
+  "question": "What do you think a dream is?",
+  "explain": "A dream is a set of pictures, sounds and stories that your brain makes while you sleep. Sometimes dreams are silly, and sometimes they feel real. Scientists are still learning exactly why we dream.",
+  "tryIt": "Close your eyes for 10 seconds and picture your favourite animal doing something funny. Then open your eyes and tell each other what you saw.",
+  "wow": "Most people dream several times every night, but many forget their dreams by the time they wake up. Dreaming mostly happens in a stage of sleep when your eyes move quickly under your eyelids.",
+  "ask": "What was the silliest thing you ever dreamed about?",
+  "ask7": "Why do you think we forget most of our dreams when we wake up?",
+  "word": "dream",
+  "wordMeaning": "the pictures and stories your brain makes while you are asleep."
+ },
+ "hu": {
+  "question": "Szerintetek mi az álom?",
+  "explain": "Az álom olyan képek, hangok és történetek, amelyeket az agyatok alvás közben készít. Néha az álmok butaságok, néha pedig valódinak tűnnek. A tudósok még mindig kutatják, pontosan miért álmodunk.",
+  "tryIt": "Csukjátok be a szemeteket 10 másodpercre, és képzeljétek el a kedvenc állatotokat, ahogy valami viccset csinál. Aztán nyissátok ki a szemeteket, és meséljétek el egymásnak, mit láttatok.",
+  "wow": "A legtöbb ember éjszaka többször is álmodik, de sokan felébredéskor már elfelejtik az álmaikat. Az álmodás főleg az alvásnak abban a szakaszában történik, amikor a szemetek gyorsan mozog a csukott szemhéj alatt.",
+  "ask": "Mi volt a legviccesebb dolog, amiről valaha álmodtatok?",
+  "ask7": "Szerintetek miért felejtünk el a legtöbb álmunkat, amikor felébredünk?",
+  "word": "álom",
+  "wordMeaning": "azok a képek és történetek, amelyeket az agyunk alvás közben készít."
+ },
+ "forParent": "Dreams occur mainly during REM sleep, which is when most vivid dreaming happens, and most dreams are forgotten within minutes of waking. The exact purpose of dreaming is still debated, so it is fine to say scientists are still finding out.",
+ "model": "claude-haiku-5-5"
+}

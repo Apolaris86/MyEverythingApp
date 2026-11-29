@@ -1,0 +1,25 @@
+{
+ "emoji": "🌑",
+ "en": {
+  "question": "What do you think happens when the Moon gets in between the Sun and us?",
+  "explain": "Sometimes the Moon moves right in front of the Sun, like a big coin covering a bright light. Its shadow falls on the Earth, and for a few minutes the day gets dark. This is called a solar eclipse.",
+  "tryIt": "Grab a torch and a ball, like a tennis ball. In a dark room, hold the ball in front of the torch so it blocks the light on the wall. Watch the shadow appear!",
+  "wow": "During a total solar eclipse, the Sun's bright middle hides completely and you can see its glowing outer air, called the corona. People travel across the world just to see it.",
+  "ask": "What did the shadow look like?",
+  "ask7": "Why do you think we must never look straight at the Sun, even when the Moon covers part of it?",
+  "word": "eclipse",
+  "wordMeaning": "when one bright thing in the sky is blocked by another, so it looks dark for a little while."
+ },
+ "hu": {
+  "question": "Mit gondoltok, mi történik, amikor a Hold a Nap és köztünk kerül?",
+  "explain": "Néha a Hold pont a Nap elé mozog, mint egy nagy érme, ami eltakar egy erős fényt. Az árnyéka a Földre esik, és néhány percre sötét lesz a nappal. Ezt hívjuk napfogyatkozásnak.",
+  "tryIt": "Vegyetek egy lámpát vagy elemlámpát és egy labdát. Sötét szobában tartsátok a labdát a lámpa elé, hogy a falon árnyék látszódjon. Figyeljétek meg!",
+  "wow": "Teljes napfogyatkozáskor a Nap fényes közepe teljesen eltakarható, és látszik a Nap izzó külső légköre, a koronája. Emberek a világ másik feléből is utaznak, hogy lássák.",
+  "ask": "Milyen volt az árnyék?",
+  "ask7": "Szerintetek miért nem szabad soha közvetlenül a Napba nézni, még akkor sem, ha a Hold eltakar belőle egy részt?",
+  "word": "napfogyatkozás",
+  "wordMeaning": "amikor egy fényes dolgot az égen egy másik dolog eltakar, így egy kis időre sötétebb lesz."
+ },
+ "forParent": "A solar eclipse happens at new Moon when the Moon passes between Earth and the Sun; totality is visible only along a narrow path, so Australians need to travel to see it fully. Never view the Sun directly without certified eclipse glasses, as the partial phases can still damage eyes.",
+ "model": "claude-haiku-5-5"
+}

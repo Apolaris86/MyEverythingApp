@@ -1,0 +1,25 @@
+{
+ "emoji": "✈️",
+ "en": {
+  "question": "How do you think a pilot finds the way to a faraway city when there are no road signs in the sky?",
+  "explain": "Pilots use maps, radio and special computers that know where the plane is. They also use satellites high above the Earth, which send signals down to tell the plane exactly where it is. It's a bit like having a GPS in the car, but much bigger!",
+  "tryIt": "Hide a small toy somewhere in the room. One girl gives directions to the other using only words like 'go two steps forward' and 'turn left'. Then switch turns.",
+  "wow": "Planes flying across the ocean can still fly the right path, even with no land in sight, because of satellites and computers working together.",
+  "ask": "Where would you like to fly to first?",
+  "ask7": "Why do you think pilots need to know exactly where they are, even when the sky looks empty?",
+  "word": "satellite",
+  "wordMeaning": "a machine that circles high above the Earth and sends signals down to help us find places."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan talál a pilóta az utat egy messzi városba, ha az égen nincsenek útjelző táblák?",
+  "explain": "A pilóták térképeket, rádiót és speciális számítógépeket használnak, amelyek tudják, hol van a repülőgép. Emellett műholdakat is használnak a Föld fölött, amelyek jeleket küldenek le, és pontosan megmondják a gép helyét. Olyan ez, mint egy GPS az autóban, csak sokkal nagyobb!",
+  "tryIt": "Rejtsetek el egy kis játékot a szobában. Az egyik lány csak szavakkal irányítsa a másikat, például 'menj előre két lépést' és 'fordulj balra' mondásokkal. Aztán cseréljetek.",
+  "wow": "Az óceán felett repülő gépek akkor is pontosan a jó úton maradnak, amikor nincs földet látni, mert a műholdak és a számítógépek együtt dolgoznak.",
+  "ask": "Hová szeretnél elsőként repülni?",
+  "ask7": "Szerintetek miért kell a pilótának pontosan tudnia, hol van, akkor is, ha az ég üresnek látszik?",
+  "word": "műhold",
+  "wordMeaning": "olyan gép, ami magasan a Föld körül kering, és jeleket küld le, hogy segítsen megtalálni a helyeket."
+ },
+ "forParent": "Modern aircraft combine GPS satellite positioning with inertial navigation systems, autopilot, and ground radar and air traffic control. Over oceans, pilots also rely on waypoints and, on some routes, satellite-based communication.",
+ "model": "claude-haiku-5-5"
+}

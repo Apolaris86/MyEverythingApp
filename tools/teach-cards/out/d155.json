@@ -1,0 +1,25 @@
+{
+ "emoji": "🦷",
+ "en": {
+  "question": "Why do we brush our teeth every day?",
+  "explain": "Teeth are covered in a hard shell called enamel. Tiny bits of food and sticky germs can sit on them and make little holes, called cavities. Brushing washes the food and germs away, so your teeth stay strong and your smile stays healthy.",
+  "tryIt": "Look in a mirror and find your back teeth. Count how many you can see. Then smile really big and tap each tooth with your finger, one by one.",
+  "wow": "Your mouth can have more germs in it than there are people on Earth, but most of them are harmless and help keep your mouth healthy.",
+  "ask": "Which tooth did you find first?",
+  "ask7": "Why do you think grown-ups can get cavities too, even though they have been brushing for years?",
+  "word": "enamel",
+  "wordMeaning": "the hard, shiny outside layer that protects your teeth."
+ },
+ "hu": {
+  "question": "Miért kell minden nap fogat mosnunk?",
+  "explain": "A fogaink kemény, fényes külső rétegel vannak bevonva, amit zománcnak hívunk. Az apró ételmaradékok és a ragacsos baktériumok rárakódhatnak, és apró lyukakat csinálhatnak, amiket lyukas fognak hívunk. A fogmosás lemossa az ételt és a baktériumokat, így a fogaitok erősek és egészségesek maradnak.",
+  "tryIt": "Nézzétek meg a tükörben a hátsó fogaitokat. Számoljátok meg, hányat láttok. Aztán mosolyogjatok nagyon szélesen, és egyesével koppintsatok meg minden fogat az ujjatokkal.",
+  "wow": "A szánkban több baktérium lehet, mint ahány ember van a Földön, de a legtöbb ártalmatlan, sőt segít egészségesnek tartani a szánkat.",
+  "ask": "Melyik fogat találtátok meg elsőnek?",
+  "ask7": "Szerinted miért kaphatnak lyukas fogat a felnőttek is, pedig évek óta fogat mosnak?",
+  "word": "zománc",
+  "wordMeaning": "a fog kemény, fényes külső rétege, ami védi a fogat."
+ },
+ "forParent": "Tooth enamel is the hardest substance in the human body, but it cannot regenerate, and plaque bacteria produce acids from sugars that demineralise it, causing cavities. Brushing twice daily with fluoride toothpaste, as recommended by the Australian Dental Association, disrupts plaque and helps remineralise enamel.",
+ "model": "claude-haiku-5-5"
+}

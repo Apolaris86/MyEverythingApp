@@ -1,0 +1,25 @@
+{
+ "emoji": "⭐",
+ "en": {
+  "question": "How do you think sailors found their way across the big ocean when there were no maps on phones?",
+  "explain": "Long ago, sailors looked up at the stars at night. Some stars stay in almost the same place in the sky, so they helped sailors know which way was north or south. Sailors also used the Sun in the day to help them find their way.",
+  "tryIt": "Go outside after dark, or look out a window. Find the brightest star you can see, then hold your arm out straight and point to it. Now turn slowly and see if you can spot the Moon or a planet too.",
+  "wow": "The Southern Cross is a famous group of stars you can see from Australia, and it has been used to find south for thousands of years. Many Aboriginal and Torres Strait Islander peoples have their own star stories too.",
+  "ask": "Which star or shape did you find in the sky?",
+  "ask7": "Why do you think a star that stays in one place would help a sailor more than a star that moves around?",
+  "word": "navigate",
+  "wordMeaning": "to find the right way to go from one place to another."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan találtak utat a hajósok a nagy óceánon, amikor még nem voltak telefonos térképek?",
+  "explain": "Régen a hajósok éjszaka az csillagokat nézték. Van néhány csillag, ami szinte mindig ugyanazon a helyen van az égen, ezért segítettek megtalálni az észak vagy a dél irányát. A hajósok nappal a Napot is használták, hogy tudják, merre járnak.",
+  "tryIt": "Menjetek ki sötétedés után, vagy nézzetek ki az ablakon. Keressetek meg a legfényesebb csillagot, nyújtsátok ki a karotokat, és mutassatok rá. Aztán lassan forduljatok körbe, és nézzétek meg, látszik-e a Hold vagy egy bolygó is.",
+  "wow": "A Déli Kereszt egy híres csillagcsoport, amit Ausztráliából is láthattok, és évezredek óta segít megtalálni a délt. Sok őslakos nép, köztük az ausztráliai bennszülöttek és a Torres-szoros szigetlakói is mesélnek saját csillagos történeteket.",
+  "ask": "Melyik csillagot vagy alakzatot találtátok meg az égen?",
+  "ask7": "Szerintetek miért segített a hajósoknak jobban az a csillag, amelyik egy helyen marad, mint az, amelyik mozog?",
+  "word": "navigál",
+  "wordMeaning": "megtalálni a helyes utat egyik helyről a másikra."
+ },
+ "forParent": "Polaris (the North Star) helped northern navigators, while the Southern Cross and the pointer stars Alpha and Beta Centauri guide southern navigators, and Polaris is not visible from Australia. Since it is winter now, the Southern Cross is high in the evening sky, making this a good time to look for it.",
+ "model": "claude-haiku-5-5"
+}

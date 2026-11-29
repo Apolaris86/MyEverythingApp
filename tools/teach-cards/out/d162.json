@@ -1,0 +1,25 @@
+{
+ "emoji": "🩹",
+ "en": {
+  "question": "What do you think happens to your skin when you get a little cut?",
+  "explain": "When your skin gets cut, tiny bits in your blood called platelets rush to the spot. They get sticky and clump together, like glue, to plug the hole and stop the bleeding. Then the blood dries into a hard crust, which is a scab, and it sits on top while new skin grows underneath.",
+  "tryIt": "Look at your arm or knee. Gently touch your skin, then count to ten slowly. Can you feel that your skin is warm and soft? Now imagine a little crust forming there to keep it safe.",
+  "wow": "Your body can grow new skin under a scab in just a few days for small cuts. The scab falls off by itself when the new skin is ready.",
+  "ask": "Have you ever had a scab? What colour was it?",
+  "ask7": "Why do you think it's important not to pick a scab before it falls off by itself?",
+  "word": "scab",
+  "wordMeaning": "a hard, dry crust that forms over a cut to protect it while it heals."
+ },
+ "hu": {
+  "question": "Mit gondoltok, mi történik a bőrötökkel, amikor kis sebet kaptok?",
+  "explain": "Amikor a bőr megsérül, a vérben lévő apró részecskék, a vérlemezkék odasietnek a helyre. Ragadósak lesznek, összetapadnak, mint a ragasztó, és betömik a lyukat, hogy elálljon a vérzés. Aztán a vér megszárad kemény hártyává, ez a seb, és alatta új bőr nő.",
+  "tryIt": "Nézzétek meg a karotokat vagy a térdeteket. Óvatosan érintsétek meg a bőrötöket, aztán lassan számoljatok tízig. Érzitek, hogy meleg és puha? Most képzeljétek el, hogy ott egy kis kéreg képződik, ami megvédi.",
+  "wow": "Kis sebeknél a test néhány nap alatt új bőrt tud növeszteni a seb alatt. A seb magától leesik, amikor az új bőr kész.",
+  "ask": "Volt már nektek sebetek? Milyen színű volt?",
+  "ask7": "Szerintetek miért fontos, hogy ne szedjük le a sebet, mielőtt magától leesik?",
+  "word": "seb",
+  "wordMeaning": "a bőr kemény, száraz hártyája, ami véd a vágás alatt, amíg az meggyógyul."
+ },
+ "forParent": "Platelets clump at the wound and fibrin forms a mesh that dries into a scab, which protects new epidermis growing underneath. Picking scabs can reopen the wound and increase scarring and infection risk.",
+ "model": "claude-haiku-5-5"
+}

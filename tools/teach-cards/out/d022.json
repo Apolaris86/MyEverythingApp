@@ -1,0 +1,25 @@
+{
+ "emoji": "🤰",
+ "en": {
+  "question": "Why do you think your tummy makes a rumbling noise when you're hungry?",
+  "explain": "Your tummy is a bendy bag that squishes and squeezes food to break it down. When it is empty, the muscles move around and push air and liquid through, and that makes gurgling sounds. Your tummy is just getting busy, not broken!",
+  "tryIt": "Put one hand on your tummy and one on your back. Take a big breath in, then let it out slowly. Now wiggle your fingers on your tummy and listen closely for any gurgles.",
+  "wow": "Your tummy squeezes and mixes food for about 2 to 4 hours before the food moves on, and it makes a fresh layer of protective slime every few days so it doesn't get sore.",
+  "ask": "Did you hear or feel any gurgles just now?",
+  "ask7": "Why do you think your tummy might rumble more when it's been a long time since your last snack?",
+  "word": "digest",
+  "wordMeaning": "to break food down into tiny bits so your body can use it."
+ },
+ "hu": {
+  "question": "Szerinted miért korog a hasad, amikor éhes vagy?",
+  "explain": "A hasad egy nyújtható zacskó, ami összenyomja és megforgatja az ételt, hogy szét tudja bontani. Amikor üres, az izmai mozognak, és levegőt meg folyadékot tolnak át rajta, ettől lesz a korgó hang. A hasad nincs elromolva, csak éppen dolgozik!",
+  "tryIt": "Tegyétek az egyik kezeteket a hasatokra, a másikat a hátatokra. Vegyetek egy nagy levegőt, aztán lassan fújjátok ki. Most mozgassátok az ujjaitokat a hasatokon, és figyeljetek, hallotok-e korgást.",
+  "wow": "A hasad körülbelül 2-4 órán át keveri és nyomkodja az ételt, mielőtt tovább engedi, és néhány naponként új, védő nyálkaréteget termel, hogy ne fájjon.",
+  "ask": "Hallottatok vagy éreztetek most valami korgást?",
+  "ask7": "Szerinted miért korog többet a hasad, ha régen ettél már valamit?",
+  "word": "megemészt",
+  "wordMeaning": "az ételt apró darabokra bontja, hogy a tested fel tudja használni."
+ },
+ "forParent": "Hunger rumbles (borborygmi) happen when the stomach and intestines contract while empty, moving gas and fluid; the migrating motor complex drives this between meals. The stomach lining renews roughly every 3 to 5 days, and gastric emptying typically takes 2 to 4 hours for a mixed meal.",
+ "model": "claude-haiku-5-5"
+}

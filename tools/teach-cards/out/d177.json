@@ -1,0 +1,25 @@
+{
+ "emoji": "🍲",
+ "en": {
+  "question": "How do you think a microwave heats up your dinner without a flame?",
+  "explain": "A microwave makes invisible waves called microwaves. These waves make the tiny water bits inside food wiggle very fast. The wiggling makes the food warm, from the inside out.",
+  "tryIt": "Look at the water drops on the inside of a cold window or a glass of cold water. Touch the glass gently and feel how it is cool. Now rub your hands together fast for 10 seconds and feel them get warm. Fast wiggling makes heat!",
+  "wow": "Microwaves in the oven bounce around inside the metal box, like a ball in a room, so they reach food from all sides.",
+  "ask": "What was your favourite thing you warmed up in the microwave?",
+  "ask7": "Why do you think the microwave never gets hot, even when the food does?",
+  "word": "microwave",
+  "wordMeaning": "a kind of invisible wave that can make food warm very quickly."
+ },
+ "hu": {
+  "question": "Szerinted hogyan melegíti meg a mikrohullámú sütő a vacsorátokat láng nélkül?",
+  "explain": "A mikrosütő láthatatlan hullámokat, úgynevezett mikrohullámokat csinál. Ezek a hullámok az ételben lévő apró vízcseppeket nagyon gyorsan rángatják. A rángatózástól az étel melegszik, belülről kifelé.",
+  "tryIt": "Nézzétek meg a vízcseppeket egy hideg üvegpohár külsején. Érintsétek meg óvatosan, és érezzétek, hogy hideg. Most dörzsöljétek össze a kezeteket gyorsan 10 másodpercig, és érezzétek, hogy meleg lesz. A gyors mozgás hőt csinál!",
+  "wow": "A mikrohullámok a fémdobozban a falak között pattognak, mint a labda egy szobában, így az ételt minden oldalról elérik.",
+  "ask": "Mit melegítettetek már a mikróban, ami a legjobban tetszett?",
+  "ask7": "Szerinted miért nem melegszik meg maga a mikrosütő, pedig az étel igen?",
+  "word": "mikrohullám",
+  "wordMeaning": "egy láthatatlan hullám, ami nagyon gyorsan képes ételt melegíteni."
+ },
+ "forParent": "Microwave ovens emit about 2.45 GHz microwaves that are absorbed mainly by water, fat and sugar molecules, which rotate and generate heat through friction. Heating is fastest at the surface and spreads inward by conduction, and the metal walls reflect the waves while the glass door has a fine mesh that blocks them.",
+ "model": "claude-haiku-5-5"
+}

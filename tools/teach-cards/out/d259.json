@@ -1,0 +1,25 @@
+{
+ "emoji": "🦀",
+ "en": {
+  "question": "How do crabs grow bigger when their shell is hard?",
+  "explain": "A crab's shell is like a suit of armour, and it doesn't stretch. So when a crab gets too big for its shell, it wriggles out of the old one. This is called moulting. Its new shell is soft at first, so it hides until the shell gets hard again.",
+  "tryIt": "Find a hard shell or box at home, like a cereal box or a shoe box. Put a sock inside it and guess: would the sock fit if it was 3 sizes bigger? Then pretend to be a crab: wriggle out of a too-small jumper and hide under a blanket for a moment.",
+  "wow": "Some crabs grow a new shell and leave the old one behind, and the old shell is so perfect that it looks like the crab is still in it!",
+  "ask": "What would you do if your clothes got too small?",
+  "ask7": "Why do you think a crab hides after it moults?",
+  "word": "moult",
+  "wordMeaning": "when an animal takes off its old skin, shell or feathers so it can grow a new one."
+ },
+ "hu": {
+  "question": "Hogyan nőnek nagyobbra a rákok, ha a páncéljuk kemény?",
+  "explain": "A rák páncélja olyan, mint egy vastag páncél, és nem tud nyúlni. Ezért amikor a rák már túl nagy a páncéljában, kibújik a régiből. Ezt hívjuk vedlésnek. Az új páncél először puha, ezért a rák elrejtőzik, amíg meg nem keményedik.",
+  "tryIt": "Keressetek otthon egy kemény dobozt, például egy cipősdobozt. Tegyetek bele egy zoknit, és tippeljetek: beleférne-e a zokni, ha három számmal nagyobb lenne? Aztán játsszatok rákot: bújjatok ki egy szűk pulóverből, és egy pillanatra takarózzatok be.",
+  "wow": "Egyes rákok új páncélt növesztenek, és a régit hátrahagyják. A régi páncél olyan szépen megmarad, hogy úgy néz ki, mintha a rák még benne lenne!",
+  "ask": "Mit csinálnál, ha a ruháid túl kicsik lennének?",
+  "ask7": "Szerinted miért bújik el a rák vedlés után?",
+  "word": "vedlés",
+  "wordMeaning": "amikor egy állat lehámozza régi bőrét, páncélját vagy tollát, hogy újat növeszthessen."
+ },
+ "forParent": "Crabs, like all crustaceans, have an exoskeleton that cannot grow, so they moult periodically; the new shell takes several days to harden, and crabs are vulnerable during this time, often hiding in crevices. Some species, like the blue swimmer crab common in Australian waters, moult several times as juveniles and once a year as adults after maturity.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🍎",
+ "en": {
+  "question": "What do you think would happen if you let go of your pencil while it was in the air?",
+  "explain": "Gravity is an invisible pull that makes things fall down towards the ground. It pulls on everything, even on you, and it keeps your feet on the ground. The bigger something is, the stronger its pull.",
+  "tryIt": "Hold a toy or a soft ball up high, then let go. Watch it fall. Now hold a feather or a tissue and let it go too. Did they fall the same way?",
+  "wow": "Gravity pulls on the Moon too, and that pull makes the ocean tides rise and fall here on Earth, including at Bondi Beach!",
+  "ask": "What did you notice when you dropped the toy?",
+  "ask7": "Why do you think the feather floated down slower than the ball, even though gravity pulls on both?",
+  "word": "gravity",
+  "wordMeaning": "an invisible pull that brings everything down towards the ground."
+ },
+ "hu": {
+  "question": "Mit gondoltok, mi történne, ha elengednétek a ceruzátokat, amikor a levegőben van?",
+  "explain": "A gravitáció egy láthatatlan húzóerő, ami a dolgokat lefelé húzza a föld felé. Mindenre hat, rátok is, és ez tartja a lábatokat a földön. Minél nagyobb valami, annál erősebb a húzása.",
+  "tryIt": "Tartsatok magasra egy játékot vagy egy puha labdát, aztán engedjétek el. Figyeljétek, ahogy leesik. Most fogjatok egy tollat vagy egy papír zsebkendőt, és azt is engedjétek el. Ugyanúgy estek le?",
+  "wow": "A gravitáció a Holdat is húzza, és ez a húzás okozza az óceán dagályát és apályát errel a Földön, a Bondi Beach-en is!",
+  "ask": "Mit vettetek észre, amikor leesett a játék?",
+  "ask7": "Szerintetek miért szállingózott lassabban a toll, mint a labda, pedig a gravitáció mindkettőt húzza?",
+  "word": "gravitáció",
+  "wordMeaning": "láthatatlan húzóerő, ami mindent a föld felé húz."
+ },
+ "forParent": "Gravity is the attraction between masses; on Earth it gives everything a downward acceleration of about 9.8 m/s², and air resistance is why a feather falls slower than a ball. The Moon's gravity drives the ocean tides, which is why Bondi Beach has two high tides a day, roughly every 12 hours and 25 minutes.",
+ "model": "claude-haiku-5-5"
+}

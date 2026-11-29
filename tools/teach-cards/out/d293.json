@@ -1,0 +1,25 @@
+{
+ "emoji": "🐾",
+ "en": {
+  "question": "How can we be kind to animals, even the ones we don't have as pets?",
+  "explain": "Animals feel happy, scared and hungry, just like we do. Being kind means giving them space, not chasing them, and not leaving rubbish that can hurt them. Small kind choices every day really help animals to stay safe.",
+  "tryIt": "Look around the house or garden for one animal, like a bird, ant or spider. Watch it quietly for 30 seconds without moving closer. Then tell me what it was doing.",
+  "wow": "In Australia, a koala can sleep up to 18 hours a day, because the eucalyptus leaves they eat have very little energy in them.",
+  "ask": "What kind of animal would you like to say thank you to today?",
+  "ask7": "Why do you think it's important to leave wild animals alone, even when they look cute?",
+  "word": "respect",
+  "wordMeaning": "caring about someone or something and treating it gently and fairly."
+ },
+ "hu": {
+  "question": "Hogyan lehetünk kedvesek az állatokhoz, még azokhoz is, amelyeket nem tartunk háziállatnak?",
+  "explain": "Az állatok ugyanúgy érezhetnek örömet, félelmet és éhséget, mint mi. Kedvesnek lenni annyit jelent, hogy hagyjuk őket békén, nem kergetjük őket, és nem hagyunk utánunk szemetet, ami bánthatja őket. Az apró, kedves döntések minden nap sokat segítenek nekik.",
+  "tryIt": "Nézzetek meg a házban vagy a kertben egy állatot, például egy madarat, hangyát vagy pókot. Figyeljétek 30 másodpercig csendben, és ne menjetek közelebb. Utána mondjátok el, mit csinált.",
+  "wow": "Ausztráliában a koala napi akár 18 órát is alszik, mert az eukaliptuszlevelekben nagyon kevés energia van.",
+  "ask": "Melyik állatnak szeretnétek ma köszönetet mondani?",
+  "ask7": "Szerinted miért fontos a vadon élő állatokat békén hagyni, akkor is, ha aranyosnak tűnnek?",
+  "word": "tisztelet",
+  "wordMeaning": "az, hogy valakit vagy valamit gondosan és igazságosan kezelünk."
+ },
+ "forParent": "Wild animals in Australia, including koalas, are best left undisturbed; koalas sleep about 18-22 hours a day because eucalyptus leaves are low in energy and hard to digest. Keep the tryIt quiet and far from wildlife, and avoid feeding wild animals, as human food harms them.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🏫",
+ "en": {
+  "question": "What do you think school is like for kids in China?",
+  "explain": "Many children in China go to school from Monday to Friday, just like you. They wear uniforms in many schools, and they learn Chinese, maths, English and lots of other subjects. Many schools also have a long lunch break and do exercises together outside in the morning.",
+  "tryIt": "Ask Mum to show you how to say 'school' in Chinese: 学校 (xuéxiào). Then say it three times together, and do a little school exercise, like jumping jacks, while you count to ten in English.",
+  "wow": "Many Chinese students learn to write with a brush and ink in some lessons, and the characters they write look like little pictures of real things, like 日 (sun) and 木 (tree).",
+  "ask": "What is one thing you think is the same about your school and a school in China?",
+  "ask7": "Why do you think schools in different countries might have different lunch breaks or uniforms?",
+  "word": "uniform",
+  "wordMeaning": "the same clothes that all students at a school wear."
+ },
+ "hu": {
+  "question": "Szerinted milyen az iskola Kínában a gyerekeknek?",
+  "explain": "Sok kínai gyerek hétfőtől péntekig jár iskolába, pont mint ti. Sok iskolában egyenruhát viselnek, és kínai nyelvet, matekot, angolt és sok más tantárgyat tanulnak. Sok iskolában hosszú ebédszünet van, reggel pedig együtt torna van a szabadban.",
+  "tryIt": "Kérjétek meg anyukát, hogy mutassa meg, hogyan mondjátok kínaiul az iskolát: 学校 (xuéxiào). Utána mondjátok ki háromszor együtt, és csináljatok egy kis tornagyakorlatot, például guggolást, miközben angolul számoltok tízig.",
+  "wow": "Sok kínai diák bizonyos órákon ecsettel és tintával ír, a kínai jelek pedig apró képekre hasonlítanak, például a 日 (nap) és a 木 (fa).",
+  "ask": "Mi az, ami szerinted ugyanolyan a ti iskolátokban és egy kínai iskolában?",
+  "ask7": "Szerinted miért lehet más az ebédszünet vagy az egyenruha különböző országok iskoláiban?",
+  "word": "egyenruha",
+  "wordMeaning": "ugyanaz a ruha, amit egy iskola minden diákja visel."
+ },
+ "forParent": "Most Chinese primary schools run Monday to Friday with a long midday break, and many require uniforms and include morning exercise; the Chinese characters shown are Hanzi, with 日 and 木 being pictographs. Keep the tone curious and avoid generalising, since school life varies widely across China's regions and between urban and rural schools.",
+ "model": "claude-haiku-5-5"
+}

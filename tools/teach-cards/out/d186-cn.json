@@ -1,0 +1,30 @@
+{
+ "emoji": "🏯",
+ "en": {
+  "question": "Have you ever heard of a palace so big that it has its own city inside it?",
+  "explain": "The Forbidden City is a huge old palace in Beijing, the capital of China. For almost 500 years, emperors and their families lived there and ran the country from inside its walls. It has about 980 buildings and was once closed to ordinary people, which is why it got its name.",
+  "tryIt": "Look around your room and count how many doors, windows or rooms you can see. Now imagine a palace with almost a thousand buildings! Stand tall, put your hands on your hips and pretend you are the emperor looking over your kingdom.",
+  "wow": "The Forbidden City has around 9,999 rooms on paper, but the real number is about 8,700. Legend says the number 9,999 was used because nine was a lucky number in China.",
+  "ask": "Would you like to live in a palace with so many rooms? Why or why not?",
+  "ask7": "Why do you think the emperor's home was kept closed to ordinary people for so long?",
+  "word": "palace",
+  "wordMeaning": "a very big, grand house where a king, queen or emperor lives."
+ },
+ "hu": {
+  "question": "Hallottatok már olyan palotáról, amelyben egy egész város van?",
+  "explain": "A Tiltott Város egy hatalmas, régi palota Pekingben, Kína fővárosában. Majdnem 500 éven át a császárok és családjaik itt laktak, és innen irányították az országot. Körülbelül 980 épület van benne, és régen a hétköznapi emberek nem léphettek be, innen kapta a nevét.",
+  "tryIt": "Nézzetek körül a szobában, és számoljátok meg, hány ajtót, ablakot vagy szobát láttok. Most képzeljétek el, hogy közel ezer épület van egy palotában! Álljatok egyenesen, tegyétek csípőre a kezeteket, és játsszátok, hogy ti vagytok a császár, aki a birodalmát nézi.",
+  "wow": "A Tiltott Városban papíron körülbelül 9999 szoba van, de a valódi szám kb. 8700. A legenda szerint a 9999 szám azért volt, mert a kilenc szerencsés szám Kínában.",
+  "ask": "Szeretnétek egy olyan palotában lakni, ahol ennyi szoba van? Miért igen vagy miért nem?",
+  "ask7": "Szerintetek miért tartották sokáig zárva a hétköznapi emberek elől a császár otthonát?",
+  "word": "palota",
+  "wordMeaning": "nagyon nagy, pompás ház, ahol egy király, királynő vagy császár lakik."
+ },
+ "forParent": "The Forbidden City in Beijing was built from 1406 to 1420 under the Ming dynasty and was home to emperors until 1912; it is now the Palace Museum and a UNESCO World Heritage Site. The often-quoted 9,999 rooms is a legend, while surveys find about 8,700 rooms.",
+ "zh": {
+  "chars": "故宫",
+  "pinyin": "Gùgōng",
+  "meaning": "Forbidden City (literally 'old palace')"
+ },
+ "model": "claude-haiku-5-5"
+}

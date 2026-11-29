@@ -1,0 +1,25 @@
+{
+ "emoji": "🐆",
+ "en": {
+  "question": "Which animal do you think is the fastest in the whole world?",
+  "explain": "The cheetah is the fastest animal on land. It can run faster than a car on a busy road, but only for a short time. Its long legs and bendy back help it take huge, quick steps.",
+  "tryIt": "Stand up and pretend to be a cheetah for 10 seconds! Take little quick steps on the spot, then slow down. Which part was hardest, the fast part or the stopping part?",
+  "wow": "A cheetah can go from standing still to running very fast in just a few seconds, quicker than most sports cars. But it gets tired fast, so it often rests after a short sprint.",
+  "ask": "Would you like to run as fast as a cheetah?",
+  "ask7": "Why do you think a cheetah can't run fast for a very long time?",
+  "word": "sprint",
+  "wordMeaning": "running as fast as you can for a short distance."
+ },
+ "hu": {
+  "question": "Szerinttetek melyik állat a leggyorsabb a világon?",
+  "explain": "A gepárd a leggyorsabb szárazföldi állat. Gyorsabb tud lenni, mint egy autó a forgalmas úton, de csak rövid ideig. Hosszú lábai és hajlékony háta segítenek neki nagy, gyors lépéseket tenni.",
+  "tryIt": "Álljatok fel, és tegyetek úgy, mintha gepárdok lennétek 10 másodpercig! Kicsi, gyors lépésekkel mozogjatok a helyeteken, aztán lassítsatok. Melyik volt a legnehezebb, a gyors rész vagy a megállás?",
+  "wow": "A gepárd állóhelyzetből pár másodperc alatt nagy sebességre gyorsul, gyorsabban, mint a legtöbb sportautó. De hamar elfárad, ezért rövid futás után gyakran pihen.",
+  "ask": "Szeretnétek olyan gyorsan futni, mint a gepárd?",
+  "ask7": "Szerinted miért nem tud a gepárd nagyon sokáig gyorsan futni?",
+  "word": "sprint",
+  "wordMeaning": "olyan futás, amivel rövid távon a lehető leggyorsabban szaladunk."
+ },
+ "forParent": "The cheetah is the fastest land animal, reaching about 100 km/h in short bursts, but it overheats and tires within roughly 20-30 seconds. The peregrine falcon is the fastest animal overall when diving, at over 300 km/h, a fact that could be a follow-up topic.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🌉",
+ "en": {
+  "question": "How do you think a big bridge can hold up cars and trucks without falling down?",
+  "explain": "A bridge pushes back against the weight on it. Its strong shape, like arches and triangles, spreads the weight out so no single spot has to hold it all. Long cables or tall towers hold up the road, and steel and concrete keep it strong.",
+  "tryIt": "Stack two books on two stacks of paper or two chairs so they make a bridge. Then gently place a small toy car on top. Now fold a piece of paper into a zigzag or triangle shape and try again. Which one holds the car better?",
+  "wow": "The Sydney Harbour Bridge has a lot of steel, about 53,000 tonnes, and it is held together with rivets that were heated and hammered into place by hand.",
+  "ask": "Which bridge have you seen, and what did it look like?",
+  "ask7": "Why do you think a folded paper triangle is stronger than a flat piece of paper?",
+  "word": "bridge",
+  "wordMeaning": "a strong structure that carries a road, path or railway over something, like water or a valley."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan tud egy nagy híd megtartani autókat és teherautókat anélkül, hogy leesne?",
+  "explain": "A híd visszanyomja a rá nehezedő súlyt. Az erős alakja, például az ívek és a háromszögek, szétosztja a súlyt, így nincs egyetlen pont, amelynek mindent el kell bírnia. Hosszú kábelek vagy magas tornyok tartják az utat, az acél és a beton pedig erőssé teszi.",
+  "tryIt": "Tegyetek két könyvet két szék közé, hogy hidat kapjatok. Aztán óvatosan tegyetek rá egy kis játékautót. Most hajtogassatok egy papírt cikk-cakk vagy háromszög alakúra, és próbáljátok újra. Melyik bírja jobban az autót?",
+  "wow": "A Sydney-i Harbour Bridge-ben kb. 53 000 tonna acél van, és a nagy szegecseket izzítva, kézzel verték a helyükre.",
+  "ask": "Melyik hidat láttátok már, és milyen volt?",
+  "ask7": "Szerintetek miért erősebb a hajtogatott papírháromszög, mint a sima, lapos papír?",
+  "word": "híd",
+  "wordMeaning": "erős szerkezet, ami utat, sétányt vagy vasutat visz át valami felett, például vízen vagy völgyön."
+ },
+ "forParent": "Triangles are rigid because their shape cannot change without bending the sides, and arches push load sideways into the supports. The Sydney Harbour Bridge (opened 1932) used about 53,000 tonnes of steel and hand-driven rivets, which is accurate and a good talking point.",
+ "model": "claude-haiku-5-5"
+}

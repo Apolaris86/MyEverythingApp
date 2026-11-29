@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "How could we make a flower squash flat and keep it pretty forever?",
+  "explain": "When a flower is pressed, we put it between paper and make it very flat and dry. Heavy books squeeze out the water slowly, so the flower dries in its flat shape. After a few weeks it becomes thin and crisp, and we can keep it in a book or on a card.",
+  "tryIt": "Pick one small leaf or petal from the garden or a park, lay it between two sheets of kitchen paper or paper towel, and stack two or three heavy books on top. Leave it there for a while, then peek later!",
+  "wow": "Flowers pressed in old books can stay flat and colourful for more than 100 years, and scientists still study very old pressed plants to learn about the past.",
+  "ask": "What flower or leaf would you like to press first?",
+  "ask7": "Why do you think the books need to be heavy and not light?",
+  "word": "pressed",
+  "wordMeaning": "squeezed flat, so something becomes thin and flat."
+ },
+ "hu": {
+  "question": "Hogyan lehetne egy virágot laposra nyomni, hogy szép maradjon örökre?",
+  "explain": "Virág préselésekor papír közé tesszük, és lapossá, szárazzá tesszük. A nehéz könyvek lassan kifacsarják a vizet, így a virág lapos formájában szárad meg. Pár hét múlva vékony és ropogós lesz, és könyvbe vagy kártyára ragaszthatjuk.",
+  "tryIt": "Szedjetek egy kis levelet vagy szirmot a kertből vagy a parkból, tegyétek két lap konyhai papír közé, és rakjatok rá két-három nehéz könyvet. Hagyjátok így egy darabig, aztán később nézzétek meg!",
+  "wow": "A régi könyvek között préselt virágok több mint 100 évig is laposak és színesek maradhatnak, és a tudósok ma is ilyen régi növényeket vizsgálnak, hogy többet tudjanak meg a múltról.",
+  "ask": "Melyik virágot vagy levelet préselnétek elsőnek?",
+  "ask7": "Szerinted miért kell, hogy a könyvek nehezek legyenek, és nem könnyűek?",
+  "word": "préselt",
+  "wordMeaning": "összenyomott, hogy lapos és vékony legyen."
+ },
+ "forParent": "Flower pressing works by removing moisture slowly under even pressure, which stops the petals from curling and keeps their colour better. Use flat, thin plants like pansies, small leaves or ferns; thick, juicy stems take longer and can go mouldy.",
+ "model": "claude-haiku-5-5"
+}

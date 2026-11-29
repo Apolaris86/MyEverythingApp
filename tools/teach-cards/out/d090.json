@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What does it feel like when someone says sorry to you and really means it?",
+  "explain": "Saying sorry well has three parts. First, say what you did, like 'I grabbed your pencil.' Second, say you are sorry, and mean it. Third, tell the other person how you will make it better, like 'Next time I will ask first.' When we do all three, the other person can feel better and trust us again.",
+  "tryIt": "Act it out together. One girl pretends to bump into the other and knock over a block tower. The one who knocked it over says all three sorry parts out loud. Then swap roles.",
+  "wow": "Scientists have found that a sincere sorry can help both people feel calmer, because saying sorry and hearing it can help the body relax.",
+  "ask": "Which part of saying sorry do you think is the hardest?",
+  "ask7": "Why do you think a sorry with a plan for next time can feel more honest than just saying sorry?",
+  "word": "apologise",
+  "wordMeaning": "to say sorry and show you understand you hurt someone or did something wrong."
+ },
+ "hu": {
+  "question": "Milyen érzés, amikor valaki őszintén bocsánatot kér tőled?",
+  "explain": "A jó bocsánatkérésnek három része van. Először mondd el, mit csináltál, például: „Elvettem a ceruzádat.” Másodszor mondd, hogy sajnálod, és komolyan gondold. Harmadszor mondd el, hogyan javítod ki, például: „Legközelebb előbb megkérdezem.” Ha mindhárom részt elmondjuk, a másik jobban érzi magát, és újra megbízik bennünk.",
+  "tryIt": "Játsszatok el együtt! Az egyik lány úgy tesz, mintha véletlenül nekiütközne a másiknak, és ledöntené a kockatornyot. Aki ledöntötte, hangosan mondja el mindhárom részt. Aztán cseréljetek.",
+  "wow": "Kutatások szerint az őszinte bocsánatkérés mindkét embernek segíthet megnyugodni, mert a kimondás és a meghallgatás is ellazítja a testet.",
+  "ask": "Szerinted melyik része a bocsánatkérésnek a legnehezebb?",
+  "ask7": "Szerinted miért tűnik őszintébbnek a bocsánatkérés, ha van terv arra, hogyan javítod ki legközelebb?",
+  "word": "bocsánatot kér",
+  "wordMeaning": "azt jelenti, hogy sajnálod, amit tettél, és megérted, hogy megbántottál valakit."
+ },
+ "forParent": "Research on apology (e.g., Lewicki and colleagues' work on trust repair) suggests that apologies including acknowledgment, regret, and a commitment to change are seen as more sincere and help restore trust. Physiological calming after an apology is supported by some studies but is still a developing area, so keep the wow fact light.",
+ "model": "claude-haiku-5-5"
+}

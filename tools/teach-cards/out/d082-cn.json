@@ -1,0 +1,30 @@
+{
+ "emoji": "🏮",
+ "en": {
+  "question": "Why do we eat round sweet rice balls and look at lanterns on the 15th night of the new year?",
+  "explain": "The Lantern Festival is the last part of Chinese New Year, and it happens on the first full moon of the year. Families hang up red and gold lanterns, guess riddles written on paper, and eat yuanxiao, sweet rice balls. The round shape is a sign that the family is together.",
+  "tryIt": "Squish a small ball of playdough in your hands and roll it round and round 10 times, like a sweet rice ball. Then compare: whose ball is the roundest?",
+  "wow": "The Lantern Festival has been celebrated in China for more than 2,000 years.",
+  "ask": "What colour would your lantern be?",
+  "ask7": "Why do you think a round shape might be a good sign for a family?",
+  "word": "lantern",
+  "wordMeaning": "a light inside a case that you can carry or hang up."
+ },
+ "hu": {
+  "question": "Miért esszük a kerek, édes rizsgombócot, és miért nézzük a lampionokat az újév tizenötödik estéjén?",
+  "explain": "A lampionünnep a kínai újév utolsó része, és az év első teleholdjának estéjén van. A családok piros és arany lampionokat akasztanak ki, a papírra írt rejtvényeket fejtik meg, és yuanxiaót, édes rizsgombócot esznek. A kerek alak azt jelzi, hogy a család együtt van.",
+  "tryIt": "Gyúrjatok egy kis gyurmagombócot a tenyeretek között, és forgassátok tízszer, mint egy édes rizsgombócot. Aztán nézzétek meg, kinek lett a legkerekebb!",
+  "wow": "A lampionünnepet Kínában több mint 2000 éve ünneplik.",
+  "ask": "Milyen színű lenne a te lampionod?",
+  "ask7": "Szerinted miért lehet a kerek alak jó jel egy családnak?",
+  "word": "lampion",
+  "wordMeaning": "olyan lámpás, amit fel lehet akasztani vagy kézben lehet vinni."
+ },
+ "forParent": "Yuanxiao (元宵) are glutinous rice balls, often filled with black sesame or red bean paste, and the festival is also called Yuanxiao Festival. It falls on the 15th day of the first lunar month, which is 20 February 2027, and it marks the end of Lunar New Year celebrations.",
+ "zh": {
+  "chars": "元宵",
+  "pinyin": "yuánxiāo",
+  "meaning": "sweet glutinous rice balls; also the name of the Lantern Festival"
+ },
+ "model": "claude-haiku-5-5"
+}

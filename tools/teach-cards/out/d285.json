@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Can we make a flower today using only paper and a little bit of our hands?",
+  "explain": "Tissue paper is very thin and soft, so it bends and scrunches easily. When you wrap a scrunched piece around a pipe cleaner or a straw, it looks like petals wrapping around a flower's middle. Spring flowers in Australia, like wattle and daisies, come out now as the weather gets warmer.",
+  "tryIt": "Take two sheets of tissue paper, one pink and one white. Stack them, scrunch the middle into a tight ball, then pinch the ends apart to make petals. Push the scrunched middle onto a pipe cleaner or a straw, and wrap the stem tightly with tape or a twist.",
+  "wow": "Real flowers are made of parts that each have a job. Petals attract bees, and the middle part makes seeds, so your paper flower is copying the same plan!",
+  "ask": "What colour is your flower and who will you give it to?",
+  "ask7": "Why do you think real flowers have bright colours and sweet smells?",
+  "word": "petal",
+  "wordMeaning": "the coloured part of a flower that grows around the middle."
+ },
+ "hu": {
+  "question": "Készíthetünk ma egy virágot csak papírból és egy kis ügyes kézzel?",
+  "explain": "A szalvétapapír nagyon vékony és puha, ezért könnyen hajlik és gyűrődik. Ha a összegyűrt darabot egy szívószál vagy tisztítópálca köré tekerjük, olyan lesz, mintha a szirmok a virág közepe köré fonódnának. Ausztráliában most, tavasszal bújnak elő a virágok, mert egyre melegebb lesz az idő.",
+  "tryIt": "Vegyetek két lap szalvétapapírt, egy rózsaszínt és egy fehéret. Tegyétek egymásra, a közepét gyűrjétek szorosan golyóvá, majd a széleit húzzátok szét, hogy szirmok legyenek. A gyűrött közepet tegyétek egy tisztítópálcára, és a szárat szorosan tekerjétek be ragasztószalaggal.",
+  "wow": "Az igazi virágoknak minden része más feladatot lát el. A szirmok a méheket csalogatják, a közepük pedig magokat készít, így a papírvirágotok is ugyanazt a tervet követi!",
+  "ask": "Milyen színű a virágod, és kinek adod oda?",
+  "ask7": "Szerinted miért vannak az igazi virágoknak élénk színeik és édes illatuk?",
+  "word": "szirom",
+  "wordMeaning": "a virág színes része, ami a közepe körül nő."
+ },
+ "forParent": "Tissue paper flowers are a simple craft that teaches folding and shaping; for the girls, pipe cleaners are safer than wire, and kids' scissors are enough since the paper tears easily. Spring in Australia runs September to November, so wattle and daisies are in bloom around this time.",
+ "model": "claude-haiku-5-5"
+}

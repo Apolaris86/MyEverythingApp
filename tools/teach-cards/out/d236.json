@@ -1,0 +1,25 @@
+{
+ "emoji": "🌕",
+ "en": {
+  "question": "How do you think the big round holes on the Moon were made?",
+  "explain": "Many of the holes on the Moon, called craters, were made by space rocks crashing into it long, long ago. The rocks came down fast and hit the ground with a big bang. The crash pushed the dust out and left a round hole behind.",
+  "tryIt": "Put a tray or baking dish on the floor and fill it with flour, cocoa or sand. Hold a marble up high, drop it in gently, and look at the round dent it makes. Then try a bigger marble or drop it from higher up and compare the holes.",
+  "wow": "The Moon has no wind or rain, so its craters can stay there for billions of years. Some of them are still sharp-edged after all that time!",
+  "ask": "What did your crater look like?",
+  "ask7": "Why do you think a bigger marble, or a marble dropped from higher up, might make a bigger crater?",
+  "word": "crater",
+  "wordMeaning": "a big round hole in the ground, made when something heavy crashes into it."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan keletkeztek a Holdon azok a nagy, kerek gödrök?",
+  "explain": "A Holdon a gödröket, amelyeket krátereknek hívnak, nagyon-nagyon régen űrbeli kövek csapódása hozta létre. A kövek gyorsan érkeztek, és nagy csattanással értek földet. Az ütközés kilökte a port, és egy kerek lyuk maradt utána.",
+  "tryIt": "Tegyetek egy tálcát vagy sütőformát a padlóra, és töltsétek meg liszttel, kakaóporral vagy homokkal. Fogjatok egy golyót magasra, óvatosan ejtsétek bele, és nézzétek meg a kerek mélyedést. Utána próbáljatok ki nagyobb golyót, vagy ejtsétek magasabbról, és hasonlítsátok össze a gödröket.",
+  "wow": "A Holdon nincs szél és nincs eső, ezért a kráterek évmilliárdokig megmaradhatnak. Néhányuk a hosszú idő után is éles szélű!",
+  "ask": "Milyen lett a ti krátereтek?",
+  "ask7": "Szerintetek miért lehet nagyobb a gödör, ha nagyobb golyót ejtünk, vagy magasabbról ejtjük?",
+  "word": "kráter",
+  "wordMeaning": "nagy, kerek gödör a földben, amelyet valami nehéz tárgy csapódása hoz létre."
+ },
+ "forParent": "Most lunar craters form mainly from impacts by asteroids and comets; the Moon has no atmosphere or weather to erode them, so many are preserved for billions of years. The flour-and-marble activity is a simple analogue: bigger, faster or higher-dropped projectiles make larger craters.",
+ "model": "claude-haiku-5-5"
+}

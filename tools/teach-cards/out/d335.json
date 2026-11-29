@@ -1,0 +1,25 @@
+{
+ "emoji": "🌈",
+ "en": {
+  "question": "Is it okay to feel scared sometimes?",
+  "explain": "Yes, feeling scared is normal and everybody feels it, even grown-ups. Scared is your body's alarm bell. It makes your heart beat faster so you can stay safe, and then it calms down when you feel safe again.",
+  "tryIt": "Put your hand on your chest and take three big, slow breaths. Feel your heart slow down a little. Now breathe out like you are blowing up a balloon.",
+  "wow": "Your heart can beat faster when you're scared, but it also has a built-in way to slow itself down. Your body is clever at getting back to calm!",
+  "ask": "What is one thing that makes you feel a little scared?",
+  "ask7": "Why do you think it helps to take a slow breath when you feel scared?",
+  "word": "brave",
+  "wordMeaning": "still feeling scared a little, but doing the thing anyway or asking for help."
+ },
+ "hu": {
+  "question": "Rendben van, ha néha félsz?",
+  "explain": "Igen, a félelem természetes, és mindenki érez így, még a felnőttek is. A félelem olyan, mint a testedben csengő riasztó. Gyorsabban ver a szíved, hogy biztonságban maradj, aztán amikor újra biztonságban vagy, lenyugszik.",
+  "tryIt": "Tedd a kezed a mellkasodra, és vegyél három nagy, lassú levegőt. Érezd, ahogy a szíved kicsit lassul. Most fújd ki a levegőt, mintha egy lufit fújnál fel.",
+  "wow": "Félelemkor a szíved gyorsabban is doboghat, de van benne beépített módszer, amivel újra lelassulhat. A ttested ügyes abban, hogy visszatérjen a nyugalomba!",
+  "ask": "Mi az a dolog, amitől kicsit félsz?",
+  "ask7": "Szerinted miért segít a lassú légzés, ha félsz?",
+  "word": "bátor",
+  "wordMeaning": "az ember akkor is kicsit fél, de megcsinálja a dolgot, vagy segítséget kér."
+ },
+ "forParent": "Fear is a normal survival response driven by the amygdala and the sympathetic nervous system, which raises heart rate. Slow, extended exhalation activates the parasympathetic system and helps the body settle, so breathing practice is a useful calming tool for young children.",
+ "model": "claude-haiku-5-5"
+}

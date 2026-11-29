@@ -1,0 +1,25 @@
+{
+ "emoji": "🏰",
+ "en": {
+  "question": "Who do you think lived in castles long, long ago?",
+  "explain": "Castles were big strong homes built on hills or by rivers. A king, a queen, or a noble family often lived there with their helpers and soldiers. The thick walls kept enemies out, and the tall towers let people watch far away.",
+  "tryIt": "Build a castle out of blankets, pillows and chairs. Make a tall tower with a box on top, then see who can hide inside it. Count how many rooms you made!",
+  "wow": "Hungary has more than 100 castles, and Visegrád in Hungary has a castle on a hill above the Danube River. Some castles there are over 700 years old!",
+  "ask": "Would you like to live in a castle? Why or why not?",
+  "ask7": "Why do you think castles were built on top of hills?",
+  "word": "castle",
+  "wordMeaning": "a big strong stone home that kings, queens and nobles lived in long ago, with thick walls to keep enemies out."
+ },
+ "hu": {
+  "question": "Szerinted kik laktak régen várakban, nagyon-nagyon régen?",
+  "explain": "A várak nagy, erős házak voltak, dombokon vagy folyók mellett építették őket. Gyakran laktak bennük királyok, királynők vagy nemesek, a szolgáikkal és a katonáikkal együtt. A vastag falak kívülről távol tartották az ellenséget, a magas tornyokból pedig messzire lehetett látni.",
+  "tryIt": "Építsetek várat takarókból, párnákból és székekből. Csináljatok egy magas tornyot egy doboz tetejére, aztán nézzétek meg, ki tud belebújni! Számoljátok meg, hány szobát csináltatok!",
+  "wow": "Magyarországon több mint 100 vár van, a visegrádi vár például egy dombon áll a Duna felett. Néhány vár ott több mint 700 éves!",
+  "ask": "Szeretnétek egy várban lakni? Miért igen, vagy miért nem?",
+  "ask7": "Szerinted miért építették a várakat dombok tetejére?",
+  "word": "vár",
+  "wordMeaning": "nagy, erős kőház, ahol régen királyok, királynők és nemesek laktak, vastag falakkal az ellenség ellen."
+ },
+ "forParent": "Hungary has around 100 or more castles and fortresses, and Visegrád's hilltop castle overlooks the Danube; many Hungarian castles were later rebuilt or restored. Hilltop sites gave early visibility and defence, and castles were homes and administrative centres as well as fortresses.",
+ "model": "claude-haiku-5-5"
+}

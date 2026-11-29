@@ -1,0 +1,25 @@
+{
+ "emoji": "🛁",
+ "en": {
+  "question": "Why do our fingers go wrinkly when we sit in the bath for a long time?",
+  "explain": "When you are in water for a while, the nerves in your fingers send a message to the tiny blood tubes under your skin, and they get narrower. The top layer of your skin then changes shape and folds into wrinkles. Your body controls this, so it is not just the water soaking in.",
+  "tryIt": "Look closely at your fingertip and count the lines you can see. Now dip your finger in a cup of water for 20 seconds, pull it out, and look again. Did anything change?",
+  "wow": "Doctors have found that people whose nerves to the hands were damaged did not get wrinkly fingers in the bath. So the wrinkles really do come from the nerves.",
+  "ask": "Did your fingers wrinkle the same amount as your sister's?",
+  "ask7": "Why do you think wrinkly fingers might help you hold on to a wet toy?",
+  "word": "nerve",
+  "wordMeaning": "a thin message wire inside your body that carries signals between your brain and the rest of you."
+ },
+ "hu": {
+  "question": "Miért lesznek ráncosak az ujjaitok, amikor sokáig ültök a fürdőkádban?",
+  "explain": "Amikor sokáig vagytok a vízben, az idegek üzenetet küldnek az ujjaitok bőre alatti apró érerekhez, és azok összehúzódnak. A bőr legfelső rétege ilyenkor alakot változtat, és ráncok keletkeznek. Ezt a testetek irányítja, nem csak a víz szívódik be.",
+  "tryIt": "Nézzétek meg közelről az ujjatok hegyét, és számoljátok meg a vonalakat. Most mártsátok az ujjatokat egy pohár vízbe húsz másodpercre, majd húzzátok ki, és nézzétek meg újra. Változott valami?",
+  "wow": "Az orvosok azt találták, hogy azoknak az embereknek, akiknek a kezéhez menő idegei megsérültek, nem lettek ráncosak az ujjaik a fürdőben. Tehát a ráncokat valóban az idegek okozzák.",
+  "ask": "Ugyanannyira ráncosodtak az ujjaid, mint a nővéredé?",
+  "ask7": "Szerinted miért segíthetnek a ráncos ujjak abban, hogy nedves játékot tarts meg?",
+  "word": "ideg",
+  "wordMeaning": "egy vékony üzenetküldő szál a testetekben, ami jeleket visz az agy és a test többi része között."
+ },
+ "forParent": "The wrinkling is a vasoconstriction response controlled by the autonomic nervous system, not simple osmosis, as shown by studies of people with nerve damage. Researchers think the ridges may help grip in wet conditions, though this is still being studied.",
+ "model": "claude-haiku-5-5"
+}

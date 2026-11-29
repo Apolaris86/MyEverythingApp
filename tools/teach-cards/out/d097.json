@@ -1,0 +1,25 @@
+{
+ "emoji": "⚖️",
+ "en": {
+  "question": "What does it mean to be fair?",
+  "explain": "Fair means everyone gets a turn, or gets what they need, so nobody is left out or treated unfairly. Fair doesn't always mean everyone gets exactly the same thing. Sometimes a child who is little may need a step stool to reach the sink, and that is fair too.",
+  "tryIt": "Take two cups of different sizes and pour the same amount of water into each. Then ask: is it fair if one is full and one is half full? Talk about what would make it fair for both of you.",
+  "wow": "Many people think fairness is something we learn early, and even toddlers notice when a sharing is unequal and may get upset about it.",
+  "ask": "Can you think of a time something felt fair to you?",
+  "ask7": "Why do you think sometimes the fair thing and the same thing are not always the same?",
+  "word": "fair",
+  "wordMeaning": "treating everyone in a way that is right and kind, so nobody is left out or picked on."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy valami igazságos?",
+  "explain": "Az igazságos azt jelenti, hogy mindenki sorra kerül, vagy megkapja, amire szüksége van, így senkit nem hagyunk ki és senkivel nem bánunk rosszul. Az igazságos nem mindig azt jelenti, hogy mindenki pontosan ugyanazt kapja. Ha a kisebbiknek egy kis lépcső kell, hogy elérje a csapot, az is igazságos.",
+  "tryIt": "Vegyetek két különböző méretű poharat, és töltsetek mindkettőbe ugyanannyi vizet. Aztán kérdezzétek meg egymástól: igazságos-e, ha az egyik tele van, a másik pedig félig? Beszéljétek meg, mi tenne igazságossá mindkettőtöknek.",
+  "wow": "Sok kutató szerint már a kisgyerekek is észreveszik, ha valami egyenlőtlenül oszlik el, és ilyenkor fel is háborodhatnak.",
+  "ask": "Eszedbe jut olyan alkalom, amikor valami igazságosnak tűnt számodra?",
+  "ask7": "Szerinted miért nem mindig ugyanaz az igazságos és az, hogy mindenki ugyanazt kapja?",
+  "word": "igazságos",
+  "wordMeaning": "olyan, ahogy mindenkivel jól és helyesen bánunk, így senkit nem hagyunk ki és senkit nem bántunk."
+ },
+ "forParent": "Research on children's fairness (e.g., Sebastian-Enesco and Warneken, and Hamlin's work) shows that toddlers and young children often protest unequal sharing, but they also consider need and merit, so fair is not always identical shares. Good discussions help children see both equality and need.",
+ "model": "claude-haiku-5-5"
+}

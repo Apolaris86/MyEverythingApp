@@ -1,0 +1,25 @@
+{
+ "emoji": "🏠",
+ "en": {
+  "question": "How do you think people build houses in different countries?",
+  "explain": "People build houses from what is easy to find where they live. In hot, dry places, many houses are made of thick mud or clay bricks that keep the heat out. In places with lots of snow, houses have steep roofs so the snow slides off. In Australia, many houses are built from wood or bricks.",
+  "tryIt": "Grab some blocks, cups or cushions from around the house and build a tiny house. Make the roof pointy, then flat. Which one holds more stuff on top?",
+  "wow": "In some parts of the world, people build houses from ice blocks called igloos, and the ice keeps the cold air out.",
+  "ask": "Which house would you like to live in, and why?",
+  "ask7": "Why do you think houses in hot places often have thick walls and small windows?",
+  "word": "material",
+  "wordMeaning": "the stuff something is made from, like wood, bricks or mud."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan építenek házat az emberek különböző országokban?",
+  "explain": "Az emberek azokból az anyagokból építenek házat, amelyek ott könnyen megvannak. A forró, száraz helyeken sok ház vastag agyagtéglából vagy sárból készül, ami távol tartja a hőséget. A nagyon havas vidékeken meredek a tető, hogy a hó le tudjon csúszni róla. Ausztráliában sok házat fából vagy téglából építenek.",
+  "tryIt": "Keressetek a házban kockákat, poharakat vagy párnákat, és építsetek egy kis házat. Először csináljatok hegyes tetőt, aztán laposat. Melyiken fér el több dolog a tetőn?",
+  "wow": "Egyes helyeken az emberek jégtömbökből építenek házat, az úgynevezett iglut, és a jég kint tartja a hideg levegőt.",
+  "ask": "Melyik házban szeretnél lakni, és miért?",
+  "ask7": "Szerinted miért vannak a forró helyeken sok házban vastag falak és kis ablakok?",
+  "word": "anyag",
+  "wordMeaning": "az, amiből valami készül, például fa, tégla vagy sár."
+ },
+ "forParent": "Houses reflect local climate and available materials: thick adobe or mud-brick walls store heat in hot dry regions, steep roofs shed snow in alpine areas, and Inuit snow houses (igloos) use insulating snow blocks. Australian homes commonly use timber frames and brick veneer.",
+ "model": "claude-haiku-5-5"
+}

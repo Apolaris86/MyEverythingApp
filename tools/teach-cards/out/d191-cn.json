@@ -1,0 +1,30 @@
+{
+ "emoji": "🛶",
+ "en": {
+  "question": "Do you know why people in China race long boats with dragon heads?",
+  "explain": "A long time ago, a poet named Qu Yuan lived in China. People loved him, and they were very sad when he died. Boats raced out on the river to look for him, and people threw rice parcels called zongzi into the water so the fish would not eat his body. Today we still race dragon boats and eat zongzi every year.",
+  "tryIt": "Sit up tall, put your hands together like you are holding a paddle, and row together in a rhythm. Count: one, two, three, row! Try it fast, then slow.",
+  "wow": "A real dragon boat has 20 paddlers, a drummer at the front and a steerer at the back. Dragon boat races are even held in Australian cities, like Sydney!",
+  "ask": "Would you like to be a paddler or the drummer?",
+  "ask7": "Why do you think the drummer helps all the paddlers row at the same time?",
+  "word": "zongzi",
+  "wordMeaning": "a sticky rice parcel wrapped in leaves and tied with string."
+ },
+ "hu": {
+  "question": "Tudjátok, miért versenyeznek Kínában hosszú hajókon, sárkányfejjel?",
+  "explain": "Régen élt Kínában egy költő, akit Qu Jüannek hívtak. Az emberek nagyon szerették, és szomorúak voltak, amikor meghalt. Csónakok siettek a folyóra, hogy megkeressék, az emberek pedig ragacsos rizses csomagokat, úgynevezett zongzit dobtak a vízbe, hogy a halak ne ehessék meg. Ma is megrendezik a sárkányhajó-versenyt, és minden évben zongzit eszünk.",
+  "tryIt": "Üljetek egyenesen, tegyétek össze a kezeteket, mintha egy evezőt tartanétok, és eveztek együtt egy ritmusra. Számoljatok: egy, kettő, három, evezz! Próbáljátok gyorsan, aztán lassan.",
+  "wow": "Egy igazi sárkányhajón 20 evezős ül, elöl egy dobos, hátul pedig a kormányos. Ausztráliai városokban, például Sydneyben is rendeznek sárkányhajó-versenyeket!",
+  "ask": "Te szeretnél evezős lenni, vagy dobos?",
+  "ask7": "Szerintetek miért segít a dobos abban, hogy az evezősök egyszerre evezzenek?",
+  "word": "zongzi",
+  "wordMeaning": "ragacsos rizs csomag, levélbe csomagolva és zsinórral átkötve."
+ },
+ "forParent": "The Dragon Boat Festival falls on the fifth day of the fifth lunar month and honours Qu Yuan, a poet said to have drowned himself in about 278 BC. Zongzi are glutinous rice parcels wrapped in bamboo or reed leaves, and their exact origin is still debated by historians.",
+ "zh": {
+  "chars": "粽子",
+  "pinyin": "zòngzi",
+  "meaning": "rice dumpling (sticky rice parcel wrapped in leaves)"
+ },
+ "model": "claude-haiku-5-5"
+}

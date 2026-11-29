@@ -1,0 +1,25 @@
+{
+ "emoji": "🎃",
+ "en": {
+  "question": "Why do pumpkins grow so big?",
+  "explain": "A pumpkin starts as a tiny seed, about the size of your fingernail. It drinks lots of water and soaks up sunshine, and its plant makes new cells very fast. Each new cell adds a little more, until the pumpkin is as big as a beach ball!",
+  "tryIt": "Find something round at home, like an orange or a ball. Hold it in both hands and guess how many seeds would fit inside a pumpkin. Count the seeds in a piece of fruit to test your guess.",
+  "wow": "Some pumpkins can grow more than 1,000 kilograms, which is heavier than a small car! That's the biggest pumpkin ever weighed, grown by people who take very good care of them.",
+  "ask": "What would you put inside a giant pumpkin?",
+  "ask7": "Why do you think a pumpkin needs lots of sunshine and water to grow big?",
+  "word": "seed",
+  "wordMeaning": "the tiny part of a plant that can grow into a new plant."
+ },
+ "hu": {
+  "question": "Miért nőnek a sütőtökök ilyen nagyra?",
+  "explain": "A sütőtök egy apró magból indul, kb. akkora, mint a körmötök. Sok vizet iszik, napfényt fogad be, a növénye pedig nagyon gyorsan készít új sejteket. Minden új sejt egy kicsit hozzáad, míg a sütőtök akkora nem lesz, mint egy strandlabda!",
+  "tryIt": "Keressetek otthon valami kerekeset, például egy narancsot vagy egy labdát. Fogjátok két kezetekbe, és tippeljetek, hány mag férne egy sütőtökbe. Számoljátok meg a magokat egy gyümölcsben, és nézzétek meg, eltalálták-e.",
+  "wow": "Van olyan sütőtök, ami több mint 1000 kilogramm, vagyis nehezebb, mint egy kisautó! Ezt a legnagyobb sütőtököt is nagy gonddal nevelték.",
+  "ask": "Mit tennél egy óriás sütőtök belsejébe?",
+  "ask7": "Szerinted miért kell a sütőtöknek sok napfény és víz, hogy nagyra nőjön?",
+  "word": "mag",
+  "wordMeaning": "a növény apró része, amelyből új növény nőhet."
+ },
+ "forParent": "Giant pumpkins are grown by heavy feeding, lots of water and a single fruit per vine, and the record (over 1,200 kg, set in 2024) is held by a grower in Europe. Pumpkin flesh is mostly water, so the fruit's growth depends on steady watering and warm spring weather, which suits Australian spring well.",
+ "model": "claude-haiku-5-5"
+}

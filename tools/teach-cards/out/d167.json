@@ -1,0 +1,25 @@
+{
+ "emoji": "🥱",
+ "en": {
+  "question": "What do you do when you feel bored, and what do you think boredom is for?",
+  "explain": "Feeling bored means your brain wants something new to think about. It's a bit like a signal that says, 'Let's find something to do!' When you slow down and wait, your brain often comes up with its own fun ideas.",
+  "tryIt": "Sit still for 30 seconds with your eyes closed and listen. Count every sound you can hear, like a fridge, a bird or a car. Then tell me your favourite one.",
+  "wow": "Lots of famous inventors and writers say their best ideas came when their minds were resting or wandering, not when they were busy.",
+  "ask": "What is one thing you could do next time you feel bored?",
+  "ask7": "Why do you think your brain might get good ideas when it's quiet instead of busy?",
+  "word": "imagination",
+  "wordMeaning": "the clever part of your mind that makes up pictures, stories and new ideas."
+ },
+ "hu": {
+  "question": "Mit szoktatok csinálni, ha unatkoztok, és szerintetek mire jó az unalom?",
+  "explain": "Amikor unatkoztok, az agyatok új dolgot szeretne gondolni. Olyan ez, mint egy jel, ami azt mondja: \"Találjunk ki valami játékot!\" Ha lassíttok és vártok egy kicsit, az agyatok gyakran magától kitalál szórakoztató ötleteket.",
+  "tryIt": "Ülj nyugodtan 30 másodpercig, csukd be a szemed, és figyelj! Számold meg, hány hangot hallasz, például a hűtőt, egy madarat vagy egy autót. Aztán mondd el, melyik hang tetszik a legjobban.",
+  "wow": "Sok híres feltaláló és író azt mondja, hogy a legjobb ötleteik akkor jöttek, amikor a gondolataik pihentek vagy kóborolták, nem pedig amikor sokat foglalkoztak valamivel.",
+  "ask": "Mit csinálhatnátok legközelebb, amikor unatkoztok?",
+  "ask7": "Szerinted miért jöhetnek az agyunkba jó ötletek akkor, amikor csend van, és nem akkor, amikor nagyon elfoglalt?",
+  "word": "képzelőerő",
+  "wordMeaning": "az elménknek az a ügyes része, amely képeket, történeteket és új ötleteket talál ki."
+ },
+ "forParent": "Research on mind-wandering and creativity (for example, Baird and colleagues, 2012) suggests that unfocused rest can boost creative problem-solving. The card frames boredom as useful rather than a problem, which suits a 6 and 7-year-old.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🥮",
+ "en": {
+  "question": "Why do Chinese families eat round cakes and look at the Moon in autumn?",
+  "explain": "Mid-Autumn Festival is a special Chinese celebration when families sit together under the full Moon. They eat round cakes called mooncakes, because a round shape stands for a whole, happy family. An old story says a woman called Chang'e drank a magic potion and floated up to live on the Moon.",
+  "tryIt": "Trace a plate or cup on paper with a pencil, then cut out your moon with kids' scissors. Draw a little rabbit or a lady on it, and stick it on the window.",
+  "wow": "In 2024, a Chinese spacecraft called Chang'e-6 brought back rock samples from the far side of the Moon, the side we never see from Earth.",
+  "ask": "What would you draw on your moon?",
+  "ask7": "Why do you think people made up a story about a lady living on the Moon?",
+  "word": "festival",
+  "wordMeaning": "a special day or time when people get together to celebrate."
+ },
+ "hu": {
+  "question": "Szerintetek miért esznek a kínaiak ilyenkor kerek süteményt, és miért nézik a Holdat ősszel?",
+  "explain": "A Közép-őszi fesztivál egy különleges kínai ünnep, amikor a családok együtt ülnek a telihold alatt. Kerek süteményt esznek, amit holdtortának hívnak, mert a kerek alak azt jelenti, hogy a család együtt van és boldog. Egy régi mese szerint egy Csang-Ö nevű asszony egy varázsitalt ivott, és felrepült a Holdra, hogy ott éljen.",
+  "tryIt": "Rajzoljátok körül egy tányért ceruzával egy papírra, aztán vágjátok ki a holdat gyerekollóval. Rajzoljatok rá egy kis nyulat vagy egy hölgyet, és ragasszátok fel az ablakra.",
+  "wow": "2024-ben egy kínai űrszonda, a Chang'e-6, kőzetmintákat hozott a Hold túloldaláról, amelyet a Földről soha nem látunk.",
+  "ask": "Mit rajzolnátok a ti holdatokra?",
+  "ask7": "Szerintetek miért találtak ki az emberek egy mesét egy hölgyről, aki a Holdon él?",
+  "word": "ünnep",
+  "wordMeaning": "olyan különleges nap vagy időszak, amikor az emberek együtt örülnek és ünnepelnek."
+ },
+ "forParent": "Mid-Autumn Festival (Zhongqiu Jie) falls on the 15th day of the 8th lunar month, when the Moon is full, and is a time for family reunion. The Chang'e legend has many versions; the best-known says she swallowed an elixir of immortality and lived on the Moon with a jade rabbit. China's Chang'e-6 mission returned samples from the Moon's far side in June 2024.",
+ "zh": {
+  "chars": "月饼",
+  "pinyin": "yuèbǐng",
+  "meaning": "mooncake"
+ },
+ "model": "claude-haiku-5-5"
+}

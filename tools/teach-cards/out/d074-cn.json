@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Why do people hang red decorations and make loud noises at New Year?",
+  "explain": "Long, long ago, there was a monster called Nian. Every New Year's Eve, he came out to scare the villages. People found out that Nian was afraid of the colour red and of loud noises, so they hung red decorations and banged drums to send him away.",
+  "tryIt": "Find something red at home, like a cup or a sock. Then clap your hands three times as loud as you can, and whisper one wish for the new year.",
+  "wow": "The Chinese word for year is nián, the same sound as the monster's name. People still say guò nián, which means to celebrate the New Year.",
+  "ask": "What was the loudest noise you made?",
+  "ask7": "Why do you think people chose red and loud noises to scare the monster away?",
+  "word": "legend",
+  "wordMeaning": "an old story that people have told for a very long time, which may not be completely true."
+ },
+ "hu": {
+  "question": "Miért használnak az emberek piros díszeket és hangos zajt újévkor?",
+  "explain": "Régen volt egy Nian nevű szörny. Minden újév estéjén kijött a falvakba, hogy megijesztgesse az embereket. Az emberek rájöttek, hogy a szörny fél a piros színtől és a hangos zajtól, ezért pirosat aggattak ki, és hangos dobokkal zavarták el.",
+  "tryIt": "Keressetek otthon valami pirosat, például egy poharat vagy egy zoknit. Aztán tapsoljatok hangosan háromszor, ahogy csak bírtok, és suttogjatok el egy kívánságot az új évre.",
+  "wow": "A kínai szó az év jelentésére nián, ugyanolyan a hangzása, mint a szörny nevének. Az emberek ma is azt mondják, hogy guò nián, vagyis újévet ünnepelni.",
+  "ask": "Melyik volt a leghangosabb zaj, amit csináltatok?",
+  "ask7": "Szerinted miért pont a piros színt és a hangos zajt választották, hogy elűzzék a szörnyet?",
+  "word": "legenda",
+  "wordMeaning": "régi történet, amit az emberek nagyon régóta mesélnek, és lehet, hogy nem teljesen igaz."
+ },
+ "forParent": "The Nian legend is a folk story from northern China, and it explains customs like red decorations, lanterns and firecrackers that still happen at Lunar New Year. Nián (年) means year, which is why the monster's name and the word for year sound the same.",
+ "zh": {
+  "chars": "红包",
+  "pinyin": "hóngbāo",
+  "meaning": "red envelope with money, given as a gift at New Year"
+ },
+ "model": "claude-haiku-5-5"
+}

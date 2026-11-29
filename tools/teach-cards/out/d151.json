@@ -1,0 +1,25 @@
+{
+ "emoji": "💐",
+ "en": {
+  "question": "How do Hungarian kids celebrate Mother's Day, called Anyák napja?",
+  "explain": "In Hungary, children often give their mum flowers and a small gift they made themselves. At school they recite poems and sing songs to her. It's a day to say thank you and show how much you love her.",
+  "tryIt": "Draw a flower on a piece of paper with a kids' pencil, then count its petals out loud in Hungarian: egy, kettő, három. Give it to Mum with a hug.",
+  "wow": "Hungary's Mother's Day is on the first Sunday in May, but Australia's is a week later, on the second Sunday. So this year Hungary celebrates on 2 May and Australia on 9 May!",
+  "ask": "What would you like to give Mum or Mama to say thank you?",
+  "ask7": "Why do you think so many countries pick a special day to say thank you to mums?",
+  "word": "ajándék",
+  "wordMeaning": "something you give to someone to show you care about them."
+ },
+ "hu": {
+  "question": "Hogyan ünneplik a magyar gyerekek az anyák napját?",
+  "explain": "Magyarországon a gyerekek gyakran virágot és egy kis ajándékot adnak anyukájuknak, amit gyakran maguk készítenek. Az iskolában verseket mondanak és dalokat énekelnek neki. Ez a nap arról szól, hogy megköszönjétek, mennyire szeretitek.",
+  "tryIt": "Rajzoljatok egy virágot egy papírra gyerekollóval és színesceruzával, aztán számoljátok meg a szirmait hangosan: egy, kettő, három. Adjátok oda anyukának egy öleléssel.",
+  "wow": "A magyar anyák napja május első vasárnapján van, Ausztráliában viszont egy héttel később, május második vasárnapján. Idén Magyarországon május 2-án, Ausztráliában május 9-én ünneplik!",
+  "ask": "Mit adnál anyukádnak, hogy megköszönd neki?",
+  "ask7": "Szerinted miért választ annyi ország külön napot arra, hogy megköszönje az anyukáknak?",
+  "word": "ajándék",
+  "wordMeaning": "olyan dolog, amit valakinek adsz, hogy megmutasd, törődsz vele."
+ },
+ "forParent": "Hungary's Anyák napja falls on the first Sunday in May, with children typically giving flowers, handmade gifts and reciting poems or singing at school. Australia's Mother's Day is the second Sunday in May, so in 2027 the two celebrations are a week apart (2 May and 9 May), which makes a nice talking point.",
+ "model": "claude-haiku-5-5"
+}

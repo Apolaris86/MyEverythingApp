@@ -1,0 +1,25 @@
+{
+ "emoji": "💪",
+ "en": {
+  "question": "How do you think your arm moves when you wave hello?",
+  "explain": "Your muscles are like stretchy ropes inside your body. They get shorter when they pull, and that pulls your bones so your arms and legs can move. Muscles can only pull, they can't push, so they work in pairs.",
+  "tryIt": "Put one hand on the front of your upper arm. Bend your elbow up like you're showing off your muscle, then slowly straighten it. Feel the muscle get hard and then soft again.",
+  "wow": "Your body has more than 600 muscles, and even your tiny eyes have muscles that move them about 100,000 times a day.",
+  "ask": "Which muscle did you feel get hard?",
+  "ask7": "Why do you think your muscles need to work in pairs, like one bending your arm and one straightening it?",
+  "word": "muscle",
+  "wordMeaning": "a soft body part that gets shorter to pull your bones and make you move."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan mozdul meg a karotok, amikor integettek?",
+  "explain": "Az izmaitok olyan, mint a nyúlós kötelek a testetekben. Amikor húznak, rövidebbek lesznek, és ezzel megmozgatják a csontokat, így tudtok kezet és lábat mozgatni. Az izmok csak húzni tudnak, tolni nem, ezért párban dolgoznak.",
+  "tryIt": "Tegyétek az egyik kezeteket a felkaron elöl. Hajlítsátok be a könyöketeket úgy, mintha az izmotokat mutogatnátok, majd lassan nyújtsátok ki. Érezzétek, ahogy az izom megkeményedik, aztán megint ellazul.",
+  "wow": "A testetekben több mint 600 izom van, a szemetek apró izmai pedig nap mint nap körülbelül 100 000-szer mozdítják meg a szemgolyót.",
+  "ask": "Melyik izmot éreztétek megkeményedni?",
+  "ask7": "Szerintetek miért kell az izmoknak párban dolgozniuk, például az egyik behajlítja a karot, a másik kinyújtja?",
+  "word": "izom",
+  "wordMeaning": "puha testrész, ami rövidül, húzza a csontjainkat, és így mozgatja a testünket."
+ },
+ "forParent": "Skeletal muscles contract only by pulling, so they work in antagonistic pairs (e.g., biceps and triceps); the body has about 600 skeletal muscles and the eye's extraocular muscles move the eyeball roughly 100,000 times a day.",
+ "model": "claude-haiku-5-5"
+}

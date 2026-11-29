@@ -1,0 +1,25 @@
+{
+ "emoji": "🌸",
+ "en": {
+  "question": "Why do you think spring comes after winter?",
+  "explain": "The Earth goes around the Sun once a year, and it is tilted a little, like a spinning top leaning to one side. In spring, the part of the Earth where we live tips back towards the Sun, so the days get longer and warmer. That's why flowers start to bloom here in Australia in September.",
+  "tryIt": "Grab a torch and a ball (or an apple). Shine the torch straight at the ball, then tilt the ball a little and look at the bright spot. Notice how the light is brighter when it hits straight on.",
+  "wow": "In Australia, spring starts in September, but at the same time Hungary and China are heading into autumn! That's because the seasons are opposite in the Northern and Southern Halves of the world.",
+  "ask": "What's one thing that tells you spring is here?",
+  "ask7": "Why do you think it is summer in Australia when it is winter in Hungary?",
+  "word": "tilt",
+  "wordMeaning": "when something leans a little to one side instead of standing straight up."
+ },
+ "hu": {
+  "question": "Szerinted miért jön a tavasz a tél után?",
+  "explain": "A Föld egy év alatt egyszer körbejárja a Napot, és picit meg van döntve, mint egy pörgő búgócsiga, ami egy kicsit oldalra dől. Tavasszal a Föld az a része, ahol mi élünk, a Nap felé billen, ezért a nappalok hosszabbak és melegebbek lesznek. Ezért nyílnak most Ausztráliában a virágok szeptemberben.",
+  "tryIt": "Vegyétek elő a zseblámpát és egy labdát (vagy egy almát). Világítsatok a labdára egyenesen, aztán döntsétek picit meg a labdát, és figyeljétek a fényfoltot. Nézzétek meg, hogy egyenesen rávilágítva mennyivel fényesebb.",
+  "wow": "Ausztráliában szeptemberben kezdődik a tavasz, de közben Magyarországon és Kínában éppen az ősz jön! Ez azért van, mert az évszakok a Föld északi és déli félgömbjén ellentétesek.",
+  "ask": "Mi az egyik dolog, ami elárulja, hogy megjött a tavasz?",
+  "ask7": "Szerinted miért van nyár Ausztráliában, amikor Magyarországon tél van?",
+  "word": "megdől",
+  "wordMeaning": "amikor valami picit oldalra hajlik, nem áll egyenesen."
+ },
+ "forParent": "Seasons come from Earth's axial tilt of about 23.4 degrees, not from distance to the Sun; in September the Southern Hemisphere tips toward the Sun, while Hungary and China are tilting away into autumn.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🌼",
+ "en": {
+  "question": "Why do lots of people in Australia wear a red poppy in November?",
+  "explain": "On 11 November we remember the people who fought and died in wars, so they are not forgotten. The red poppy is a flower that grew on the battlefields where soldiers fought, so it became a sign of remembering. People wear it to show they care and to say thank you.",
+  "tryIt": "Find a red thing at home, like a cup or a sock. Hold it, look at its colour, then take one quiet breath together and think of someone you love who helps you.",
+  "wow": "In Australia, many people stop for one minute of silence at 11 am on 11 November, the time the fighting in World War One ended in 1918.",
+  "ask": "What colour is the poppy, and what do you think it reminds us of?",
+  "ask7": "Why do you think a flower was chosen to remind people of something sad?",
+  "word": "remember",
+  "wordMeaning": "to keep something in your mind so you don't forget it."
+ },
+ "hu": {
+  "question": "Miért hordanak sokan Ausztráliában novemberben piros pipacsot?",
+  "explain": "November 11-én emlékezünk azokra, akik háborúban harcoltak és meghaltak, hogy ne felejtsük el őket. A piros pipacs olyan virág, amely a harcterek földjén nőtt, ezért lett az emlékezés jele. Az emberek azért viselik, hogy megmutassák, törődnek velük, és köszönetet mondjanak.",
+  "tryIt": "Keressetek otthon valami piros dolgot, például egy poharat vagy egy zoknit. Nézzétek meg a színét, majd együtt vegyetek egy csendes lélegzetet, és gondoljatok valakire, aki segít nektek.",
+  "wow": "Ausztráliában sokan november 11-én, délelőtt 11 órakor egy percig csendben állnak. Ekkor ért véget 1918-ban az első világháború harca.",
+  "ask": "Milyen színű a pipacs, és szerinted mire emlékeztet minket?",
+  "ask7": "Szerinted miért választottak egy virágot valami szomorú dolog emlékeztetőjének?",
+  "word": "emlékezni",
+  "wordMeaning": "valamit a fejedben tartani, hogy ne felejtsd el."
+ },
+ "forParent": "Remembrance Day (11 November) marks the end of fighting in World War One in 1918; the poppy, inspired by John McCrae's 1915 poem In Flanders Fields, is worn in Australia and the wider Commonwealth. The one-minute silence at 11 am is observed nationally, and the card keeps the topic gentle for young children.",
+ "model": "claude-haiku-5-5"
+}

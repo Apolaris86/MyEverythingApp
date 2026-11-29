@@ -1,0 +1,25 @@
+{
+ "emoji": "🥬",
+ "en": {
+  "question": "What do you think will happen to a white celery stick standing in coloured water?",
+  "explain": "Celery is a plant, and it drinks water through tiny tubes inside its stalk, like very thin straws. The water travels up all the way to the leaves. If the water has colour in it, the colour travels up too, so the leaves change colour.",
+  "tryIt": "Ask a grown-up to pour cool water into a glass and add 5 drops of food colouring. Put a celery stick in it with the leaves on top. Guess first, then check the leaves after 30 minutes and again the next morning.",
+  "wow": "Celery is about 95 percent water. Tall trees lift water up the same way, all the way to their top leaves, even more than 100 metres high.",
+  "ask": "What colour did the leaves turn?",
+  "ask7": "Why do you think a plant needs to carry water all the way up to its leaves?",
+  "word": "xylem",
+  "wordMeaning": "the tiny tubes inside a plant that carry water up from the roots to the leaves."
+ },
+ "hu": {
+  "question": "Mit gondoltok, mi történik, ha egy fehér zellerszárat színes vízbe teszünk?",
+  "explain": "A zeller is növény, és a szárának belsejében apró csövecskék vannak, mint nagyon vékony szívószálak. Ezeken keresztül a víz egészen a levelekig felmegy. Ha a vízben szín van, az is felmegy vele, ezért a levelek színt váltanak.",
+  "tryIt": "Kérjetek meg egy felnőttet, hogy öntsön egy pohár hideg vízbe öt csepp ételfestéket. Tegyetek bele egy zellerszárat a levelével felfelé. Előbb tippeljetek, aztán harminc perc múlva és másnap reggel nézzétek meg a leveleket!",
+  "wow": "A zeller nagyjából 95 százalékban víz. A magas fák is így húzzák fel a vizet a lombjukig, akár száz méter magasra is.",
+  "ask": "Milyen színűek lettek a leveleitek?",
+  "ask7": "Szerinted miért kell a növénynek a vizet egészen a leveleiig eljuttatnia?",
+  "word": "xilém",
+  "wordMeaning": "a növény apró csövecskéi, amelyek a vizet a gyökerektől a levelekig viszik."
+ },
+ "forParent": "Celery is about 95 percent water, and its xylem tubes draw water up the stalk through capillary action and the pull of evaporation from the leaves. Coloured water usually tints the leaves within 30 minutes to a few hours, and pale celery with leaves still attached works best.",
+ "model": "claude-haiku-5-5"
+}

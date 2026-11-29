@@ -1,0 +1,25 @@
+{
+ "emoji": "🫧",
+ "en": {
+  "question": "Why do we get hiccups, and why do they make that funny hic sound?",
+  "explain": "Under your tummy there is a big stretchy sheet called the diaphragm. It helps you breathe in. Sometimes it gets a little jumpy, and that makes your breath stop short with a hic, while a tiny flap in your throat snaps shut.",
+  "tryIt": "Take a big breath in and hold it for 5 seconds, then let it out slowly. Now take three quick little sniffs, one after another. Did you feel your tummy wiggle?",
+  "wow": "Hiccups can come from the same nerve that carries messages from your brain to your diaphragm, so a hiccup is really your body sending a little message. Most hiccups stop by themselves within a few minutes.",
+  "ask": "What do you do when you get hiccups?",
+  "ask7": "Why do you think holding your breath can sometimes make hiccups stop?",
+  "word": "diaphragm",
+  "wordMeaning": "a big stretchy muscle under your lungs that helps you breathe."
+ },
+ "hu": {
+  "question": "Miért kapunk csuklást, és miért csinál olyan vicces hik hangot?",
+  "explain": "A hasatok alatt van egy nagy, nyúlékony izom, amit rekeszizomnak hívnak. Ez segít levegőt venni. Néha ez az izom egy kicsit ugrálni kezd, ettől a légzés hirtelen megszakad egy hik hanggal, mert a torkotokban lévő kis lebenyke becsapódik.",
+  "tryIt": "Vegyetek egy nagy levegőt, tartsátok bent öt másodpercig, aztán lassan fújjátok ki. Most szippantsatok be háromszor gyorsan, egymás után. Érzitek, hogy mozog a hasatok?",
+  "wow": "A csuklást ugyanaz az ideg is okozhatja, amelyik az agyatokból üzeneteket visz a rekeszizomhoz, ezért a csuklás valójában egy kis üzenet a testetektől. A legtöbb csuklás pár perc alatt magától elmúlik.",
+  "ask": "Mit csináltok, ha csuklászni kezdtek?",
+  "ask7": "Szerinteti miért segíthet néha, ha visszatartjátok a lélegzetet, hogy elmúljon a csuklás?",
+  "word": "rekeszizom",
+  "wordMeaning": "egy nagy, nyúlékony izom a tüdőtök alatt, ami segít lélegezni."
+ },
+ "forParent": "Hiccups are involuntary spasms of the diaphragm followed by a sudden closure of the glottis, which produces the characteristic sound. Common triggers include eating fast, carbonated drinks, and excitement; most episodes resolve within minutes, and breath-holding works by raising carbon dioxide and briefly altering the reflex arc.",
+ "model": "claude-haiku-5-5"
+}

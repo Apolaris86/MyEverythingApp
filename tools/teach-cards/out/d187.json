@@ -1,0 +1,25 @@
+{
+ "emoji": "🌉",
+ "en": {
+  "question": "How much do you think a paper bridge can hold before it bends?",
+  "explain": "Paper is very thin and floppy, but if you fold it into a shape like a bridge, it gets much stronger. The fold makes the paper stand up tall, so it can hold a bit more weight. Real bridges use this same trick with beams and arches.",
+  "tryIt": "Fold two sheets of paper in half lengthwise, then fold the edges into little ledges to make a flat beam. Rest one sheet flat between two books, then rest the folded beam across the gap. Put small toys on top one at a time and count how many it holds.",
+  "wow": "The arch is one of the oldest bridge shapes, and some Roman stone arch bridges are still standing after about 2000 years.",
+  "ask": "How many toys did your bridge hold before it bent?",
+  "ask7": "Why do you think the folded paper beam held more than the flat sheet?",
+  "word": "beam",
+  "wordMeaning": "a long, strong piece of wood, metal or paper that goes across a gap to hold things up."
+ },
+ "hu": {
+  "question": "Szerintetek mekkora súlyt bír el egy papírhíd, mielőtt meghajlik?",
+  "explain": "A papír nagyon vékony és lötyögős, de ha úgy hajtogatjuk, mint egy hidat, sokkal erősebb lesz. A hajtás miatt a papír magasra áll, ezért többet bír el. Az igazi hidak is ugyanezt a trükköt használják, gerendákkal és ívekkel.",
+  "tryIt": "Hajtsatok két papírlapot félbe hosszában, aztán a széleit hajtsátok be kis peremnek, így lesz egy lapos gerenda. Egy lapot tegyetek két könyv közé, aztán a hajtogatott gerendát keresztbe a rés fölé. Egyesével tegyetek rá kis játékokat, és számoljátok, hány bírja el.",
+  "wow": "Az ív az egyik legrégebbi hídforma, és néhány római kőív-híd kb. 2000 éve még mindig áll.",
+  "ask": "Hány játék volt a hídatokon, mielőtt meghajlott?",
+  "ask7": "Szerintetek miért bírta el a hajtogatott gerenda többet, mint a sima lap?",
+  "word": "gerenda",
+  "wordMeaning": "egy hosszú, erős rúd vagy lap, ami áthidal egy rést, és tartja a dolgokat."
+ },
+ "forParent": "Folding paper into a beam increases its second moment of area, so it resists bending much more than a flat sheet of the same paper; this is the same principle behind corrugated cardboard and I-beams.",
+ "model": "claude-haiku-5-5"
+}

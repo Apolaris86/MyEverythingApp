@@ -1,0 +1,25 @@
+{
+ "emoji": "🦴",
+ "en": {
+  "question": "When you break a bone, how do you think it gets better?",
+  "explain": "Bones are alive and they can grow back together. When a bone breaks, your body sends little helper cells to the spot. They make a soft bridge that turns hard, like a tiny building site, and over weeks the bone gets strong again.",
+  "tryIt": "Make a fist and then slowly open it. Feel the bones moving under your skin in your hand and wrist. Now wiggle your fingers and count how many bones you can feel in one finger.",
+  "wow": "A healing bone can become as strong as it was before, and it often doesn't leave a mark you can see on the outside.",
+  "ask": "Which bone in your body do you like best?",
+  "ask7": "Why do you think doctors sometimes put a cast on a broken arm to keep it still?",
+  "word": "healing",
+  "wordMeaning": "getting better and making something whole again."
+ },
+ "hu": {
+  "question": "Ha eltörik egy csont, szerintetek hogyan gyógyul meg?",
+  "explain": "A csontok élők, és össze tudnak nőni. Ha egy csont eltörik, a testetek apró segítő sejteket küld a helyére. Ezek puha hidat csinálnak, ami később megkeményedik, mint egy kicsi építkezés, és hetek alatt a csont újra erős lesz.",
+  "tryIt": "Szorítsátok ökölbe a kezeteket, aztán lassan nyissátok ki. Tapintsátok ki a csontokat a kezetekben és a csuklótokban. Most mozgassátok az ujjaitokat, és számoljátok meg, hány csontot éreztek egy ujjban.",
+  "wow": "A gyógyuló csont ugyanolyan erős lehet, mint korábban volt, és gyakran kívülről nem marad rajta látható nyom.",
+  "ask": "Melyik csontotokat szeretitek a legjobban?",
+  "ask7": "Szerintetek miért tesznek a doktorok törött karra gipszet, hogy mozdulatlan maradjon?",
+  "word": "gyógyulás",
+  "wordMeaning": "amikor valami jobb lesz, és újra egész lesz."
+ },
+ "forParent": "Bone healing has three overlapping phases: a haematoma and inflammatory response, soft callus formation, then hard callus remodelling over weeks to months. Children's bones heal faster than adults' and often remodel almost fully, which is why kids usually recover so well.",
+ "model": "claude-haiku-5-5"
+}

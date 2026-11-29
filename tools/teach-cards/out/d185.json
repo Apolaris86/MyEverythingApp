@@ -1,0 +1,25 @@
+{
+ "emoji": "❄️",
+ "en": {
+  "question": "What do you think frost is, and where have you seen it?",
+  "explain": "Frost is tiny ice crystals that form on cold things, like grass, car windows and leaves, on very cold mornings. Water in the air turns straight into ice when it touches something really chilly. It looks like a sparkly white blanket, but it's just ice.",
+  "tryIt": "Put a cold drink can or a glass of icy water on the bench for one minute. Look at the outside. Does it get wet or dusty? Touch it and feel how cold it is. Then talk about why the air near it gets wet.",
+  "wow": "Frost can grow in beautiful feather-like shapes, and each tiny crystal is made of water molecules arranged in a six-sided pattern.",
+  "ask": "Would you rather walk on frosty grass or on a hot sandy beach?",
+  "ask7": "Why do you think frost is more likely on clear, still nights than on cloudy nights?",
+  "word": "frost",
+  "wordMeaning": "tiny ice crystals that form on cold surfaces when water in the air freezes."
+ },
+ "hu": {
+  "question": "Szerintetek mi a dér, és hol láttatok már?",
+  "explain": "A dér apró jégkristályokból áll, amelyek hideg reggeleken rakódnak le a fűre, az autó ablakára és a levelekre. A levegőben lévő pára úgy fagy meg, hogy közvetlenül jéggé alakul, amikor valami nagyon hideghez ér. Olyan, mint egy csillogó fehér takaró, de tulajdonképpen csak jég.",
+  "tryIt": "Tegyetek egy hideg üdítős dobozt vagy egy pohár jeges vizet az asztalra egy percre. Nézzétek meg a külsejét. Nedves lett, vagy poros? Érintsétek meg, és érezzétek, milyen hideg. Aztán beszéljétek meg, miért lesz nedves a levegő a közelében.",
+  "wow": "A dér tollszerű, szép alakzatokat is tud növeszteni, és minden apró kristály vízmolekulákból áll, amelyek hatszögletű mintázatba rendeződnek.",
+  "ask": "Inkább sétálnátok a deres fűben, vagy a forró homokos tengerparton?",
+  "ask7": "Szerintetek miért valószínűbb a dér tiszta, szélcsendes éjszakákon, mint felhős éjszakákon?",
+  "word": "dér",
+  "wordMeaning": "apró jégkristályok, amelyek hideg felületeken keletkeznek, amikor a levegő párája megfagy."
+ },
+ "forParent": "Frost forms when surfaces cool below freezing and water vapour deposits directly as ice, usually on clear, calm nights when heat escapes upward. In Australia it is common in alpine areas like Mount Buller and in inland towns in winter.",
+ "model": "claude-haiku-5-5"
+}

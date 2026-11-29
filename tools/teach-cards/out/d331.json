@@ -1,0 +1,25 @@
+{
+ "emoji": "✨",
+ "en": {
+  "question": "How does a glow stick make light without a battery or a plug?",
+  "explain": "Inside a glow stick there are two liquids and a tiny glass tube. When you bend the stick, the glass breaks and the liquids mix. The mix makes light all by itself, so the stick glows.",
+  "tryIt": "Ask an adult to help you bend one glow stick until it clicks. Turn off the lights and watch it glow. Wash your hands afterwards and don't put it in your mouth.",
+  "wow": "Glow stick light is called cold light, because it gives off almost no heat. A light bulb, in comparison, gets very hot.",
+  "ask": "What colour is your glow stick?",
+  "ask7": "Why do you think a glow stick stops glowing after a while?",
+  "word": "energy",
+  "wordMeaning": "the power that makes things move, glow or warm up."
+ },
+ "hu": {
+  "question": "Hogyan világít a fénypálca elem vagy konnektor nélkül?",
+  "explain": "A fénypálcában belül két folyadék van, meg egy apró üvegcső. Amikor meghajlítod a pálcát, az üvegcső eltörik, és a folyadékok összekeverednek. Ettől a keverékből magától fény lesz, ezért világít a pálca.",
+  "tryIt": "Kérjétek meg egy felnőttet, hogy segítsen meghajlítani egy fénypálcát, amíg kattan. Oltsátok le a villanyt, és figyeljétek a fényt. Utána mossatok kezet, és ne tegyétek a szátokba.",
+  "wow": "A fénypálca hideg fényt ad, vagyis szinte egyáltalán nem melegszik, pedig világít. Egy égő izzó ezzel szemben nagyon fel tud melegedni.",
+  "ask": "Milyen színű a fénypálcátok?",
+  "ask7": "Szerinted miért áll le egy idő után a fénypálca?",
+  "word": "energia",
+  "wordMeaning": "az az erő, amitől a dolgok mozognak, világítanak vagy melegednek."
+ },
+ "forParent": "Glow sticks produce light by chemiluminescence: bending breaks an inner vial, mixing hydrogen peroxide with a phenyl oxalate ester, and the energy released excites a fluorescent dye that emits visible light. The reaction is slow and gives off little heat, so the glow lasts hours and fades as the chemicals are used up.",
+ "model": "claude-haiku-5-5"
+}

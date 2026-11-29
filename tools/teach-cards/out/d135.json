@@ -1,0 +1,25 @@
+{
+ "emoji": "🛗",
+ "en": {
+  "question": "How does a lift know how to go up and down?",
+  "explain": "Most lifts hang from strong steel ropes. A motor on top of the lift shaft turns a big wheel, and the wheel moves the ropes, so the lift car goes up or down. A counterweight on the other side of the rope makes the motor's job easier, like a seesaw.",
+  "tryIt": "Get a jumper or a toy on a string. Hold one end and lift it slowly, then lower it slowly. Notice how your hand has to work harder to lift it than to let it down.",
+  "wow": "Modern lifts have brakes that clamp onto the rails if the car starts to fall, so they stop safely.",
+  "ask": "Would you like to ride up high in a lift or go down deep?",
+  "ask7": "Why do you think the lift needs a heavy counterweight on the other side of the rope?",
+  "word": "counterweight",
+  "wordMeaning": "a heavy weight that balances something on the other side, so it is easier to move."
+ },
+ "hu": {
+  "question": "Honnan tudja a lift, hogy felfelé vagy lefelé menjen?",
+  "explain": "A legtöbb lift erős acélkötelekről lóg. A liftakna tetején lévő motor egy nagy kereket forgat, a kerék pedig mozgatja a köteleket, így a liftkocsi felmegy vagy lemegy. A kötél másik végén lévő ellensúly segíti a motort, mint egy billenőn.",
+  "tryIt": "Vegyetek elő egy pulóvert vagy egy játékot egy zsinóron. Fogjátok meg a zsinór egyik végét, és lassan emeljétek fel, aztán lassan engedjétek le. Figyeljétek meg, hogy felemelni nehezebb, mint leengedni.",
+  "wow": "A modern liftekben fékek vannak, amelyek rászorulnak a sínekre, ha a kocsi zuhanni kezd, így biztonságosan megáll.",
+  "ask": "Szeretnél felmenni egy liftel magasra, vagy lemenni mélyre?",
+  "ask7": "Szerinted miért kell a kötél másik oldalán egy nehéz ellensúly?",
+  "word": "ellensúly",
+  "wordMeaning": "egy nehéz súly, ami a másik oldalon kiegyensúlyoz valamit, így könnyebb mozgatni."
+ },
+ "forParent": "Traction elevators use a motor-driven sheave to move steel ropes, with a counterweight roughly balancing the car's load. Safety brakes and governors stop the car if it overspeeds or falls, and modern lifts are tested regularly under Australian standards.",
+ "model": "claude-haiku-5-5"
+}

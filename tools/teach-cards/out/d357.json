@@ -1,0 +1,25 @@
+{
+ "emoji": "🦎",
+ "en": {
+  "question": "How do geckos walk up walls and across the ceiling without falling off?",
+  "explain": "A gecko's feet are covered in tiny, tiny hairs. Each hair splits into even tinier tips, and those tips squish very close to the surface. They grip the wall using a gentle sticky pull called van der Waals force, so the gecko can stick without any glue or suction cups.",
+  "tryIt": "Press your palm flat on a window or a shiny table, then lift it quickly. Feel the little pull? Now rub your hands together, then try again. Does your hand still stick the same way?",
+  "wow": "A gecko's toe hairs are so fine that a single gecko can hold its weight on a glass window, even upside down. Scientists copied the idea to make special sticky tape.",
+  "ask": "Would you like to have feet like a gecko? Where would you climb first?",
+  "ask7": "Why do you think a gecko's feet need to be dry and clean to stick well?",
+  "word": "gecko",
+  "wordMeaning": "a small lizard with sticky toe pads that can climb walls and ceilings."
+ },
+ "hu": {
+  "question": "Hogyan tud a gekkó falon mászni, és a mennyezeten is átmenni anélkül, hogy leesne?",
+  "explain": "A gekkó lábujjait apró, apró szőrszálak borítják. Minden szőrszál még kisebb végekre oszlik, és ezek nagyon szorosan hozzásimulnak a felülethez. Így egy finom, ragadós húzóerővel tapad, ragasztó vagy szívókorong nélkül.",
+  "tryIt": "Nyomjátok a tenyeretek laposan egy ablakra vagy egy fényes asztalra, aztán gyorsan emeljétek el. Érzitek a finom húzást? Most dörzsöljétek össze a kezeteket, és próbáljátok újra. Ugyanúgy tapad?",
+  "wow": "A gekkó lábujjainak szőrszálai olyan vékonyak, hogy egyetlen gekkó a saját súlyát is megtartja üvegen, akár fejjel lefelé is. A tudósok ezt az ötletet lemásolták, és különleges ragasztós szalagot csináltak belőle.",
+  "ask": "Szeretnétek gekkó lábakat? Hova másznátok fel először?",
+  "ask7": "Szerinted miért kell a gekkó lábainak szárazaknak és tisztáknak lenniük ahhoz, hogy jól tapadjanak?",
+  "word": "gekkó",
+  "wordMeaning": "kis gyík, amelynek ragadós lábujjpárnái vannak, ezért fel tud mászni falra és mennyezetre."
+ },
+ "forParent": "Gecko toe pads use van der Waals forces between millions of tiny setae and the surface, not suction or glue. Dirt and moisture reduce their grip, which is why geckos keep their feet clean and why the adhesion works on many surfaces, including indoor glass and ceilings.",
+ "model": "claude-haiku-5-5"
+}

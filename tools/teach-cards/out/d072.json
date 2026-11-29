@@ -1,0 +1,25 @@
+{
+ "emoji": "🚲",
+ "en": {
+  "question": "How does a bike move when you push the pedals?",
+  "explain": "Your legs push the pedals, and the pedals turn a big round wheel with teeth called the chainring. A chain runs from there to a smaller gear on the back wheel, so the back wheel spins and pushes the bike forward. The bike is like a little machine that turns your leg push into rolling.",
+  "tryIt": "Turn a bike upside down if you have one, or flip a book on its side. Spin the pedal slowly with your hand and watch the chain move the back wheel. If you have no bike, roll a pencil under your palm and see how it turns smoothly.",
+  "wow": "A bike is one of the most efficient machines ever made, so a person on a bike can travel much further than a person walking, using about the same energy.",
+  "ask": "Which part of the bike did you like watching the most?",
+  "ask7": "Why do you think the bike has a small gear on the back wheel and a big gear on the pedals?",
+  "word": "chain",
+  "wordMeaning": "a line of linked metal pieces that carries the turn from the pedals to the back wheel."
+ },
+ "hu": {
+  "question": "Hogyan megy a bicikli, amikor hajtjátok a pedált?",
+  "explain": "A lábatokkal nyomjátok a pedált, a pedál pedig egy nagy, fogas kereket forgat, amit lánckerék hívnak. A lánc erről egy kisebb fogaskerékre megy a hátsó keréken, így az megpördül, és előrevisz a bicikli. A bicikli olyan kis gép, ami a lábatok nyomását gurulássá alakítja.",
+  "tryIt": "Ha van otthon bicikli, fordítsátok fel, és lassan forgassátok meg a pedált. Nézzétek meg, hogyan mozgatja a lánc a hátsó kereket. Ha nincs bicikli, gurítsatok egy ceruzát a tenyeretek alatt, és figyeljétek, hogyan forog.",
+  "wow": "A bicikli az egyik leghatékonyabb gép, amit valaha készítettek, ezért aki biciklizik, sokkal messzebb mehet, mint aki gyalog megy, közel ugyanannyi erővel.",
+  "ask": "Melyik részét néztétek a legszívesebben?",
+  "ask7": "Szerintetek miért van a hátsó keréken kicsi fogaskerék, a pedálon pedig nagy?",
+  "word": "lánc",
+  "wordMeaning": "összekapcsolt fémszemekből álló hosszú sor, ami a pedálról viszi a forgást a hátsó kerékre."
+ },
+ "forParent": "A bicycle's chain transfers pedal torque to the rear sprocket, and gear ratios trade force for speed. Bicycles are highly efficient, often cited as over 90 percent of rider energy reaching the wheels, which is why cycling is so practical.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🦌",
+ "en": {
+  "question": "How do people stay warm and happy in very cold places, like Lapland?",
+  "explain": "Lapland is a snowy place in the far north of Europe, where winter days are very dark and very cold. People there wear many thin layers of warm clothes, like wool and fur, because air trapped between the layers keeps the warmth in. Many families also live in cosy wooden houses with thick walls and big stoves inside, and they move around on skis, snowshoes or sleds pulled by reindeer.",
+  "tryIt": "Put on a jumper, then add a scarf and a second jumper over it. Notice how the extra layers feel warm. Now take one off and see how quickly you cool down!",
+  "wow": "In Lapland, some people in winter have a sun that doesn't rise above the hills for weeks, and the sky can glow with the northern lights.",
+  "ask": "Would you like to wear lots of layers to play in the snow?",
+  "ask7": "Why do you think thick reindeer fur helps animals stay warm?",
+  "word": "layers",
+  "wordMeaning": "many thin pieces of clothing worn one on top of another to keep warm."
+ },
+ "hu": {
+  "question": "Hogyan maradnak melegek és boldogok az emberek nagyon hideg helyeken, például Lappföldön?",
+  "explain": "Lappföld egy havas vidék Európa messzi északi részén, ahol a téli napok nagyon sötétek és nagyon hidegek. Az emberek ott sok vékony réteg meleg ruhát viselnek, például gyapjút és szőrmét, mert a rétegek közé fogott levegő bent tartja a meleget. Sok család fa házban lakik, vastag falakkal és nagy kályhával, és síléccel, hólapáton vagy rénszarvas húzta szánon közlekednek.",
+  "tryIt": "Vegyetek fel egy pulóvert, aztán tegyetek rá egy sálat és még egy pulóvert. Figyeljétek meg, milyen meleg lesz! Most vegyetek le egyet, és nézzétek meg, milyen gyorsan lehűltök!",
+  "wow": "Lappföldön télen egyes helyeken hetekig nem kel fel a nap a dombok fölé, és az égen néha zöld fényű északi fény ragyog.",
+  "ask": "Szeretnétek sok rétegben játszani a hóban?",
+  "ask7": "Szerinteti miért segít a vastag rénszarvasszőr abban, hogy az állatok melegek maradjanak?",
+  "word": "rétegek",
+  "wordMeaning": "sok vékony ruhadarab, amelyet egymás fölé húzva tartjuk melegen magunkat."
+ },
+ "forParent": "Lapland spans northern Finland, Sweden and Norway; Sámi communities there have herded reindeer for centuries and still use layered wool and reindeer-skin clothing. Polar night and midnight sun occur north of the Arctic Circle, and the Hungarian word for layers (rétegek) is close to the English idea.",
+ "model": "claude-haiku-5-5"
+}

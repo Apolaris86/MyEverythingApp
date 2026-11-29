@@ -1,0 +1,25 @@
+{
+ "emoji": "🌟",
+ "en": {
+  "question": "What is one thing you really like about yourself?",
+  "explain": "Everybody has things that make them special, like being kind, being brave, or being good at drawing. Some things you can see, like your hair or your smile, and some you can't see, like how kind your heart is. It's good to notice the things you like, because they belong only to you.",
+  "tryIt": "Stand in front of a mirror together and each say one thing you like about how you look, and one thing you like about what you do. Give each other a big thumbs up!",
+  "wow": "Your brain is still growing and learning new things every day, and it keeps changing for many years. That means you can get better at things you find hard, like learning a new skill.",
+  "ask": "What is your favourite thing about your sister?",
+  "ask7": "Why do you think it helps to notice good things about yourself, even on a day when something went wrong?",
+  "word": "proud",
+  "wordMeaning": "feeling happy because you did something good or because of who you are."
+ },
+ "hu": {
+  "question": "Mi az, amit szeretsz magadban?",
+  "explain": "Mindenkinek vannak olyan dolgai, amik különlegessé teszik. Van, amit lehet látni, például a hajad vagy a mosolyod, és van, amit nem, például hogy milyen kedves a szíved. Jó észrevenni, amit szeretsz magadban, mert ez csak a tiéd.",
+  "tryIt": "Álljatok együtt a tükör elé, és mindenki mondjon egy dolgot, amit szeret a külsejében, és egy dolgot, amit szeret abban, amit csinál. Utána adjatok egymásnak nagy hüvelykujjat!",
+  "wow": "Az agyad még most is nő, és minden nap új dolgokat tanul. Ez azt jelenti, hogy évekig képes vagy fejlődni, és egyre jobban megtanulhatsz dolgokat, amik most nehezek.",
+  "ask": "Mi a kedvenc dolgod a húgodban?",
+  "ask7": "Szerinted miért segít, ha észreveszed a jó dolgokat magadban akkor is, amikor valami rosszul sült el?",
+  "word": "büszke",
+  "wordMeaning": "az a jó érzés, amikor valami jót tettél, vagy amikor szeretsz önmagad lenni."
+ },
+ "forParent": "Noticing personal strengths supports self-esteem in young children, and specific praise about effort and character works better than generic praise. Research on brain plasticity shows the brain keeps forming new connections well into adulthood, so the wow fact is grounded, though the 'growing' is gradual rather than literal physical growth of the whole brain.",
+ "model": "claude-haiku-5-5"
+}

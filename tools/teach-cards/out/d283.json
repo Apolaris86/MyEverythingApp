@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Why do we have day and night?",
+  "explain": "The Earth is round, like a ball, and it spins around like a top. When your part of the Earth faces the Sun, it is day. When it turns away from the Sun, it is night.",
+  "tryIt": "Grab a ball or an orange and a torch or lamp. Ask someone to shine the light on one side while you slowly turn the ball. Watch which side is bright (day) and which side is dark (night).",
+  "wow": "The Earth spins all the way around once every 24 hours. That means you are spinning very fast right now, even though you can't feel it!",
+  "ask": "Which part of the ball was in the dark when you turned it?",
+  "ask7": "Why do you think the Moon looks bright at night, even though it isn't a light like the Sun?",
+  "word": "rotate",
+  "wordMeaning": "to turn around and around, like a spinning top."
+ },
+ "hu": {
+  "question": "Miért van nappal és éjszaka?",
+  "explain": "A Föld gömb alakú, mint egy labda, és úgy forog, mint a pörgettyű. Amikor a Föld rrésze a Nap felé fordul, nappal van. Amikor elfordul a Naptól, éjszaka van.",
+  "tryIt": "Vegyetek egy labdát vagy egy narancsot, és egy zseblámpát vagy lámpát. Kérjétek meg valakit, hogy világítson rá, miközben lassan forgatjátok a labdát. Figyeljétek meg, melyik oldal világos (nappal) és melyik sötét (éjszaka).",
+  "wow": "A Föld 24 óra alatt fordul meg egyszer teljesen. Ezért most is nagyon gyorsan pörögtök, pedig ezt nem érzitek!",
+  "ask": "Melyik rész volt sötétben, amikor forgattad a labdát?",
+  "ask7": "Szerinted miért látszik éjjel világosnak a Hold, pedig nem olyan fényes, mint a Nap?",
+  "word": "forog",
+  "wordMeaning": "körbe-körbe mozog, mint a pörgettyű."
+ },
+ "forParent": "The Earth rotates once roughly every 24 hours (about 23 h 56 min sidereal), so the day-night cycle is driven by rotation, not the Earth's orbit around the Sun. The Moon shines by reflected sunlight, which is why it can look bright at night.",
+ "model": "claude-haiku-5-5"
+}

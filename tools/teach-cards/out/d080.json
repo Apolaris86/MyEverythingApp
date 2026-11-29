@@ -1,0 +1,25 @@
+{
+ "emoji": "💨",
+ "en": {
+  "question": "Why do you think the wind blows?",
+  "explain": "The sun heats the air unevenly, so some air gets warm and some stays cool. Warm air rises and cool air rushes in to take its place. That moving air is the wind.",
+  "tryIt": "Hold your hand near an open door or window, or in front of a fan on low, and feel the air moving. Then hold a tissue up and watch it flutter. Who can find the windiest spot in the house?",
+  "wow": "Wind can travel around the whole Earth, and in some places in Australia the wind can blow over 100 kilometres an hour during big storms.",
+  "ask": "Where did you feel the wind today?",
+  "ask7": "Why do you think it is often windy near the beach on a hot summer afternoon?",
+  "word": "breeze",
+  "wordMeaning": "a gentle wind that you can feel on your skin."
+ },
+ "hu": {
+  "question": "Szerintetek miért fúj a szél?",
+  "explain": "A nap nem egyenletesen melegíti a levegőt, ezért egyes részei melegebbek, mások hidegebbek. A meleg levegő felemelkedik, a hideg levegő pedig odaáramlik a helyére. Ez a mozgó levegő a szél.",
+  "tryIt": "Tartsátok a kezeteket egy nyitott ajtó vagy ablak elé, vagy egy kis fordulatszámon futó ventilátor elé, és érezzétek, ahogy mozog a levegő. Aztán tartsatok egy papírzsebkendőt a magasba, és nézzétek, hogyan lebeg. Melyik a legszelesebb hely a házban?",
+  "wow": "A szél az egész Földet körbeutazhatja, és Ausztráliában nagy viharok idején a szél óránként akár 100 kilométeres sebességgel is fúhat.",
+  "ask": "Hol éreztétek ma a szelet?",
+  "ask7": "Szerintetek miért szokott szeles lenni a tengerparton egy meleg nyári délutánon?",
+  "word": "szellő",
+  "wordMeaning": "gyengéd szél, amit a bőrödön lehet érezni."
+ },
+ "forParent": "Wind is caused by differences in air pressure, which come from uneven heating of the Earth's surface by the sun; air moves from high to low pressure. Summer sea breezes form because land heats faster than water, pulling cooler sea air inland in the afternoon.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🔥",
+ "en": {
+  "question": "How does a heater make a cold room feel warm?",
+  "explain": "A heater makes hot air, and hot air is light, so it floats up to the ceiling. As it rises, it pushes the cooler air down, so the warm air spreads around the room. That's why we feel warm when we stand near it.",
+  "tryIt": "Hold your hand flat above a warm (not hot) cup of water or your bed sheet after it's been in the sun, then slowly move it around. Can you feel the warm air rising up? Notice which part of your hand feels warmest.",
+  "wow": "Warm air is lighter than cold air, so it rises. That's also why hot air balloons float up into the sky!",
+  "ask": "Did you feel the warm air on your hand? Where was it the warmest?",
+  "ask7": "Why do you think a heater is usually put low on the wall instead of high up?",
+  "word": "convection",
+  "wordMeaning": "the way warm air rises and cool air sinks, moving heat around a room."
+ },
+ "hu": {
+  "question": "Hogyan melegíti meg a fűtőtest a hideg szobát?",
+  "explain": "A fűtőtest meleg levegőt csinál, a meleg levegő pedig könnyebb, ezért felszáll a plafonig. Ahogy felemelkedik, lenyomja lefelé a hidegebb levegőt, így a meleg levegő szétterjed a szobában. Ezért érezzük melegnek, ha a fűtőtest közelében állunk.",
+  "tryIt": "Tartsátok a kezeteket laposan egy meleg (nem forró) bögre víz fölé vagy a napon felmelegedett takaró fölé, és lassan mozgassátok. Érzitek, ahogy felfelé száll a meleg levegő? Figyeljétek meg, melyik része a kéznek a melegebb!",
+  "wow": "A meleg levegő könnyebb a hidegnél, ezért felszáll. Ezért repülnek a meleglégballonok is az égbe!",
+  "ask": "Éreztétek a meleg levegőt a kezeteken? Hol volt a legmelegebb?",
+  "ask7": "Szerinted miért szokás a fűtőtestet alacsonyan, a fal alsó részén elhelyezni, és nem magasan?",
+  "word": "hőáramlás",
+  "wordMeaning": "az a mozgás, ahogy a meleg levegő felszáll, a hideg pedig lefelé süllyed, és így szétviszi a meleget a szobában."
+ },
+ "forParent": "Heaters warm rooms mainly by convection: warmed air becomes less dense and rises, while cooler denser air sinks to be heated, creating circulation. Radiant heaters also warm objects and people directly, so both processes contribute in winter homes in Australia.",
+ "model": "claude-haiku-5-5"
+}

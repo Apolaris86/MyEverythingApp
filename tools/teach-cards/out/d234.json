@@ -1,0 +1,25 @@
+{
+ "emoji": "🌕",
+ "en": {
+  "question": "How do you think people got all the way to the Moon?",
+  "explain": "A rocket is a very strong, very tall machine that pushes itself up into the sky with fire coming out of its bottom. Astronauts sat in a tiny capsule on top of the rocket, and it flew through space to the Moon. Then a small lander carried two astronauts down to the Moon's dusty ground.",
+  "tryIt": "Make a tiny rocket out of a paper towel tube and a folded paper cone. Stand it on the floor, then give it a gentle push and see how far it rolls. Then ask: what would have to push a real rocket up?",
+  "wow": "The Apollo 11 astronauts landed in 1969, and their lander had less computer power than a basic calculator today. Their trip was brave and clever!",
+  "ask": "Would you like to ride in a rocket one day?",
+  "ask7": "Why do you think astronauts had to wear big, puffy suits on the Moon?",
+  "word": "astronaut",
+  "wordMeaning": "a person who travels into space in a spacecraft."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan jutottak el az emberek a Holdig?",
+  "explain": "A rakéta egy nagyon erős, nagyon magas gép, ami tűzzel és nagy erővel felfelé tolja magát az égbe. Az űrhajósok egy kis kapszulában ültek a rakéta tetején, és az űrön át a Holdig repültek. Aztán egy kis leszálló egység két űrhajóst vitt le a Hold poros talajára.",
+  "tryIt": "Készítsetek egy kis rakétát egy papírtörlő-gurigából és egy összehajtott papírkúpból. Tegyétek a padlóra, aztán finoman lökjétek meg, és nézzétek meg, meddig gurul. Utána kérdezzétek meg: mi kellene ahhoz, hogy egy igazi rakétát felfelé toljon?",
+  "wow": "Az Apollo 11 űrhajósai 1969-ben szálltak le, és a leszállójuk számítógépének kevesebb ereje volt, mint egy mai egyszerű számológépnek. Az útjuk bátor és okos volt!",
+  "ask": "Szeretnétek egyszer rakétával utazni?",
+  "ask7": "Szerintetek miért kellett az űrhajósoknak nagy, puffadt ruhát viselniük a Holdon?",
+  "word": "űrhajós",
+  "wordMeaning": "olyan ember, aki űrhajóval utazik a világűrbe."
+ },
+ "forParent": "Apollo 11 landed on 20 July 1969 with Armstrong and Aldrin on the surface while Collins orbited; the lunar module's guidance computer had roughly 4 KB of memory, far less than a modern calculator. Spacesuits were needed because the Moon has no air, extreme temperature swings, and harmful radiation.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "😴",
+ "en": {
+  "question": "Why do you think our bodies need to sleep?",
+  "explain": "When we sleep, our brain tidies up what we learned during the day and our body fixes tiny bumps and scratches. Sleep also helps us grow and keeps our mood happy. That's why growing kids need lots of sleep!",
+  "tryIt": "Lie on the floor, close your eyes, and count slowly to 20. Then tell me: did your body feel calm or wiggly?",
+  "wow": "While you sleep, your brain is busy sorting memories, almost like tidying your bedroom after a big day of play.",
+  "ask": "What's your favourite thing to do just before bedtime?",
+  "ask7": "Why do you think you feel grumpy when you haven't had enough sleep?",
+  "word": "rest",
+  "wordMeaning": "taking a break so your body and brain can get stronger and feel better."
+ },
+ "hu": {
+  "question": "Szerinted miért kell az testünknek aludnia?",
+  "explain": "Alvás közben az agyunk rendet rak abban, amit a nap során megtanultunk, a testünk pedig megjavítja a kis horzsolásokat és sebeket. Az alvás segít nekünk nőni is, és jó kedvben tart. Ezért a növekvő gyerekeknek sok alvásra van szükségük!",
+  "tryIt": "Feküdjetek le a padlóra, csukjátok be a szemeteket, és lassan számoljatok 20-ig. Utána mondjátok el: nyugodtnak éreztétek magatokat, vagy inkább izgegtek-mozgtatok?",
+  "wow": "Alvás közben az agyunk az emlékeket rendezgeti, mintha a nap után kitakarítanánk a szobánkat.",
+  "ask": "Mi a kedvenc dolgod lefekvés előtt?",
+  "ask7": "Szerinted miért vagy morcos, ha nem aludtál eleget?",
+  "word": "pihenés",
+  "wordMeaning": "amikor szünetet tartunk, hogy a testünk és az agyunk erősebb és jobban érezze magát."
+ },
+ "forParent": "Children aged 6 to 12 generally need about 9 to 12 hours of sleep per night, and sleep supports memory consolidation, growth hormone release and emotional regulation. Australian guidance from the Sleep Health Foundation supports these age ranges.",
+ "model": "claude-haiku-5-5"
+}

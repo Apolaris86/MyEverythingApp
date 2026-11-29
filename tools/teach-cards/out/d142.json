@@ -1,0 +1,25 @@
+{
+ "emoji": "♻️",
+ "en": {
+  "question": "What do you think happens to a bottle after we put it in the recycling bin?",
+  "explain": "The recycling truck takes the bin to a big factory called a sorting centre. Machines and workers sort the paper, glass, metal and plastic into piles. Each pile is cleaned and melted or pressed into new material, which is used to make new things.",
+  "tryIt": "Find three things in the house that could be recycled, like a cardboard box, a tin can and a plastic bottle. Put them in a line and guess which one could turn into a new thing first.",
+  "wow": "Aluminium drink cans can be recycled again and again, and a can you recycle can be back on a shop shelf in about 60 days.",
+  "ask": "Which thing would you like to see get turned into something new?",
+  "ask7": "Why do you think it is better to recycle a can than to throw it away and make a brand new one?",
+  "word": "recycle",
+  "wordMeaning": "to use old things again to make something new."
+ },
+ "hu": {
+  "question": "Mit gondolsz, mi történik egy üveggel, miután a szelektív kukába dobtátok?",
+  "explain": "A szemetesautó a kukát egy nagy üzembe viszi, amit válogatóközpontnak hívnak. Gépek és emberek szétválogatják a papírt, az üveget, a fémet és a műanyagot külön halmokba. Minden halmot megtisztítanak, aztán megolvasztják vagy összepréselik, és ebből új dolgokat készítenek.",
+  "tryIt": "Keressetek otthon három dolgot, amit újra lehet hasznosítani, például egy kartondobozt, egy fémdobozt és egy műanyag palackot. Tegyétek őket sorba, és tippeljetek, melyikből lesz hamarabb valami új.",
+  "wow": "Az alumínium italos dobozokat újra és újra fel lehet dolgozni, és egy újrahasznosított doboz körülbelül 60 nap alatt már újra a bolti polcon lehet.",
+  "ask": "Melyik dologból szeretnéd, ha valami újat csinálnának?",
+  "ask7": "Szerinted miért jobb egy dobozt újrahasznosítani, mint eldobni és új fémet bányászni?",
+  "word": "újrahasznosítani",
+  "wordMeaning": "régi dolgokat újra felhasználni, hogy új dolog legyen belőlük."
+ },
+ "forParent": "Australian councils sort recycling at materials recovery facilities, and aluminium cans are among the most valuable items because recycling them saves most of the energy needed to make new aluminium. Many Australian councils have different bin rules, so check your local guide for what goes in the yellow or recycling bin.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🖌️",
+ "en": {
+  "question": "How do you think people write Chinese characters, with no ABC letters at all?",
+  "explain": "Chinese writing uses characters, and each character is a little picture-idea for a word or a piece of a word. People write them with a brush or a pen, making strokes in a set order, from top to bottom and left to right. Many characters are made of smaller parts, like building blocks.",
+  "tryIt": "Using a pencil, draw a simple picture of the sun, then draw a tree, then draw a person standing. Now guess which pictures could turn into the Chinese words for sun, tree and person. Look at Mum's writing if she has some!",
+  "wow": "Chinese characters are one of the oldest writing systems still used today, going back more than 3,000 years to bones and shells used for asking questions.",
+  "ask": "Which picture was the easiest to draw?",
+  "ask7": "Why do you think a picture might be a good way to show a word?",
+  "word": "character",
+  "wordMeaning": "a written symbol that stands for a word or part of a word."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan írnak az emberek kínai jeleket, ha nincsenek ABC betűik?",
+  "explain": "A kínai írásban jelek vannak, úgynevezett karakterek, és mindegyik egy szót vagy egy szórész jelentését mutatja. Ecsettel vagy tollal írják őket, vonásonként, egy meghatározott sorrendben, fentről lefelé és balról jobbra. Sok jel kisebb részekből áll, mint a építőkockák.",
+  "tryIt": "Ceruzával rajzolj egy egyszerű napot, aztán egy fát, aztán egy embert, aki áll. Most tippeljetek, melyik rajzból lehetett a kínai szó a nap, a fa és az ember. Ha Anyu tud írni, nézzétek meg az ő írását is!",
+  "wow": "A kínai karakterek a világ egyik legrégebbi, ma is használt írása, több mint 3000 évesek, és az első példáik állati csontokra és kagylókra vésett kérdések voltak.",
+  "ask": "Melyik rajz volt a legkönnyebb?",
+  "ask7": "Szerintetek miért jó egy szót képpel megmutatni?",
+  "word": "karakter",
+  "wordMeaning": "egy írott jel, ami egy szót vagy szórészt jelent."
+ },
+ "forParent": "Chinese characters are logographic, with many built from meaning and sound components; the oldest known examples are Shang dynasty oracle bone inscriptions from around 1250 BCE, so the script has a continuous history of over 3,000 years.",
+ "zh": {
+  "chars": "汉字",
+  "pinyin": "Hànzì",
+  "meaning": "Chinese characters"
+ },
+ "model": "claude-haiku-5-5"
+}

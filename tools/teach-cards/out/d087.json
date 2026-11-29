@@ -1,0 +1,25 @@
+{
+ "emoji": "☁️",
+ "en": {
+  "question": "What do you think a cloud is made of?",
+  "explain": "A cloud is made of tiny, tiny drops of water floating in the air. Some clouds are so small and light that they can float high up in the sky. When lots of drops join together, they get heavy and fall as rain.",
+  "tryIt": "Breathe onto a cold window or a mirror and watch the little fog appear. That fog is tiny water drops, just like a cloud! Draw a cloud on a piece of paper and colour it white.",
+  "wow": "A fluffy cloud can weigh as much as dozens of elephants, even though it looks so light. That's because it holds a huge number of tiny water drops spread out over a big space.",
+  "ask": "Would you like to float on a cloud? Why or why not?",
+  "ask7": "Why do you think clouds look white, even though the water inside them is clear?",
+  "word": "droplet",
+  "wordMeaning": "a very, very tiny drop of water."
+ },
+ "hu": {
+  "question": "Szerintetek mi van a felhőben?",
+  "explain": "A felhő nagyon apró vízcseppekből áll, amelyek a levegőben lebegnek. Vannak olyan felhők, amelyek olyan könnyűek és pici cseppekből állnak, hogy magasan a égen tudnak lebegni. Ha sok csepp összeáll, nehezebbek lesznek, és eső formájában leesnek.",
+  "tryIt": "Leheljetek egy hideg ablakra vagy tükörre, és nézzétek, hogyan jelenik meg a kis pára. Ez apró vízcseppekből áll, pont mint a felhő! Rajzoljatok egy felhőt egy papírra, és színezzétek fehérre.",
+  "wow": "Egy szép, bolyhos felhő akkora súlyú lehet, mint tucatnyi elefánt, pedig könnyűnek látszik. Ez azért van, mert rengeteg apró vízcseppet tartalmaz, amelyek nagy térben szétoszlanak.",
+  "ask": "Szeretnétek egy felhőn lebegni? Miért igen vagy miért nem?",
+  "ask7": "Szerinted miért fehérek a felhők, ha a bennük lévő víz átlátszó?",
+  "word": "vízcsepp",
+  "wordMeaning": "nagyon-nagyon apró kis víz darabka."
+ },
+ "forParent": "A cloud is made of tiny liquid water droplets (or ice crystals at high altitude) that are light enough to stay suspended in air. A typical cumulus cloud can contain roughly a few hundred thousand kilograms of water, and white appearance comes from light scattering off many droplets.",
+ "model": "claude-haiku-5-5"
+}

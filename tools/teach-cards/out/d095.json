@@ -1,0 +1,25 @@
+{
+ "emoji": "🇰🇪",
+ "en": {
+  "question": "What games do children in Kenya like to play?",
+  "explain": "Kids in Kenya play lots of games outside with friends. Many use things they find nearby, like stones, sticks or a ball made from rolled-up plastic bags and string. One popular game is called Bao, which is a counting game played with seeds or stones in holes dug in the ground or on a wooden board.",
+  "tryIt": "Grab 12 small things from home, like buttons or dried beans. Make two rows of 6 on the table. Take turns moving one button at a time, one hole to the right, and see how the pattern changes. Can you make a pile of 3 in a row?",
+  "wow": "Bao is one of the oldest board games in the world. People have been playing versions of it in East Africa for hundreds of years.",
+  "ask": "Which game would you like to play with your friends in Kenya?",
+  "ask7": "Why do you think a game like Bao can be played with seeds or stones instead of a special board?",
+  "word": "tradition",
+  "wordMeaning": "something people have done and passed on to each other for a very long time."
+ },
+ "hu": {
+  "question": "Milyen játékokat játszanak a gyerekek Kenyában?",
+  "explain": "A kenyai gyerekek sokat játszanak a szabadban, a barátaikkal. Sokszor olyan dolgokat használnak, amiket a környéken találnak, például köveket, botokat, vagy egy labdát, amit összetekert műanyag zacskóból és zsinórból készítenek. Az egyik népszerű játék a Bao, egy számolós játék, amit magokkal vagy kövekkel játszanak, lyukakba rakva, fán vagy a földben kialakított mélyedésekben.",
+  "tryIt": "Keressetek 12 kis dolgot otthon, például gombokat vagy szárított babot. Rakjatok két sorba 6-6-ot az asztalra. Felváltva vigyetek át egy-egy gombot a következő lyukba jobbra, és figyeljétek, hogyan változik a minta. Tudtok 3 darabot egymás mellé gyűjteni?",
+  "wow": "A Bao az egyik legrégebbi társasjáték a világon. Keletén Afrikában már évszázadok óta játsszák a különböző változatait.",
+  "ask": "Melyik játékot szeretnéd Kenyában a barátaiddal játszani?",
+  "ask7": "Szerinted miért lehet a Baót magokkal vagy kövekkel is játszani, speciális tábla nélkül?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit az emberek nagyon régóta csinálnak, és egymásnak tovább adnak."
+ },
+ "forParent": "Bao (also called mancala-style games) is a counting game played across East Africa, often with seeds or stones in holes dug in soil, and it is recognised as one of the oldest known board games. Kenyan children also play running, skipping and ball games with homemade toys, which is a good contrast with the girls' own games in Australia.",
+ "model": "claude-haiku-5-5"
+}

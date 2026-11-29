@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Who were the first explorers to sail all the way around the world?",
+  "explain": "Long ago, sailors didn't know how big the world was. In 1519, a sailor named Ferdinand Magellan set off from Spain with five ships. Magellan died on the way, but one ship, the Victoria, kept going and sailed home in 1522, the first trip all the way around the world.",
+  "tryIt": "Grab an orange or a ball and draw a dot on it with a pen. Slowly roll it all the way around the table until the dot comes back to the start. You just sailed around the world!",
+  "wow": "The sailors kept sailing west for so long that they lost a day in their count. They wrote down Wednesday when it was really Thursday!",
+  "ask": "What would you pack if you were going on a trip that long?",
+  "ask7": "Why do you think the sailors had to keep careful count of the days?",
+  "word": "explorer",
+  "wordMeaning": "someone who travels to new places to find out what is there."
+ },
+ "hu": {
+  "question": "Kik voltak az első felfedezők, akik körbehajóztak a Földön?",
+  "explain": "Régen a hajósok nem tudták, mekkora a világ. 1519-ben egy Ferdinand Magellán nevű hajós öt hajóval indult el Spanyolországból. Magellán útközben meghalt, de az egyik hajó, a Victoria tovább ment, és 1522-ben hazaért. Ez volt az első út, ami körbeért a Földön.",
+  "tryIt": "Vegyetek egy narancsot vagy egy labdát, és jelöljetek rajta egy pontot tollal. Lassan gurítsátok körbe az asztalon, míg a pont vissza nem ér a kiindulópontra. Most ti is körbehajóztátok a Földet!",
+  "wow": "A hajósok annyit mentek nyugat felé, hogy egy napot elvesztettek a számolásban. Szerdának írták, pedig valójában csütörtök volt!",
+  "ask": "Mit pakolnátok be, ha ilyen hosszú útra mennétek?",
+  "ask7": "Szerinted miért kellett a hajósoknak gondosan számolniuk a napokat?",
+  "word": "felfedező",
+  "wordMeaning": "olyan ember, aki új helyekre utazik, hogy kiderítse, mi van ott."
+ },
+ "forParent": "Magellan's expedition sailed from Spain in 1519; Magellan was killed in the Philippines in 1521, and Juan Sebastián Elcano brought the Victoria home in 1522 with about 18 of the roughly 270 men who had set out. The crew's day-count discrepancy arose from sailing westward across the date line, which they only understood later.",
+ "model": "claude-haiku-5-5"
+}

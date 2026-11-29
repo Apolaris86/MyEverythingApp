@@ -1,0 +1,25 @@
+{
+ "emoji": "🌧️",
+ "en": {
+  "question": "How could we measure how much rain falls in our garden?",
+  "explain": "A rain gauge is a tube that catches rain so we can see how much fell. We put it outside on a flat spot, away from trees. Each line on the side shows how many millimetres of rain landed in it.",
+  "tryIt": "Cut the top off a clean plastic bottle with grown-up help and kids' scissors, then turn the top upside down into the bottle like a funnel. Tape a paper ruler up the side, starting from the bottom, and put it outside. Check it after the next rain.",
+  "wow": "In Australia, the wettest place on average is Mount Bellenden Ker in Queensland, where it can rain more than 10 metres in a year!",
+  "ask": "Where would you put our rain gauge so it catches the most rain?",
+  "ask7": "Why do you think we need to keep the rain gauge away from trees and walls?",
+  "word": "gauge",
+  "wordMeaning": "a tool that measures how much of something there is."
+ },
+ "hu": {
+  "question": "Hogyan mérhetnénk meg, mennyi eső esik a kertünkben?",
+  "explain": "Az esőmérő egy cső, ami felfogja az esőt, hogy lássuk, mennyi esett. Egy lapos, nyílt helyre tesszük, távol a fáktól. A oldalán lévő vonalak megmutatják, hány milliméter eső gyűlt össze benne.",
+  "tryIt": "Felnőtt segítségével vágjatok le egy tiszta műanyag palack tetejét gyerekollóval, és a tetejét fordítsátok fel a palackba, mint egy tölcsért. Ragasszatok rá egy papírvonalzót alulról indulva, és tegyétek ki kintre. A következő eső után nézzétek meg.",
+  "wow": "Ausztráliában a legcsapadékosabb hely átlagosan a Mount Bellenden Ker Queenslandben, ahol egy évben több mint 10 métert is eshet az eső!",
+  "ask": "Hová tennétek az esőmérőt, hogy a legtöbb eső essen bele?",
+  "ask7": "Szerinted miért kell az esőmérőt fáktól és faloktól távol tartani?",
+  "word": "mérőeszköz",
+  "wordMeaning": "olyan szerszám, amivel megmérjük, mennyi valamiből van."
+ },
+ "forParent": "Mount Bellenden Ker in Queensland holds Australia's record for the highest average annual rainfall, around 9,000 mm or more per year. Trees and walls can splash or shelter rain, so gauges should sit in open space.",
+ "model": "claude-haiku-5-5"
+}

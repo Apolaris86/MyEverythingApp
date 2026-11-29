@@ -1,0 +1,25 @@
+{
+ "emoji": "🪺",
+ "en": {
+  "question": "How do birds build a nest, and what could you make one from?",
+  "explain": "Birds use twigs, grass, leaves and soft bits like feathers or mud. They weave and pile them up to make a cosy bowl. The nest keeps the eggs and baby birds safe and warm.",
+  "tryIt": "Gather a few short sticks, long grass or leaves from the garden (ask a grown-up first). Make a small pile, then weave a few grass strands through the sticks to make a little bowl. Use kids' scissors only if you need to trim anything.",
+  "wow": "Some Australian bowerbirds don't build a nest for their own babies. Male bowerbirds build decorated bowers on the ground to attract females, and they collect blue things like bottle tops and bits of plastic to decorate them.",
+  "ask": "What did you use to make your nest, and what was the hardest part?",
+  "ask7": "Why do you think a bird's nest needs to be a bowl shape instead of flat?",
+  "word": "nest",
+  "wordMeaning": "a cosy home that a bird builds to lay its eggs and keep its babies safe."
+ },
+ "hu": {
+  "question": "Hogyan építenek a madarak fészket, és miből lehetne ti is egyet csinálni?",
+  "explain": "A madarak gallyakat, füvet, leveleket és puha dolgokat, például tollat vagy sarat használnak. Ezeket összefonják és egymásra rakják, így lesz egy puha, meleg kis tál. A fészek megvédi és melegen tartja a tojásokat és a kismadarakat.",
+  "tryIt": "Gyűjtsetek a kertből pár rövid ágat, hosszú füvet vagy leveleket (előbb kérdezzétek meg a felnőttet). Rakjatok egy kis halmot, aztán fonjatok bele pár fűszálat, hogy kis tálka legyen belőle.",
+  "wow": "Egyes ausztrál lombászmadarak nem a saját kicsinyeiknek építenek fészket. A hímek a földön díszített lombot építenek, hogy becsalogassák a tojókat, és kék dolgokat, például kupakokat és műanyag darabkákat gyűjtenek a díszítéshez.",
+  "ask": "Miből készült a fészeked, és mi volt a legnehezebb benne?",
+  "ask7": "Szerinted miért kell a madárfészeknek tál alakja legyen, és miért nem lehet lapos?",
+  "word": "fészek",
+  "wordMeaning": "egy meleg otthon, amit a madár épít, hogy tojásokat rakjon bele és megvédje a kicsinyeit."
+ },
+ "forParent": "Bowerbirds (such as the satin bowerbird) build display bowers rather than nests and decorate them with blue objects; most Australian birds build cup-shaped nests from twigs, grass and bark in spring, which suits this Make & do activity.",
+ "model": "claude-haiku-5-5"
+}

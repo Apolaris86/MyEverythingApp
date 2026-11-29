@@ -1,0 +1,25 @@
+{
+ "emoji": "🥤",
+ "en": {
+  "question": "How does a straw help you drink your juice?",
+  "explain": "When you suck on a straw, you take air out of it. That makes less push inside the straw, so the air pressing on the top of the juice pushes the juice up the straw into your mouth. Air is always pushing on everything, even on your drink.",
+  "tryIt": "Put a straw in a glass of water. Put your finger over the top of the straw, then lift it out. Look! The water stays inside. Now try it with your finger off the top and see it run out.",
+  "wow": "The air around us pushes on everything with about the weight of a bag of sugar on every square centimetre. We just don't feel it because it pushes from all sides.",
+  "ask": "Did the water stay in the straw when you covered the top?",
+  "ask7": "Why do you think the water came out when you took your finger away?",
+  "word": "pressure",
+  "wordMeaning": "how hard something is pushing on things around it."
+ },
+ "hu": {
+  "question": "Hogyan segít a szívószál abban, hogy meginni a gyümölcslevet?",
+  "explain": "Amikor szívod a szívószálat, kiszívod belőle a levegőt. Így benn kevesebb a nyomás, a levegő pedig, ami a leve tetejét nyomja, felnyomja a levet a szívószálon át a szádba. A levegő mindig nyomja a dolgokat, a italodat is.",
+  "tryIt": "Tegyetek egy szívószálat egy pohár vízbe. Tegyétek az ujjatokat a szívószál tetejére, aztán emeljétek ki. Nézzétek! A víz bent marad. Most próbáljátok ujj nélkül, és figyeljétek, hogy kifolyik.",
+  "wow": "A körülöttünk lévő levegő minden négyzetcentiméterre körülbelül akkora erővel nyom, mint egy zacskó cukor súlya. Csak nem érezzük, mert mindenhonnan nyom.",
+  "ask": "Benn maradt a víz, amikor letakartad a tetejét?",
+  "ask7": "Szerintetek miért folyt ki a víz, amikor elvettétek az ujjatokat?",
+  "word": "nyomás",
+  "wordMeaning": "az az erő, amivel valami nyomja a körülötte lévő dolgokat."
+ },
+ "forParent": "Drinking through a straw works by lowering the pressure inside the straw, so atmospheric pressure pushes liquid up. The 'suction' is really the air pushing from outside, and the trick with a covered straw shows the liquid is held in by air pressure at the top.",
+ "model": "claude-haiku-5-5"
+}

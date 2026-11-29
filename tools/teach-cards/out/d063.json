@@ -1,0 +1,25 @@
+{
+ "emoji": "🐱",
+ "en": {
+  "question": "Why do you think cats make that loud rumbling sound called purring?",
+  "explain": "Cats purr when they feel calm, happy, and cosy, like when they are being stroked or sitting on a warm lap. Inside their throat, tiny muscles move very fast and make a buzzing sound. Some cats also purr when they feel poorly or scared, to help calm themselves down.",
+  "tryIt": "Gently place one hand on your chest and one on your tummy, then hum a low, steady buzz with your lips closed. Feel the buzz vibrate in your hands. Can you keep it going for five seconds?",
+  "wow": "A cat can purr while it breathes in and while it breathes out, so it purrs all the time it is resting. Some cats in Australia purr so softly you need to put your ear right next to them to hear it.",
+  "ask": "Does your cat or a cat you know purr? What does it do when it purrs?",
+  "ask7": "Why do you think a purring cat might be a good sign for a vet to hear?",
+  "word": "vibrate",
+  "wordMeaning": "to shake back and forth very quickly, like a buzzing phone."
+ },
+ "hu": {
+  "question": "Szerintetek miért dorombolnak a macskák, amikor ilyen halk, búgó hangot adnak?",
+  "explain": "A macska akkor dorombol, amikor nyugodt, boldog és jól érzi magát, például amikor simogatják, vagy meleg ölben ül. A torkában apró izmok nagyon gyorsan mozognak, és ettől búgó hang lesz. Néha akkor is dorombol, ha rosszul érzi magát vagy meg van ijedve, így próbálja megnyugtatni magát.",
+  "tryIt": "Tegyétek az egyik kezeteket a mellkasotokra, a másikat a hasatokra, aztán zárt szájjal dúdoljatok egy mély, egyenletes búgást. Érzitek, ahogy rezeg a kezetek alatt? Ki tudjátok tartani öt másodpercig?",
+  "wow": "A macska úgy is tud dorombolni, hogy közben lélegzik: be- és kilégzéskor is. Ezért pihenés közben végig dorombolhat. Ausztráliában vannak macskák, akik olyan halkan dorombolnak, hogy a fülünket oda kell tenni hozzájuk, hogy halljuk.",
+  "ask": "Van otthon macskátok vagy ismerős macska? Mit csinál, amikor dorombol?",
+  "ask7": "Szerintetek miért lehet jó jel az állatorvosnak, ha a macska dorombol?",
+  "word": "rezeg",
+  "wordMeaning": "gyorsan, apró mozdulatokkal ide-oda mozog, mint a csengő telefon."
+ },
+ "forParent": "Purring is produced by rapid laryngeal muscle contractions and is linked to contentment, but also to stress or pain, so a sudden change in purring or a cat that purrs while hiding and not eating is worth a vet visit. Cats can purr during both inhalation and exhalation because of a unique laryngeal mechanism.",
+ "model": "claude-haiku-5-5"
+}

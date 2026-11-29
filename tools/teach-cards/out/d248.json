@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Why do you think the Earth is round and not flat like a pancake?",
+  "explain": "Earth is made of rock and metal, and it has a huge amount of stuff pulling everything toward its middle. This pull, called gravity, squeezes the whole planet into a ball shape. Everything on Earth is pulled to the middle, so it all sits on the round surface, and we stand on it without falling off.",
+  "tryIt": "Get a ball and a small toy. Put the toy on the ball and let go. Now try a flat tray with a marble: the marble rolls and falls off the edge. Which shape holds things together better?",
+  "wow": "Earth is not a perfect ball. It bulges a little at the middle, like a squashed orange, because it spins so fast.",
+  "ask": "Would you rather live on a ball or on a flat pancake?",
+  "ask7": "Why do you think the sea doesn't all fall off the side of a round Earth?",
+  "word": "gravity",
+  "wordMeaning": "the invisible pull that brings everything down towards the middle of a planet."
+ },
+ "hu": {
+  "question": "Szerinted miért gömb alakú a Föld, és miért nem lapos, mint egy palacsinta?",
+  "explain": "A Föld kőből és fémből van, és nagyon sok anyag húzza befelé a középpontja felé. Ezt a láthatatlan húzóerőt hívjuk gravitációnak, és ez a bolygót gömb alakúra nyomja. Mindenki a föld felé húzódik, ezért állva is a földön maradunk.",
+  "tryIt": "Vegyetek egy labdát és egy kis játékot. Tegyétek a játékot a labdára, majd engedjétek el. Most próbáljátok ki egy lapos tálcával és egy golyóval: a golyó legurul a szélén. Melyik alak tartja jobban össze a dolgokat?",
+  "wow": "A Föld nem tökéletes gömb. Középen kicsit kidudorodik, mint egy kissé összenyomott narancs, mert nagyon gyorsan forog.",
+  "ask": "Inkább élnél gömbön vagy lapos palacsintán?",
+  "ask7": "Szerinted miért nem folyik le a tenger a gömbölyű Föld széléről?",
+  "word": "gravitáció",
+  "wordMeaning": "az a láthatatlan húzóerő, ami mindent a bolygó közepe felé húz."
+ },
+ "forParent": "Gravity pulls all matter toward Earth's centre, and over billions of years this shaped the planet into a near-sphere; Earth's rotation makes it bulge slightly at the equator, about 43 km wider across than pole to pole. Sea stays on the surface because gravity holds water to the ground, and the curve is too gentle to notice on a small scale.",
+ "model": "claude-haiku-5-5"
+}

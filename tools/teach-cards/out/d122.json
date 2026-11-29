@@ -1,0 +1,25 @@
+{
+ "emoji": "⏰",
+ "en": {
+  "question": "Why do we change the clocks?",
+  "explain": "In some parts of Australia, people move their clocks forward one hour in summer and back again in autumn. In summer, this makes the evenings stay light for longer, so there is more time to play outside after school. Some places don't change their clocks at all.",
+  "tryIt": "Find a clock with hands. Move the hour hand forward one number, then back again. Ask each other: did the sun move? No, only the clock did!",
+  "wow": "Queensland, Western Australia and the Northern Territory don't change their clocks, even though some of their neighbours do.",
+  "ask": "Would you like the evenings to stay light longer in summer?",
+  "ask7": "Why do you think it's still light outside at dinnertime in summer?",
+  "word": "daylight saving",
+  "wordMeaning": "moving clocks forward so that evenings have more daylight."
+ },
+ "hu": {
+  "question": "Miért állítjuk át az órákat?",
+  "explain": "Ausztrália egyes részein évente kétszer állítják egy órával az órákat. Nyáron így az esték tovább maradnak világosak, így iskola után több idő jut játékra a szabadban. Vannak helyek, ahol egyáltalán nem állítják át az órákat.",
+  "tryIt": "Keressetek egy mutatós órát. Tolják a kis mutatót egy számmal előre, aztán vissza. Kérdezzétek meg egymástól: mozdult a nap? Nem, csak az óra!",
+  "wow": "Queensland, Nyugat-Ausztrália és az Északi terület nem állítja át az óráit, pedig a szomszédaik közül sok igen.",
+  "ask": "Szeretnéd, hogy nyáron tovább maradjon világos esténként?",
+  "ask7": "Szerinted miért még világos kint vacsoraidőben nyáron?",
+  "word": "nyári időszámítás",
+  "wordMeaning": "az órák előrébb állítása, hogy az esték világosabbak legyenek."
+ },
+ "forParent": "Daylight saving applies in NSW, Victoria, South Australia, the ACT and Tasmania. It ends on Sunday 4 April 2027 at 3am, when clocks go back to 2am. Queensland, WA and the NT stay on standard time all year.",
+ "model": "claude-haiku-5-5"
+}

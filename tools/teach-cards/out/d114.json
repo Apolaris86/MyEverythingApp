@@ -1,0 +1,25 @@
+{
+ "emoji": "💡",
+ "en": {
+  "question": "How do you think a light switch knows when to turn the light on?",
+  "explain": "Electricity travels through wires like water through a hose. A light switch is a gap in the wire that you can close or open. When you press it down, the gap closes, the electricity can flow to the bulb, and the light glows. When you flip it off, the path breaks and the light goes out.",
+  "tryIt": "Hold a torch or lamp near a wall switch. Turn it on and off slowly and watch the light. Then use your finger to be the switch: 'on' is when your two fingers touch, 'off' is when they step apart.",
+  "wow": "In Australia, most homes have 230 volts of electricity coming in, and a light switch is safe to touch because it only controls the power, it doesn't let it out!",
+  "ask": "Can you show me how you would be the switch and turn the light on?",
+  "ask7": "Why do you think the light switch is safer to touch when it is off than when it is on?",
+  "word": "circuit",
+  "wordMeaning": "a closed loop of wires that electricity can travel around, like a race track for power."
+ },
+ "hu": {
+  "question": "Szerinted honnan tudja a villanykapcsoló, mikor kell felkapcsolni a lámpát?",
+  "explain": "Az elektromosság úgy halad a vezetékekben, mint a víz a locsolócsőben. A kapcsoló egy megszakítás a vezetékben, amit be vagy ki tudunk zárni. Ha lenyomjuk, a rés összeér, az áram eljut az izzóhoz, és a lámpa világít. Ha lekapcsoljuk, az út megszakad, és a fény kialszik.",
+  "tryIt": "Tartsatok egy lámpát vagy zseblámpát a falon lévő kapcsoló közelébe. Lassan kapcsoljátok be és ki, és figyeljétek a fényt. Aztán legyetek ti a kapcsoló: az ujjatok összeérintése a 'be', szétválasztása a 'ki'.",
+  "wow": "Ausztráliában a legtöbb otthonba 230 volt feszültségű áram érkezik, mégis a kapcsolót biztonságosan lehet érinteni, mert csak az áramot irányítja, nem engedi ki.",
+  "ask": "Meg tudnád mutatni, hogyan kapcsolnád fel a lámpát, ha te lennél a kapcsoló?",
+  "ask7": "Szerinted miért biztonságosabb a kapcsolót megérinteni, amikor ki van kapcsolva, mint amikor be van kapcsolva?",
+  "word": "áramkör",
+  "wordMeaning": "zárt vezetékhurok, amelyen az áram végig tud haladni, mint egy versenypálya az elektromosságnak."
+ },
+ "forParent": "A light switch simply opens or closes a circuit; the wiring behind it is insulated and mains voltage in Australia is 230 V, so switches should never be tampered with. Kids can safely learn the idea through the finger-switch game and the 'closed loop' concept.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "📨",
+ "en": {
+  "question": "When you send a message to Grandma on a tablet, how does it get all the way to her?",
+  "explain": "Your message is cut into tiny pieces, like beads on a string. Each piece travels through cables and wires, and it can take a different route. When all the pieces reach Grandma's tablet, they are joined back together into your message.",
+  "tryIt": "Write a short word, like CAT, on a piece of paper. Tear it into 3 pieces, mix them up, then put them back in order. That's how computers send messages, in pieces!",
+  "wow": "Most internet cables are thinner than a hair, and many of them run along the bottom of the ocean, linking Australia to the rest of the world.",
+  "ask": "What word did you put back together?",
+  "ask7": "Why do you think it helps to send a message in pieces instead of all at once?",
+  "word": "internet",
+  "wordMeaning": "a huge network that connects computers all over the world so they can share messages and pictures."
+ },
+ "hu": {
+  "question": "Amikor üzenetet küldtök a nagymamának a tableten, hogyan jut el hozzá?",
+  "explain": "Az üzenetet apró darabokra vágják, mint a gyöngyöket a fonálon. Minden darab kábeleken és vezetékeken utazik, és lehet, hogy más-más úton. Amikor minden darab megérkezik a nagymama tabletjéhez, újra összeállnak az üzenetté.",
+  "tryIt": "Írjatok egy rövid szót, például MACSKA, egy papírra. Tépjétek 3 darabra, keverjétek össze, aztán rakjátok vissza sorrendbe. Így küldenek üzeneteket a számítógépek, darabokban!",
+  "wow": "A legtöbb internetkábel vékonyabb, mint egy hajszál, és sok közülük az óceán fenekén fut, Ausztráliát összekötve a világ többi részével.",
+  "ask": "Milyen szót raktatok ki újra?",
+  "ask7": "Szerinted miért segít, hogy az üzenet darabokban utazik, nem egyszerre?",
+  "word": "internet",
+  "wordMeaning": "egy hatalmas hálózat, ami a világ számítógépeit köti össze, hogy üzeneteket és képeket oszthassanak meg."
+ },
+ "forParent": "Data is split into small packets that carry addresses and numbers, travel independently via routers, and are reassembled at the destination. Most intercontinental traffic, including to Australia, runs through undersea fibre-optic cables, which are about the thickness of a human hair or a little more when sheathed.",
+ "model": "claude-haiku-5-5"
+}

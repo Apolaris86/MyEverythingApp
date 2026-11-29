@@ -1,0 +1,30 @@
+{
+ "emoji": "🥣",
+ "en": {
+  "question": "Why do people in China eat a special porridge in January?",
+  "explain": "In winter, many Chinese families cook a warm, sweet porridge called laba porridge. It is made with rice and lots of different beans, nuts and dried fruits, so every spoonful is a little different. People eat it to celebrate the Laba Festival, which comes just before Chinese New Year.",
+  "tryIt": "Get a few dry foods from the pantry, like rice, beans or raisins. Put them in a row, guess how many kinds there are, then count them together.",
+  "wow": "Laba porridge often has eight kinds of ingredients, and the word ba means eight. Some families use many more, so it is called eight-treasure porridge.",
+  "ask": "Which ingredient would you like to try in your porridge?",
+  "ask7": "Why do you think a warm, filling food might be a good treat in cold winter?",
+  "word": "tradition",
+  "wordMeaning": "something people do again and again because it has been done for a long time in their family or community."
+ },
+ "hu": {
+  "question": "Miért eszik az emberek Kínában télen egy különleges kását januárban?",
+  "explain": "Télen sok kínai család készít egy meleg, édes kását, amit laba kásának hívnak. Rizs, sokféle bab, dió és szárított gyümölcs van benne, így minden kanálnyi íze picit más. Az emberek a Laba fesztivál miatt eszik, ami közvetlenül a kínai újév előtt van.",
+  "tryIt": "Vegyetek elő a kamrából pár száraz ételt, például rizst, babot vagy mazsolát. Rakjátok őket sorba, tippeljetek, hány fajta van, aztán számoljátok meg együtt.",
+  "wow": "A laba kása gyakran nyolcféle hozzávalóval készül, és a ba szó nyolcat jelent. Vannak családok, akik ennél is többet tesznek bele, ezért nyolckincses kásának is hívják.",
+  "ask": "Melyik hozzávalót szeretnétek a ti kásátokba?",
+  "ask7": "Szerinte miért jó egy meleg, laktató étel a hideg télen?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit az emberek sokszor megcsinálnak, mert a családjukban vagy a közösségükben régóta így szokás."
+ },
+ "forParent": "Laba porridge is eaten on the 8th day of the 12th lunar month; traditions link it to Buddhist temples and to giving thanks for the harvest, and recipes vary by region, often using rice, beans, lotus seeds, red dates and nuts.",
+ "zh": {
+  "chars": "腊八粥",
+  "pinyin": "làbā zhōu",
+  "meaning": "Laba porridge (eight-treasure porridge), eaten during the Laba Festival"
+ },
+ "model": "claude-haiku-5-5"
+}

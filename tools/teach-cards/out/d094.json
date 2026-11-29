@@ -1,0 +1,25 @@
+{
+ "emoji": "🍂",
+ "en": {
+  "question": "Why do we have seasons, like summer and winter?",
+  "explain": "The Earth is tilted, like a spinning ball that leans to one side. When Australia leans towards the sun, we get summer, with longer, hotter days. When it leans away, we get winter, with shorter, cooler days.",
+  "tryIt": "Grab a ball or an orange and a torch or lamp. Tilt the ball a bit and shine the light on it. See which part gets more light, then turn it slowly around the lamp.",
+  "wow": "Australia has summer at the same time as Christmas, but people in Hungary and China are having winter! When it is autumn here in March, it is spring in the north.",
+  "ask": "What do you like to do most in autumn?",
+  "ask7": "Why do you think it is hotter in summer, even though the Earth is still the same distance from the sun?",
+  "word": "tilt",
+  "wordMeaning": "when something leans a little bit to one side, not straight up."
+ },
+ "hu": {
+  "question": "Miért van évszak, például nyár és tél?",
+  "explain": "A Föld kicsit dőlve forog, mint egy pörgő labda, amely az egyik oldalára dől. Amikor Ausztrália a nap felé dől, nyár van, hosszabb és melegebb napokkal. Amikor elfordul tőle, tél lesz, rövidebb és hidegebb napokkal.",
+  "tryIt": "Vegyetek egy labdát vagy egy narancsot és egy lámpát vagy zseblámpát. Döntsétek picit a labdát, és világítsatok rá. Nézzétek meg, melyik rész kap több fényt, aztán lassan forgassátok a lámpa körül.",
+  "wow": "Ausztráliában a nyár épp karácsonykor van, Magyarországon és Kínában pedig tél! Amikor itt márciusban ősz van, az északi féltekén tavasz van.",
+  "ask": "Mit szeretsz legjobban csinálni ősszel?",
+  "ask7": "Szerinted miért melegebb nyáron, pedig a Föld mindig ugyanolyan messze van a naptól?",
+  "word": "dől",
+  "wordMeaning": "amikor valami egy kicsit az egyik oldalára hajlik, nem egyenesen áll."
+ },
+ "forParent": "Seasons come from Earth's 23.4 degree axial tilt, not from distance to the sun (Earth is actually closest in early January). Because the hemispheres tilt in opposite directions, Australia is in autumn in March while Hungary and China are in spring.",
+ "model": "claude-haiku-5-5"
+}

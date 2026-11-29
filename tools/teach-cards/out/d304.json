@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "How do we know the Earth is spinning around, even though we can't feel it?",
+  "explain": "The Earth spins like a top, once every day. We can't feel it because we spin with it, just like being in a smooth car that is moving steadily. We know it spins because the Sun, Moon and stars seem to move across the sky, and a swinging pendulum slowly turns in a special way that shows the floor below is turning.",
+  "tryIt": "Stand still in the middle of a room and slowly turn in a circle with your arms out. Notice that you feel steady, even though you are moving. Then stop and see how the room seems to swing a little!",
+  "wow": "The Earth spins very fast, about 1,670 kilometres per hour at the equator, but you don't feel a bit of wind because everything around you is spinning too.",
+  "ask": "Which way do you think the Sun moves across the sky?",
+  "ask7": "Why do you think we don't feel the Earth moving, even though it is spinning so fast?",
+  "word": "rotate",
+  "wordMeaning": "to turn around and around, like a spinning top or a wheel."
+ },
+ "hu": {
+  "question": "Honnan tudjuk, hogy a Föld forog, pedig nem érezzük?",
+  "explain": "A Föld úgy forog, mint a pörgettyű, minden nap egyszer körbefordul. Azért nem érezzük, mert mi is vele forgunk, mint egy sima, egyenletesen haladó autóban. Abból tudjuk, hogy forog, hogy a Nap, a Hold és a csillagok úgy látszanak, mintha átmennének az égen, és a lengő ingánk lassan másfelé fordul, ami azt mutatja, hogy a padló alatta forog.",
+  "tryIt": "Álljatok a szoba közepére, nyújtsátok ki a karjaitokat, és lassan forduljatok körbe. Figyeljétek meg, hogy stabilnak érzitek magatokat, pedig mozogtok. Aztán álljatok meg, és nézzétek meg, hogy a szoba mintha kicsit ringana!",
+  "wow": "A Föld egyenlítőn kb. 1670 kilométer per órás sebességgel forog, mégsem fúj a szél, mert minden körülöttünk is ugyanúgy mozog.",
+  "ask": "Szerinted melyik irányba mozog a Nap az égen?",
+  "ask7": "Szerinted miért nem érezzük a Föld mozgását, pedig olyan gyorsan forog?",
+  "word": "forog",
+  "wordMeaning": "körbe-körbe fordul, mint a pörgettyű vagy a kerék."
+ },
+ "forParent": "The Earth rotates once roughly every 24 hours, at about 1,670 km/h at the equator, and we don't feel it because we move with it at constant speed. Foucault's pendulum (1851) and the Sun's daily path provide classic evidence, and Australian children can also watch the southern sky's stars wheel around the Southern Cross.",
+ "model": "claude-haiku-5-5"
+}

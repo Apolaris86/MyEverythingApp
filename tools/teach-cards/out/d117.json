@@ -1,0 +1,25 @@
+{
+ "emoji": "🥚",
+ "en": {
+  "question": "How could you make a plain egg shape look beautiful?",
+  "explain": "In Hungary, people paint eggs at Easter. They add dots, stripes and flowers, and each pattern can look different. Today we're decorating paper eggs, so we don't need to boil anything.",
+  "tryIt": "Draw an egg shape on paper, or cut one out with kids' scissors. Decorate it with dots, stripes or flowers, then repeat one shape all the way around.",
+  "wow": "Some Hungarian painted eggs get hot beeswax drawn on first. The wax stops the colour from soaking in, so the pattern stays white.",
+  "ask": "Which pattern did you like best?",
+  "ask7": "Why do you think a pattern looks nicer when it repeats?",
+  "word": "pattern",
+  "wordMeaning": "a design that repeats again and again."
+ },
+ "hu": {
+  "question": "Hogyan lehetne szépen díszíteni egy egyszerű tojást?",
+  "explain": "Magyarországon húsvétkor szoktak tojást festeni. Pontokat, csíkokat és virágokat rajzolnak rá, és minden minta más lehet. Most papírtojásokat díszítünk, így nem kell semmit főzni.",
+  "tryIt": "Rajzoljatok egy tojásformát papírra, vagy vágjatok ki egyet gyerekollóval. Díszítsétek pontokkal, csíkokkal vagy virágokkal, és ismételjetek meg egy formát az egész tojás körül.",
+  "wow": "Néha a hímes tojásra először forró méhviaszt visznek. A viasz nem engedi a festéket beszívódni, ezért a minta fehér marad.",
+  "ask": "Melyik minta tetszett a legjobban?",
+  "ask7": "Szerinted miért szebb a minta, ha többször ismétlődik?",
+  "word": "minta",
+  "wordMeaning": "olyan díszítés, ami újra és újra ismétlődik."
+ },
+ "forParent": "Hungarian hímes tojás (painted eggs) traditionally use beeswax resist and natural dyes, and are a key Easter custom; Easter Sunday 2027 falls on 28 March, so this card lands on Easter Saturday. Paper eggs keep it safe, with no boiling or hot wax needed.",
+ "model": "claude-haiku-5-5"
+}

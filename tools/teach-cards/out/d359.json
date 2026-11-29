@@ -1,0 +1,25 @@
+{
+ "emoji": "💦",
+ "en": {
+  "question": "How does a garden sprinkler make water go round and round?",
+  "explain": "A sprinkler is connected to a hose or pipe, and water pushes through it with some force. Inside, the water rushes out of small holes or tiny nozzles, and the push of the water makes the sprinkler arm spin, like a little merry-go-round. Some sprinklers have a small wheel or spring that turns it slowly, one little step at a time.",
+  "tryIt": "Hold a finger over the end of a garden hose or a bottle of water, then let the water go a little. Feel how the water pushes out faster when you squeeze the opening smaller. Do it outside, not near the power points.",
+  "wow": "Some sprinklers spin because of the water's push alone, with no motor at all. The water pushing out one side pushes the arm the other way, just like a rocket!",
+  "ask": "Did you like to run through the water when the sprinkler was on?",
+  "ask7": "Why do you think the sprinkler arm spins instead of just spraying straight out?",
+  "word": "nozzle",
+  "wordMeaning": "a small opening at the end of a hose or pipe that makes the water shoot out in a stream or spray."
+ },
+ "hu": {
+  "question": "Hogyan forog a kerti locsoló, és hogyan szórja szét a vizet?",
+  "explain": "A locsolót egy tömlőhöz vagy csőhöz kötjük, és a víz erősen nyomódik benne előre. A víz apró lyukakon, úgynevezett fúvókákon keresztül lövell ki, és a kilökődő víz ereje forgatja a locsoló karját, mint egy kis körhintát. Vannak olyan locsolók, amelyek egy kis kerékkel vagy rugóval lassan, apró lépésekben fordulnak.",
+  "tryIt": "Tartsatok az ujjatokat a kerti tömlő vagy egy vizes flaska nyílása elé, aztán engedjétek ki egy kicsit a vizet. Figyeljétek meg, hogy gyorsabban lövell ki, ha kisebb a nyílás. Kint csináljátok, a konnektoroktól távol.",
+  "wow": "Egyes locsolók motor nélkül forognak, csak a víz nyomásától. Az egyik oldalról kilökődő víz a kart az ellenkező irányba tolja, mint egy rakéta!",
+  "ask": "Szerettetek a locsoló alatt szaladgálni?",
+  "ask7": "Szerinted miért forog a locsoló karja, ahelyett hogy csak egyenesen spriccelne?",
+  "word": "fúvóka",
+  "wordMeaning": "egy kis nyílás a tömlő vagy cső végén, ami miatt a víz sugárban vagy permetben lövell ki."
+ },
+ "forParent": "Most sprinklers are impulse or reaction-drive designs, where water exiting angled nozzles pushes the arm around (Newton's third law), with no motor needed. Keep the tryIt outdoors and away from power points, since water and electricity don't mix.",
+ "model": "claude-haiku-5-5"
+}

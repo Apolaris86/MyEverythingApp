@@ -1,0 +1,25 @@
+{
+ "emoji": "🐸",
+ "en": {
+  "question": "How do tadpoles turn into frogs?",
+  "explain": "A tadpole is a baby frog that lives in water and breathes with gills, like a fish. Over a few weeks, it grows back legs, then front legs, and its tail slowly gets smaller. Its gills turn into lungs, so it can hop out onto land as a froglet.",
+  "tryIt": "Look for a picture of a frog life cycle, or draw 4 circles in a row: egg, tadpole, tadpole with legs, frog. Point to each one and say it out loud.",
+  "wow": "Some tadpoles don't wait for the rain to end. In the wild, a few frog species wiggle out of their eggs early when the eggs are attacked, and they can still grow into frogs.",
+  "ask": "Would you rather be a tadpole or a frog? Why?",
+  "ask7": "Why do you think tadpoles need water to grow, but frogs can hop onto land?",
+  "word": "metamorphosis",
+  "wordMeaning": "the big change a creature goes through as it grows into a new form, like a tadpole becoming a frog."
+ },
+ "hu": {
+  "question": "Hogyan lesznek a békapuhatekből békák?",
+  "explain": "A békapuhatek egy kicsi béka-baba, ami vízben él, és kopoltyúval lélegzik, mint a hal. Néhány hét alatt hátsó lábai nőnek ki, aztán az elülső lábai, és a farka lassan kisebb lesz. A kopoltyúi tüdővé alakulnak, így már kimászhat a szárazföldre.",
+  "tryIt": "Rajzoljatok egymás mellé 4 kört: tojás, puhatek, puhatek lábakkal, béka. Mutassatok rá mindegyikre, és mondjátok ki hangosan!",
+  "wow": "Vannak olyan békafajok, amelyek nem várnak az esőig. Ha a tojásaikat támadás éri, idő előtt kibújnak belőlük, és így is békává nőnek.",
+  "ask": "Szeretnél inkább békapuhatek vagy béka lenni? Miért?",
+  "ask7": "Szerinted miért kell a puhateknek víz a növekedéshez, a békának pedig már nem?",
+  "word": "átalakulás",
+  "wordMeaning": "a nagy változás, amin egy állat átmegy, amikor más alakot ölt, mint a puhatek, amikor békává lesz."
+ },
+ "forParent": "Frogs go through metamorphosis, with gills and a tail gradually replaced by lungs and legs; Australian species like the Common Eastern Froglet and Striped Marsh Frog breed in winter and spring rains. Some species, such as the red-eyed tree frog, are not Australian, but the early-hatching example uses Australian Crinia and Litoria frogs' known response to predators, so keep the wow fact general.",
+ "model": "claude-haiku-5-5"
+}

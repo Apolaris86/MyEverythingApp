@@ -1,0 +1,25 @@
+{
+ "emoji": "🧹",
+ "en": {
+  "question": "How does a vacuum cleaner suck up dust from the carpet?",
+  "explain": "A vacuum cleaner doesn't really suck. A fan inside spins very fast and pushes air out the back. That leaves less air inside the hose, so the air outside rushes in through the nozzle and carries the dust with it into a bag or box.",
+  "tryIt": "Hold a tissue close to your mouth, then breathe in gently. Watch the tissue move towards you. That's air rushing in, just like the vacuum!",
+  "wow": "The first vacuum cleaner, built in 1901, was so big it had to be pulled along the street by a horse and cart.",
+  "ask": "Where would you like to vacuum first, your bedroom or the living room?",
+  "ask7": "Why do you think the vacuum needs a bag or box to catch the dust, instead of letting it fly out the back?",
+  "word": "suction",
+  "wordMeaning": "a pull that happens when air rushes in to fill an empty space."
+ },
+ "hu": {
+  "question": "Hogyan szívja fel a porszívó a port a szőnyegről?",
+  "explain": "A porszívó valójában nem szív. Belül egy ventilátor nagyon gyorsan forog, és kifelé fúj levegőt. Így a tömlőben kevesebb lesz a levegő, a kinti levegő pedig befut a szívófejen, és magával viszi a port a zacskóba vagy a tartályba.",
+  "tryIt": "Tartsatok egy papírzsebkendőt a szátok elé, és lassan szívjátok be a levegőt. Figyeljétek, hogy a zsebkendő felétek mozdul. Ez a levegő, ami befelé rohan, pont mint a porszívóban!",
+  "wow": "Az első porszívó 1901-ben készült, és olyan nagy volt, hogy lóval húzott kocsival kellett az utcán vontatni.",
+  "ask": "Melyik szobát porszívózzuk ki először, a hálószobát vagy a nappalit?",
+  "ask7": "Szerinted miért kell a porszívónak zacskó vagy tartály, ahelyett hogy a por kifelé repülne a hátulján?",
+  "word": "szívóerő",
+  "wordMeaning": "az a húzóerő, amit az okoz, hogy a levegő befut az üres helyre."
+ },
+ "forParent": "The vacuum does not truly suck; a motor-driven fan pushes air out of the exhaust, lowering pressure in the hose so higher-pressure room air flows in and carries dust with it. The 1901 machine was Hubert Cecil Booth's horse-drawn 'Puffing Billy' in London.",
+ "model": "claude-haiku-5-5"
+}

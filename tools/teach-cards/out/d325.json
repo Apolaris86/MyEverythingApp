@@ -1,0 +1,25 @@
+{
+ "emoji": "🧑‍🚀",
+ "en": {
+  "question": "What do you think an astronaut does all day on the International Space Station?",
+  "explain": "An astronaut lives and works on a big space station that zooms around the Earth. They do science experiments, fix things, exercise every day to keep their muscles strong, and eat meals packed in pouches. They also talk to families and their team back on Earth.",
+  "tryIt": "Pretend you are an astronaut floating in space. Move your arms slowly like you have no weight, then try to pick up a pillow and see how it drifts. Take turns doing a space job, like 'fix the solar panel' or 'make breakfast'.",
+  "wow": "The International Space Station circles the Earth about 16 times every day, so astronauts see a sunrise or sunset roughly every 45 minutes.",
+  "ask": "What job would you like to do on the space station?",
+  "ask7": "Why do you think astronauts have to exercise every day even though they are floating?",
+  "word": "experiment",
+  "wordMeaning": "a careful test that scientists do to find out what happens."
+ },
+ "hu": {
+  "question": "Mit gondolsz, mit csinál egy űrhajós egész nap a Nemzetközi Űrállomáson?",
+  "explain": "Az űrhajós egy nagy űrállomáson él és dolgozik, ami folyamatosan körbe-körbe repül a Föld körül. Tudományos kísérleteket végez, javít dolgokat, és minden nap tornázik, hogy erősek maradjanak az izmai. Az ételt tasakokban eszik, és beszél a családjával meg a csapatával a Földön.",
+  "tryIt": "Játsszatok űrhajóst! Lassan mozgassátok a karjaitokat, mintha nem nyomna semmi, aztán próbáljatok meg felemelni egy párnát, és nézzétek meg, hogyan lebeg. Váltogassátok egymást, és játsszátok el egy-egy űrhajósi munkát, például „javítsd meg a napelemet” vagy „készíts reggelit”.",
+  "wow": "A Nemzetközi Űrállomás naponta körülbelül 16-szor kerüli meg a Földet, ezért az űrhajósok nagyjából 45 percenként látnak napfelkeltét vagy napnyugtát.",
+  "ask": "Melyik munkát szeretnéd csinálni az űrállomáson?",
+  "ask7": "Szerinted miért kell az űrhajósoknak minden nap tornázniuk, pedig ott lebegnek?",
+  "word": "kísérlet",
+  "wordMeaning": "egy gondos próba, amit a tudósok azért végeznek, hogy megtudják, mi történik."
+ },
+ "forParent": "The International Space Station orbits about 400 km up and completes roughly 16 orbits a day, so crews see many sunrises. Astronauts exercise about two hours daily because without gravity muscles and bones weaken quickly.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🪐",
+ "en": {
+  "question": "Why do the planets keep going around the Sun and never fly away?",
+  "explain": "The Sun is very big and heavy, so it has a strong pull called gravity. That pull tugs on the planets all the time. But each planet is also zooming sideways very fast, so it keeps missing the Sun and travels in a big circle, or oval, around it.",
+  "tryIt": "Tie a small toy or a scrunched sock to the end of a string, hold the other end, and swing it in a circle over your head (outside, away from people). Your hand is like the Sun's pull, and the toy is a planet trying to fly off straight.",
+  "wow": "Earth travels around the Sun at about 107,000 km per hour, but it takes a whole year to go around once. You are moving very fast right now, even while sitting still!",
+  "ask": "If the Sun was your hand and the toy was a planet, what would happen if you let go?",
+  "ask7": "Why do you think the planets far away from the Sun, like Neptune, take much longer to go around once?",
+  "word": "gravity",
+  "wordMeaning": "the pulling force that everything with weight has on everything else, which keeps planets close to the Sun."
+ },
+ "hu": {
+  "question": "Miért keringenek a bolygók folyton a Nap körül, és miért nem repülnek el?",
+  "explain": "A Nap nagyon nagy és nehéz, ezért erős húzóereje van, amit gravitációnak hívunk. Ez a húzás folyton húzza a bolygókat. De minden bolygó oldalirányban is nagyon gyorsan száguld, ezért mindig elkerüli a Napot, és nagy körben, vagy inkább ovális pályán megy körbe.",
+  "tryIt": "Kössetek egy kis játékot vagy egy gyűrött zoknit egy zsinór végére, a másik végét fogjátok meg, és forgassátok a fejetek felett körbe (kint, mindenkitől távol). A kezetek a Nap húzását jelenti, a játék pedig a bolygó, ami egyenesen el akarna repülni.",
+  "wow": "A Föld körülbelül 107 000 kilométer per órás sebességgel kering a Nap körül, mégis egy évbe telik, míg egyszer megkerüli. Most is nagyon gyorsan mozogtok, pedig ültök!",
+  "ask": "Ha a kezed lenne a Nap, a játék pedig a bolygó, mi történne, ha elengednéd?",
+  "ask7": "Szerinteted miért tart sokkal tovább egy körbefordulás a Neptunusznak, ami messze van a Naptól?",
+  "word": "gravitáció",
+  "wordMeaning": "az a húzóerő, ami minden súlyos dolog között van, és a bolygókat a Nap közelében tartja."
+ },
+ "forParent": "Planets orbit the Sun because gravity pulls them inward while their sideways motion keeps them from falling in; orbits are slightly oval (ellipses), and Earth moves at roughly 30 km per second, about 107,000 km/h. Mum can share that Chinese tradition links the Moon and seasons, while Dad's Hungarian kids may enjoy that the Earth's orbit is the reason Australia's seasons are opposite to Hungary's.",
+ "model": "claude-haiku-5-5"
+}

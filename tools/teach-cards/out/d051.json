@@ -1,0 +1,25 @@
+{
+ "emoji": "🪞",
+ "en": {
+  "question": "How does a mirror show you your own face?",
+  "explain": "A mirror doesn't make a picture by itself. Light from you bounces off the smooth, shiny surface and goes straight back to your eyes. Your eyes see the bounced light, so you see yourself.",
+  "tryIt": "Stand in front of a mirror and wave your left hand. Watch which hand the mirror-you waves back. Then try writing your name slowly and see how it looks backwards in the mirror.",
+  "wow": "Light bounces off a mirror so fast that a light beam can go around the Earth about seven and a half times in one second.",
+  "ask": "Which hand did your mirror-self wave with?",
+  "ask7": "Why do you think the writing looks backwards in the mirror but not when you read it on paper?",
+  "word": "reflection",
+  "wordMeaning": "the picture you see when light bounces off a shiny surface and back to your eyes."
+ },
+ "hu": {
+  "question": "Hogyan látod a saját arcodat a tükörben?",
+  "explain": "A tükör magától nem csinál képet. A fényed visszapattan a sima, csillogó felületről, és egyenesen vissza jut a szemedbe. A szemed a visszapattant fényt látja, ezért látod magadat.",
+  "tryIt": "Állj a tükör elé, és integess a bal kezeddel. Nézd meg, melyik kezével integet vissza a tükörben lévő kép. Aztán próbáld meg lassan leírni a neved, és nézd meg, hogyan néz ki visszafelé a tükörben.",
+  "wow": "A fény olyan gyorsan pattan vissza a tükörről, hogy egy másodperc alatt nagyjából hétszer és félszer tudna körbeérni a Földön.",
+  "ask": "Melyik kezével integetett a tükörbeli kép?",
+  "ask7": "Szerinted miért néz ki visszafelé az írás a tükörben, de papíron nem?",
+  "word": "tükörkép",
+  "wordMeaning": "az a kép, amit látsz, amikor a fény visszapattan egy fényes felületről a szemedbe."
+ },
+ "forParent": "A mirror reflects light specularly, so the image appears as far behind the glass as you stand in front of it, and left and right look swapped because the mirror reverses the front-to-back direction rather than the sides. Light travels about 300,000 km per second, so circling the Earth (about 40,000 km) takes roughly 0.13 seconds.",
+ "model": "claude-haiku-5-5"
+}

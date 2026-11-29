@@ -1,0 +1,25 @@
+{
+ "emoji": "🦎",
+ "en": {
+  "question": "Why do you think lizards like to lie in the sun?",
+  "explain": "Lizards are cold-blooded, so they can't make their own body heat like we do. They sit in the sun to warm up, and when they feel hot enough, they go off to hunt or run. If they get too hot, they move into the shade.",
+  "tryIt": "Put your hand on a sunny patch of floor or on a sunny step, then put it in the shade for a few seconds. Notice which feels warmer, then tell me which spot a lizard would pick.",
+  "wow": "Some Australian lizards, like the bearded dragon, can turn darker in the morning to soak up more sun, then go lighter when it gets hot.",
+  "ask": "Where have you seen a lizard sunbaking?",
+  "ask7": "Why do you think a lizard might come out later on a very cold morning?",
+  "word": "cold-blooded",
+  "wordMeaning": "needing the sun or the air around you to warm up your body."
+ },
+ "hu": {
+  "question": "Szerintetek miért szeretnek a gyíkok a napon feküdni?",
+  "explain": "A gyíkok hidegvérű állatok, ezért nem tudják maguktól melegen tartani a testüket, mint mi. Napon melegszenek fel, és ha már elég melegek, elszaladnak vadászni vagy futkosni. Ha túl meleg lesz nekik, árnyékba húzódnak.",
+  "tryIt": "Tegyétek a kezeteket egy napos padlórészre vagy napos lépcsőre, aztán néhány másodpercre egy árnyékos helyre. Figyeljétek meg, melyik a melegebb, aztán mondjátok meg, hol válogatna a gyík.",
+  "wow": "Egyes ausztrál gyíkok, például a szakállas agámák, reggel sötétebbek lesznek, hogy több napfényt szívjanak magukba, aztán világosabbak, amikor már meleg van.",
+  "ask": "Hol láttatok már gyíkot napozni?",
+  "ask7": "Szerintetek miért jöhet ki a gyík később egy nagyon hideg reggelen?",
+  "word": "hidegvérű",
+  "wordMeaning": "olyan állat, aminek a testét a napfény vagy a környező levegő melegíti fel."
+ },
+ "forParent": "Lizards are ectotherms, so they bask to raise body temperature for digestion, activity and escaping predators, then shade to avoid overheating. In spring, Australian reptiles often start basking in the mornings as the days warm up.",
+ "model": "claude-haiku-5-5"
+}

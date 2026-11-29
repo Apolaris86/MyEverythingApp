@@ -1,0 +1,25 @@
+{
+ "emoji": "✨",
+ "en": {
+  "question": "How do fairy lights light up when we plug them in?",
+  "explain": "Electricity flows through a tiny part inside each light, and that part makes light. Most fairy lights are LED lights, which use very little electricity and stay cool enough to touch.",
+  "tryIt": "Turn off the room light and look at a fairy light, or a torch, closely. Can you see a tiny bright dot inside each little bulb? Count how many lights are on one string.",
+  "wow": "LED fairy lights use much less electricity than the old-style bulbs, and they make very little heat.",
+  "ask": "What colour is your favourite fairy light?",
+  "ask7": "Why do you think a fairy light stays cool when it glows, but an old light bulb gets hot?",
+  "word": "electricity",
+  "wordMeaning": "a flow of tiny invisible energy that lets lights, fans and fridges work."
+ },
+ "hu": {
+  "question": "Hogyan gyulladnak ki a fényfüzérek, amikor bedugjuk őket?",
+  "explain": "Az áram belefolyik minden lámpácskába egy apró részbe, és az a rész fényt csinál. A legtöbb fényfüzér LED-es, ami nagyon keveset használ az áramból, és olyan hűvös marad, hogy meg lehet fogni.",
+  "tryIt": "Kapcsoljátok le a szobai villanyt, és nézzétek meg közelről egy fényfüzér lámpácskáit vagy egy zseblámpát. Látszik minden kis izzóban egy apró fényes pont? Számoljátok meg, hány lámpa van egy füzéren.",
+  "wow": "A LED-es fényfüzérek sokkal kevesebb áramot használnak, mint a régi izzók, és alig melegszenek.",
+  "ask": "Melyik színű fényfüzér a kedvenced?",
+  "ask7": "Szerinted miért marad hűvös a fényfüzér, amikor világít, de a régi izzó forró lesz?",
+  "word": "áram",
+  "wordMeaning": "láthatatlan energia, ami mozgásban van, és ettől működnek a lámpák, a ventilátorok és a hűtők."
+ },
+ "forParent": "Most fairy lights are LEDs, where current passes through a semiconductor diode and releases light, wasting far less energy as heat than old incandescent bulbs. Keep the plug and power point for adults, and let the girls just observe the lights.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🎆",
+ "en": {
+  "question": "Today is 20 August, and tonight Budapest has fireworks. Do you know why?",
+  "explain": "20 August is Hungary's birthday for the whole country, called St Stephen's Day. A long time ago, about 1000 years ago, a king named Stephen started the Hungarian country and helped people become Christians. Hungarians celebrate him and their country with fireworks, music and big parties.",
+  "tryIt": "Stand up and clap your hands once for every year that Hungary has been a country, then stop when you feel tired. Now clap as fast as a firework crackle! Then make a big firework shape with your arms.",
+  "wow": "Thousands of people watch the fireworks from the bridges and the riverbanks of the Danube in Budapest. The show lights up the water so it looks like the sky is reflected in the river.",
+  "ask": "If you could design a firework, what colour would it be?",
+  "ask7": "Why do you think a country might choose a special day to celebrate being a country?",
+  "word": "celebrate",
+  "wordMeaning": "to do something fun and happy to show something special matters."
+ },
+ "hu": {
+  "question": "Ma augusztus 20. van, és ma este tűzijáték lesz Budapesten. Tudjátok, miért?",
+  "explain": "Augusztus 20. Magyarország nemzeti ünnepe, úgynevezett Szent István-nap. Körülbelül ezer évvel ezelőtt István király megalapította a magyar államot, és segített az embereknek keresztények lenni. Ezért ünnepeljük meg ezt a napot tűzijátékkal, zenével és nagy bulival.",
+  "tryIt": "Álljatok fel, és tapsoljatok egyet minden évért, amióta Magyarország ország! Aztán tapsoljatok gyorsan, mint a tűzijáték pattogása! Végül csináljatok karral egy nagy tűzijáték-formát.",
+  "wow": "Az emberek ezrei a Duna partján és a hidakon nézik a tűzijátékot Budapesten. A fények tükröződnek a vízben, így úgy tűnik, mintha a folyóban is égne az ég.",
+  "ask": "Ha te terveznél egy tűzijátékot, milyen színű lenne?",
+  "ask7": "Szerinted miért választ egy ország külön napot arra, hogy megünnepelje, hogy ország?",
+  "word": "ünnepelni",
+  "wordMeaning": "vidáman, együtt csinálni valamit, mert az fontos a számunkra."
+ },
+ "forParent": "20 August is St Stephen's Day (Szent István-nap), commemorating King Stephen I, who was crowned around 1000 AD and founded the Hungarian Christian state. The city-wide fireworks over the Danube are a major part of the national celebration, along with the procession of Stephen's holy right hand relic.",
+ "model": "claude-haiku-5-5"
+}

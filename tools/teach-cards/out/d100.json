@@ -1,0 +1,25 @@
+{
+ "emoji": "⏰",
+ "en": {
+  "question": "How does a clock know what time it is?",
+  "explain": "A clock has parts that move in small, steady steps. A battery gives the clock a little push of energy, and the hands go round one tiny step at a time. Each full trip of the big hand around the clock counts one hour, and the little hand shows the hours.",
+  "tryIt": "Look at a clock or watch at home. Count how many numbers are on it, then find where the big hand and little hand point right now. Can you tell what time it is?",
+  "wow": "Some of the most accurate clocks in the world are atomic clocks, which tick using tiny vibrations inside atoms. They are so precise they would lose only about one second in millions of years.",
+  "ask": "What time is it right now, by looking at the clock?",
+  "ask7": "Why do you think clocks need a steady, even movement instead of a jumpy one?",
+  "word": "battery",
+  "wordMeaning": "a little box that stores energy and gives it to a clock or toy so it can work."
+ },
+ "hu": {
+  "question": "Honnan tudja az óra, hogy hány óra van?",
+  "explain": "Az órának vannak apró részei, amelyek egyenletes, kis lépésekben mozognak. Az elem ad egy kis energiát az órának, és a mutatók egy-egy apró lépéssel továbbmennek. A nagy mutató egy teljes körüljárása egy órát jelent, a kicsi mutató pedig az órákat mutatja.",
+  "tryIt": "Nézzetek meg egy órát vagy egy karórát otthon! Számoljátok meg, hány szám van rajta, aztán nézzétek meg, merre mutat most a nagy és a kis mutató. Meg tudjátok mondani, mennyi az idő?",
+  "wow": "A világ legpontosabb óráinak egy része atomóra, amely az atomokban lévő apró rezgésekkel jár. Olyan pontosak, hogy több millió év alatt csak körülbelül egy másodpercet tévednek.",
+  "ask": "Most hány óra van, ha ránézel az órára?",
+  "ask7": "Szerinted miért kell az óráknak egyenletes, szabályos mozgás, és miért nem jó egy akadozó?",
+  "word": "elem",
+  "wordMeaning": "egy kis doboz, amely energiát tárol, és ezt átadja az órának vagy a játéknak, hogy működhessen."
+ },
+ "forParent": "Quartz clocks use a battery to make a tiny crystal vibrate about 32,768 times per second, and a circuit counts these vibrations to move the hands. Atomic clocks, which keep national time standards, use the steady vibrations of atoms, such as caesium, to be extremely accurate.",
+ "model": "claude-haiku-5-5"
+}

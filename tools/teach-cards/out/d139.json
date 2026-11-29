@@ -1,0 +1,25 @@
+{
+ "emoji": "💚",
+ "en": {
+  "question": "What does it feel like inside when you want something that someone else has?",
+  "explain": "Jealous is a feeling that can pop up when you see someone have something you really want, like a toy or a turn. Your tummy might feel tight or wobbly, and your face might frown. Lots of people feel it, even grown-ups, and it's okay to notice it.",
+  "tryIt": "Make two faces together: first a jealous face with squinty eyes and a pouty mouth, then a happy face for your friend's good news. Notice how your body feels different for each one.",
+  "wow": "Scientists think jealousy is very old. Monkeys and dogs can show something like it too when they think another animal is getting more treats.",
+  "ask": "Have you ever felt a bit jealous? What did your tummy or face do?",
+  "ask7": "What is one thing you could do to feel better when you feel jealous, and why do you think that helps?",
+  "word": "jealous",
+  "wordMeaning": "wanting something that someone else has, and feeling a bit upset about it."
+ },
+ "hu": {
+  "question": "Milyen érzés belül, amikor valami után vágyunk, ami valakinek már megvan?",
+  "explain": "A féltékenység egy érzés, ami akkor jöhet, amikor látjuk, hogy valaki olyasmit kap, amit mi is nagyon szeretnénk, például egy játékot vagy egy sorat. Lehet, hogy a hasunk szorul vagy lüktet, és az arcunk durcás lesz. Sok ember érzi ezt, még a felnőttek is, és az is rendben van, ha észrevesszük.",
+  "tryIt": "Csináljatok együtt két arcot: először egy féltékeny arcot, összehúzott szemmel és durcás szájjal, aztán egy örömteli arcot, mintha a barátotok jó hírén örülnétek. Figyeljétek meg, hogy a testetek máshogy érzi magát.",
+  "wow": "A tudósok úgy gondolják, hogy a féltékenység nagyon régi érzés. Majmok és kutyák is mutathatnak hasonlót, ha azt hiszik, hogy egy másik állat több jutalomfalatot kap.",
+  "ask": "Volt már, hogy egy kicsit féltékeny voltál? Mit csinált a hasad vagy az arcod?",
+  "ask7": "Mit tehetnétek, hogy jobban érezzétek magatokat, amikor féltékenyek vagytok, és szerinted miért segít ez?",
+  "word": "féltékeny",
+  "wordMeaning": "olyasmit szeretnénk, amije valakinek van, és ettől egy kicsit rosszul érezzük magunkat."
+ },
+ "forParent": "Jealousy is a normal, universal emotion that often appears in early childhood around sharing and attention, especially between siblings. Naming it calmly and separating the feeling from the action helps children learn that feelings are okay even when behaviour needs guidance.",
+ "model": "claude-haiku-5-5"
+}

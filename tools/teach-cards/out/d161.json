@@ -1,0 +1,25 @@
+{
+ "emoji": "🐌",
+ "en": {
+  "question": "How do snails carry their homes everywhere they go?",
+  "explain": "A snail's shell is part of its body, not a backpack it puts on. The shell grows bigger as the snail grows, and the snail lives inside it. When it's scared or too dry, it can pull its whole body back into the shell to stay safe.",
+  "tryIt": "Find a picture of a snail or look at one in the garden if you can. Gently touch the shell with one finger and see how smooth or bumpy it feels. Then count the swirls, starting from the tip in the middle.",
+  "wow": "Some snails in Australia can seal their shell with a thin skin called an epiphragm when it gets very dry, and then they sleep for months until the rain comes back.",
+  "ask": "What did the shell feel like when you touched it?",
+  "ask7": "Why do you think a snail might hide inside its shell when it gets dry?",
+  "word": "shell",
+  "wordMeaning": "the hard outside covering that protects an animal's soft body."
+ },
+ "hu": {
+  "question": "Hogyan viszik magukkal a csigák a házukat mindenhova?",
+  "explain": "A csiga háza nem hátizsák, amit felvesz, hanem a teste része. A ház a csigával együtt nő, és a csiga benne lakik. Ha megijed, vagy túl száraz a levegő, az egész testét be tudja húzni a házba, hogy biztonságban legyen.",
+  "tryIt": "Keressetek egy csigás képet, vagy nézzetek meg egyet a kertben, ha van. Óvatosan érintsétek meg az egyik ujjatokkal a házat, és nézzétek meg, sima-e vagy egyenetlen. Aztán számoljátok meg a csíkokat a közepétől kifelé.",
+  "wow": "Ausztráliában egyes csigák, ha nagyon száraz lesz, vékony hártyával lezárják a házukat, és hónapokig alszanak, amíg vissza nem jön az eső.",
+  "ask": "Milyen volt a ház, amikor megérintettétek?",
+  "ask7": "Szerinted miért bújik a csiga a házába, amikor szárazság van?",
+  "word": "ház",
+  "wordMeaning": "a csiga kemény, védő burka, amely a puha testét óvja."
+ },
+ "forParent": "A snail's shell is made of calcium carbonate secreted by the mantle and grows from the tip outward, so it is a permanent part of the body. Some Australian land snails, such as species in arid areas, seal their shell opening with a dried mucus membrane called an epiphragm to estivate through dry seasons.",
+ "model": "claude-haiku-5-5"
+}

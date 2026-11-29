@@ -1,0 +1,30 @@
+{
+ "emoji": "🧭",
+ "en": {
+  "question": "How did the first compass come from China?",
+  "explain": "Long, long ago, people in China found a special rock that could pull iron towards it. Later, they made a needle that turned to point north and south, and sailors used it to find their way at sea.",
+  "tryIt": "Tie a string to a fridge magnet and hold it up in the air. Let it swing and settle, then mark where it stops. Turn yourself around and see if it still ends up in the same spot.",
+  "wow": "Over 2,000 years ago, the Chinese made a spoon-shaped lodestone that pointed south when it spun on a smooth board!",
+  "ask": "Which part of the story did you like best?",
+  "ask7": "Why do you think sailors needed a compass when they could not see the land?",
+  "word": "compass",
+  "wordMeaning": "a tool with a needle that always points to north."
+ },
+ "hu": {
+  "question": "Hogyan jött Kínából az első iránytű?",
+  "explain": "Régen Kínában találtak egy különleges követ, ami magához húzza a vasat. Később egy mágnesezett tűt készítettek, ami mindig észak-dél irányba fordult, és a hajósok ezzel találtak utat a tengeren.",
+  "tryIt": "Kössetek egy zsinórt egy hűtőmágnesre, és fogjátok fel a levegőben. Hagyjátok lengni, aztán jelöljétek meg, hol áll meg. Forduljatok meg magatok körül, és nézzétek meg, visszajön-e ugyanoda!",
+  "wow": "Több mint 2000 éve a kínaiak egy kanál alakú mágneses követ használtak iránytűnek, és a nyele mindig dél felé mutatott, amikor sima táblán forgott!",
+  "ask": "Melyik rész tetszett a legjobban a történetből?",
+  "ask7": "Szerinted miért kellett a hajósoknak iránytű, ha nem látták a partot?",
+  "word": "iránytű",
+  "wordMeaning": "olyan eszköz, aminek a tűje mindig észak felé mutat."
+ },
+ "forParent": "Lodestone (magnetite) was known in China by the Han dynasty and shaped into a spoon-shaped divination tool, while the magnetic compass for navigation is described in Song-era writing such as Shen Kuo's 1088 Dream Pool Essays. The early spoon was used for fortune-telling and geomancy, not sailing.",
+ "zh": {
+  "chars": "指南针",
+  "pinyin": "zhǐ nán zhēn",
+  "meaning": "south-pointing needle, the compass"
+ },
+ "model": "claude-haiku-5-5"
+}

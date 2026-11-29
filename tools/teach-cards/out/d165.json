@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Do all children in the world wear the same clothes as you?",
+  "explain": "People wear clothes that fit their weather, their work and their traditions. In Australia we wear shorts at the beach and jumpers when it's cold. In some countries people wear long, colourful robes, and in cold places they wear thick fur or wool coats.",
+  "tryIt": "Look at your clothes today. Pick one thing you wear for warmth and one thing you wear for fun. Tell me why you chose them.",
+  "wow": "In Mongolia, many families still wear a long coat called a deel, which keeps them warm on the cold grasslands. Some people even tie the sleeves tightly or wear it open when it's hot.",
+  "ask": "Which clothes from another country would you like to try on?",
+  "ask7": "Why do you think people in very hot places often wear light, loose clothes?",
+  "word": "tradition",
+  "wordMeaning": "something people have done for a long, long time because it is special to their family or country."
+ },
+ "hu": {
+  "question": "Minden gyerek ugyanolyan ruhát hord, mint ti?",
+  "explain": "Az emberek olyan ruhát viselnek, ami illik az időjáráshoz, a munkájukhoz és a hagyományaikhoz. Ausztráliában strandon rövidnadrágot hordunk, hidegben pedig pulóvert. Néhány országban hosszú, színes ruhát viselnek, a hideg helyeken pedig vastag bundát vagy gyapjú kabátot.",
+  "tryIt": "Nézzétek meg ma a ruháitokat. Válasszatok egy dolgot, ami melegít, és egy dolgot, amit szórakozásból vesztek fel. Mondjátok el, miért ezeket választottátok.",
+  "wow": "Mongóliában sok család ma is hosszú kabátot hord, amit deelnek hívnak. Ez melegen tartja őket a hideg pusztán, és meleg időben kinyitják vagy a ujjait feltűrik.",
+  "ask": "Melyik másik országbeli ruhát szeretnétek fel is próbálni?",
+  "ask7": "Szerinted miért hordanak nagyon meleg helyeken az emberek könnyű, laza ruhákat?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit az emberek régóta csinálnak, mert különleges a családjuk vagy az országuk számára."
+ },
+ "forParent": "Traditional clothing like the Mongolian deel is still worn daily by many herders and city families, especially in winter. Clothing choices everywhere reflect climate, materials and culture, which makes a gentle, respectful starting point for kids.",
+ "model": "claude-haiku-5-5"
+}

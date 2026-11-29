@@ -1,0 +1,25 @@
+{
+ "emoji": "🚀",
+ "en": {
+  "question": "How do you think a rocket manages to fly all the way up to space?",
+  "explain": "A rocket pushes hot gas down out of its back end very fast. Every time it pushes gas down, the gas pushes the rocket up. This is called thrust, and it is strong enough to lift a huge rocket off the ground.",
+  "tryIt": "Blow up a balloon, then let go without tying the end. Watch it zoom around the room. The air rushing out pushes the balloon the other way!",
+  "wow": "Rockets fly in space where there is no air at all, so they cannot push against air. They push against the gas they throw out behind them instead.",
+  "ask": "Which way did your balloon go when the air came out?",
+  "ask7": "Why do you think a rocket needs to carry its own fuel instead of breathing air like we do?",
+  "word": "thrust",
+  "wordMeaning": "the push that moves a rocket forward or up, made by pushing gas out the back."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan jut el egy rakéta egészen az űrbe?",
+  "explain": "A rakéta nagyon gyorsan lefelé kilöki a forró gázt a hátsó részéből. Minden alkalommal, amikor a gáz lefelé megy, a gáz felfelé tolja a rakétát. Ezt hívjuk tolóerőnek, és elég erős ahhoz, hogy egy hatalmas rakétát felemeljen a földről.",
+  "tryIt": "Fújjatok fel egy léggömböt, aztán engedjétek el úgy, hogy nem kötitek be. Nézzétek, ahogy körbe-körbe repül a szobában! A kiáramló levegő az ellenkező irányba tolja a léggömböt.",
+  "wow": "A rakéták olyan űrben repülnek, ahol egyáltalán nincs levegő, így nem tudnak a levegőnek nyomni. Ehelyett a hátuk mögött kiáramló gáznak nyomódnak neki.",
+  "ask": "Melyik irányba repült a léggömböd, amikor kijött a levegő?",
+  "ask7": "Szerinted miért kell a rakétának magával vinnie az üzemanyagát, ahelyett hogy levegőt lélegezne be, mint mi?",
+  "word": "tolóerő",
+  "wordMeaning": "az a lökés, ami a rakétát előre vagy felfelé mozgatja, a hátulra kilökött gáz miatt."
+ },
+ "forParent": "Rockets work by Newton's third law: expelling exhaust gas backward produces an equal forward force, and since space has no air, rockets must carry their own oxidiser and fuel. The balloon demo illustrates the same reaction principle, though it is a simplified analogy.",
+ "model": "claude-haiku-5-5"
+}

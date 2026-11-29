@@ -1,0 +1,25 @@
+{
+ "emoji": "☀️",
+ "en": {
+  "question": "What are you looking forward to this summer?",
+  "explain": "Summer is the warm season, and in Australia it starts in December, just after spring. Lots of people feel excited when they think about summer days. Looking forward to something means thinking happily about what is still to come.",
+  "tryIt": "Each person closes their eyes for ten seconds and thinks of one summer thing they love. Then open your eyes and each show it with a quick action, like swimming, eating an icy pole or catching a wave.",
+  "wow": "In Australia, December, January and February are the summer months, while in Hungary and China summer is in the same months but the sun is in the opposite part of the sky for you. Your summer is when Hungary has winter, because the seasons are flipped between the two halves of the world.",
+  "ask": "What is your favourite summer food?",
+  "ask7": "Why do you think people feel happy when they have something fun to look forward to?",
+  "word": "look forward to",
+  "wordMeaning": "feel happy and excited about something that is going to happen later."
+ },
+ "hu": {
+  "question": "Mire vártok a legjobban ezen a nyáron?",
+  "explain": "A nyár a meleg évszak, Ausztráliában decemberben kezdődik, közvetlenül a tavasz után. Sokan izgatottak lesznek, amikor a nyári napokra gondolnak. Valamire várni azt jelenti, hogy vidáman gondolunk arra, ami még csak ezután jön.",
+  "tryIt": "Mindenki csukja be a szemét tíz másodpercre, és gondoljon egy nyári dologra, amit szeret. Utána nyissátok ki a szemetek, és mutassátok meg egy gyors mozdulattal, például úszással, jégkrémezéssel vagy hullámlovagolással.",
+  "wow": "Ausztráliában a december, január és február a nyári hónapok, de Magyarországon ugyanekkor tél van. Az évszakok a Föld két félgömbjén fordítva járnak, ezért a ti nyaratok Magyarországon a tél.",
+  "ask": "Melyik a kedvenc nyári ételed?",
+  "ask7": "Szerinted miért örülnek az emberek, ha van valami szórakoztató, amire várhatnak?",
+  "word": "várni valamire",
+  "wordMeaning": "vidáman készülni valamire, ami még csak ezután történik meg."
+ },
+ "forParent": "Australia's summer runs December to February because it sits in the southern hemisphere, which tilts away from the sun then, while Hungary is in winter at the same time. Anticipation of positive events is linked to happiness, so this simple question builds emotional vocabulary in both languages.",
+ "model": "claude-haiku-5-5"
+}

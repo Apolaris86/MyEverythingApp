@@ -1,0 +1,25 @@
+{
+ "emoji": "🚦",
+ "en": {
+  "question": "How do traffic lights know when to change colour?",
+  "explain": "Most traffic lights don't have eyes, but many use sensors, like a little square in the road or a camera on a pole, that notice when cars are waiting. Some lights just follow a timer that counts down the same way every time. The clever ones use both, so they can change faster when nobody is coming.",
+  "tryIt": "Stand near a window or a road, or look at a traffic light on your walk, and count how long the green light stays on. Then count again at another light and see if the number is the same.",
+  "wow": "Some traffic lights have a sensor hidden under the road, and it can feel a car even when the car is sitting still. Some buses can even ask the light to change so they get through faster.",
+  "ask": "What colour is the light when you are waiting to cross the road?",
+  "ask7": "Why do you think the light needs to stay red for a little while before the green one comes on?",
+  "word": "sensor",
+  "wordMeaning": "a special part that notices something, like a car, and tells a machine about it."
+ },
+ "hu": {
+  "question": "Honnan tudják a közlekedési lámpák, hogy mikor kell színt váltaniuk?",
+  "explain": "A legtöbb közlekedési lámpának nincs szeme, de sok közülük érzékelőket használ, például egy kis négyzetet az úttesten vagy egy kamerát az oszlopon, amelyek észreveszik, ha autók várnak. Vannak olyan lámpák is, amelyek csak egy időzítőt követnek, ami mindig ugyanúgy visszaszámol. A okosabbak mindkettőt használják, így gyorsabban válthatnak, ha nincs senki, aki jönne.",
+  "tryIt": "Álljatok egy ablak mellé, vagy nézzétek a közlekedési lámpát a sétán, és számoljátok meg, meddigég a zöld lámpa. Aztán számoljátok meg egy másik lámpánál is, és nézzétek meg, ugyanannyi-e.",
+  "wow": "Van, ahol az úttest alatt rejtett érzékelő van, és az akkor is észreveszi az autót, ha az épp áll. Egyes buszok még arra is kérhetik a lámpát, hogy váltson, így gyorsabban átjutnak.",
+  "ask": "Milyen színű a lámpa, amikor az úton átkelésre vársz?",
+  "ask7": "Szerinted miért kell a pirosnak egy kicsit égnie, mielőtt a zöld kigyulladna?",
+  "word": "érzékelő",
+  "wordMeaning": "egy különleges rész, ami észreveszi valamit, például egy autót, és szól erről a gépnek."
+ },
+ "forParent": "Australian signals use inductive loop sensors under the road, cameras, and fixed timers, often combined, and some systems give priority to buses and trams. Lights are not controlled by a single person but by local traffic systems.",
+ "model": "claude-haiku-5-5"
+}

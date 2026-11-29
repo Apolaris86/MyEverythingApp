@@ -1,0 +1,25 @@
+{
+ "emoji": "🫆",
+ "en": {
+  "question": "Why do you think we have tiny swirly lines on our fingertips?",
+  "explain": "Your fingertips have tiny ridges, like the lines on a tyre, and they make a pattern that is different on every person. Those ridges help you grip things, so you don't drop your cup or your pencil. Your fingerprints are yours alone, just like your name.",
+  "tryIt": "Press your thumb on an ink pad or a little bit of pencil scribble on paper, then press it onto a sticky tape strip and stick it on a page. Look with a magnifying glass or your eyes if you have one. Then try picking up a smooth marble and a wet one.",
+  "wow": "Koalas have fingerprints too, and they are so similar to human ones that they can confuse even very close looks. Some scientists think koala fingerprints help them grip tree branches tightly.",
+  "ask": "Whose fingerprint looks the most different from yours?",
+  "ask7": "Why do you think your fingertips might need ridges to pick up something slippery?",
+  "word": "fingerprint",
+  "wordMeaning": "the special pattern of tiny lines on the tip of your finger that is only yours."
+ },
+ "hu": {
+  "question": "Szerinted miért vannak apró, csíkos mintázatok az ujjbegyeinken?",
+  "explain": "Az ujjbegyeiteken apró kis barázdák vannak, olyanok, mint egy autógumi mintája. Ezek a mintázatok mindenkinél mások. A barázdák segítenek megfogni a dolgokat, hogy ne ejtsétek le a poharat vagy a ceruzát. Az ujjlenyomatotok csak a ti tiétek, ugyanúgy, mint a nevetek.",
+  "tryIt": "Nyomjátok a hüvelykujjatokat egy kis tintapárnára vagy egy papírra rajzolt ceruzás foltra, majd ragasztószalaggal vegyétek le és ragasszátok egy lapra. Nézzétek meg nagyítóval vagy szabad szemmel. Utána fogjatok meg egy sima golyót és egy nedves golyót is.",
+  "wow": "A koalának is van ujjlenyomata, és olyan hasonló az emberiekhez, hogy még a szakértők is összetéveszthetik őket. Egyes tudósok szerint az ujjlenyomat segít a koalának szorosan megfogni a faágakat.",
+  "ask": "Kinek az ujjlenyomata a legkülönbözőbb a tiedtől?",
+  "ask7": "Szerinted miért lehetnek hasznosak a barázdák, amikor valami csúszós dolgot fogsz meg?",
+  "word": "ujjlenyomat",
+  "wordMeaning": "az ujjbegyeden lévő apró vonalak különleges mintázata, ami csak a tiéd."
+ },
+ "forParent": "Fingerprint ridges increase friction and grip and also sharpen touch sensitivity; their pattern forms in the womb from genetics and pressure, so even identical twins have different prints. Koala prints are very similar to human ones, and a 2017 study noted how hard they are to tell apart at a glance, though the grip explanation is a hypothesis.",
+ "model": "claude-haiku-5-5"
+}

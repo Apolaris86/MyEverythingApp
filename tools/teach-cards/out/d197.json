@@ -1,0 +1,25 @@
+{
+ "emoji": "💇",
+ "en": {
+  "question": "Why do you think we have hair on our heads?",
+  "explain": "Hair helps keep our heads warm, like a little hat that is always on. It also protects our skin from the sun and bumps. Hair on our eyelashes and eyebrows stops dust and sweat from getting into our eyes.",
+  "tryIt": "Gently pinch a little bit of your own hair and feel how it is soft and bendy. Now touch your eyebrow and your eyelashes and see how they are shorter and stiffer.",
+  "wow": "Your hair is made of a special protein called keratin, the same stuff that is in your fingernails. Hair grows from tiny holes in your skin called follicles.",
+  "ask": "Where else on your body do you have hair?",
+  "ask7": "Why do you think animals in the cold parts of the world, like Antarctic seals, have thick fur?",
+  "word": "follicle",
+  "wordMeaning": "a tiny hole in your skin where one hair grows out."
+ },
+ "hu": {
+  "question": "Szerinted miért van hajunk a fejünkön?",
+  "explain": "A haj segít melegen tartani a fejünket, mint egy sapka, ami mindig rajtunk van. Véd a naptól és a koccanásoktól is. A szempilla és a szemöldök pedig megakadályozza, hogy a por és a verejték a szemetekbe jusson.",
+  "tryIt": "Finoman fogjatok meg egy kis hajszálat, és érezzétek, milyen puha és hajlékony. Most érintsétek meg a szemöldöketek és a szempilláitok, és nézzétek meg, hogy azok rövidebbek és merevebbek.",
+  "wow": "A hajatok keratinnak nevezett különleges anyagból áll, ugyanabból, mint a körmötök. A haj apró lyukakból, úgynevezett tüszőkből nő ki a bőrből.",
+  "ask": "Hol máshol van szőrünk a testünkön?",
+  "ask7": "Szerinted miért van sűrű szőrük a hideg vidékeken élő állatoknak, például az Antarktiszi fókáknak?",
+  "word": "tüsző",
+  "wordMeaning": "egy apró lyuk a bőrünkben, ahonnan egy szálhaj kinő."
+ },
+ "forParent": "Hair is made of keratin and grows from follicles in the dermis; it provides insulation, UV and friction protection, and eyelashes and eyebrows guard the eyes from debris and sweat.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🛞",
+ "en": {
+  "question": "Why do wheels make things easier to move?",
+  "explain": "When you drag a box, it rubs on the floor and that rubbing fights you. A wheel turns, so only a tiny bit of it touches the ground at a time, and it rolls instead of sliding. Rolling makes much less rubbing, so the same push moves things much further.",
+  "tryIt": "Put a pencil or a toy car on the table and push it with one finger. Then put two or three pencils under a big book and push the book across. Which one slid easier?",
+  "wow": "Rolling is so much easier than sliding that the ancient people who built the pyramids used logs laid under heavy stones so they could roll them along.",
+  "ask": "Which was easier to push, the book or the car?",
+  "ask7": "Why do you think a wheel with a bumpy edge would be harder to roll than a smooth one?",
+  "word": "friction",
+  "wordMeaning": "the rubbing force that slows things down when two surfaces touch."
+ },
+ "hu": {
+  "question": "Miért könnyítik meg a kerekek, hogy valamit mozgassunk?",
+  "explain": "Ha egy dobozt húzol, a padló súrlódik vele, és ez visszafog. A kerék forog, így egyszerre csak egy kicsi része ér a talajhoz, és gördül, nem csúszik. A gördülésnél sokkal kevesebb a súrlódás, ezért ugyanakkora tolással sokkal messzebb jut el a dolog.",
+  "tryIt": "Tegyetek egy ceruzát vagy egy játékautót az asztalra, és egy ujjal toljátok meg. Utána tegyetek két-három ceruzát egy nagy könyv alá, és toljátok át a könyvet. Melyik ment könnyebben?",
+  "wow": "A gördülés sokkal könnyebb, mint a csúszás, ezért a piramisokat építő emberek görgőként fatörzseket tettek a nehéz kövek alá, hogy el tudják gurítani őket.",
+  "ask": "Melyiket volt könnyebb tolni, a könyvet vagy az autót?",
+  "ask7": "Szerinted miért lenne nehezebb gurulni egy egyenetlen szélű kerékkel, mint egy simával?",
+  "word": "súrlódás",
+  "wordMeaning": "az a fékező erő, amely akkor keletkezik, ha két felület összeér és egymáson csúszik."
+ },
+ "forParent": "Rolling resistance is much lower than sliding friction, which is why wheels, rollers and ball bearings reduce effort; ancient Egyptian builders are thought to have moved heavy stones on wooden sledges and rollers, so the logs claim is a simplified but widely cited example.",
+ "model": "claude-haiku-5-5"
+}

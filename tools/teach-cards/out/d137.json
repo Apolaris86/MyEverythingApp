@@ -1,0 +1,25 @@
+{
+ "emoji": "🏝️",
+ "en": {
+  "question": "What do you think it would be like to live on an island?",
+  "explain": "An island is a piece of land with water all around it. People on islands often go places by boat or plane, and they eat lots of fish and fruit that grow nearby. Some islands are big, like Tasmania, and some are tiny with only a few houses.",
+  "tryIt": "Grab a big piece of paper and draw your own island. Add a house, a tree, and a boat. Then tell me how you would get to school!",
+  "wow": "Tasmania is an island state of Australia, and Australia itself is the smallest continent and the biggest island in the world.",
+  "ask": "Would you like to live on an island? Why or why not?",
+  "ask7": "Why do you think some island animals, like koalas or kangaroos on Kangaroo Island, can be different from the animals on the mainland?",
+  "word": "island",
+  "wordMeaning": "a piece of land that has water all the way around it."
+ },
+ "hu": {
+  "question": "Szerinted milyen lehet szigeten élni?",
+  "explain": "A sziget olyan szárazföld, amit víz vesz körül. A szigeteken élő emberek gyakran hajóval vagy repülővel utaznak, és sok halat meg gyümölcsöt esznek, ami a közelben nő. Vannak nagy szigetek, például Tasmania, és vannak nagyon kicsik, ahol csak néhányház áll.",
+  "tryIt": "Vegyetek egy nagy papírlapot, és rajzoljatok magatoknak szigetet. Tegyetek rá egy házat, egy fát és egy csónakot. Aztán meséljétek el, hogyan jutnátok el az iskolába!",
+  "wow": "Tasmania Ausztrália egyik szigetállama, maga Ausztrália pedig a világ legkisebb kontinense és egyben a legnagyobb sziget.",
+  "ask": "Szeretnétek szigeten lakni? Miért igen vagy miért nem?",
+  "ask7": "Szerinted miért lehetnek másmilyenek a szigeteken élő állatok, például a Kangaroo-szigeten élő koalák vagy kenguruk, mint a szárazföldi rokonaik?",
+  "word": "sziget",
+  "wordMeaning": "olyan szárazföld, amelyet mindenhonnan víz vesz körül."
+ },
+ "forParent": "Australia is often called the smallest continent and the largest island, and Tasmania is an island state with its own distinct wildlife. Kangaroo Island, off South Australia, has isolated populations of animals that differ slightly from mainland ones, a good example of island evolution.",
+ "model": "claude-haiku-5-5"
+}

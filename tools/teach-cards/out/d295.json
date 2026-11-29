@@ -1,0 +1,25 @@
+{
+ "emoji": "🩹",
+ "en": {
+  "question": "Why do we get bruises when we bump ourselves?",
+  "explain": "Under your skin there are tiny tubes called blood vessels, and they carry blood around your body. When you bump hard, a few of these tiny tubes break and a little blood leaks out under your skin. That leaked blood makes the squishy purple or blue mark, and it slowly fades as your body tidies it up.",
+  "tryIt": "Gently press your thumb on the back of your hand for 5 seconds, then let go. Look at the white mark. Count how many seconds it takes for the colour to come back.",
+  "wow": "A bruise changes colour as it heals, from purple or blue to green, then yellow, then gone. Your body is very good at cleaning up the leaked blood.",
+  "ask": "What colour was your last bruise?",
+  "ask7": "Why do you think some bumps leave a bruise and others don't?",
+  "word": "bruise",
+  "wordMeaning": "a squishy mark on your skin where tiny blood tubes got hurt and leaked a little blood."
+ },
+ "hu": {
+  "question": "Miért kapunk zúzódást, amikor megütjük magunkat?",
+  "explain": "A bőröd alatt apró csövek vannak, amelyek vért szállítanak a testedben. Amikor erősen beütöd magad, néhány ilyen apró cső elreped, és egy kis vér kifolyik a bőr alá. Ettől lesz a puha lila vagy kék folt, ami lassan elhalványul, ahogy a ttested rendbe rakja.",
+  "tryIt": "Nyomd meg óvatosan a hüvelykujjadat a kezed hátán 5 másodpercig, aztán engedd el. Nézd meg a fehér foltot. Számoljátok meg, hány másodperc alatt jön vissza a színe!",
+  "wow": "A zúzódás színe is változik gyógyulás közben: lilából vagy kékből zöld lesz, aztán sárga, és végül eltűnik. A ttested nagyon jól takarít el a kifolyt vért.",
+  "ask": "Milyen színű volt az utolsó zúzódásod?",
+  "ask7": "Szerinte miért kap valaki zúzódást egy ütéstől, másvalaki pedig nem?",
+  "word": "zúzódás",
+  "wordMeaning": "puha folt a bőrön, ahol apró vérerek sérültek meg, és egy kis vér kifolyt."
+ },
+ "forParent": "A bruise (contusion) forms when small capillaries and venules break under the skin and blood pools in the tissue, then the hemoglobin breaks down, changing the colour over about one to two weeks. Bruises are very common in young children, who are often active and still learning balance.",
+ "model": "claude-haiku-5-5"
+}

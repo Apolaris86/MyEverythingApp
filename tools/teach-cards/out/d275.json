@@ -1,0 +1,25 @@
+{
+ "emoji": "🚰",
+ "en": {
+  "question": "How does water get all the way from the sky to our tap?",
+  "explain": "Rain falls on rivers, lakes and dams, and pipes carry that water under the roads to our homes. Big pumps push it up hills, and a water plant cleans it so it's safe to drink. When you turn the tap, the water flows out of the pipe and into your cup.",
+  "tryIt": "Fill a clear cup with water and look at it closely. Then tip a little into a plate and watch it spread out. Where do you think that water came from before it reached the cup?",
+  "wow": "Some of the water you drink today may have been drunk by dinosaurs millions of years ago. Water is recycled again and again through the water cycle.",
+  "ask": "Where did the water in your cup come from?",
+  "ask7": "Why do you think we need a water plant instead of drinking water straight from the river?",
+  "word": "reservoir",
+  "wordMeaning": "a big lake or dam where lots of water is stored until we need it."
+ },
+ "hu": {
+  "question": "Hogyan jut el a víz az egész úton az égből a csapunkig?",
+  "explain": "Az eső a folyókra, tavakra és víztározókra esik, a csövek pedig a utak alatt viszik a vizet a házakhoz. Nagy szivattyúk felnyomják a dombokra, a vízműben pedig megtisztítják, hogy biztonságos legyen inni. Ha megnyitod a csapot, a víz kifolyik a csőből a poharadba.",
+  "tryIt": "Töltsetek egy átlátszó pohárba vizet, és nézzétek meg közelről. Aztán öntsetek egy kicsit a tányérra, és figyeljétek, hogyan terül szét. Szerintetek honnan került ez a víz a pohárba?",
+  "wow": "A mai vizet, amit iszol, lehet, hogy millió évvel ezelőtt dinoszauruszok is ittak. A víz a vízkörforgás során újra és újra felhasználódik.",
+  "ask": "Honnan került a víz a poharadba?",
+  "ask7": "Szerinted miért van szükség vízműre, ahelyett hogy közvetlenül a folyóból innánk?",
+  "word": "víztározó",
+  "wordMeaning": "nagy tó vagy gát, ahol sok vizet tárolnak, amíg szükségünk van rá."
+ },
+ "forParent": "Most Australian water comes from dams and reservoirs fed by rain and runoff, then is treated and pumped through a pressurised network. The 'dinosaurs drank it' idea is a popular, broadly accurate way to explain that water is continuously recycled through the water cycle rather than being newly made.",
+ "model": "claude-haiku-5-5"
+}

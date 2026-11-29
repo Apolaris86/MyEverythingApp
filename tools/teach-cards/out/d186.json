@@ -1,0 +1,25 @@
+{
+ "emoji": "🚗",
+ "en": {
+  "question": "Why do some countries drive on the left side of the road, and others on the right?",
+  "explain": "Long ago, many people rode horses and carried swords on their left side, so they kept to the left to keep their right hand free. Over time, countries chose a side, and some picked the right. Australia drives on the left, like the UK and Japan, while most of the world drives on the right.",
+  "tryIt": "Stand by the front door and look both ways down the street. Then act out walking on the footpath: which side do you keep to? Ask each other which side the cars would be on here.",
+  "wow": "Sweden switched from driving on the left to the right in 1967, on one single morning! It was called Dagen H, which means H-Day.",
+  "ask": "Which side of the road do we drive on in Australia?",
+  "ask7": "Why do you think it helped people to keep to one side on the road?",
+  "word": "tradition",
+  "wordMeaning": "something people have done for a very long time and keep doing."
+ },
+ "hu": {
+  "question": "Miért mennek egyes országokban az autók az út bal oldalán, mások pedig a jobbon?",
+  "explain": "Régen sokan lovon ültek, és kardot tartottak a bal oldalukon, ezért a bal oldalon mentek, hogy a jobb kezük szabad maradjon. Idővel az országok döntöttek, és sokan a jobb oldalt választották. Ausztráliában a bal oldalon közlekednek, mint Angliában és Japánban, a világ nagy része viszont a jobb oldalon megy.",
+  "tryIt": "Álljatok az bejárati ajtóhoz, és nézzetek mindkét irányba az utcán. Aztán játsszátok el, hogy sétáltok a járdán: melyik oldalon mentek? Kérdezzétek meg egymást, melyik oldalon mennének az autók itt.",
+  "wow": "Svédország 1967-ben egyetlen reggel váltott bal oldali közlekedésről jobbra! Ezt a napot Dagen H-nak, vagyis H-napnak hívták.",
+  "ask": "Melyik oldalon közlekedünk Ausztráliában?",
+  "ask7": "Szerinted miért segített, hogy mindenki ugyanazt az oldalt választotta az úton?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan szokás, amit az emberek nagyon régóta csinálnak, és ma is követnek."
+ },
+ "forParent": "Most roads in about two-thirds of countries use the right, while Australia, the UK, Japan and a few others drive on the left; Sweden switched sides on 3 September 1967 (Dagen H), and the old left-side habit is often traced to horse riders and swordsmen.",
+ "model": "claude-haiku-5-5"
+}

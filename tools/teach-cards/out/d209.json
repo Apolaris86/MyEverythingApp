@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What do you think makes a good team?",
+  "explain": "A good team is a group of people who help each other and share the work. Everyone has a different job, and everyone listens when someone has an idea. When one person is having a hard time, the others help out.",
+  "tryIt": "Pick a job together, like stacking the cushions or tidying the pencils. Count how many things you can carry at once, first one person alone, then both of you together. Notice which way is faster.",
+  "wow": "Some ants in Australia work together to carry food much bigger than one ant could lift. Teamwork lets small things do big jobs!",
+  "ask": "What is one thing your friend or sister is good at?",
+  "ask7": "Why do you think a team can get a job done faster than one person working alone?",
+  "word": "teamwork",
+  "wordMeaning": "when people work together and help each other to reach the same goal."
+ },
+ "hu": {
+  "question": "Szerintetek mitől jó egy csapat?",
+  "explain": "A jó csapat olyan emberek csoportja, akik segítenek egymásnak, és megosztják a munkát. Mindenkinek más a feladata, és mindenki figyel, ha valaki ötletet mond. Ha valakinek nehéz a dolga, a többiek segítenek neki.",
+  "tryIt": "Válasszatok közösen egy feladatot, például a párnák elrendezését vagy a ceruzák rendbetételét. Számoljátok meg, hányat tudtok egyszerre elvinni: előbb egyedül, aztán ketten együtt. Figyeljétek meg, melyik a gyorsabb.",
+  "wow": "Ausztráliában vannak olyan hangyák, amelyek együtt visznek olyan nagy élelmet, amit egy hangya sem bírna el. A csapatmunka kicsiket is nagy dolgokra képes!",
+  "ask": "Mi az, amiben a barátnőd vagy a húgod/nővéred jó?",
+  "ask7": "Szerinted miért végezhet el egy csapat gyorsabban egy munkát, mint egy ember egyedül?",
+  "word": "csapatmunka",
+  "wordMeaning": "amikor emberek együtt dolgoznak és segítik egymást, hogy elérjék ugyanazt a célt."
+ },
+ "forParent": "Team research (for example Google's Project Aristotle) found that psychological safety, feeling free to speak up and be yourself, mattered more than individual talent. Teamwork skills start early, so praise specific helping behaviour.",
+ "model": "claude-haiku-5-5"
+}

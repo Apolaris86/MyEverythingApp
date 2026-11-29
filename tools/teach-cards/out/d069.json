@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "How can we help a new kid feel welcome at school?",
+  "explain": "Lots of kids feel nervous when they start somewhere new, like a new school or class. A friendly smile, a hello, or asking them to sit with you can make a big difference. Small kind actions help a new friend feel safe and happy.",
+  "tryIt": "Pretend one of you is the new kid. The other says a friendly hello, asks a question like 'What's your favourite game?', and invites them to play. Then swap!",
+  "wow": "Lots of people around the world move house or change schools every year, so new kids are very common. Your kindness might be the first thing that makes someone feel at home!",
+  "ask": "What is one nice thing you could say to a new kid?",
+  "ask7": "Why do you think a new kid might feel shy, even if they are really fun underneath?",
+  "word": "welcome",
+  "wordMeaning": "how you make someone feel happy and wanted when they arrive somewhere."
+ },
+ "hu": {
+  "question": "Hogyan segíthetünk, hogy egy új gyerek otthon érezze magát az iskolában?",
+  "explain": "Sok gyerek ideges, amikor valami újba kezd, például új iskolába vagy új osztályba jár. Egy barátságos mosoly, egy köszönés vagy az, hogy meghívod, üljön melléd, nagy különbséget tehet. Az apró kedves dolgok segítenek, hogy az új barát biztonságban és boldogan érezze magát.",
+  "tryIt": "Tegyetek úgy, mintha az egyikőtök új gyerek lenne. A másik mondjon barátságosan szia-t, kérdezze meg például: 'Mi a kedvenc játékod?', és hívja játszani. Aztán cseréljetek!",
+  "wow": "Sok embert csinál minden évben költözik vagy vált iskolát, ezért az új gyerekek nagyon gyakoriak. Lehet, hogy a te kedvességed lesz az első dolog, ami otthonossá teszi valakinek a helyet!",
+  "ask": "Mit mondhatnál egy új gyereknek, ami kedves?",
+  "ask7": "Szerinted miért lehet félénk egy új gyerek, még ha belül nagyon vicces is?",
+  "word": "üdvözlés",
+  "wordMeaning": "az, ahogy boldogan és szeretettel fogadsz valakit, aki most érkezett valahova."
+ },
+ "forParent": "Feeling included is a strong predictor of school wellbeing, and young children often copy adults and older siblings when welcoming newcomers. Modelling simple inclusive acts, like inviting someone to play, builds empathy in 6 and 7 year olds.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "👂",
+ "en": {
+  "question": "How do you think your ears know when someone is calling your name?",
+  "explain": "Sound is a wiggle in the air. When a sound reaches your ear, it makes a tiny drum inside called the eardrum shake. Inside your ear, three tiny bones pass the shake along, and a snail-shaped part called the cochlea turns it into signals that travel to your brain, so you understand the sound.",
+  "tryIt": "Cup one hand behind one ear and close your eyes. Ask a grown-up to whisper or tap something softly around you. Point to where you think the sound came from, then open your eyes and check!",
+  "wow": "Your ear bones are the smallest bones in your body. Three of them are all smaller than a grain of rice!",
+  "ask": "What sound did you hear best today?",
+  "ask7": "Why do you think it helps to have two ears instead of one?",
+  "word": "eardrum",
+  "wordMeaning": "a thin, stretchy skin inside your ear that shakes when sound reaches it."
+ },
+ "hu": {
+  "question": "Szerintetek honnan tudják a füleitek, hogy valaki a neveteket szólítja?",
+  "explain": "A hang olyan, mint egy apró hullámzás a levegőben. Amikor a hang eléri a fületeket, megrezegteti a fülben lévő vékony dobhártyát. A fülben három apró csontocska továbbadja a rezgést, a csiga alakú rész pedig jelekké alakítja, amelyek az agyatokba jutnak, így értitek a hangot.",
+  "tryIt": "Tegyétek a kezeteket az egyik fülötök mögé, és csukjátok be a szemeteket. Kérjétek meg a felnőttet, hogy halkan suttogjon vagy koppintson valamit körülöttetek. Mutassatok arra, ahonnan szerintetek a hang jött, majd nyissátok ki a szemeteket, és nézzétek meg!",
+  "wow": "A fülcsontjaitok a legkisebb csontok a testetekben. Hárman vannak, és mindegyik kisebb egy rizsszemnél!",
+  "ask": "Milyen hangot hallottatok ma a legjobban?",
+  "ask7": "Szerintetek miért jó, hogy két fülünk van, nem csak egy?",
+  "word": "dobhártya",
+  "wordMeaning": "egy vékony, rugalmas bőrke a fülünkben, ami megremeg, ha hang éri."
+ },
+ "forParent": "Sound waves travel through the outer ear canal to the eardrum, which vibrates the three ossicles (malleus, incus, stapes), the smallest bones in the body, and then the fluid-filled cochlea converts vibrations into nerve signals. Having two ears helps us tell where a sound comes from.",
+ "model": "claude-haiku-5-5"
+}

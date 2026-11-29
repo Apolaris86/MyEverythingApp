@@ -1,0 +1,25 @@
+{
+ "emoji": "🦔",
+ "en": {
+  "question": "How do echidnas protect themselves from danger?",
+  "explain": "An echidna is a small Australian animal covered in sharp spines, a bit like a hedgehog. When it feels scared, it curls up into a ball and points all its spines outwards. Most animals find that too prickly to bite, so the echidna stays safe.",
+  "tryIt": "Roll up a piece of paper or a sock into a tight ball, then open it up slowly. Now try to hold it with one finger. Did it feel prickly or soft?",
+  "wow": "Echidnas can also dig into soft soil very quickly and disappear under the ground in just a few minutes if they need to hide.",
+  "ask": "Would you rather be a spiky echidna or a fast runner like a kangaroo?",
+  "ask7": "Why do you think an echidna curls up instead of running away every time?",
+  "word": "spines",
+  "wordMeaning": "sharp, pointy parts that stick out from an animal's body to keep it safe."
+ },
+ "hu": {
+  "question": "Hogyan védekeznek a tüskésdisznók a veszély ellen?",
+  "explain": "A tüskésdisznó egy kis ausztrál állat, amelyet éles tüskék borítanak, kicsit mint a sündisznót. Ha megijed, összegömbölyödik, és minden tüskéjét kifelé fordítja. A legtöbb állat túl szúrósnak találja ahhoz, hogy megharapja, így a tüskésdisznó biztonságban van.",
+  "tryIt": "Gyűrjetek egy papírlapot vagy egy zoknit szorosan labdává, majd lassan nyissátok ki. Most próbáljátok meg egy ujjatokkal megfogni. Szúrós volt, vagy puha?",
+  "wow": "A tüskésdisznók a lágy földbe is nagyon gyorsan be tudnak ásni, és néhány perc alatt eltűnnek a föld alatt, ha el kell bujkálniuk.",
+  "ask": "Szeretnél inkább tüskés tüskésdisznó lenni, vagy gyors kenguru?",
+  "ask7": "Szerinted miért gömbölyödik össze a tüskésdisznó, ahelyett hogy minden alkalommal elfutna?",
+  "word": "tüske",
+  "wordMeaning": "éles, hegyes rész, amely az állat testéből kiáll, és védi őt."
+ },
+ "forParent": "Echidnas (short-beaked echidnas) are monotremes, egg-laying mammals found across Australia. Their spines are modified hairs, and when threatened they curl up or dig into soil, and they can also use their strong claws to burrow.",
+ "model": "claude-haiku-5-5"
+}

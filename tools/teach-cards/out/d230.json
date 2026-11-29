@@ -1,0 +1,25 @@
+{
+ "emoji": "🏡",
+ "en": {
+  "question": "What is one way you can help at home, even when nobody asks you to?",
+  "explain": "Families are like a team, and every person has a job that helps the whole house feel cozy. When you help, like setting the table or putting your shoes away, it makes others feel loved and makes you feel proud. Small helpful things add up to a big difference.",
+  "tryIt": "Pick one small job, like tidying your pillow, putting one toy back in its box, or pairing up socks from the laundry basket. Do it now and smile at the person who sees it.",
+  "wow": "Helping other people makes our brains release feel-good chemicals, so being helpful can actually make you happier. Scientists have found this in many studies.",
+  "ask": "Which job at home is your favourite?",
+  "ask7": "Why do you think it feels good to help someone even when it takes a little effort?",
+  "word": "helpful",
+  "wordMeaning": "ready to do something kind that makes someone else's day easier."
+ },
+ "hu": {
+  "question": "Milyen módon tudtok segíteni otthon, akkor is, ha senki nem kéri?",
+  "explain": "A családotok olyan, mint egy csapat, és mindenkinek van egy feladata, ami otthonossá teszi a házat. Ha segítetek, például megterítetek vagy elrakjátok a cipőtöket, a többiek szeretve érzik magukat, és ti is büszkék lesztek magatokra. A sok kis segítség együtt nagy különbséget tesz.",
+  "tryIt": "Válasszatok ki egy kis feladatot, például igazítsátok meg a párnátokat, tegyetek vissza egy játékot a dobozába, vagy párosítsatok össze zoknikat a mosott ruhák közül. Csináljátok meg most, és mosolyogjatok arra, aki látja.",
+  "wow": "Ha segítünk másoknak, az agyunk jó érzést keltő anyagokat szabadít fel, így a segítőkészség tényleg boldogabbá tehet. Ezt sok kutatás kimutatta.",
+  "ask": "Melyik a kedvenc házimunkátok?",
+  "ask7": "Szerinted miért jó érzés valakinek segíteni akkor is, ha egy kicsit fáradságba kerül?",
+  "word": "segítőkész",
+  "wordMeaning": "olyan valaki, aki szívesen tesz kedves dolgot, hogy mások napja könnyebb legyen."
+ },
+ "forParent": "Helping at home builds a sense of belonging and competence in young children, and research links it to later empathy and self-esteem. Keep tasks small and praise the effort rather than the perfection.",
+ "model": "claude-haiku-5-5"
+}

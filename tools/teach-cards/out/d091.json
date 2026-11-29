@@ -1,0 +1,25 @@
+{
+ "emoji": "🍁",
+ "en": {
+  "question": "Why do some leaves turn red, orange and yellow in autumn?",
+  "explain": "Leaves are full of a green colour called chlorophyll, which helps them make food from sunlight. In autumn the days get shorter and cooler, so the tree stops making this green stuff and pulls back its food. The yellow and orange colours were hiding underneath all along, and some trees also make new red colours.",
+  "tryIt": "Find a green leaf outside, or any green leaf you can see in the garden. Hold it up to the light and look at the thin veins. Then look for a leaf that is already changing colour and compare the two.",
+  "wow": "Some trees in Tasmania and the Blue Mountains turn gold and red in autumn, and the green fades away from the leaves before they fall, just like in the northern hemisphere.",
+  "ask": "What colour is your favourite autumn leaf?",
+  "ask7": "Why do you think a tree would stop making green colour before its leaves fall off?",
+  "word": "chlorophyll",
+  "wordMeaning": "the green colour in leaves that helps plants make food from sunlight."
+ },
+ "hu": {
+  "question": "Miért lesz az őszi levelek egy része piros, narancssárga és sárga?",
+  "explain": "A levelekben van egy zöld anyag, a klorofill, ami segít a növénynek sütiből, azaz a napfényből táplálékot készíteni. Ősszel a nappalok rövidebbek és hidegebbek lesznek, ezért a fa abbahagyja a zöld anyag gyártását, és visszahúzza az élelmet. A sárga és a narancssárga szín addig is ott volt a levélben, csak a zöld eltakarta. Egyes fák új, piros színeket is készítenek.",
+  "tryIt": "Keressetek egy zöld levelet a kertben vagy az utcán. Tartsátok a fény felé, és nézzétek meg a vékony ereit. Keressetek egy levelet, ami már színt vált, és hasonlítsátok össze a kettőt.",
+  "wow": "Tasmaniában és a Kék-hegységben vannak olyan fák, amelyek ősszel aranysárgára és pirosra színeződnek, és a levelek a lehullásuk előtt elvesztik a zöld színüket.",
+  "ask": "Melyik a kedvenc őszi leveled színe?",
+  "ask7": "Szerinted miért áll le a fa a zöld szín gyártásával, mielőtt a levelei lehullanának?",
+  "word": "klorofill",
+  "wordMeaning": "a levelek zöld anyaga, ami segít a növényeknek a napfényből táplálékot készíteni."
+ },
+ "forParent": "Leaf colour change in autumn is driven by shorter days and cooler temperatures, which trigger chlorophyll breakdown; yellow and orange carotenoids were already present, while red anthocyanins are newly produced in some species. Australian autumn colour is most striking in deciduous trees like oaks, maples and poplars in cooler regions such as Tasmania and the Blue Mountains.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🐉",
+ "en": {
+  "question": "Do you know what animal you were born in, in the Chinese zodiac?",
+  "explain": "The Chinese zodiac is a list of 12 animals, like the rat, ox, tiger, rabbit, dragon and more. Each year gets one animal, and then the animals start again after 12 years. People in China and many other countries use it to celebrate their birthday year.",
+  "tryIt": "Count the 12 zodiac animals on your fingers, two hands and two more. Then say them in order: rat, ox, tiger, rabbit, dragon, snake, horse, goat, monkey, rooster, dog, pig.",
+  "wow": "The Chinese New Year is a moon festival, so it starts on a different day every year, between late January and mid February. In 2027 the animal is the goat.",
+  "ask": "Which animal would you like to be, and why?",
+  "ask7": "Why do you think people used animals to count the years instead of numbers?",
+  "word": "zodiac",
+  "wordMeaning": "a special list of animals or signs that people use to name each year."
+ },
+ "hu": {
+  "question": "Tudjátok, milyen állat volt az évetek a kínai horoszkópban?",
+  "explain": "A kínai horoszkóp 12 állatból áll, például patkány, bivaly, tigris, nyúl, sárkány és még sok más. Minden évhez tartozik egy állat, és 12 év után újra kezdődik a sor. Kínában és sok más országban így ünneplik a születési évet.",
+  "tryIt": "Számoljátok meg a 12 állatot az ujjaitokon: tíz ujj és még kettő. Aztán mondjátok sorban: patkány, bivaly, tigris, nyúl, sárkány, kígyó, ló, kecske, majom, kakas, kutya, disznó.",
+  "wow": "A kínai újév a Hold szerint számolt ünnep, ezért minden évben más napra esik, január vége és február közepe között. 2027-ben a kecske az év állata.",
+  "ask": "Melyik állat lenne a kedvenced, és miért?",
+  "ask7": "Szerinted miért használtak az emberek állatokat az évek számolására a számok helyett?",
+  "word": "horoszkóp",
+  "wordMeaning": "olyan jelek vagy állatok listája, amellyel az emberek az egyes éveket nevezik el."
+ },
+ "forParent": "The Chinese zodiac has 12 animals in a fixed order, tied to the lunar calendar; the Lunar New Year (Spring Festival) falls between about 21 January and 20 February, and 2027 is the Year of the Goat, which begins on 6 February 2027.",
+ "zh": {
+  "chars": "生肖",
+  "pinyin": "shēng xiào",
+  "meaning": "Chinese zodiac sign (literally 'birth symbol'), the animal of the year you were born"
+ },
+ "model": "claude-haiku-5-5"
+}

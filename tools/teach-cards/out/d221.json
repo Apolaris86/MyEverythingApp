@@ -1,0 +1,25 @@
+{
+ "emoji": "🎨",
+ "en": {
+  "question": "How do you think people can tell a story without using any words?",
+  "explain": "Aboriginal and Torres Strait Islander people are the First Peoples of Australia, and they have lived here for tens of thousands of years. They share stories through art, using dots, lines, circles and symbols that each mean something. Many paintings show the land, rivers, animals and the stories passed down from Elders.",
+  "tryIt": "Get a piece of paper and a pencil. Draw three simple symbols: a circle for a place, a wavy line for water, and a little zigzag for a path. Then make up a short story using only those three shapes and show it to your sister.",
+  "wow": "Some Aboriginal rock art and bark paintings in Australia are thousands of years old, and some of the oldest rock art in the world is found here.",
+  "ask": "Which shape in your picture was your favourite?",
+  "ask7": "Why do you think artists might use symbols instead of writing to share a story about the land?",
+  "word": "symbol",
+  "wordMeaning": "a shape or picture that stands for something else, like an idea or a place."
+ },
+ "hu": {
+  "question": "Szerinted hogyan lehet történetet mesélni szavak nélkül?",
+  "explain": "Az ausztráliai őslakos népek, vagyis az aboriginal és a Torres-szoroson élő népek Ausztrália első lakói, és tízezer évek óta élnek itt. Történeteiket képekkel mesélik el: pöttyökkel, vonalakkal, körökkel és jelekkel, amelyek mind jelentenek valamit. Sok kép a földet, a folyókat, az állatokat és az idősebbektől továbbadott meséket mutatja.",
+  "tryIt": "Vegyetek elő egy papírt és egy ceruzát. Rajzoljatok három egyszerű jelet: egy kört egy helyet, egy hullámos vonalat a vizet és egy kis cikkcakkot egy utat. Aztán találjatok ki egy rövid történetet csak ezzel a három jellel, és mutassátok meg a húgotoknak!",
+  "wow": "Egyes aboriginal sziklafestmények és kéreg-festmények Ausztráliában több ezer évesek, és a világ legrégebbi sziklaművészete között van néhány itt található.",
+  "ask": "Melyik jel volt a kedvenced a rajzodon?",
+  "ask7": "Szerinted miért használhatnak a művészek jeleket az írás helyett, amikor a földről mesélnek?",
+  "word": "jel",
+  "wordMeaning": "olyan alak vagy kép, ami valami mást jelent, például egy ötletet vagy egy helyet."
+ },
+ "forParent": "Aboriginal and Torres Strait Islander art carries stories, laws and connection to Country, and many works use symbols that are shared only with those entitled to know their meaning. Keep the chat general and respectful, and consider a visit to a local Indigenous art centre or gallery to see the work up close.",
+ "model": "claude-haiku-5-5"
+}

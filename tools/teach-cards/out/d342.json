@@ -1,0 +1,25 @@
+{
+ "emoji": "🌻",
+ "en": {
+  "question": "What is one thing that made you feel happy or thankful this week?",
+  "explain": "Being thankful means noticing something good and saying thank you for it in your heart. Thankful feelings can be big, like a family trip, or small, like a warm cuddle. When we notice good things, our hearts feel a little lighter.",
+  "tryIt": "Hold your hands out like a cup. Think of three good things, like your bed, your favourite food, or a friend. Say each one out loud and then give yourself a big hug.",
+  "wow": "Scientists who study happiness have found that people who write down a few thankful things each week often feel more cheerful. Saying thank you is good for your brain too!",
+  "ask": "Who is someone you are thankful for?",
+  "ask7": "Why do you think noticing small good things might make a hard day feel easier?",
+  "word": "thankful",
+  "wordMeaning": "feeling glad about something good and wanting to say thank you for it."
+ },
+ "hu": {
+  "question": "Mi az egy dolog, amiért a héten boldog vagy vagy hálás voltál?",
+  "explain": "Hálásnak lenni azt jelenti, hogy észreveszünk valami jót, és szívünkben köszönetet mondunk érte. A hálás érzés lehet nagy, például egy családi kirándulás, vagy kicsi, például egy meleg ölelés. Amikor észrevesszük a jó dolgokat, a szívünk egy kicsit könnyebb lesz.",
+  "tryIt": "Tartsátok a kezeteket egy csésze alakba. Gondoljatok három jó dologra, például az ágyatokra, a kedvenc ételetekre vagy egy barátotokra. Mondjátok ki mindegyiket hangosan, aztán adjatok magatoknak egy nagy ölelést!",
+  "wow": "A boldogságot kutató tudósok azt találták, hogy azok az emberek, akik hetente leírnak pár hálás dolgot, gyakran vidámabbak. A köszönetmondás az agyadnak is jót tesz!",
+  "ask": "Ki az, akiért hálás vagy?",
+  "ask7": "Szerinted miért segíthet az, ha észreveszünk apró jó dolgokat, hogy egy nehéz nap könnyebbnek tűnjön?",
+  "word": "hálás",
+  "wordMeaning": "jó érzés, amikor örülsz valaminek, és szeretnél köszönetet mondani érte."
+ },
+ "forParent": "Gratitude practices, such as noticing and naming three good things, are linked in research (for example Emmons and McCullough's studies) with better mood and wellbeing in children and adults. Keep it light and let the girls name their own things, since spring in Australia is a good time to talk about the garden and outdoors.",
+ "model": "claude-haiku-5-5"
+}

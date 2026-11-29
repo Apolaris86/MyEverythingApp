@@ -1,0 +1,25 @@
+{
+ "emoji": "🎠",
+ "en": {
+  "question": "How does a seesaw go up and down, and why does it balance when one of you sits in the middle?",
+  "explain": "A seesaw is a long plank that balances on a middle point, called the pivot. When someone heavier sits on one end, that end goes down, and the other end goes up. If two people are the same weight and sit the same distance from the middle, the seesaw stays flat and balanced.",
+  "tryIt": "Lay a ruler across a pencil or a rolled-up towel in the middle. Put two small toys on the ruler, one at each end, then slide one toy closer to the middle and watch which way the ruler tips.",
+  "wow": "Ancient people used a seesaw-like lever to lift heavy stones, and the same idea still helps us open a bottle or push a wheelbarrow.",
+  "ask": "Which end went down when the toy was farther away?",
+  "ask7": "Why do you think a heavy friend has to sit closer to the middle to balance with a lighter friend?",
+  "word": "pivot",
+  "wordMeaning": "the middle point that a seesaw or lever balances on."
+ },
+ "hu": {
+  "question": "Hogyan megy fel és le a billenő, és miért lesz egyensúlyban, ha valaki középen ül?",
+  "explain": "A billenő egy hosszú deszka, ami a közepén, a támasztópontján egyensúlyoz. Ha az egyik végén valaki nehezebb ül, az a vége lemegy, a másik vége pedig felmegy. Ha két ember ugyanolyan nehéz, és ugyanolyan messze ül a középponttól, a billenő vízszintes és egyensúlyban marad.",
+  "tryIt": "Tegyetek egy vonalzót egy ceruza vagy egy feltekert törölköző közepére. Tegyetek rá két kis játékot a két végére, aztán csúsztassátok az egyiket közelebb a közepéhez, és nézzétek meg, melyik irányba billen a vonalzó.",
+  "wow": "Az ősi emberek egy billenőhöz hasonló emelőt használtak nehéz kövek felemelésére, és ugyanez az elv segít nekünk ma is kinyitni egy üveget vagy tolni egy talicskát.",
+  "ask": "Melyik vége ment le, amikor a játék messzebb volt?",
+  "ask7": "Szerinte miért kell a nehezebb barátnak közelebb ülnie a középponthoz, hogy egyensúlyba kerüljön a könnyebb barátjával?",
+  "word": "támasztópont",
+  "wordMeaning": "az a középső pont, amin a billenő vagy az emelő egyensúlyoz."
+ },
+ "forParent": "A seesaw is a first-class lever: the pivot sits between the load and the effort, and balance follows the torque rule (weight times distance from the pivot on each side). Ancient Egyptians and Mesopotamians used levers for lifting and building long before Archimedes described their mathematics.",
+ "model": "claude-haiku-5-5"
+}

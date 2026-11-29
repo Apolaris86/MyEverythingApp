@@ -1,0 +1,25 @@
+{
+ "emoji": "🪐",
+ "en": {
+  "question": "Can you name any planets in our solar system?",
+  "explain": "Our solar system is a family of planets that all travel around the Sun. There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth is the only one we know has water and living things on it.",
+  "tryIt": "Line up 8 things at home, like cups or toys, to show the planets in order from the Sun. Put a bright lamp or torch in the middle as the Sun, and count how many steps out each planet sits.",
+  "wow": "Jupiter is so big that all the other planets could fit inside it. It is the biggest planet in our solar system.",
+  "ask": "Which planet would you like to visit first, and why?",
+  "ask7": "Why do you think Earth is the only planet with lots of water and living things?",
+  "word": "solar system",
+  "wordMeaning": "the Sun and everything that travels around it, like planets and moons."
+ },
+ "hu": {
+  "question": "Tudtok olyan bolygókat mondani a naprendszerünkből?",
+  "explain": "A naprendszer olyan, mint egy bolygócsalád, akik mind a Nap körül keringenek. Nyolc bolygó van: Merkúr, Vénusz, Föld, Mars, Jupiter, Szaturnusz, Uránusz és Neptunusz. A Földön van víz és élőlény, ezért ez a mi otthonunk.",
+  "tryIt": "Keressetek otthon 8 dolgot, például poharakat vagy játékokat, és rakjátok sorba őket a Naptól kezdve. Tegyetek egy világos lámpát vagy zseblámpát középre, mint a Napot, és számoljátok meg, hányadik lépésre van minden bolygó.",
+  "wow": "A Jupiter olyan nagy, hogy a többi bolygó mind belefér. Ez a legnagyobb bolygó a naprendszerünkben.",
+  "ask": "Melyik bolygóra szeretnél elsőként elutazni, és miért?",
+  "ask7": "Szerinted miért a Földön van sok víz és élőlény, más bolygón miért nincs?",
+  "word": "naprendszer",
+  "wordMeaning": "a Nap és minden, ami körülötte kering, például a bolygók és a holdak."
+ },
+ "forParent": "Pluto was reclassified as a dwarf planet by the IAU in 2006, so the solar system has eight planets. Jupiter's volume is roughly 1,300 Earths, and it is more than twice as massive as all other planets combined.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "⛄",
+ "en": {
+  "question": "What do you think children in Hungary do when it snows?",
+  "explain": "Hungary is in Europe, on the other side of the world from us, so its winter comes at the same time as our winter, but it is in the northern half of the world. In Hungary, winter is cold and sometimes snowy, so kids often go sledging, make snowmen and have snowball fights. Many families also make warm soups and sit close to the stove at home.",
+  "tryIt": "Hold your hands together and pretend they are cold. Now rub them fast for ten seconds and feel the warmth. Then tell me one winter thing you like to do.",
+  "wow": "Hungary has a famous lake called Lake Balaton, and in winter some parts of it can freeze, so people walk and skate carefully on the ice.",
+  "ask": "Would you like to go sledging in Hungary?",
+  "ask7": "Why do you think people in Hungary wear thick coats and hats in winter even indoors near the stove?",
+  "word": "sledging",
+  "wordMeaning": "sliding down a snowy hill on a sled."
+ },
+ "hu": {
+  "question": "Mit gondoltok, mit csinálnak a gyerekek Magyarországon, amikor havazik?",
+  "explain": "Magyarország Európában van, a világ másik felén, mint mi, de ott is téli idő van, csak az északi féltekén. Télen ott hideg van, és néha esik a hó, ezért a gyerekek szánkóznak, hóembert építenek és hógolyót dobálnak. Otthon sok család meleg levest főz, és a kályha közelében üldögél.",
+  "tryIt": "Tegyétek össze a két tenyereteket, és tíz másodpercig dörzsöljétek gyorsan. Érezzétek, hogy melegszik! Aztán mondjatok egy téli dolgot, amit szerettek csinálni.",
+  "wow": "Magyarországon van a híres Balaton, és télen a tó egyes részei be tudnak fagyni, ezért az emberek óvatosan sétálnak vagy korcsolyáznak a jégen.",
+  "ask": "Szeretnétek szánkózni Magyarországon?",
+  "ask7": "Szerintetek miért viselnek az emberek Magyarországon vastag kabátot és sapkát télen még a házban is, a kályha közelében?",
+  "word": "szánkózás",
+  "wordMeaning": "amikor hócsúszdán lefelé csúszunk szánkón."
+ },
+ "forParent": "Hungary has a continental climate with cold winters, and snow is common in many years, especially in the hills and northern regions. Lake Balaton can partially freeze in harsh winters, but this is not every year. Winter is an important time for family meals and traditions in Hungary, such as Christmas soups and cakes.",
+ "model": "claude-haiku-5-5"
+}

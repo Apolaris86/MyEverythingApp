@@ -1,0 +1,25 @@
+{
+ "emoji": "🎒",
+ "en": {
+  "question": "How do you feel about starting a new school year?",
+  "explain": "It's normal to feel lots of feelings at once. You might feel excited, a little nervous, or both! Your body can feel fluttery in your tummy, and that's just your body getting ready for something new.",
+  "tryIt": "Put one hand on your tummy and take three slow breaths, in through your nose and out through your mouth. Then tell me one word for how your tummy feels now.",
+  "wow": "Scientists have found that feeling nervous and excited can feel almost the same in your body, so telling yourself 'I'm excited!' can help you feel brave.",
+  "ask": "What is one thing you're looking forward to this year?",
+  "ask7": "Why do you think it helps to talk about a feeling instead of keeping it inside?",
+  "word": "nervous",
+  "wordMeaning": "a jumpy, wobbly feeling you get when something new is about to happen."
+ },
+ "hu": {
+  "question": "Hogy érzitek magatokat az új tanév kezdetén?",
+  "explain": "Teljesen normális, hogy sokféle érzés van bennetek egyszerre. Lehet, hogy izgultok, vagy kicsit ideges vagytok, vagy mindkettő! A hasatok kicsit bizsereghet, és ez csak azt jelenti, hogy a testetek felkészül valami újra.",
+  "tryIt": "Tegyétek a kezeteket a hasatokra, és vegyetek három lassú lélegzetet: orron be, szájon ki. Utána mondjatok egy szót arról, milyen most a hasatok.",
+  "wow": "A tudósok azt találták, hogy az ideges és az izgatott érzés a testben majdnem ugyanolyan. Ezért segíthet, ha magatoknak azt mondjátok: Izgatott vagyok! Így bátrabbnak érezhetitek magatokat.",
+  "ask": "Mi az egy dolog, amire idén a legjobban vársz?",
+  "ask7": "Szerinted miért segít, ha egy érzésről beszélünk, ahelyett hogy magunkban tartanánk?",
+  "word": "ideges",
+  "wordMeaning": "az a remegős, bizsergős érzés, amit akkor érzünk, ha valami új készül történni."
+ },
+ "forParent": "Anxiety and excitement share similar physiological arousal, so reframing nerves as excitement can help children feel more capable (Brooks, 2014). Naming feelings and slow belly breathing both support emotional regulation in young children, and starting a school year in Australian summer is a fitting time to talk about hopes and worries.",
+ "model": "claude-haiku-5-5"
+}

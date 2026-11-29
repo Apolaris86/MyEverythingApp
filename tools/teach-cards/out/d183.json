@@ -1,0 +1,25 @@
+{
+ "emoji": "👅",
+ "en": {
+  "question": "How do you know if your food tastes sweet, salty or sour?",
+  "explain": "Your tongue is covered in tiny bumps called taste buds. Each taste bud sends a message to your brain about what you are eating. Your tongue can tell sweet, salty, sour, bitter and savoury tastes apart.",
+  "tryIt": "Put a tiny bit of sugar on the tip of your tongue, then a tiny bit of lemon juice or a squeeze of lemon. Which one feels sour and which one feels sweet? Use a clean spoon for each.",
+  "wow": "Your nose helps you taste too! When you have a cold and your nose is blocked, food often tastes boring.",
+  "ask": "What is your favourite taste?",
+  "ask7": "Why do you think your food tastes less yummy when your nose is blocked?",
+  "word": "taste buds",
+  "wordMeaning": "tiny bumps on your tongue that help you feel what food tastes like."
+ },
+ "hu": {
+  "question": "Honnan tudjátok, hogy az étel édes, sós vagy savanyú?",
+  "explain": "A nyelvetek tele van apró bütykökkel, ezeket ízlelőbimbóknak hívják. Minden ízlelőbimbó üzenetet küld az agyatoknak arról, mit ettek. A nyelvetek meg tudja különböztetni az édes, a sós, a savanyú és a keserű ízt.",
+  "tryIt": "Tegyetek egy kicsit cukrot a nyelvetek hegyére, aztán egy kis citromlevet. Melyik érződik savanyúnak, és melyik édesnek? Minden ízhez tiszta kanalat használjatok!",
+  "wow": "Az orrotok is segít ízlelni! Amikor náthás vagytok és eldugul az orrotok, az étel gyakran unalmasnak tűnik.",
+  "ask": "Melyik a kedvenc ízetek?",
+  "ask7": "Szerintetek miért nem olyan finom az étel, amikor eldugul az orr?",
+  "word": "ízlelőbimbó",
+  "wordMeaning": "apró bütykök a nyelvünkön, amelyek segítenek érezni, milyen az étel íze."
+ },
+ "forParent": "Taste buds are clustered on papillae, not in neat zones as the old tongue-map myth claimed; the five basic tastes are sweet, salty, sour, bitter and umami, and smell contributes strongly to flavour, which is why food tastes bland during a cold.",
+ "model": "claude-haiku-5-5"
+}

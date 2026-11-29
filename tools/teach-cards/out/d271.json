@@ -1,0 +1,25 @@
+{
+ "emoji": "🔐",
+ "en": {
+  "question": "How could you send a message that only your sister can read?",
+  "explain": "A secret code swaps each letter for a different symbol or a shifted letter, so the message looks like nonsense. Only someone who knows the key can turn it back into words. People have used codes for thousands of years to keep messages private.",
+  "tryIt": "Make a simple code: write the alphabet in a row, then under it write the same letters shifted along by one (A is B, B is C, and so on). Write a short word like CAT using the code, then ask your sister to crack it with your key.",
+  "wow": "Some of the oldest known codes were carved into clay and stone about 4,000 years ago in Mesopotamia, long before computers existed.",
+  "ask": "Can you think of a secret word you would put in your code?",
+  "ask7": "Why do you think a code is harder to read if the letters are mixed up in a pattern?",
+  "word": "code",
+  "wordMeaning": "a way of changing words into secret signs so only people who know the key can read them."
+ },
+ "hu": {
+  "question": "Hogyan küldhetnétek el egy üzenetet, amit csak a testvéretek tud elolvasni?",
+  "explain": "A titkos kód minden betűt egy másik jelre vagy eggyel eltolt betűre cserél, ezért az üzenet értelmetlennek tűnik. Csak az tudja visszafejteni, aki ismeri a kulcsot. Az emberek évezredek óta használnak kódokat, hogy az üzenetek titkosak maradjanak.",
+  "tryIt": "Készítsetek egy egyszerű kódot: írjátok le az ábécét egy sorban, alá pedig ugyanazokat a betűket eggyel eltolva (az A helyett B, a B helyett C, és így tovább). Írjatok le egy rövid szót, például a MACSKA szót a kóddal, aztán kérjétek meg a testvéreteket, hogy fejtse meg a ti kulcsotok segítségével.",
+  "wow": "A legrégebbi ismert kódok közül néhányat kb. 4000 évvel ezelőtt agyagtáblákba és kőbe véstek Mezopotámiában, jóval a számítógépek előtt.",
+  "ask": "Eszedbe jut egy titkos szó, amit a kódotokba rejtenél?",
+  "ask7": "Szerinted miért nehezebb egy kódot elolvasni, ha a betűk valamilyen szabály szerint össze vannak keverve?",
+  "word": "kód",
+  "wordMeaning": "olyan módszer, amellyel a szavakat titkos jelekre cseréljük, így csak a kulcsot ismerők tudják elolvasni őket."
+ },
+ "forParent": "One of the oldest known ciphers is the Caesar shift, named after Julius Caesar, who reportedly used it to send private military messages. Early clay-tablet ciphers from Mesopotamia date to around 1900 BCE, roughly 4,000 years ago.",
+ "model": "claude-haiku-5-5"
+}

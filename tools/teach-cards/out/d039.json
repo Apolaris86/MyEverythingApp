@@ -1,0 +1,25 @@
+{
+ "emoji": "🏜️",
+ "en": {
+  "question": "How do you think people live in the desert, where it is so hot and dry?",
+  "explain": "Desert people find water in clever ways, like digging deep wells or saving rain in special tanks. Many wear loose, light clothes that let air move around their bodies to keep cool. Some families move from place to place, and others build homes out of thick mud or stone that stay cool inside.",
+  "tryIt": "Find a thick towel and a thin t-shirt. Hold each one up to the light and see which one blocks more light. Now feel which one would keep you cooler in the sun, and talk about why loose clothes help.",
+  "wow": "In the Australian desert, Aboriginal peoples have lived for more than 50,000 years, learning where to find water even in very dry times.",
+  "ask": "Would you like to live in a hot, dry place? What would you bring?",
+  "ask7": "Why do you think desert homes are often built with thick walls?",
+  "word": "desert",
+  "wordMeaning": "a very dry place where it rains very little and it can be hot or cold."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan élnek az emberek a sivatagban, ahol olyan meleg és száraz van?",
+  "explain": "A sivatagi emberek ügyes módokon találnak vizet, például mély kutakat ásnak, vagy az esőt speciális tartályokban gyűjtik. Sokan laza, könnyű ruhát hordanak, amiben levegő tud keringeni, így hűvösebb marad a testük. Vannak családok, akik költöznek egyik helyről a másikra, mások vastag sárból vagy kőből építenek házat, ami bent hűvös marad.",
+  "tryIt": "Keressetek egy vastag törölközőt és egy vékony pólót. Tartsátok mindkettőt a fény elé, és nézzétek meg, melyik takar ki több fényt. Most tapintsátok meg őket, és beszélgessünk arról, miért segítenek a laza ruhák.",
+  "wow": "Ausztrália sivatagjaiban az őslakos népek több mint 50 000 éve élnek, és megtanulták, hol találnak vizet még nagy szárazságban is.",
+  "ask": "Szeretnétek egy meleg, száraz helyen élni? Mit vinnétek magatokkal?",
+  "ask7": "Szerintetek miért épülnek a sivatagi házak gyakran vastag falakkal?",
+  "word": "sivatag",
+  "wordMeaning": "nagyon száraz hely, ahol alig esik az eső, és meleg vagy hideg is lehet."
+ },
+ "forParent": "Desert peoples such as Aboriginal Australians have lived in arid regions for tens of thousands of years, using deep knowledge of water sources, seasonal food and shade; many Bedouin and other desert communities use wind-catching, thick-walled architecture and water-harvesting. Avoid overstating that all desert dwellers live the same way, since lifestyles vary widely.",
+ "model": "claude-haiku-5-5"
+}

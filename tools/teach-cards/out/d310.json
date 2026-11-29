@@ -1,0 +1,25 @@
+{
+ "emoji": "📄",
+ "en": {
+  "question": "Where do you think paper comes from?",
+  "explain": "Paper is made mostly from wood. First, machines chop up trees into tiny bits and mix them with water to make a soft, mushy pulp. The pulp gets flattened into thin sheets and dried, so it becomes the paper you draw and write on.",
+  "tryIt": "Tear a small piece of newspaper or paper towel into tiny bits, put them in a cup of water, and stir. Look at how the bits turn into mush. Then try to picture how it would dry into a flat sheet.",
+  "wow": "It takes about 2 to 3 trees' worth of wood to make one tonne of paper, and many paper mills now plant new trees to replace the ones they use.",
+  "ask": "What is one thing you wrote or drew on paper today?",
+  "ask7": "Why do you think recycling old paper helps save trees?",
+  "word": "pulp",
+  "wordMeaning": "a soft, wet mush made from squashed or chopped material, like wood, that can be pressed into flat sheets."
+ },
+ "hu": {
+  "question": "Szerintetek honnan származik a papír?",
+  "explain": "A papírt főleg fából készítik. Először gépek apró darabokra aprítják a fát, és vízzel keverik, így puha, pépes massza lesz belőle. Ezt vékony lapokká nyomják és megszárítják, és így lesz belőle a papír, amire rajzoltok és írtok.",
+  "tryIt": "Tépjetek apró darabokra egy kis újságpapírt vagy papírtörlőt, tegyétek egy pohár vízbe, és kavarjátok meg. Nézzétek meg, hogyan lesznek a darabkákból pépes masszák. Aztán képzeljétek el, hogyan száradna ki lapos lappá.",
+  "wow": "Körülbelül 2-3 fa faanyagából lesz egy tonna papír, és sok papírgyár ma már új fákat ültet a helyükbe.",
+  "ask": "Mit írtatok vagy rajzoltatok ma papírra?",
+  "ask7": "Szerinted miért segít a régi papír újrahasznosítása a fák megóvásában?",
+  "word": "papírpép",
+  "wordMeaning": "puha, nedves masszа, amit fából vagy más anyagból készítenek, és vékony lapokká lehet nyomni."
+ },
+ "forParent": "Most paper is made from wood pulp, with recycled fibre making up a growing share; Australia has plantation forests and mills that replant, and the 2-3 trees per tonne figure is a commonly cited rough estimate.",
+ "model": "claude-haiku-5-5"
+}

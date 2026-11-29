@@ -1,0 +1,30 @@
+{
+ "emoji": "🐒",
+ "en": {
+  "question": "Who is the Monkey King, and why is he so famous in China?",
+  "explain": "The Monkey King is a clever, cheeky hero from a very old Chinese story called Journey to the West. He was born from a magic stone, he learned kung fu and magic, and he loves to play tricks. He helps a monk travel far away to bring back holy books, and they face lots of tricky monsters on the way.",
+  "tryIt": "Be the Monkey King! Stand tall, put your hands on your hips, make a cheeky monkey face, and do three big bouncy jumps like you are flying on a cloud.",
+  "wow": "In the story, the Monkey King can somersault 108,000 li in one jump, which is many times around the whole world. A li is an old Chinese way of measuring distance.",
+  "ask": "What would you do if you had magic powers like the Monkey King?",
+  "ask7": "Why do you think the Monkey King is always so brave, even when he is scared?",
+  "word": "hero",
+  "wordMeaning": "a person who is brave and kind and helps others."
+ },
+ "hu": {
+  "question": "Ki a Majomkirály, és miért ilyen híres Kínában?",
+  "explain": "A Majomkirály egy okos, huncut hős egy nagyon régi kínai mesében, aminek a címe Nyugati utazás. Egy kőből született, megtanult harcolni és varázsolni, és szeret tréfálkozni. Segít egy szerzetesnek, hogy messzire utazzon és szent könyveket hozzon vissza, és útközben sok furfangos szörnnyel kell megküzdeniük.",
+  "tryIt": "Legyetek ti is Majomkirályok! Álljatok egyenesen, tegyétek a csípőtekre a kezeteket, csináljatok egy huncut majomarcot, és ugráljatok háromszor nagyot, mintha felhőn repülnétek.",
+  "wow": "A történetben a Majomkirály egyetlen ugrással 108 000 li távolságot tud átfordulni, ami többször is körbeérné az egész Földet. A li egy régi kínai távolságmérték.",
+  "ask": "Mit csinálnál, ha olyan varázserőd lenne, mint a Majomkirálynak?",
+  "ask7": "Szerintetek miért bátor a Majomkirály akkor is, amikor fél?",
+  "word": "hős",
+  "wordMeaning": "olyan ember, aki bátor és jó, és segít másoknak."
+ },
+ "forParent": "Sun Wukong comes from the 16th-century novel Journey to the West by Wu Cheng'en, and he is a favourite in Chinese opera, cartoons and films. The li is a traditional unit of about 500 metres, so the somersault distance is a fun exaggeration. 2028 is the Year of the Earth Monkey in the Chinese zodiac, so it is a good time to share the story.",
+ "zh": {
+  "chars": "孙悟空",
+  "pinyin": "Sūn Wùkōng",
+  "meaning": "Sun Wukong, the Monkey King"
+ },
+ "model": "claude-haiku-5-5"
+}

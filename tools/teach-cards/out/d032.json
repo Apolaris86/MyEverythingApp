@@ -1,0 +1,25 @@
+{
+ "emoji": "🍲",
+ "en": {
+  "question": "Why do lots of Hungarian families eat lentils on New Year's Day?",
+  "explain": "Hungarians think lentils bring good luck and money in the new year. Lentils are small, round and flat, so they look a bit like tiny coins. Eating them is a way of wishing for a year full of money and good luck.",
+  "tryIt": "Get a small bowl of dry lentils, or any small beans or rice from the pantry. Count out 10 and line them up like coins. Then guess how many coins you could 'save' in a jar if each day you added one!",
+  "wow": "Lentils are one of the oldest crops people grow. People have been eating them for at least 8,000 years!",
+  "ask": "If lentils were your lucky food, what would you wish for this year?",
+  "ask7": "Why do you think people picked a food that looks like coins for their New Year's wish?",
+  "word": "tradition",
+  "wordMeaning": "something families do again and again, year after year, because it feels special."
+ },
+ "hu": {
+  "question": "Miért esznek sok magyar családban lencsét újév napján?",
+  "explain": "A magyarok úgy gondolják, hogy a lencse szerencsét és pénzt hoz az új évben. A lencse kicsi, kerek és lapos, ezért kicsit úgy néz ki, mint az apró pénzérmék. A lencse evésével azt kívánjuk, hogy legyen sok pénzünk és szerencsénk.",
+  "tryIt": "Vegyetek elő egy kis tál száraz lencsét, vagy bármilyen apró babot vagy rizst a kamrából. Számoljatok ki belőle 10 szemet, és rakjátok sorba őket, mint az érméket. Aztán találjátok ki, hány érmét tudnátok félretenni egy üvegben, ha minden nap betesztek egyet!",
+  "wow": "A lencse az egyik legrégebbi termesztett növény. Az emberek legalább 8000 éve esznek lencsét!",
+  "ask": "Ha a lencse lenne a szerencsés ételetek, mit kívánnátok az idei évre?",
+  "ask7": "Szerinte miért pont olyan ételt választottak az emberek az újévi kíváncsiságra, ami az érmékre hasonlít?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan szokás, amit a családok évről évre újra megtartanak, mert különlegesnek érzik."
+ },
+ "forParent": "In Hungary, lentil soup (lencseleves) or lentil dishes on New Year's Day symbolise wealth, since lentils resemble coins; the custom is also shared across parts of Italy and Germany. Many families pair it with pork or cabbage, which are also seen as signs of prosperity or progress.",
+ "model": "claude-haiku-5-5"
+}

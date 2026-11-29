@@ -1,0 +1,25 @@
+{
+ "emoji": "🗣️",
+ "en": {
+  "question": "Why does your voice sound different from mine, even when we say the same words?",
+  "explain": "Your voice starts in your throat, where two little flaps called vocal folds vibrate, or wiggle very fast, when air passes through them. Bigger or longer vocal folds make a deeper sound, and smaller ones make a higher sound. The shape of your mouth and nose then changes the sound, so everyone's voice is a little bit unique.",
+  "tryIt": "Put your fingers gently on your throat and hum a long, low hum, then a high squeaky hum. Feel the buzzing change under your fingers!",
+  "wow": "Your vocal folds open and close about 100 to 300 times every second when you talk, and they are only about the length of a fingernail or two.",
+  "ask": "Can you make your voice sound like a tiny mouse or a big lion?",
+  "ask7": "Why do you think your voice might get deeper when you grow up?",
+  "word": "vibrate",
+  "wordMeaning": "to shake or wiggle very quickly back and forth."
+ },
+ "hu": {
+  "question": "Miért más a hangod, mint az enyém, pedig ugyanazokat a szavakat mondjuk?",
+  "explain": "A hangod a torkodban kezdődik, ahol két kis hártya, úgynevezett hangszalag rezeg, vagyis nagyon gyorsan remeg, amikor a levegő átmegy rajtuk. A nagyobb vagy hosszabb hangszalag mélyebb hangot ad, a kisebb magasabbat. A szád és az orrod alakja is megváltoztatja a hangot, ezért mindenkinek egy kicsit más a hangja.",
+  "tryIt": "Tegyétek az ujjatokat óvatosan a torkotokra, és dúdoljatok egy hosszú, mély hangot, aztán egy magas, csipogós hangot. Érzitek, hogyan változik a rezgés az ujjatok alatt?",
+  "wow": "Beszéd közben a hangszalagjaid másodpercenként 100-300-szor nyílnak és záródnak, pedig alig hosszabbak egy-két ujjperc hosszúságnál.",
+  "ask": "Tudod úgy csinálni a hangodat, mint egy kis egér vagy egy nagy oroszlán?",
+  "ask7": "Szerinted miért lesz mélyebb a hangod, amikor felnőtt leszel?",
+  "word": "rezeg",
+  "wordMeaning": "gyorsan, apró mozdulatokkal ide-oda mozog vagy remeg."
+ },
+ "forParent": "Vocal folds in the larynx vibrate at fundamental frequencies of roughly 100-300 Hz in speech, with adult male folds typically longer and thicker than female or child folds, and the vocal tract shapes resonance (timbre) so each voice is distinct. Children's voices are higher mainly because their folds and vocal tracts are smaller, and voices deepen at puberty, mostly in boys.",
+ "model": "claude-haiku-5-5"
+}

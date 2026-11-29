@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "How can we help people who need it?",
+  "explain": "Lots of people need a little help sometimes, like a neighbour carrying heavy shopping or a friend who feels sad. We can help by being kind, listening, and doing small things that make someone's day easier. Even small helpers make a big difference.",
+  "tryIt": "Pick one helpful thing you can do today, like holding the door, sharing a toy, or drawing a card for someone. Say it out loud and do it!",
+  "wow": "In Australia, there are volunteers who help at places like Meals on Wheels, bringing food to people who can't cook for themselves. Lots of kids help too, just by being kind.",
+  "ask": "Who is one person you could help this week?",
+  "ask7": "Why do you think it feels good to help someone, even when it's a small thing?",
+  "word": "volunteer",
+  "wordMeaning": "a person who chooses to help others without being paid."
+ },
+ "hu": {
+  "question": "Hogyan segíthetünk azoknak, akiknek szükségük van rá?",
+  "explain": "Sokan néha kicsit segítségre szorulnak, például a szomszéd, aki nehéz bevásárlótáskát visz, vagy a barátod, aki szomorú. Segíthetünk kedvesnek lenni, meghallgatni valakit, és apró dolgokkal megkönnyíteni valakinek a napját. A kicsi segítők is nagy különbséget tudnak tenni.",
+  "tryIt": "Válasszatok ma egy segítő dolgot, például tartsátok nyitva az ajtót, adjatok oda egy játékot, vagy rajzoljatok valakinek egy kártyát. Mondjátok ki hangosan, aztán csináljátok meg!",
+  "wow": "Ausztráliában vannak önkéntesek, akik olyan helyeken segítenek, mint a Meals on Wheels, ahol azoknak visznek ételt, akik nem tudnak maguknak főzni. Sok gyerek is segít, csak azzal, hogy kedves.",
+  "ask": "Ki az egy ember, akinek ezen a héten segíthetnétek?",
+  "ask7": "Szerinted miért esik jól segíteni valakinek, még akkor is, ha csak egy kicsi dologról van szó?",
+  "word": "önkéntes",
+  "wordMeaning": "olyan ember, aki úgy dönt, hogy segít másoknak, és nem kap érte fizetést."
+ },
+ "forParent": "Meals on Wheels is a long-running Australian volunteer program delivering meals to older or unwell people at home. Framing helping as small everyday kindness keeps the topic warm and age-appropriate for young children.",
+ "model": "claude-haiku-5-5"
+}

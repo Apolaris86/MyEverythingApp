@@ -1,0 +1,25 @@
+{
+ "emoji": "🦘",
+ "en": {
+  "question": "How do kangaroo mums carry their babies?",
+  "explain": "A baby kangaroo is called a joey, and it is tiny when it is born, about the size of a jellybean. It climbs into its mum's pouch, a special pocket on her belly, and drinks milk there until it grows big and strong. Joeys ride in the pouch for many months before they hop out to explore.",
+  "tryIt": "Make a pouch with your hands by cupping them together against your tummy. Put a soft toy or a small teddy inside and hop gently across the room with your 'joey' tucked in.",
+  "wow": "A kangaroo can pause its baby's growth in the pouch. If food is scarce, the joey waits inside until conditions improve, and the mum can even have a tiny joey in the pouch and another one growing nearby.",
+  "ask": "Would you like to be a joey in a pouch? Why or why not?",
+  "ask7": "Why do you think a kangaroo mum keeps her baby in a pouch instead of carrying it in her arms?",
+  "word": "pouch",
+  "wordMeaning": "a pocket on the front of a mum kangaroo's tummy where her baby lives and drinks milk."
+ },
+ "hu": {
+  "question": "Hogyan hordják a kengurumamák a kicsijeiket?",
+  "explain": "A kenguru kisbabáját joey-nak hívják, és születéskor olyan pici, mint egy babszem. Bemászik anyukája tasakjába, ami egy különleges zsebféle a hasán, és ott iszik tejet, amíg meg nem nő és erős nem lesz. A joey sok hónapig a tasakban utazik, mielőtt kiugrik felfedezni a világot.",
+  "tryIt": "Összekulcsolt tenyerekkel csinálj zsebet a hasad elé. Tegyél bele egy puha plüssállatot, és lassan ugrálj vele át a szobán, mintha te lennél a kengurumama.",
+  "wow": "A kengurumama szüneteltetni tudja a kicsinye növekedését. Ha kevés az étel, a joey a tasakban marad, amíg jobb nem lesz a helyzet, sőt az anyukának egyszerre lehet a tasakban egy kicsi joey, és közben egy másik is fejlődik.",
+  "ask": "Szeretnél te is joey lenni a tasakban? Miért igen vagy miért nem?",
+  "ask7": "Szerinted miért tartja a kengurumama a kicsinyét tasakban, és nem a karjában?",
+  "word": "tasak",
+  "wordMeaning": "a kengurumama hasán lévő zsebféle, ahol a kicsinye lakik és tejet iszik."
+ },
+ "forParent": "Kangaroos are marsupials; joeys are born very underdeveloped and crawl into the pouch to attach to a teat. Embryonic diapause lets a female pause a developing embryo while a older joey is still in the pouch, a feature well documented in red and grey kangaroos.",
+ "model": "claude-haiku-5-5"
+}

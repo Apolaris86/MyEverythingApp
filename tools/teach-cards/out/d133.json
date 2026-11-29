@@ -1,0 +1,25 @@
+{
+ "emoji": "🦉",
+ "en": {
+  "question": "Why do owls hunt at night when it's dark?",
+  "explain": "Owls are nocturnal, which means they are awake and hunting at night. Their huge eyes can gather lots of light, so they see well in the dark. They also fly almost silently, so mice and insects don't hear them coming.",
+  "tryIt": "Turn off the lights in one room for 30 seconds, then turn them back on. Notice how hard it is to see at first, then how your eyes slowly adjust. Owls' eyes adjust even better than ours!",
+  "wow": "An owl can't move its eyes in their sockets, so it turns its head almost all the way around, up to about 270 degrees.",
+  "ask": "Would you like to be awake all night and sleep in the day? Why?",
+  "ask7": "Why do you think owls have soft, fringed feathers on their wings?",
+  "word": "nocturnal",
+  "wordMeaning": "active at night and sleeping during the day."
+ },
+ "hu": {
+  "question": "Miért vadásznak a baglyok éjszaka, amikor sötét van?",
+  "explain": "A baglyok éjszakai állatok, vagyis éjszaka vannak ébren és vadásznak. Óriási szemükkel sok fényt tudnak befogni, ezért jól látnak a sötétben. Repülés közben szinte hangtalanul szállnak, így az egerek és a rovarok nem hallják meg őket.",
+  "tryIt": "Kapcsoljátok le a villanyt egy szobában 30 másodpercre, aztán kapcsoljátok vissza. Figyeljétek meg, milyen nehéz először látni, aztán hogyan szoknak hozzá a szemetek lassan a sötéthez. A baglyok szeme ennél is jobban alkalmazkodik!",
+  "wow": "A bagoly nem tudja megforgatni a szemét a szemgödrében, ezért majdnem teljesen körbe tudja fordítani a fejét, akár kb. 270 fokkal.",
+  "ask": "Szeretnétek egész éjjel ébren lenni, és nappal aludni? Miért?",
+  "ask7": "Szerintetek miért van a baglyok szárnyán puha, szélein bolyhos toll?",
+  "word": "éjszakai",
+  "wordMeaning": "olyan állat, amely éjszaka van ébren, nappal pedig alszik."
+ },
+ "forParent": "Owls have tubular eyes that are fixed in their sockets, so they rotate their heads roughly 270 degrees instead. Their serrated, soft-edged wing feathers muffle sound, which is why many owls fly almost silently; Australian examples include the powerful owl and the barking owl.",
+ "model": "claude-haiku-5-5"
+}

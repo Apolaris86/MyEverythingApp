@@ -1,0 +1,30 @@
+{
+ "emoji": "🐐",
+ "en": {
+  "question": "Which animal is the new Chinese year, and do you know why it has an animal?",
+  "explain": "The Chinese calendar gives each year an animal, and the animals repeat every 12 years. This year is the Year of the Goat, so the new year starts today with a big family party. People wear red, eat dumplings and share lucky money in red envelopes.",
+  "tryIt": "Find something red in the house and count how many red things you can see. Then say together: Xīnnián kuàilè, which means Happy New Year!",
+  "wow": "Chinese New Year is one of the longest celebrations in the world. It lasts 15 days and ends with the Lantern Festival, when people carry glowing lanterns.",
+  "ask": "What would you wish for in the new year?",
+  "ask7": "Why do you think families use red for the New Year?",
+  "word": "festival",
+  "wordMeaning": "a special day or time when people come together to celebrate.},"
+ },
+ "hu": {
+  "question": "Melyik állat jön most a kínai naptárban, és tudjátok, miért kap minden év egy állatot?",
+  "explain": "A kínai naptárban minden évnek van egy állata, és ezek 12 évenként ismétlődnek. Idén a kecske éve kezdődik, ezért a család nagy ünnepet tart. Az emberek pirosat viselnek, dumplingot esznek, és piros borítékban szerencsepénzt adnak.",
+  "tryIt": "Keressetek otthon valami pirosat, és számoljátok meg, hány piros dolog van! Utána együtt mondjátok: Xīnnián kuàilè, ami azt jelenti: Boldog új évet!",
+  "wow": "A kínai újév a világ egyik leghosszabb ünnepe. 15 napig tart, és a lámpások ünnepével zárul, amikor az emberek izzó lampionokat visznek.",
+  "ask": "Mit kívánnál magadnak az új évre?",
+  "ask7": "Szerinted miért használnak az emberek pirosat az újévi ünnepen?",
+  "word": "ünnep",
+  "wordMeaning": "olyan különleges nap vagy időszak, amikor az emberek együtt örülnek és ünnepelnek."
+ },
+ "forParent": "Chinese New Year (Spring Festival) follows the lunisolar calendar, so it falls between 21 January and 20 February; in 2027 it begins on 6 February, the Year of the Goat (sheep or ram in some traditions). Red envelopes of lucky money and red decorations are traditional symbols of good fortune.",
+ "zh": {
+  "chars": "新年快乐",
+  "pinyin": "xīnnián kuàilè",
+  "meaning": "Happy New Year"
+ },
+ "model": "claude-haiku-5-5"
+}

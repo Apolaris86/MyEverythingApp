@@ -1,0 +1,25 @@
+{
+ "emoji": "😤",
+ "en": {
+  "question": "When you feel really angry, what do your body and your voice do?",
+  "explain": "Anger is a big feeling that everyone has, even grown-ups. It can make your face go hot, your fists squeeze, or your voice get loud. Good news: you can slow it down. Taking a few slow breaths and counting to ten helps your body calm down before you decide what to do.",
+  "tryIt": "Put one hand on your tummy and one on your chest. Breathe in slowly for 3 counts, then breathe out slowly for 3 counts. Do it 5 times, then tell me how your body feels now.",
+  "wow": "When you take slow, deep breaths, your heart can slow down too. Your body has a built-in calm-down button that you press with your breath!",
+  "ask": "What is one thing that helps you feel calmer?",
+  "ask7": "Why do you think it helps to take a break before you talk when you are angry?",
+  "word": "calm down",
+  "wordMeaning": "to become quiet and relaxed again after feeling upset."
+ },
+ "hu": {
+  "question": "Amikor nagyon dühös vagy, mit csinál a ttested és a hangod?",
+  "explain": "A harag nagy érzés, mindenkinek van, még a felnőttnek is. Az arcod felforrósodhat, az öklöd összeszorulhat, vagy a hangod hangosabb lehet. Jó hír, hogy lassíthatod. Ha párszor lassan lélegzel és tízig számolsz, a tested megnyugszik, mielőtt eldöntöd, mit csinálsz.",
+  "tryIt": "Az egyik kezetet tedd a hasadra, a másikat a mellkasodra. Lassan szívj be 3-ig számolva, aztán lassan fújd ki 3-ig. Csináld ezt 5-ször, aztán mesélj, hogy most hogy érzed magad.",
+  "wow": "Amikor lassú, mély lélegzetet veszel, a szíved is lassabban ver. A tested beépített nyugtató gombbal rendelkezik, amit a lélegzeteddel nyomhatsz meg!",
+  "ask": "Mi az egy dolog, ami segít, hogy nyugodtabb legyél?",
+  "ask7": "Szerinted miért segít, ha szünetet tartasz, mielőtt beszélnél, amikor dühös vagy?",
+  "word": "megnyugszik",
+  "wordMeaning": "újra csendes és nyugodt lesz, miután felzaklatta valami."
+ },
+ "forParent": "Slow breathing activates the parasympathetic nervous system and lowers heart rate, which is why brief breathing and pausing are widely taught as anger-management tools for young children.",
+ "model": "claude-haiku-5-5"
+}

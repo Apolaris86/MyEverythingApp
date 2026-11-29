@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Why do you think we should look after our planet, Earth?",
+  "explain": "Earth is the only home we have. Plants, animals and people all need clean air, clean water and healthy soil to live. When we pick up rubbish and save water, we help keep Earth healthy for everyone.",
+  "tryIt": "Look around the room and find 3 things that could be recycled or reused, like a paper, a plastic bottle or a jar. Then pick one and say how you could use it again.",
+  "wow": "Earth is the only place we know of that has liquid water on its surface, and most of it is ocean. Only a tiny part of all the water on Earth is fresh water we can drink.",
+  "ask": "What is one thing you could do this week to help Earth?",
+  "ask7": "Why do you think keeping rivers and beaches clean helps animals that live far away from us too?",
+  "word": "recycle",
+  "wordMeaning": "to use something again, or make it into something new, instead of throwing it away."
+ },
+ "hu": {
+  "question": "Szerintetek miért kell vigyáznunk a bolygónkra, a Földre?",
+  "explain": "A Föld az egyetlen otthonunk. A növényeknek, állatoknak és embereknek is tiszta levegőre, tiszta vízre és egészséges talajra van szükségük ahhoz, hogy éljenek. Ha felszedjük a szemetet és spórolunk a vízzel, segítünk, hogy a Föld mindenki számára egészséges maradjon.",
+  "tryIt": "Nézzetek körül a szobában, és keressetek 3 dolgot, amit újra lehet hasznosítani, például egy papírt, egy műanyag flaskát vagy egy üveget. Aztán válasszatok egyet, és mondjátok el, hogyan használhatnátok újra.",
+  "wow": "A Föld az egyetlen hely, amelyet ismerünk, ahol folyékony víz van a felszínén, és ennek nagy része óceán. Az összes víz közül csak egy kis része az iható édesvíz.",
+  "ask": "Mit tudnátok csinálni ezen a héten, hogy segítsetek a Földnek?",
+  "ask7": "Szerintetek miért segít az is, hogy tiszták a folyók és a strandok, az állatoknak, akik messze élnek tőlünk?",
+  "word": "újrahasznosítás",
+  "wordMeaning": "valamit másodszor is használni, vagy új dologgá alakítani, ahelyett hogy kidobnánk."
+ },
+ "forParent": "Earth's only known surface liquid water covers about 71 percent of the planet, but about 97 percent of it is salt water, leaving roughly 2.5 percent fresh water, most of it locked in ice. Recycling and reducing waste are good, simple ways to start talking about caring for the planet with young children.",
+ "model": "claude-haiku-5-5"
+}

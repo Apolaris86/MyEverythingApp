@@ -1,0 +1,25 @@
+{
+ "emoji": "🌱",
+ "en": {
+  "question": "What do you do when you feel shy, and what helps you feel brave again?",
+  "explain": "Shy is a feeling inside your tummy that makes you want to hide or stay quiet. Everybody feels shy sometimes, even grown-ups and famous people. Things that help include taking a slow breath, standing close to someone you trust, or starting with just one small hello.",
+  "tryIt": "Try the 'bubble breath': breathe in slowly through your nose while you count to 3, then blow out slowly like you're blowing a big bubble, counting to 4. Do it three times and notice how your body feels calmer.",
+  "wow": "Shyness is very common: many studies find that about a third of people describe themselves as shy, so you are in good company!",
+  "ask": "Who is one person you feel safe with?",
+  "ask7": "Why do you think taking a slow breath can help your body feel calmer?",
+  "word": "brave",
+  "wordMeaning": "still feeling a bit scared or shy, but doing the thing anyway."
+ },
+ "hu": {
+  "question": "Mit csináltok, amikor félénknek éreztek magatokat, és mi segít újra bátornak lenni?",
+  "explain": "A félénkség egy érzés a hasatokban, ami miatt szeretnétek elbújni vagy csendben maradni. Mindenki érez néha így, a felnőttek és a híres emberek is. Segíthet a lassú levegővétel, ha olyan valaki mellett álltok, akiben megbíztok, vagy ha csak egy kis üdvözléssel kezdtek.",
+  "tryIt": "Próbáljátok ki a buborékos légzést: lassan szívjátok be a levegőt az orrotokon át, miközben 3-ig számoltok, aztán lassan fújjátok ki, mintha egy nagy buborékot fújnátok, és 4-ig számoltok. Csináljátok meg háromszor, és figyeljétek meg, hogy a testetek nyugodtabb lesz.",
+  "wow": "A félénkség nagyon gyakori: sok kutatás szerint az emberek körülbelül harmada mondja magáról, hogy félénk, tehát jó társaságban vagytok!",
+  "ask": "Ki az a valaki, akivel biztonságban érzitek magatokat?",
+  "ask7": "Szerinted miért segít a lassú levegővétel abban, hogy a tested nyugodtabb legyen?",
+  "word": "bátor",
+  "wordMeaning": "olyan valaki, aki még kicsit fél vagy szégyenlős, mégis megcsinálja a dolgot."
+ },
+ "forParent": "Shyness is a temperament trait that is common across cultures and affects roughly a third to a half of children to some degree; slow breathing and having a trusted adult nearby are well supported ways to ease it, and gentle encouragement works better than pressure.",
+ "model": "claude-haiku-5-5"
+}

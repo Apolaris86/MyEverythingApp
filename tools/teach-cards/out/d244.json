@@ -1,0 +1,25 @@
+{
+ "emoji": "💛",
+ "en": {
+  "question": "How can we make someone feel special?",
+  "explain": "Feeling special is a warm, happy feeling inside. We can make someone feel special by noticing good things about them and telling them. A kind word, a hug, or helping with something can all show someone they matter.",
+  "tryIt": "Take turns saying one thing you like about the person on your left, like their smile or how they share. Then give each other a high five.",
+  "wow": "Scientists have found that when we do something kind for someone, our brain can release feel-good chemicals too, so kindness makes both people happier.",
+  "ask": "Who is one person who makes you feel special?",
+  "ask7": "Why do you think a small thank-you note can make someone's whole day better?",
+  "word": "kindness",
+  "wordMeaning": "doing nice things for others because you care about how they feel."
+ },
+ "hu": {
+  "question": "Hogyan tehetünk valakit különlegesnek érezni?",
+  "explain": "A különlegesnek lenni érzése meleg, boldog érzés belül. Úgy tehetünk valakit különlegessé, ha észrevesszük a jó dolgait, és elmondjuk neki. Egy kedves szó, egy ölelés vagy egy segítség mind megmutathatja valakinek, hogy fontos.",
+  "tryIt": "Forduljatok körbe, és mondjatok egy dolgot, amit szerettek a tőletek balra ülő emberben, például a mosolyát vagy azt, ahogy megoszt dolgokat. Utána adjatok egymásnak egy high fivet.",
+  "wow": "A tudósok azt találták, hogy amikor valami kedeset teszünk valakiért, az agyunk jó érzést keltő anyagokat is termelhet, így a kedvesség mindkét embert boldogabbá teszi.",
+  "ask": "Ki az, akitől te különlegesnek érzed magad?",
+  "ask7": "Szerinted miért tudja egy kis köszönő levél az egész napunkat jobbá tenni?",
+  "word": "kedvesség",
+  "wordMeaning": "jó dolgok tétele másokért, mert törődünk azzal, hogyan éreznek magukat."
+ },
+ "forParent": "Noticing and naming specific qualities helps children feel valued, and kindness has been linked in research to positive mood in both giver and receiver. Keep the chat light, since feeling special is best built through everyday small gestures.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🎭",
+ "en": {
+  "question": "What is Farsang, and why do people wear masks in Mohács?",
+  "explain": "Farsang is a happy time of year, before the quiet Lent season, when many towns have parties, dances and costume parades. In Mohács, in Hungary, people called busós wear big carved wooden masks and sheepskin coats with bells. They make lots of noise to scare away winter and bad spirits, so spring can come.",
+  "tryIt": "Cover your face with your hands, then peek out and make the silliest growl you can. Can the other girl guess who you are?",
+  "wow": "The Busó festival in Mohács is so special that UNESCO, a world heritage group, protects it as a living tradition.",
+  "ask": "If you were a busó, what would your mask look like?",
+  "ask7": "Why do you think people made lots of noise and wore scary masks to chase winter away?",
+  "word": "tradition",
+  "wordMeaning": "something people do again and again for many years, like a special family custom."
+ },
+ "hu": {
+  "question": "Mi az a farsang, és miért hordanak maszkot Mohácson?",
+  "explain": "A farsang egy vidám időszak a tél végén, Húsvét előtt, amikor sok helyen bulikat, jelmezes felvonulásokat és táncmulatságokat tartanak. Mohácson a busók nagy, faragott fa maszkot és csengős, juhbőr kabátot viselnek. Sok zajjal elűzik a telet és a rossz szellemeket, hogy megérkezhessen a tavasz.",
+  "tryIt": "Takarjátok el az arcotokat a kezetekkel, aztán lessetek ki, és morogjatok a legviccesebben! Vajon a másik ki tudja találni, ki vagy?",
+  "wow": "A mohácsi busójárást az UNESCO 2009-ben felvette a szellemi kulturális örökség listájára, így a világ is védett hagyományként őrzi.",
+  "ask": "Ha ti lennétek a busók, milyen maszkot csinálnátok?",
+  "ask7": "Szerintetek miért akarták a régi emberek zajjal és ijesztő maszkkal elűzni a telet?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit sok éven át újra és újra csinálnak, mint egy családi szokás."
+ },
+ "forParent": "Farsang is the carnival season before Lent; in Mohács it peaks with the Busójárás, where men in carved wooden masks and sheepskins make noise to drive out winter. In 2027 Ash Wednesday fell on 10 February, so this year's festival has just finished.",
+ "model": "claude-haiku-5-5"
+}

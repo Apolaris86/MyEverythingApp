@@ -1,0 +1,25 @@
+{
+ "emoji": "💦",
+ "en": {
+  "question": "Why do we get sweaty when it's hot outside?",
+  "explain": "Our skin has tiny holes called pores, and under them are tiny sweat glands. When our body gets hot, the glands make water that comes out onto our skin. As the water dries, it takes the heat away, so we feel cooler.",
+  "tryIt": "Put the back of your hand on your cheek, then on your arm. Wait one minute, then wave your hand in the air. Notice how your skin feels cool when it's a little bit damp.",
+  "wow": "Your body can make up to about a litre of sweat in an hour when you are very hot and busy. That's like a big bottle of water coming out of your skin!",
+  "ask": "When do you feel sweatiest, at school or at the beach?",
+  "ask7": "Why do you think we feel cooler after we sweat, even though sweat is just water?",
+  "word": "sweat",
+  "wordMeaning": "the salty water that comes out of your skin to help keep your body cool."
+ },
+ "hu": {
+  "question": "Miért izzadunk meg, amikor meleg van?",
+  "explain": "A bőrünkön apró lyukak vannak, úgynevezett pórusok, és alattuk apró izzadságmirigyek. Amikor a testünk melegszik, ezek a mirigyek vizet termelnek, ami kijön a bőrünkre. Ahogy a víz megszárad, elviszi a meleget, ezért hűvösebbnek érezzük magunkat.",
+  "tryIt": "Tegyétek a kezetek hátát az arcotokra, aztán a karotokra. Várjatok egy percet, majd lengessétek a kezeteket a levegőben. Figyeljétek meg, milyen hűvös a bőr, amikor kicsit nedves.",
+  "wow": "Ha nagyon meleg van, és sokat mozogtok, a testetek egy óra alatt akár egy liter izzadságot is termelhet. Ez olyan, mintha egy nagy üveg víz jönne ki a bőrötökön!",
+  "ask": "Mikor izzadtok a legjobban, az iskolában vagy a strandon?",
+  "ask7": "Szerinted miért érezzük magunkat hűvösebbnek izzadás után, pedig az izzadság csak víz?",
+  "word": "izzadság",
+  "wordMeaning": "a sós víz, ami a bőrünkön jön ki, hogy a testünk hűvös maradjon."
+ },
+ "forParent": "Sweat glands cool the body through evaporation, which removes heat from the skin; sweating can reach roughly 1 litre per hour in heat or intense exercise, and hydration matters in Australian summer.",
+ "model": "claude-haiku-5-5"
+}

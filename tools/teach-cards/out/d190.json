@@ -1,0 +1,25 @@
+{
+ "emoji": "🤧",
+ "en": {
+  "question": "Why do we seem to catch colds more in winter?",
+  "explain": "Colds are caused by tiny germs called viruses. They spread easily when people sit close together indoors, like at school, and they can get onto our hands. Our body fights them with its own defence army, called the immune system.",
+  "tryIt": "Wash your hands with soap for as long as it takes to sing Happy Birthday twice, then look at your palms. Could you see the germs? No, but soap helps wash them away!",
+  "wow": "Adults catch about two or three colds a year, but kids often catch even more, because their immune systems are still learning which germs to fight.",
+  "ask": "What is one way you can stop germs getting into your body?",
+  "ask7": "Why do you think we catch colds more often when we are all inside together?",
+  "word": "virus",
+  "wordMeaning": "a tiny germ that can make us feel unwell, like a cold."
+ },
+ "hu": {
+  "question": "Miért szoktunk télen megfázni?",
+  "explain": "A megfázást apró kórokozók, úgynevezett vírusok okozzák. Könnyen terjednek, ha sokan ülnek együtt zárt térben, például az iskolában, és a kezünkre is ráragadhatnak. A testünk saját védelmi seregével, az immunrendszerrel harcol ellenük.",
+  "tryIt": "Mossatok kezet szappannal addig, amíg kétszer elénekeltek a Boldog születésnapot! Utána nézzétek meg a tenyereteket. Látjátok a kórokozókat? Nem, de a szappan lemossa őket!",
+  "wow": "A felnőttek évente körülbelül két-három megfázást kapnak, a gyerekek pedig gyakran még többet, mert az immunrendszerük még tanulja, mely kórokozók ellen kell harcolni.",
+  "ask": "Mi az egyik módja annak, hogy ne jussanak a kórokozók a testetekbe?",
+  "ask7": "Szerinted miért kapunk gyakrabban megfázást, amikor mindannyian bent vagyunk együtt?",
+  "word": "vírus",
+  "wordMeaning": "egy apró kórokozó, amitől rosszul érezhetjük magunkat, például megfázhatunk tőle."
+ },
+ "forParent": "Colds are caused by many different viruses, not cold temperatures alone, but winter brings more indoor crowding and drier air that can irritate airways. Children average several colds a year because their immune systems are still building immunity to common viruses.",
+ "model": "claude-haiku-5-5"
+}

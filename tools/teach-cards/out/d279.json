@@ -1,0 +1,25 @@
+{
+ "emoji": "💛",
+ "en": {
+  "question": "What is your favourite thing to do with Dad?",
+  "explain": "Feelings are the messages our body and heart send us, like happy, cosy, excited or a little bit sad. When we spend time with someone we love, our heart often feels warm and full. Even when we're doing something simple, like building a puzzle, the feeling of being together is what makes it special.",
+  "tryIt": "Close your eyes and think of one thing you did with Dad. Now show me your face for that feeling, then draw a tiny heart on your hand with your finger.",
+  "wow": "Hugging someone you love for about 20 seconds can help your body feel calmer and more relaxed.",
+  "ask": "What made you giggle the most when you were with Dad?",
+  "ask7": "Why do you think doing something together can make us feel closer, even if it is a very simple thing?",
+  "word": "cosy",
+  "wordMeaning": "warm, safe and comfortable, like being wrapped in a soft blanket."
+ },
+ "hu": {
+  "question": "Mi a kedvenc dolgod, amit apával csinálsz?",
+  "explain": "Az érzések olyan üzenetek, amiket a testünk és a szívünk küld nekünk, például öröm, melegség, izgatottság vagy egy kis szomorúság. Amikor olyasvalakivel vagyunk, akit szeretünk, a szívünk gyakran melegnek és telinek érzi magát. Még egy egyszerű dologban is, például egy puzzle összerakásában, az együttlét érzése teszi különlegessé.",
+  "tryIt": "Csukd be a szemed, és gondolj egy dologra, amit apával csináltatok. Most mutasd meg az arcoddal, milyen érzés volt, aztán rajzolj az ujjaddal egy kis szívet a kezedre.",
+  "wow": "Ha valakit, akit szeretünk, körülbelül 20 másodpercig öleljük, a testünk nyugodtabbnak és megnyugtatottabbnak érezheti magát.",
+  "ask": "Min nevettél a legtöbbet apával?",
+  "ask7": "Szerinted miért lehet az, hogy valami közös tevékenység akkor is közelebb hoz minket egymáshoz, ha nagyon egyszerű?",
+  "word": "bensőséges",
+  "wordMeaning": "meleg, biztonságos és kellemes, mintha egy puha takaróba bugyolálnának."
+ },
+ "forParent": "Shared, low-pressure play and routines build secure attachment and emotional vocabulary in young children. The 20-second hug figure is a commonly cited estimate for oxytocin and calming effects, so treat it as a playful fact rather than a precise measurement.",
+ "model": "claude-haiku-5-5"
+}

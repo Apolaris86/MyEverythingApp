@@ -1,0 +1,25 @@
+{
+ "emoji": "🧱",
+ "en": {
+  "question": "Can we make a word wall that helps us say words in English and Hungarian?",
+  "explain": "A word wall is a page of words with pictures, so we can look at them every day. We write one word in English and the same word in Hungarian, then draw a little picture next to it. Seeing a word again and again helps it stick in our heads.",
+  "tryIt": "Grab a sheet of paper and kids' scissors. Pick 3 things in the room, like a cup, a shoe and a ball. Write or draw each one, then write its Hungarian name next to it. Stick them on the wall with tape.",
+  "wow": "Australia has over 250 kinds of snakes and lizards, but only a few are dangerous, so we always look and never touch wild animals. Some words, like kangaroo, came into English from an Aboriginal language, Guugu Yimithirr.",
+  "ask": "Which word on our wall do you want to learn first?",
+  "ask7": "Why do you think pictures next to words help us remember them?",
+  "word": "vocabulary",
+  "wordMeaning": "all the words you know and can use."
+ },
+ "hu": {
+  "question": "Csináljunk egy szófalat, ami segít angolul és magyarul is mondani a szavakat?",
+  "explain": "A szófal olyan papír, ahol szavak vannak képekkel. Angolul és magyarul is felírunk egy-egy szót, és mellé rajzolunk egy kis képet. Ha a szavakat újra és újra látjuk, könnyebben megmaradnak a fejünkben.",
+  "tryIt": "Vegyetek elő egy lapot és egy gyerekollót. Keressetek 3 dolgot a szobában, például egy poharat, egy cipőt és egy labdát. Rajzoljátok le vagy írjátok fel mindegyiket, aztán írjátok mellé a magyar nevét. Ragasszátok fel a falra ragasztószalaggal.",
+  "wow": "Ausztráliában több mint 250 fajta kígyó és gyík él, de csak kevés közülük veszélyes, ezért a vadállatokat mindig nézzük, de nem fogjuk meg. A kenguru szó is egy ausztráliai nyelvből, a guugu yimithirrből került az angolba.",
+  "ask": "Melyik szót szeretnétek legelőször megtanulni a falunkon?",
+  "ask7": "Szerinted miért segítenek a képek abban, hogy megjegyezzük a szavakat?",
+  "word": "szókincs",
+  "wordMeaning": "minden szó, amit ismersz és használni tudsz."
+ },
+ "forParent": "Making a bilingual word wall supports vocabulary through repeated visual exposure, and this suits the girls' English and Hungarian. Kangaroo is widely reported to come from Guugu Yimithirr, an Aboriginal language of Queensland's Cape York region.",
+ "model": "claude-haiku-5-5"
+}

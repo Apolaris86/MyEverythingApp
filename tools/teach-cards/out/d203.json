@@ -1,0 +1,25 @@
+{
+ "emoji": "🐻",
+ "en": {
+  "question": "Why do some animals sleep all winter?",
+  "explain": "When it gets cold and food is hard to find, some animals go into a very long, deep sleep called hibernation. Their heartbeat and breathing slow way down, so their body uses very little energy. When spring comes, they wake up hungry and ready to go.",
+  "tryIt": "Take a deep breath and hold it while you count slowly to 10. Then breathe normally and count your heartbeat for 10 seconds by putting your fingers on your wrist. Now do 10 jumping jacks, count your heartbeat again, and notice how it changed.",
+  "wow": "In Australia, the little pygmy possum can go into torpor, a short sleep, on cold days, and some dormant bats can slow their heart to just a few beats a minute.",
+  "ask": "Would you like to sleep for a whole winter? What would you dream about?",
+  "ask7": "Why do you think a bear needs to eat lots of food before it goes to sleep for the winter?",
+  "word": "hibernation",
+  "wordMeaning": "a long, deep sleep that some animals have in the cold months to save energy."
+ },
+ "hu": {
+  "question": "Miért alszanak egész télen egyes állatok?",
+  "explain": "Amikor hideg lesz, és nehéz ételt találni, egyes állatok egy nagyon hosszú, mély alvásba merülnek, amit téli álomnak hívunk. Ilyenkor lelassul a szívverésük és a légzésük, így a testük nagyon kevés energiát használ. Tavasszal éhesen ébrednek, és készen állnak a mozgásra.",
+  "tryIt": "Vegyetek egy mély levegőt, tartsátok bent, és lassan számoljatok tízig. Utána lélegezzetek normálisan, és tegyétek két ujjatokat a csuklótokra, és számoljátok a szívveréseteket tíz másodpercig. Most csináljatok tíz ugrálós tornagyakorlatot, és számoljátok meg újra. Nézzétek meg, mi változott!",
+  "wow": "Ausztráliában a kis pigmeusposzum hideg napokon rövid, ideiglenes álomba, úgynevezett torporba eshet, a denevérek egy része pedig percenként csak néhányszor ver a szíve.",
+  "ask": "Szeretnétek egy egész telet átaludni? Mit álmodnátok?",
+  "ask7": "Szerintetek miért kell a medvének sok ételt ennie, mielőtt téli álomba merül?",
+  "word": "téli álom",
+  "wordMeaning": "egy hosszú, mély alvás, amit egyes állatok a hideg hónapokban tartanak, hogy energiát spóroljanak."
+ },
+ "forParent": "True hibernators such as Australia's bats and some ground-dwelling species drop their body temperature and heart rate sharply, while the pygmy possum uses shorter daily torpor rather than full hibernation. Many Australian animals instead escape winter by moving or sleeping less, so the card keeps the examples accurate.",
+ "model": "claude-haiku-5-5"
+}

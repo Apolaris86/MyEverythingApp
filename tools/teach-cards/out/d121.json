@@ -1,0 +1,25 @@
+{
+ "emoji": "👓",
+ "en": {
+  "question": "How do glasses help people see better?",
+  "explain": "Your eyes have a clear bendy lens inside that focuses light onto the back of your eye. Sometimes the light lands a little in the wrong place, so things look blurry. Glasses bend the light a tiny bit before it enters your eyes, so it lands in the right place and everything looks clear.",
+  "tryIt": "Hold a pair of reading glasses or a clear magnifying glass over a page of a book, or look through a clear glass of water at a finger. Slowly move it closer and further away and watch how the picture changes.",
+  "wow": "Glasses were first invented around 700 years ago in Italy, and the very first ones were held up by hand, not worn on the face.",
+  "ask": "What did you notice when the picture got bigger or smaller?",
+  "ask7": "Why do you think some people need glasses and others don't?",
+  "word": "lens",
+  "wordMeaning": "a clear curved piece of glass or plastic that bends light so things look clearer or bigger."
+ },
+ "hu": {
+  "question": "Hogyan segítenek a szemüvegek abban, hogy az emberek jobban lássanak?",
+  "explain": "A szemetekben van egy tiszta, hajlékony lencse, ami a fényt a szem hátuljára gyűjti. Néha a fény kicsit rossz helyre ér, ezért minden homályosnak látszik. A szemüveg egy kicsit meghajlítja a fényt, mielőtt a szembe jutna, így az a jó helyre ér, és minden tisztán látszik.",
+  "tryIt": "Tartsatok egy olvasószemüveget vagy egy tiszta nagyítót egy könyvoldal fölé, vagy nézzetek egy ujjat egy pohár vízen keresztül. Lassan mozgassátok közelebb és távolabb, és figyeljétek, hogyan változik a kép.",
+  "wow": "A szemüveget körülbelül 700 évvel ezelőtt találták fel Olaszországban, és az legelső szemüvegeket kézzel tartották a szem elé, nem a fejen viselték.",
+  "ask": "Mit vettetek észre, amikor a kép nagyobb vagy kisebb lett?",
+  "ask7": "Szerinted miért van, hogy némelyeknek szemüveg kell, másoknak pedig nem?",
+  "word": "lencse",
+  "wordMeaning": "tiszta, domború üveg vagy műanyag darab, ami meghajlítja a fényt, hogy a dolgok tisztábbnak vagy nagyobbnak látszanak."
+ },
+ "forParent": "Eyeglasses were probably first used in Italy or nearby around the 1280s, held in hand or resting on the nose; the lens bends light to correct refractive errors like myopia, hyperopia and astigmatism. Children's eye checks in Australia are worth doing early, as many kids don't realise their vision is blurry.",
+ "model": "claude-haiku-5-5"
+}

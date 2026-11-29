@@ -1,0 +1,25 @@
+{
+ "emoji": "🦴",
+ "en": {
+  "question": "Why do we need milk and calcium to make our bones strong?",
+  "explain": "Calcium is a special mineral that makes your bones hard and strong, like bricks in a wall. Milk, yoghurt and cheese have lots of calcium, so drinking milk helps your bones grow. Your body keeps using calcium to build new bone all the time.",
+  "tryIt": "Make a fist and tap your arm bone (the long one from your elbow to your wrist) and your shin bone under your knee. Then count to 10 slowly while you wiggle your toes. Your bones are working even when you're still!",
+  "wow": "Your bones are not finished growing until you are about 25 years old. Your body keeps building bone the whole time you're growing up.",
+  "ask": "What's your favourite food with milk or cheese in it?",
+  "ask7": "Why do you think doctors tell people to eat calcium-rich foods when they get older?",
+  "word": "calcium",
+  "wordMeaning": "a special mineral in food that makes bones and teeth hard and strong."
+ },
+ "hu": {
+  "question": "Miért van szükségünk tejre és kalciumra ahhoz, hogy erősek legyenek a csontjaink?",
+  "explain": "A kalcium egy különleges ásványi anyag, ami keményen és erősen tartja a csontjainkat, mint a téglák a falat. A tejben, a joghurtban és a sajtban sok kalcium van, ezért a tej segít, hogy a csontjaitok nőjenek. A testetek folyamatosan használja a kalciumot, hogy új csontot építsen.",
+  "tryIt": "Szorítsatok ökölbe, és koppintsatok a karotok csontjára, a könyöktől a csuklóig, meg a lábszáron a térdetek alatt. Aztán lassan számoljatok tízig, miközben mozgatjátok a lábujjaitokat. A csontjaitok akkor is dolgoznak, ha nem mozogtok!",
+  "wow": "A csontjaitok csak körülbelül 25 éves korotokig nem nőnek ki teljesen. Addig a testetek végig építi az új csontot.",
+  "ask": "Melyik a kedvenc ételetek, amiben tej vagy sajt van?",
+  "ask7": "Szerintetek miért mondják az orvosok, hogy idősebb korban is együnk kalciumban gazdag ételeket?",
+  "word": "kalcium",
+  "wordMeaning": "egy különleges ásványi anyag az ételben, ami keményen és erősen tartja a csontokat és a fogakat."
+ },
+ "forParent": "Calcium is needed for bone building throughout childhood, and peak bone mass is typically reached around age 25-30. Australian dietary guidelines recommend dairy or calcium-fortified alternatives daily for children, and vitamin D from sunlight also helps calcium absorption.",
+ "model": "claude-haiku-5-5"
+}

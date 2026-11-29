@@ -1,0 +1,25 @@
+{
+ "emoji": "🐋",
+ "en": {
+  "question": "Do you know why whales sing?",
+  "explain": "Whales make long, sound patterns called songs. Scientists think they use them to talk to other whales, far away under the water. Some songs can be heard for many kilometres, because sound travels very well in the sea.",
+  "tryIt": "Hum a long low note, then a high squeaky one. Ask each other to copy you. Then try whispering and shouting, and notice how far your voice carries across the room.",
+  "wow": "Only male humpback whales are known to sing long songs, and they can sing the same song for hours or even days. Their songs also slowly change over time.",
+  "ask": "Would you rather hear a whale song or a bird song?",
+  "ask7": "Why do you think sound travels further in water than in air?",
+  "word": "echo",
+  "wordMeaning": "a sound that bounces back to you after hitting something hard."
+ },
+ "hu": {
+  "question": "Tudjátok, miért énekelnek a bálnák?",
+  "explain": "A bálnák hosszú, ismétlődő hangsorokat adnak ki, amiket dalnak hívunk. A tudósok szerint így beszélgetnek egymással, akár nagyon messze, a víz alatt. Egyes dalok sok kilométerre is elhallatszanak, mert a hang a tengerben nagyon jól terjed.",
+  "tryIt": "Dúdoljatok egy hosszú, mély hangot, aztán egy magas, csikorgó hangot. Kérjétek meg egymást, hogy utánozzátok. Próbáljátok ki a suttogást és a kiabálást is, és figyeljétek meg, meddig hallatszik a hangotok a szobában.",
+  "wow": "Csak a púpos bálna hímjeiről tudjuk biztosan, hogy hosszú dalokat énekelnek. Egy dalt órákig, akár napokig is ismételhetnek, és a dalaik lassan változnak az idő múlásával.",
+  "ask": "Inkább hallgatnál bálnadalt vagy madárdalt?",
+  "ask7": "Szerinted miért terjed messzebbre a hang a vízben, mint a levegőben?",
+  "word": "visszhang",
+  "wordMeaning": "olyan hang, ami visszaverődik hozzánk, miután valami keményhez ütközött."
+ },
+ "forParent": "Humpback males produce complex, repeated songs that evolve over seasons and are shared across populations; scientists are still studying their exact purpose, which is thought to include mating and communication. Sound travels about four times faster in water than in air, so whale songs can carry very far.",
+ "model": "claude-haiku-5-5"
+}

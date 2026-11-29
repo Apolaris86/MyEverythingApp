@@ -1,0 +1,30 @@
+{
+ "emoji": "🍜",
+ "en": {
+  "question": "Why do people in China eat long noodles on their birthday?",
+  "explain": "In China, long noodles are a birthday food because a long noodle stands for a long life. People hope the birthday person will live a long, healthy life. Eating the noodle slowly, without cutting it, is part of the wish.",
+  "tryIt": "Get a long piece of string or a long ribbon. Hold one end and ask someone to hold the other. Stretch it out and count how many steps long it is. Now think: how long would a noodle need to be to show a very long life?",
+  "wow": "Some people in China eat a birthday noodle that is one very long strand, and they try not to bite it. Slurping it up is said to bring good luck!",
+  "ask": "What is your favourite noodle dish?",
+  "ask7": "Why do you think a long noodle is a good picture for a long life?",
+  "word": "noodle",
+  "wordMeaning": "a long, thin food made from flour and water, usually cooked in soup or stir-fried."
+ },
+ "hu": {
+  "question": "Miért esznek Kínában hosszú tésztát születésnapon?",
+  "explain": "Kínában a hosszú tészta a születésnapi étel, mert a hosszú szál a hosszú életet jelenti. Az emberek azt kívánják a születésnaposnak, hogy sokáig éljen, egészségesen. A tésztát lassan kell enni, és nem szabad elvágni, mert az is a kívánság része.",
+  "tryIt": "Keressetek egy hosszú fonalat vagy szalagot. Fogjátok meg mindketten a két végét, és nyújtsátok ki. Számoljátok meg, hány lépés hosszú! Gondoljátok végig: milyen hosszú tésztával lehetne megmutatni egy nagyon hosszú életet?",
+  "wow": "Van, ahol olyan születésnapi tésztát esznek, amelyet egyetlen hosszú szálként főznek, és igyekeznek nem elharapni. A hangos szürcsölés pedig szerencsét hoz!",
+  "ask": "Melyik a kedvenc tésztás ételed?",
+  "ask7": "Szerinted miért jó képe a hosszú tészta a hosszú életnek?",
+  "word": "tészta",
+  "wordMeaning": "lisztből és vízből készült, hosszú vagy apró étel, amit levesben vagy serpenyőben készítenek."
+ },
+ "forParent": "Long noodles (chang shou mian) are a traditional birthday food in China, especially in the north, symbolising longevity; eating them uncut is part of the custom, and it is often served with a boiled egg.",
+ "zh": {
+  "chars": "长寿面",
+  "pinyin": "chángshòu miàn",
+  "meaning": "long-life noodles, the traditional birthday noodle dish"
+ },
+ "model": "claude-haiku-5-5"
+}

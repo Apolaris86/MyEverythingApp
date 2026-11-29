@@ -1,0 +1,25 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Why do people wear red and dance with dragons at Lunar New Year?",
+  "explain": "Lunar New Year is a big party for families in China and many other countries. People use red because it is a lucky colour that scares away bad luck. Dragons are lucky too, so dancers carry a long dragon costume to bring good luck for the year ahead.",
+  "tryIt": "Find something red at home and something that looks a bit like a dragon, like a toy or a picture. Hold them up together and make a little dragon dance with your arms, one wiggle for each lucky wish you think of!",
+  "wow": "Lunar New Year is based on the moon, so the date changes every year and can fall anywhere from late January to mid February. In 2027 it falls on 6 February, so it is tomorrow!",
+  "ask": "What colour would you pick for your own lucky day?",
+  "ask7": "Why do you think people chose red for something happy instead of a sad colour?",
+  "word": "lucky",
+  "wordMeaning": "when good things seem to happen, and people hope for more good things to come."
+ },
+ "hu": {
+  "question": "Miért viselnek az emberek pirosat és táncolnak sárkánnyal a holdújévkor?",
+  "explain": "A holdújév nagy családi ünnep Kínában és sok más országban. Azért használnak pirosat, mert a piros szerencsehozó szín, és elűzi a rosszat. A sárkány is szerencsét hoz, ezért a táncosok hosszú sárkánybábut visznek, hogy jó legyen az egész év.",
+  "tryIt": "Keressetek otthon valami pirosat, és valamit, ami kicsit sárkányra hasonlít, például egy játékot vagy egy képet. Tartsátok fel együtt, és csináljatok egy kis sárkánytáncot a karotokkal. Minden mozdulat legyen egy szerencsekívánság!",
+  "wow": "A holdújév a Holdhoz igazodik, ezért a dátuma minden évben változik, és január vége és február közepe között bármikor lehet. 2027-ben február 6-ára esik, vagyis holnap lesz!",
+  "ask": "Melyik színt választanátok a ti szerencsés napotokra?",
+  "ask7": "Szerinted miért a piros színt választották egy örömteli ünnepre, és nem valami szomorú színt?",
+  "word": "szerencsés",
+  "wordMeaning": "amikor jó dolgok történnek, és az emberek még több jót remélnek."
+ },
+ "forParent": "Lunar New Year (Spring Festival) follows the lunisolar calendar, so it falls between 21 January and 20 February; 2027 begins on 6 February. Red symbolises luck and joy, and the dragon is a lucky symbol in Chinese culture, with dragon dances performed at celebrations.",
+ "model": "claude-haiku-5-5"
+}

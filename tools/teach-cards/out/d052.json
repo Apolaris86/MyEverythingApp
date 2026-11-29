@@ -1,0 +1,25 @@
+{
+ "emoji": "🌡️",
+ "en": {
+  "question": "Have you ever felt air so hot it made you want to lie down in the shade? What do you think makes it so hot?",
+  "explain": "A heatwave is when the weather is much hotter than normal for several days in a row. In Australia, it can happen in summer when hot air settles over a place and stays there, like a lid on a pot. The sun keeps warming the ground, and the hot air can't blow away.",
+  "tryIt": "Put one hand in the sunshine on the windowsill and one hand in the shade for 20 seconds. Which hand feels warmer? Then say what you noticed.",
+  "wow": "Heatwaves are the deadliest weather events in Australia, even though we rarely hear about them the way we hear about storms. That is why we check on friends and neighbours and drink lots of water on hot days.",
+  "ask": "What is your favourite thing to do when it is really hot?",
+  "ask7": "Why do you think it is cooler under a big tree or in a room with the curtains closed?",
+  "word": "heatwave",
+  "wordMeaning": "a long time of very hot weather, hotter than usual, for several days in a row."
+ },
+ "hu": {
+  "question": "Volt már olyan forró levegő, hogy legszívesebben árnyékban feküdtetek volna le? Szerintetek mitől lehet ilyen meleg?",
+  "explain": "A hőhullám az, amikor az idő sokkal melegebb a szokásosnál, és ez több napon át tart. Ausztráliában nyáron fordulhat elő, amikor a forró levegő egy helyen megül és nem mozdul el, mint a fedél a lábasON. A nap folyamatosan melegíti a földet, a forró levegő pedig nem tud elszállni.",
+  "tryIt": "Tegyétek az egyik kezeteket az ablakpárkányon lévő napsütésbe, a másikat pedig az árnyékba, 20 másodpercre. Melyik kéz érzi melegebbnek? Mondjátok el, mit vettetek észre.",
+  "wow": "Ausztráliában a hőhullámok a legveszélyesebb időjárási jelenségek, pedig ritkán beszélnek róluk úgy, mint a viharokról. Ezért forró napokon figyelünk a barátainkra és a szomszédainkra, és sok vizet iszunk.",
+  "ask": "Mit szeretsz csinálni, amikor igazán meleg van?",
+  "ask7": "Szerintetek miért hűvösebb egy nagy fa alatt vagy egy szoba, ahol be vannak húzva a függönyök?",
+  "word": "hőhullám",
+  "wordMeaning": "hosszú ideig tartó, szokatlanul forró idő, több napon át."
+ },
+ "forParent": "A heatwave is usually defined by the Bureau of Meteorology as several days of unusually high maximum and minimum temperatures relative to local norms. Heat is Australia's deadliest natural hazard, so the card's safety message about water and checking on neighbours is worth reinforcing.",
+ "model": "claude-haiku-5-5"
+}

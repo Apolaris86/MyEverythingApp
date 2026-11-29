@@ -1,0 +1,25 @@
+{
+ "emoji": "🎁",
+ "en": {
+  "question": "How do you feel when you give someone a present?",
+  "explain": "When we give a present, our heart often feels warm and happy. Seeing someone smile makes us feel good inside. Giving can feel even better than getting, because we made someone else happy.",
+  "tryIt": "Pick one small thing from your room, like a sticker or a pretty rock. Wrap it in a tissue and hand it to the other girl, then watch her face and say how it made you feel.",
+  "wow": "Scientists have found that giving to others can light up the same happy parts of the brain that get busy when we eat a yummy treat.",
+  "ask": "What did your face do when you gave something away?",
+  "ask7": "Why do you think it can feel good to give something to someone even when it's not your birthday?",
+  "word": "generous",
+  "wordMeaning": "happy to share or give things to other people."
+ },
+ "hu": {
+  "question": "Milyen érzés nektek, amikor ajándékot adtok valakinek?",
+  "explain": "Amikor ajándékot adunk, a szívünk gyakran melegnek és boldognak érzi magát. Jó érzés, amikor látjuk, hogy valaki mosolyog. Az adás néha még szebb is lehet, mint a kapás, mert mi tettünk boldoggá valakit.",
+  "tryIt": "Válasszatok ki egy kis dolgot a szobából, például matricát vagy egy szép kavicsot. Csomagoljátok papírzsebkendőbe, adjátok oda a másik lánynak, figyeljétek meg az arcát, és mondjátok el, hogyan éreztétek magatokat.",
+  "wow": "A kutatók azt találták, hogy amikor másoknak adunk, ugyanazok a boldog agyterületek aktívak lesznek, mint amikor valami finomat eszünk.",
+  "ask": "Mit csinált az arcod, amikor valamit odaadtál?",
+  "ask7": "Szerinted miért jó érzés valamit adni valakinek akkor is, ha nincs születésnap?",
+  "word": "nagylelkű",
+  "wordMeaning": "szívesen oszt meg másokkal dolgokat, vagy ad oda nekik valamit."
+ },
+ "forParent": "Research on prosocial spending (e.g., Aknin and colleagues) shows giving to others tends to boost happiness more than spending on oneself, and brain imaging studies link giving with reward-related areas. Keep it warm: the girls can notice their own feelings rather than being told how to feel.",
+ "model": "claude-haiku-5-5"
+}

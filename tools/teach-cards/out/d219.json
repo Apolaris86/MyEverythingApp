@@ -1,0 +1,25 @@
+{
+ "emoji": "🛝",
+ "en": {
+  "question": "Why do we slide down a slide so fast, even when we don't push ourselves?",
+  "explain": "Gravity is a pull that brings everything down towards the ground. When you sit at the top of a slide, gravity pulls you down the slope. The smooth surface lets you slip along without much rubbing, so you zoom down.",
+  "tryIt": "Find a smooth plastic lid or a tray, and a small toy car. Put one end of a book under the tray to make a ramp, then let the car go from the top. Watch how fast it goes, then make the ramp steeper and watch again.",
+  "wow": "Gravity pulls on every object in the world, even you right now, but it is much weaker than the pull of the whole Earth, so you feel it most when you fall or slide.",
+  "ask": "Did the car go faster on the steep ramp or the flat one?",
+  "ask7": "Why do you think a slide with a bumpy surface would make you go slower?",
+  "word": "gravity",
+  "wordMeaning": "the invisible pull that brings things down towards the ground."
+ },
+ "hu": {
+  "question": "Miért csúszunk olyan gyorsan le a csúszdán, még akkor is, ha nem lökjük magunkat?",
+  "explain": "A gravitáció egy láthatatlan húzóerő, ami mindent lefelé húz a föld felé. Amikor leülsz a csúszda tetejére, a gravitáció lehúz a lejtőn. A sima felület miatt nem súrlódsz sokat, ezért gyorsan lecsúszol.",
+  "tryIt": "Keressetek egy sima műanyag tálcát vagy fedelet és egy kis játékautót. Tegyetek egy könyv szélét a tálca alá, hogy rámpa legyen, aztán engedjétek le az autót a tetejéről. Figyeljétek meg, milyen gyorsan megy, majd emeljétek meredekebbre a rámpát, és nézzétek meg újra!",
+  "wow": "A gravitáció minden tárgyat húz a Földön, téged is most, de sokkal gyengébb, mint a teljes Föld húzóereje, ezért legjobban akkor érzed, amikor leesel vagy csúszol.",
+  "ask": "Gyorsabban ment az autó a meredek vagy a lapos rámpán?",
+  "ask7": "Szerinted miért menne lassabban egy egyenetlen felületű csúszdán?",
+  "word": "gravitáció",
+  "wordMeaning": "a láthatatlan húzóerő, ami lefelé húzza a dolgokat a föld felé."
+ },
+ "forParent": "Gravity accelerates objects down a slope, and the slide's low friction (smooth surface) means less energy is lost to rubbing, so kids reach higher speeds. Winter in Australia is a good time to check slides are not too cold or slippery.",
+ "model": "claude-haiku-5-5"
+}

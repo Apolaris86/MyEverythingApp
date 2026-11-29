@@ -1,0 +1,25 @@
+{
+ "emoji": "🗣️",
+ "en": {
+  "question": "What languages do people speak in Australia?",
+  "explain": "Most people in Australia speak English, but lots of families also speak other languages at home, like Chinese, Arabic or Vietnamese. Australia's First Peoples had around 250 languages of their own, and some of them are still spoken today.",
+  "tryIt": "Mum shows how to say hello in Chinese: nǐ hǎo, which sounds like 'nee how'. Say it together three times, then say hello in English and in Hungarian (szia). How many ways did you say hello?",
+  "wow": "Australia's First Peoples had around 250 different languages, and some of them have been spoken here for thousands of years.",
+  "ask": "Which hello did you like saying best?",
+  "ask7": "Why do you think people bring their languages with them when they move to a new country?",
+  "word": "language",
+  "wordMeaning": "the words and sounds a group of people use to talk to each other."
+ },
+ "hu": {
+  "question": "Milyen nyelveken beszélnek az emberek Ausztráliában?",
+  "explain": "Ausztráliában legtöbben angolul beszélnek, de sok család otthon más nyelveken is beszél, például kínaiul, arabul vagy vietnámiul. Ausztrália első népeinek körülbelül 250 saját nyelvük volt, és ezek közül sok ma is él.",
+  "tryIt": "Mum megmutatja, hogyan mondják kínaiul, hogy szia: nǐ hǎo, ejtve kb. ni hau. Mondjátok ezt együtt háromszor, aztán mondjátok ki angolul és magyarul is a szia szót. Hányféleképpen köszöntöttétek egymást?",
+  "wow": "Ausztrália őslakos népeinek körülbelül 250 különböző nyelvük volt, és egyesek közülük évezredek óta élnek itt.",
+  "ask": "Melyik köszönés tetszett legjobban?",
+  "ask7": "Szerinted miért viszik magukkal az emberek a nyelvüket, amikor egy új országba költöznek?",
+  "word": "nyelv",
+  "wordMeaning": "a szavak és hangok, amelyekkel az emberek egymással beszélgetnek."
+ },
+ "forParent": "The 2021 Census found about one in four Australians speaks a language other than English at home, with Mandarin and Cantonese among the most common. Around 250 Aboriginal and Torres Strait Islander languages existed before colonisation; many are now endangered, though some are being revived.",
+ "model": "claude-haiku-5-5"
+}

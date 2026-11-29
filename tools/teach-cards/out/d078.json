@@ -1,0 +1,25 @@
+{
+ "emoji": "👃",
+ "en": {
+  "question": "How does your nose know what smells like toast and what smells like feet?",
+  "explain": "Inside your nose are tiny sniffer cells. When smells float up your nose, they land on these cells and send messages up to your brain. Your brain says, \"Mmm, toast!\" or \"Phew, that's smelly!\"",
+  "tryIt": "Close your eyes and have someone hold a banana or a orange peel near your nose. Sniff and guess what it is. Then open your eyes and check!",
+  "wow": "Humans can tell apart more than a trillion different smells, even though we have only about 400 kinds of sniffer cells.",
+  "ask": "What is your favourite smell?",
+  "ask7": "Why do you think smelling a yummy dinner can make your tummy feel hungry before you even take a bite?",
+  "word": "sniff",
+  "wordMeaning": "to breathe in air through your nose to find out what something smells like."
+ },
+ "hu": {
+  "question": "Honnan tudja az orrod, hogy a pirítós illata jó, a lábszagé meg nem?",
+  "explain": "Az orrodban apró szaglósejtek vannak. Amikor a szagok felszállnak az orrodba, ezek a sejtek megérzik őket, és üzennek az agyadnak. Az agyad ilyeneket mond: \"Mmm, pirítós!\" vagy \"Jaj, ez büdös!\"",
+  "tryIt": "Csukd be a szemed, és kérd meg valakit, hogy tartson eléd egy banánt vagy egy narancshéjat. Szagold meg, és tippelj, mi az! Utána nyisd ki a szemed, és nézd meg!",
+  "wow": "Az emberek több mint egymilliárd különböző szagot tudnak megkülönböztetni, pedig csak körülbelül 400 fajta szaglósejtünk van.",
+  "ask": "Melyik a kedvenc illatod?",
+  "ask7": "Szerinted miért kordul meg a hasad, ha egy finom ebéd illatát érzed, mielőtt még egy falatot is ennél?",
+  "word": "szaglás",
+  "wordMeaning": "az a képesség, amivel az orrunkkal érzékeljük a szagokat."
+ },
+ "forParent": "Humans have roughly 400 functional olfactory receptor types, and combinations let us distinguish an estimated trillion odours; smell signals reach the brain's olfactory bulb directly, which is why smells trigger memories and appetite.",
+ "model": "claude-haiku-5-5"
+}

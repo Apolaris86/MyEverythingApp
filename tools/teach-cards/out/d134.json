@@ -1,0 +1,25 @@
+{
+ "emoji": "👀",
+ "en": {
+  "question": "How do our eyes know what colour something is?",
+  "explain": "Inside your eyes there are tiny cells called cones. Some cones feel red light, some feel green light, and some feel blue light. Your brain mixes these signals together, so you can see every colour, like orange, purple and pink.",
+  "tryIt": "Look at a red toy, then a green toy, then a blue one. Close one eye and cover it with your hand, then look again. Can you tell the colours apart with just one eye? Notice how your two eyes work as a team!",
+  "wow": "Most people can see about one million different colours! Your eyes do this with only three kinds of colour cells.",
+  "ask": "What is your favourite colour to look at?",
+  "ask7": "Why do you think a dark room makes it hard to see colours?",
+  "word": "cones",
+  "wordMeaning": "tiny cells in your eyes that help you see colours and bright light."
+ },
+ "hu": {
+  "question": "Honnan tudják a szemeink, milyen színű valami?",
+  "explain": "A szemetekben vannak nagyon apró sejtek, amiket csapoknak hívunk. Van, ami a piros fényt érzi, van, ami a zöldet, és van, ami a kéket. Az agyatok ezeket a jeleket összekeveri, így látjátok a narancssárgát, a lilát és a rózsaszínt is.",
+  "tryIt": "Nézzetek egy piros játékot, aztán egy zöldet, aztán egy kéket. Csukjátok be az egyik szemeteket, és takarjátok le kézzel, majd nézzetek újra. Meg tudjátok különböztetni a színeket csak egy szemmel is? Figyeljétek meg, hogy a két szemetek csapatban dolgozik!",
+  "wow": "A legtöbb ember körülbelül egymillió különböző színt tud megkülönböztetni! A szemek ezt mindössze háromféle színérzékelő sejttel csinálják.",
+  "ask": "Melyik a kedvenc színed, amit szívesen nézel?",
+  "ask7": "Szerinted miért nehéz színeket látni egy sötét szobában?",
+  "word": "csapok",
+  "wordMeaning": "apró sejtek a szemetekben, amelyek segítenek látni a színeket és az erős fényt."
+ },
+ "forParent": "Cones in the retina respond to long, medium and short wavelengths (roughly red, green and blue), and the brain combines their signals to perceive colour. Estimates of distinguishable colours vary, but the million-colour figure is a commonly cited approximation. Cones need brighter light than rods, which is why colour vision fades in dim light.",
+ "model": "claude-haiku-5-5"
+}

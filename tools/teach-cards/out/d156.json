@@ -1,0 +1,25 @@
+{
+ "emoji": "📷",
+ "en": {
+  "question": "How does a camera take a photo?",
+  "explain": "Light bounces off everything around us and into the camera through a tiny window called the lens. Inside, the light lands on a sensor, which is like a very clever sheet of light-catchers. The camera turns the light into numbers, and those numbers become the picture you see.",
+  "tryIt": "Make a tiny pinhole camera: poke a small hole in the middle of a cereal box lid with a pencil, then look through the hole at a lamp in a dark room. Can you see the lamp upside down on the box side?",
+  "wow": "Light from the sun takes about 8 minutes to reach Earth, so when you take a photo of the sun, you are seeing it as it was a little while ago.",
+  "ask": "What did you take a photo of today?",
+  "ask7": "Why do you think a camera needs to be dark inside, except for the little window?",
+  "word": "sensor",
+  "wordMeaning": "a part inside a camera that catches light and turns it into a picture."
+ },
+ "hu": {
+  "question": "Hogyan készít fényképet a fényképezőgép?",
+  "explain": "A fény visszaverődik mindenről, ami körülöttünk van, és egy apró ablakon, a lencsén keresztül bejut a fényképezőgépbe. Belül a fény egy érzékelőre esik, ami olyan, mint egy nagyon okos fényfogó lap. A gép a fényt számokká alakítja, és a számokból lesz a kép, amit látsz.",
+  "tryIt": "Készítsetek egy kis lyukkamerát: egy ceruzával lyukasszatok egy kis lyukat egy müzlis doboz fedelének közepébe, majd egy sötét szobában nézzetek át a lyukon egy lámpára. Látjátok a lámpát fejjel lefelé a doboz oldalán?",
+  "wow": "A Nap fénye körülbelül 8 perc alatt ér a Földre, ezért ha a Napról készítesz fotót, egy kicsit régebbi Napot látsz.",
+  "ask": "Miről készítettél ma fotót?",
+  "ask7": "Szerinted miért kell a fényképezőgép belsejének sötétnek lennie, a kis ablak kivételével?",
+  "word": "érzékelő",
+  "wordMeaning": "a fényképezőgép belsejében lévő rész, ami felfogja a fényt és képpé alakítja."
+ },
+ "forParent": "A camera lens focuses light onto a digital sensor (CMOS or CCD) made of millions of light-sensitive pixels, which convert light into electrical signals that are processed into an image. Sunlight takes roughly 8 minutes 20 seconds to reach Earth.",
+ "model": "claude-haiku-5-5"
+}

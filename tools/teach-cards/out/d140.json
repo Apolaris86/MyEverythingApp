@@ -1,0 +1,25 @@
+{
+ "emoji": "🪱",
+ "en": {
+  "question": "Why do you think worms come up out of the ground after it rains?",
+  "explain": "Worms breathe through their skin, and the skin has to stay wet to work. Rain fills the little spaces in the soil with water, so the air runs out and the worms come up for fresh air. Most worms are not hurt by rain, but they can't stay underwater for long.",
+  "tryIt": "Look in the garden, on the footpath or under a pot plant after rain. Count how many worms you can find in one minute. Gently touch one with a finger and feel how slippery and soft it is.",
+  "wow": "A worm has no eyes, no ears and no teeth, but it can still feel light and vibrations through its body. Worms also pull leaves into their burrows, and they help make soil healthy.",
+  "ask": "Did you find any worms today?",
+  "ask7": "Why do you think worms can't just stay underwater like a fish does?",
+  "word": "burrow",
+  "wordMeaning": "a tunnel or hole that an animal digs to live in."
+ },
+ "hu": {
+  "question": "Szerinted miért másznak elő a giliszták az eső után a földből?",
+  "explain": "A giliszták a bőrükön keresztül lélegeznek, és a bőrüknek nedvesnek kell maradnia, hogy működjön. Az eső vízzel tölti meg a talaj apró réseit, így kifogy a levegő, és a giliszták felmásznak friss levegőért. Az esőtől a legtöbb giliszta nem sérül meg, de a víz alatt nem tud sokáig maradni.",
+  "tryIt": "Nézzetek körül a kertben, a járdán vagy egy cserépben lévő virág alatt eső után. Számoljátok meg, hány gilisztát találtok egy perc alatt. Óvatosan érintsetek meg egyet ujjal, és nézzétek meg, milyen puha és csúszós.",
+  "wow": "A gilisztának nincs szeme, füle és foga, mégis érzi a fényt és a rezgéseket a testével. A giliszták a leveleket is behúzzák a járataikba, és segítenek egészséges talajt csinálni.",
+  "ask": "Találtatok ma gilisztát?",
+  "ask7": "Szerinted miért nem maradhat a giliszta a víz alatt úgy, mint a hal?",
+  "word": "járat",
+  "wordMeaning": "alagút vagy lyuk, amit egy állat ás, hogy benne lakjon."
+ },
+ "forParent": "Earthworms breathe through their moist skin, so when rain saturates the soil they surface, though the common explanation that they are escaping drowning is only partly right since they mainly move to travel and find drier ground. Worms are also carried across ground by rain and are more active on mild, damp nights.",
+ "model": "claude-haiku-5-5"
+}

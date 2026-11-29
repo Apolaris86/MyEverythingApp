@@ -1,0 +1,30 @@
+{
+ "emoji": "🐪",
+ "en": {
+  "question": "Have you ever heard of a road that was not made of concrete or dirt, but was made of journeys and trade?",
+  "explain": "The Silk Road was a long network of trade routes across Asia, more than 2,000 years ago. Traders walked or rode camels along it, carrying goods from China to faraway places like Persia and the Mediterranean. It was called the Silk Road because silk from China was one of the most precious things they carried.",
+  "tryIt": "Pick three things from your home that came from different places, like a banana, a toy or a piece of clothing. Guess which country each one came from, then look at the label or ask Mum or Dad.",
+  "wow": "Traders on the Silk Road also carried ideas, foods like grapes and walnuts, and even inventions like paper and the compass.",
+  "ask": "If you were a trader, what would you bring along the road?",
+  "ask7": "Why do you think people far apart wanted things from each other, even before planes and ships were invented?",
+  "word": "trade",
+  "wordMeaning": "swapping or buying and selling things with other people or places."
+ },
+ "hu": {
+  "question": "Hallottatok már olyan útról, amit nem betonból vagy földből csináltak, hanem utazásokból és kereskedelemből?",
+  "explain": "A Selyemút egy hosszú kereskedelmi útvonal-hálózat volt Ázsiában, több mint 2000 évvel ezelőtt. A kereskedők gyalog vagy tevén utaztak rajta, és árukat vittek Kínából távoli helyekre, például Perzsiába és a Földközi-tenger vidékére. Azért hívták Selyemútnak, mert a kínai selyem volt az egyik legdrágább áru, amit szállítottak.",
+  "tryIt": "Válasszatok ki három dolgot otthonról, amelyek különböző helyekről származhatnak, például egy banánt, egy játékot vagy egy ruhadarabot. Tippeljetek, melyik országból jöhetett mindegyik, aztán nézzétek meg a címkét, vagy kérdezzétek meg anyukától vagy apától.",
+  "wow": "A Selyemúton a kereskedők ötleteket is szállítottak, például szőlőt és diót, meg olyan találmányokat, mint a papír és az iránytű.",
+  "ask": "Ha kereskedő lennél, mit vinnél magaddal az úton?",
+  "ask7": "Szerinted miért akartak az emberek messze élve árukat cserélni egymással, még a repülőgépek és hajók feltalálása előtt?",
+  "word": "kereskedelem",
+  "wordMeaning": "amikor embereknek vagy helyeknek árukat adnak el, vesznek vagy cserélnek."
+ },
+ "forParent": "The Silk Road was a network of routes, not one single road, used roughly from the 2nd century BCE to the 15th century CE; it carried goods, religions such as Buddhism, and technologies like papermaking and the compass. Grapes and walnuts moved west and sesame and other crops moved between regions, so the claim is best framed as a shared exchange rather than a one-way flow.",
+ "zh": {
+  "chars": "丝绸之路",
+  "pinyin": "Sīchóu zhī lù",
+  "meaning": "Silk Road (the ancient trade route)"
+ },
+ "model": "claude-haiku-5-5"
+}

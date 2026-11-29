@@ -1,0 +1,25 @@
+{
+ "emoji": "✏️",
+ "en": {
+  "question": "How does a pencil make marks on paper without any ink?",
+  "explain": "A pencil is not really lead. The part inside is graphite, a soft grey material made from carbon. When you press and move the pencil, tiny flakes of graphite rub off and stick to the rough bumps in the paper, and that makes the grey line.",
+  "tryIt": "Rub a pencil gently on a piece of paper to make a grey patch. Now rub your finger on the grey patch and look at your finger. Can you see the grey dust? Then try writing with a light touch and a hard touch and see which line gets darker.",
+  "wow": "Graphite is made of carbon, the same stuff as diamonds! The difference is how the carbon atoms are arranged, and that's why one is soft and one is super hard.",
+  "ask": "Which line did you like best, light or dark?",
+  "ask7": "Why do you think a pencil line gets lighter when you use a rubber, but a pen line doesn't?",
+  "word": "graphite",
+  "wordMeaning": "a soft, grey, flaky material inside a pencil that leaves marks on paper."
+ },
+ "hu": {
+  "question": "Hogyan tud a ceruza nyomot hagyni a papíron tinta nélkül?",
+  "explain": "A ceruza belseje nem igazi ólom. Egy puha, szürke anyag van benne, amit grafitnak hívnak, és szénből készül. Amikor nyomjátok és húzzátok a ceruzát, apró grafitszemcsék morzsolódnak le, és beleragadnak a papír érdes részeibe. Így lesz a szürke vonal.",
+  "tryIt": "Dörzsöljetek egy ceruzát finoman egy papírra, míg szürke foltot nem kap. Aztán dörzsöljétek meg az ujjatokat a szürke foltón, és nézzétek meg, mi lett az ujjatokon. Látszik a szürke por? Próbáljatok meg könnyedén és erősen is írni, és nézzétek meg, melyik vonal lesz sötétebb.",
+  "wow": "A grafit szénből készül, ugyanabból, mint a gyémánt! Az a különbség, ahogy a szénatomok el vannak rendezve, és ezért az egyik puha, a másik pedig nagyon kemény.",
+  "ask": "Melyik vonal tetszett jobban, a halvány vagy a sötét?",
+  "ask7": "Szerinted miért halványodik el a ceruzavonal, ha radírozod, de a tollas vonal nem?",
+  "word": "grafit",
+  "wordMeaning": "a ceruza belsejében lévő puha, szürke, pelyhes anyag, ami nyomot hagy a papíron."
+ },
+ "forParent": "Pencil 'lead' is graphite mixed with clay; the ratio sets hardness (HB is standard in Australia), and graphite is a form of carbon whose layered sheets slide and shed flakes onto paper. The graphite-diamond link is accurate, as both are pure carbon with different crystal structures.",
+ "model": "claude-haiku-5-5"
+}

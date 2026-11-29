@@ -1,0 +1,25 @@
+{
+ "emoji": "☂️",
+ "en": {
+  "question": "How does an umbrella keep us dry when it rains?",
+  "explain": "Rain falls from the sky and hits the top of the umbrella. The cloth is made of a material that water can't soak through, so the water slides off the curved top and drips down the edges. Your head and shoulders stay underneath, dry as a bone.",
+  "tryIt": "Hold a sheet of paper or a plastic bag over your head and tilt it slowly. Then do the same with a tissue. Notice which one gets wet first and why.",
+  "wow": "The first umbrellas were used thousands of years ago in ancient Egypt, China and Assyria to shade people from the sun, not the rain.",
+  "ask": "Did the water slide off the umbrella or soak in?",
+  "ask7": "Why do you think umbrellas are shaped like a dome instead of flat?",
+  "word": "waterproof",
+  "wordMeaning": "something that water cannot soak through."
+ },
+ "hu": {
+  "question": "Hogyan tart szárazon az esernyő, amikor esik az eső?",
+  "explain": "Az eső a fentről hull, és az esernyő tetejére esik. A ponyva olyan anyagból van, amin a víz nem tud átszivárogni, ezért a víz lecsúszik a görbe tetejéről, és az élein csöpög le. A fejetek és a vállatok alatta maradnak, szárazon, mint a csont.",
+  "tryIt": "Tartsatok egy darab papírt vagy egy műanyag zacskót a fejetek fölé, és lassan döntsétek meg. Aztán próbáljátok ugyanezt egy papírzsebkendővel is. Figyeljétek meg, melyik lesz hamarabb vizes, és miért.",
+  "wow": "Az első esernyőket több ezer évvel ezelőtt használták Egyiptomban, Kínában és Asszíriában, de nem esőtől, hanem a nap ellen árnyékolásra.",
+  "ask": "A víz lecsúszott az esernyőről, vagy beszívódott?",
+  "ask7": "Szerinted miért domború az esernyő, és miért nem lapos?",
+  "word": "vízhatlan",
+  "wordMeaning": "olyan anyag, amin a víz nem tud átszivárogni."
+ },
+ "forParent": "Umbrellas shed rain because the fabric is coated or woven to be water-resistant, and the dome shape makes water run off the edges rather than pool. Early umbrellas were sun shades in Egypt, China and Assyria, and the Chinese paper-and-bamboo umbrella is a nice link for Mum to share.",
+ "model": "claude-haiku-5-5"
+}

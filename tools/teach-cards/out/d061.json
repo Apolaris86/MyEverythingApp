@@ -1,0 +1,25 @@
+{
+ "emoji": "🪨",
+ "en": {
+  "question": "What makes a rock look happy, and can we paint one to cheer up our garden?",
+  "explain": "A rock is a plain, hard lump, but paint can turn it into a little character. Paint sticks best when the rock is clean and dry. Once it dries, your painted face will stay put, even in the sun and rain.",
+  "tryIt": "Find a smooth rock from the garden or a park, wash off the dirt, and let it dry in the sun. Then draw two dot eyes and a big smile with a felt pen or a bit of paint. Give it a name!",
+  "wow": "Australia has some of the oldest rocks on Earth, like the ones in the Pilbara in Western Australia, which are about 3.5 billion years old. Some rocks there hold tiny clues about the very first life.",
+  "ask": "What name did you give your rock?",
+  "ask7": "Why do you think a smooth rock is easier to paint than a bumpy one?",
+  "word": "pebble",
+  "wordMeaning": "a small, smooth stone that has been worn down by water over a long time."
+ },
+ "hu": {
+  "question": "Mitől néz ki boldognak egy kő, és festhetünk egyet, hogy felvidítsuk a kertet?",
+  "explain": "A kő egyszerű, kemény darab, de a festék karakterré varázsolhatja. A festék akkor tapad a legjobban, ha a kő tiszta és száraz. Ha megszárad, az arc ott marad, még a napon és esőben is.",
+  "tryIt": "Keressetek egy sima követ a kertben vagy a parkban, mossátok le a piszkot, és hagyjátok megszáradni a napon. Aztán rajzoljatok két pöttyös szemet és egy nagy mosolyt filctollal vagy egy kis festékkel. Adjatok neki nevet!",
+  "wow": "Ausztráliában vannak a Föld legrégebbi kövei, például a Pilbarában, Nyugat-Ausztráliában, amelyek mintegy 3,5 milliárd évesek. Ezekben a kövekben apró nyomok vannak a legelső élőlényekről.",
+  "ask": "Milyen nevet adtatok a követeknek?",
+  "ask7": "Szerinted miért könnyebb sima követ festeni, mint egyenetlent?",
+  "word": "kavics",
+  "wordMeaning": "egy kis, sima kő, amelyet a víz hosszú idő alatt megkoptatott."
+ },
+ "forParent": "The Pilbara Craton rocks, some about 3.5 billion years old, contain stromatolite-like and microfossil evidence of early life. Acrylic or water-based paint with a clear sealer works best for outdoor painted rocks, and smooth river stones are easiest for children to paint.",
+ "model": "claude-haiku-5-5"
+}

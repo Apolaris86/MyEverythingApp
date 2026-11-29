@@ -1,0 +1,25 @@
+{
+ "emoji": "🌍",
+ "en": {
+  "question": "Which country is the biggest in the whole world, and which one is the smallest?",
+  "explain": "Russia is the biggest country, so big that it takes up a huge part of the map. The Vatican is the smallest country. It is inside the city of Rome in Italy, and you could walk across it in about ten minutes.",
+  "tryIt": "Find Australia, Russia and the Vatican on a map or globe at home. Point to each one with your finger, then guess which is the biggest and which is the smallest. Mum can also say China in Chinese: 中国 (Zhōngguó), which means Middle Kingdom, and China is one of the biggest countries too.",
+  "wow": "Russia is so big that it has 11 time zones, so when it is morning in one part of the country, it can still be night in another part.",
+  "ask": "Which country surprised you the most?",
+  "ask7": "Why do you think Australia is big but still not in the top three biggest countries?",
+  "word": "border",
+  "wordMeaning": "the line that shows where one country ends and the next one begins."
+ },
+ "hu": {
+  "question": "Melyik a legnagyobb és melyik a legkisebb ország a világon?",
+  "explain": "A legnagyobb ország Oroszország, olyan hatalmas, hogy a térképen nagy helyet foglal el. A legkisebb ország a Vatikán, ami Rómában van, Olaszországban. Olyan kicsi, hogy tíz perc alatt át lehet sétálni rajta.",
+  "tryIt": "Keressétek meg Ausztráliát, Oroszországot és a Vatikánt a térképen vagy a földgömbön. Mutassatok rájuk ujjal, aztán tippeljetek, melyik a legnagyobb és melyik a legkisebb. Anyu azt is megmondja kínaiul: Kína 中国 (Zhōngguó), ami Középső Birodalmat jelent, és Kína is az egyik legnagyobb ország.",
+  "wow": "Oroszország olyan nagy, hogy tizenegy időzónája van, ezért az ország egyik részében lehet reggel, amikor a másikban még éjszaka van.",
+  "ask": "Melyik ország lepett meg a legjobban?",
+  "ask7": "Szerinted miért nincs Ausztrália a három legnagyobb ország között, pedig olyan nagy?",
+  "word": "határ",
+  "wordMeaning": "az a vonal, ahol egy ország véget ér, és a következő ország kezdődik."
+ },
+ "forParent": "Russia covers about 17.1 million square km, roughly twice the size of Australia (about 7.7 million square km), and Australia is the sixth largest country by area. Vatican City, at about 0.44 square km, is the smallest internationally recognised state, while Monaco is second smallest at about 2 square km.",
+ "model": "claude-haiku-5-5"
+}

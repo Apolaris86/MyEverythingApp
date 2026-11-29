@@ -1,0 +1,25 @@
+{
+ "emoji": "🏅",
+ "en": {
+  "question": "What are the Olympic Games?",
+  "explain": "The Olympic Games is a big sports party where athletes from almost every country come together to compete. It happens every four years, and the summer and winter Games take turns. Each country sends its best athletes, and the winners get gold, silver or bronze medals.",
+  "tryIt": "Stand up and do five jumping jacks, then five hops on one foot, then five big arm circles. Count how many you did in total, and cheer for each other like a crowd at the Games!",
+  "wow": "The Olympic rings have five circles, and together they show the five continents that take part. Every flag used at the Games has at least one of these five colours in it.",
+  "ask": "Which sport would you most like to try?",
+  "ask7": "Why do you think the Games bring so many different countries together?",
+  "word": "athlete",
+  "wordMeaning": "a person who is very good at sports and trains hard to compete in them."
+ },
+ "hu": {
+  "question": "Mik azok az olimpiai játékok?",
+  "explain": "Az olimpiai játékok egy nagy sportünnepély, ahol szinte minden országból érkeznek sportolók, hogy versenyezzenek. Négyévente rendezik meg, a nyári és a téli játékok felváltva jönnek. Minden ország a legjobb sportolóit küldi, a győztesek pedig arany, ezüst vagy bronz érmet kapnak.",
+  "tryIt": "Álljatok fel, és csináljatok öt tapsoló ugrást, aztán öt ugrálást egy lábon, végül öt nagy karkörzést. Számoljátok meg, összesen hányat csináltatok, és biztassátok egymást, mint a közönség a játékokon!",
+  "wow": "Az olimpiai karikákban öt gyűrű van, és együtt az öt kontinenst jelképezik, amelyek részt vesznek a játékokon. A játékokon használt zászlók mindegyikén van legalább az öt szín közül egy.",
+  "ask": "Melyik sportot szeretnétek a legjobban kipróbálni?",
+  "ask7": "Szerinted miért hozza össze az olimpia ennyi különböző ország embereit?",
+  "word": "sportoló",
+  "wordMeaning": "olyan ember, aki nagyon jól sportol, és keményen edz, hogy versenyezhessen."
+ },
+ "forParent": "The Olympic rings have five interlocking circles representing the five inhabited continents, and at least one of the five ring colours appears on every national flag. The Games alternate between Summer and Winter every two years, so the next Summer Games are in 2028 and the Winter Games in 2030.",
+ "model": "claude-haiku-5-5"
+}

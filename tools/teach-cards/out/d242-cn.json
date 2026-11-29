@@ -1,0 +1,30 @@
+{
+ "emoji": "🥟",
+ "en": {
+  "question": "Why do you think families in China often make dumplings together?",
+  "explain": "Dumplings are small parcels with a soft wrapper and a tasty filling, like meat or vegetables. Making them takes lots of hands: one person rolls the dough, one fills, and others fold the edges. Doing it together makes it a fun job, and everyone chats while they work.",
+  "tryIt": "Take a piece of bread or a soft tissue-thin paper and fold it in half around a little bit of cheese or a raisin. Press the edges with your fingers and count how many folds you made. Then, if you like, do the same with a friend or Mum.",
+  "wow": "In China, many families make dumplings for Lunar New Year, and some hide a coin in one. Whoever finds the coin is said to have good luck all year!",
+  "ask": "Which part of making dumplings would you like to do?",
+  "ask7": "Why do you think making food together might help a family feel close?",
+  "word": "dumpling",
+  "wordMeaning": "a small parcel of dough wrapped around a tasty filling, then cooked."
+ },
+ "hu": {
+  "question": "Szerintetek miért szoktak a kínai családok együtt gyúrni a gombócokat?",
+  "explain": "A dumplingok apró, puha tésztába csomagolt finomságok, tele hússal vagy zöldséggel. Sok kéz kell hozzá: az egyik nyújtja a tésztát, a másik tölti, a harmadik pedig összehajtja a széleit. Együtt sokkal vidámabb, és közben mindenki beszélget.",
+  "tryIt": "Vegyetek egy szelet kenyeret vagy egy vékony papírlapot, hajtsátok félbe, és tegyetek bele egy kis sajtot vagy egy mazsolát. Nyomkodjátok össze a széleit az ujjatokkal, és számoljátok meg, hány redőt csináltatok!",
+  "wow": "Kínában sok család a holdújév idején készít dumplingokat, és néha egy érmét is rejtenek közéjük. Aki megtalálja az érmét, azt mondják, egész évben szerencsés lesz!",
+  "ask": "Melyik részét szeretnétek a legjobban csinálni?",
+  "ask7": "Szerintetek miért segíthet az, ha egy család együtt készít ételt, hogy közelebb érezzék egymást?",
+  "word": "dumpling",
+  "wordMeaning": "apró tésztacsomag, amit töltelékkel tömnek meg, majd megfőznek."
+ },
+ "forParent": "Jiaozi are the classic northern Chinese dumpling, often eaten at Lunar New Year, when families fold them together and sometimes hide a coin in one for luck. Many families wrap them in batches, a social tradition that also serves as a shared meal.",
+ "zh": {
+  "chars": "饺子",
+  "pinyin": "jiǎozi",
+  "meaning": "dumplings, traditionally eaten at Lunar New Year and family reunions"
+ },
+ "model": "claude-haiku-5-5"
+}

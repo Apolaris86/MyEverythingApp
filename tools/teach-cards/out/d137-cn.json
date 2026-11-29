@@ -1,0 +1,30 @@
+{
+ "emoji": "🔷",
+ "en": {
+  "question": "Have you ever seen a puzzle made of flat shapes that can build a cat, a boat or a house?",
+  "explain": "A tangram is an old Chinese puzzle. You take seven flat pieces, called tans, and fit them together to make a picture. All seven pieces come from one square, cut in a special way.",
+  "tryIt": "Grab 4 paper or cardboard squares from home and cut each one corner to corner into two triangles. Then try to put the triangles together to make a new shape, like a big triangle or a square.",
+  "wow": "A tangram has only seven pieces, but people have made thousands of different pictures with them. Some people think the puzzle is over 200 years old.",
+  "ask": "Which shape did you make first?",
+  "ask7": "Why do you think all seven pieces have to come from the same square?",
+  "word": "tangram",
+  "wordMeaning": "a Chinese puzzle made of seven flat shapes that you put together to make pictures."
+ },
+ "hu": {
+  "question": "Láttatok már olyan puzzle-t, ami lapos alakzatokból áll, és macskát, hajót vagy házat lehet kirakni belőle?",
+  "explain": "A tangram egy régi kínai kirakós játék. Hét lapos darabot kell összeilleszteni, hogy képet kapjunk belőle. Mind a hét darab egyetlen négyzetből származik, speciálisan vágva.",
+  "tryIt": "Keressetek otthon 4 papírlapot vagy kartont, és mindegyiket vágjátok ketté az átlója mentén két háromszögre. Aztán próbáljátok meg a háromszögeket úgy összerakni, hogy új alakzatot kapjatok, például nagy háromszöget vagy négyzetet.",
+  "wow": "A tangramnak csak hét darabja van, mégis emberek ezerféle képet raktak ki belőle. Egyesek szerint a játék több mint 200 éves.",
+  "ask": "Melyik alakot raktad ki elsőnek?",
+  "ask7": "Szerinted miért kell mind a hét darabnak ugyanabból a négyzetből származnia?",
+  "word": "tangram",
+  "wordMeaning": "kínai kirakós játék, amely hét lapos darabból áll, és ebből képeket lehet kirakni."
+ },
+ "forParent": "The tangram (qiqiao banshu, 'seven boards of skill') is traditionally dated to the late Song or Qing era, though its exact origin is debated; popular stories of a Song dynasty origin are not firmly proven.",
+ "zh": {
+  "chars": "七巧板",
+  "pinyin": "qīqiǎobǎn",
+  "meaning": "tangram (literally 'seven clever boards')"
+ },
+ "model": "claude-haiku-5-5"
+}

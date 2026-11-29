@@ -1,0 +1,25 @@
+{
+ "emoji": "🐸",
+ "en": {
+  "question": "Why do frogs croak?",
+  "explain": "Frogs make a croak sound to talk to each other. Boys frogs croak to tell other frogs, \"This is my pond!\" and to call a girl frog to come closer. Some frogs croak loudly at night, when it's dark and quiet.",
+  "tryIt": "Puff up your cheeks really big, then let the air out slowly with a \"croak\" sound. Now try a tiny, quiet croak like a frog whispering to a friend.",
+  "wow": "Some frogs have a special sac under their chin that blows up like a balloon when they croak. Big frogs can be heard from far away, even over a busy road!",
+  "ask": "Which croak did you like best, the loud one or the whisper one?",
+  "ask7": "Why do you think a frog would want to be heard by other frogs at night instead of during the day?",
+  "word": "croak",
+  "wordMeaning": "a low, rough sound that a frog makes with its throat."
+ },
+ "hu": {
+  "question": "Miért brekeg a béka?",
+  "explain": "A békák brekegéssel beszélnek egymással. A hím békák így üzenik a többinek: \"Ez az én tavam!\", és így hívják magukhoz a nőstényt is. Sok béka éjszaka brekeg, amikor sötét van és csend.",
+  "tryIt": "Fújjátok fel az arcotokat nagyon nagyra, aztán lassan engedjétek ki a levegőt egy \"brekk\" hanggal. Most próbáljatok egy halk, suttogó brekegést, mint egy béka, aki a barátjának súg.",
+  "wow": "Egyes békáknak az állkapcsuk alatt van egy speciális zsák, ami léggömbként fúvódik fel, amikor brekegnek. A nagyobb békák messziről is hallhatók, akár egy zajos út fölött is!",
+  "ask": "Melyik brekegés tetszett jobban, a hangos vagy a suttogós?",
+  "ask7": "Szerinte miért akarja egy béka, hogy más békák éjszaka hallják, és nem nappal?",
+  "word": "brekeg",
+  "wordMeaning": "az a mély, rekedt hang, amit a béka a torkával ad ki."
+ },
+ "forParent": "Most male frogs call with a vocal sac under the throat to attract females and defend territory; many Australian species, such as the Green and Golden Bell Frog, call mostly at night and after autumn rain. Calling is most common during breeding season, which is often in warmer, wetter weather.",
+ "model": "claude-haiku-5-5"
+}

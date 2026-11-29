@@ -1,0 +1,25 @@
+{
+ "emoji": "🪐",
+ "en": {
+  "question": "Which planet is the hottest of them all?",
+  "explain": "You might guess Mercury, because it is closest to the Sun. But Venus is the hottest. Venus has a very thick blanket of air around it that traps the heat, like a puffy doona that never lets the warmth out.",
+  "tryIt": "Wrap a scarf or jumper around one hand and keep the other hand bare. Wait 30 seconds, then notice which hand feels warmer. That's a bit like how a thick blanket of air keeps heat in.",
+  "wow": "Venus is hot enough to melt lead, about 465 degrees at the surface. A day on Venus is even longer than its year!",
+  "ask": "Which planet did you guess before I told you?",
+  "ask7": "Why do you think Mercury, the closest planet to the Sun, is not the hottest one?",
+  "word": "atmosphere",
+  "wordMeaning": "the blanket of air that surrounds a planet."
+ },
+ "hu": {
+  "question": "Melyik a legforróbb bolygó mind közül?",
+  "explain": "Azt gondolhatnátok, hogy a Merkúr, mert az van a legközelebb a Naphoz. De a Vénusz a legforróbb. A Vénuszt nagyon vastag levegőtakaró veszi körül, ami bent tartja a meleget, mint egy puha paplan, ami sosem engedi ki a meleget.",
+  "tryIt": "Tekerjetek sálat vagy pulóvert az egyik kezetekre, a másik kéz maradjon szabadon. Várjatok 30 másodpercig, aztán nézzétek meg, melyik kéz érzi melegebbnek. Ez kicsit olyan, mint ahogy a vastag levegőtakaró megtartja a meleget.",
+  "wow": "A Vénusz elég forró ahhoz, hogy megolvasszon ólmot, a felszíne kb. 465 fok. A Vénuszon egy nap még hosszabb is, mint egy év!",
+  "ask": "Melyik bolygóra tippeltetek, mielőtt elmondtam volna?",
+  "ask7": "Miért gondolod, hogy a Merkúr, ami a legközelebb van a Naphoz, nem a legforróbb?",
+  "word": "légkör",
+  "wordMeaning": "a levegőtakaró, ami egy bolygót körülvesz."
+ },
+ "forParent": "Venus has a surface temperature of about 465°C, hotter than Mercury, because its thick carbon dioxide atmosphere causes a runaway greenhouse effect. Mercury has almost no atmosphere, so its temperature swings from about -180°C at night to about 430°C in the day.",
+ "model": "claude-haiku-5-5"
+}

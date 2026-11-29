@@ -1,0 +1,30 @@
+{
+ "emoji": "🏮",
+ "en": {
+  "question": "Have you ever heard of a Chinatown, or been to one?",
+  "explain": "A Chinatown is a part of a city where many people of Chinese background live, work and shop. You can find Chinese food, red lanterns, and shops selling tea, silk and little toys. Many cities around the world have one, and Sydney has one too.",
+  "tryIt": "Look around the house for something red or gold, like a cup, a cushion or a book cover. Hold it up and name three things in the room that are red. Then guess: what colour do you think lanterns in Chinatown are?",
+  "wow": "Sydney's Chinatown is one of the oldest in Australia, and it has been growing since the 1800s. Many families came from China to find work and build new homes.",
+  "ask": "What would you like to buy first if you walked through a Chinatown market?",
+  "ask7": "Why do you think people from the same country like to live near each other in a new place?",
+  "word": "lantern",
+  "wordMeaning": "a light in a case that you can carry or hang up, often made of paper or cloth."
+ },
+ "hu": {
+  "question": "Hallottatok már a kínai negyedről, a Chinatownról, vagy jártatok már ott?",
+  "explain": "A kínai negyed a város egy része, ahol sok kínai származású ember lakik, dolgozik és vásárol. Ott kínai ételeket, piros lampionokat, és teát, selymet vagy apró játékokat árusító boltokat találtok. Sok városban van ilyen, Sydneyben is.",
+  "tryIt": "Keressetek a lakásban valami pirosat vagy aranyszínűt, például egy csészét, egy párnát vagy egy könyv borítóját. Mutassatok rá, és mondjatok el három piros dolgot a szobában. Aztán tippeljetek: milyen színűek szerinted a lampionok a kínai negyedben?",
+  "wow": "Sydney kínai negyede Ausztrália egyik legrégebbi ilyen része, és már az 1800-as évek óta nő. Sok család azért jött Kínából, hogy munkát találjon és új otthont építsen.",
+  "ask": "Mit vennél először, ha végigsétálnál egy kínai piacon?",
+  "ask7": "Szerinted miért szeretnek az emberek egymás közelében lakni, ha új helyre költöznek?",
+  "word": "lampion",
+  "wordMeaning": "fényforrás egy papír- vagy szövetburkolatban, amit fel lehet akasztani vagy el lehet vinni."
+ },
+ "forParent": "Sydney's Chinatown in Haymarket grew from the 1870s onward as Cantonese-speaking migrants from Guangdong settled near the Darling Harbour area, and today it is one of Australia's best-known Chinatowns; the Chinese community in Australia has a long history, dating to the gold rush era of the 1850s.",
+ "zh": {
+  "chars": "唐人街",
+  "pinyin": "Tángrén Jiē",
+  "meaning": "Chinatown (literally 'Street of the Tang people')"
+ },
+ "model": "claude-haiku-5-5"
+}

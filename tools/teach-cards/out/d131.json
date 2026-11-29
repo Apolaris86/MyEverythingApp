@@ -1,0 +1,25 @@
+{
+ "emoji": "🔗",
+ "en": {
+  "question": "How long a chain can we make from one sheet of paper?",
+  "explain": "A paper chain is made of loops. Each loop is glued or taped through the one before it, so the chain grows longer and longer. Strips of paper are cheap, so you can make a lot of loops quickly.",
+  "tryIt": "Cut 6 strips of paper, each about as long as your hand and one finger wide, with kids' scissors. Make one loop, tape it closed, push the next strip through it, and tape again. Count your loops as you go.",
+  "wow": "Paper chains are a classic school and party craft, and some people have made chains thousands of metres long to raise money for charity.",
+  "ask": "Did your chain get longer than you thought it would?",
+  "ask7": "Why do you think making the loops bigger makes the chain stretch further, even with the same amount of paper?",
+  "word": "link",
+  "wordMeaning": "one loop that is joined to the next loop to make a chain."
+ },
+ "hu": {
+  "question": "Mennyire hosszú láncot tudunk készíteni egyetlen papírlapból?",
+  "explain": "A papírlánc hurkokból áll. Minden hurkot a előzőn át ragasztunk vagy ragasztószalaggal rögzítünk, így a lánc egyre hosszabb lesz. A papírcsíkok olcsók, ezért gyorsan sok hurkot tudtok csinálni.",
+  "tryIt": "Vágjatok ki gyerekollóval hat papírcsíkot, mindegyik legyen olyan hosszú, mint a kezetek, és egy ujjnyi széles. Csináljatok egy hurkot, ragasszátok össze, dugjátok bele a következő csíkot, és ragasszátok össze megint. Számoljátok a hurkokat közben.",
+  "wow": "A papírlánc klasszikus iskolai és bulis kézműves dolog, és vannak emberek, akik több ezer méter hosszú láncot készítettek jótékonysági célra.",
+  "ask": "Hosszabb lett a láncotok, mint gondoltátok?",
+  "ask7": "Szerintetek miért nyúlik messzebbre a lánc, ha nagyobb hurkokat csináltok, pedig ugyanannyi papír van?",
+  "word": "szem",
+  "wordMeaning": "egy hurok, amit a következő hurokhoz kapcsolunk, hogy lánc legyen belőle."
+ },
+ "forParent": "Paper chains are a simple way to explore length, counting and measurement; bigger loops use more paper per link, so the chain is shorter for the same sheet. Ask the girls to estimate the room length first, then compare with their chain.",
+ "model": "claude-haiku-5-5"
+}

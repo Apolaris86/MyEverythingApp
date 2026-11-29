@@ -1,0 +1,25 @@
+{
+ "emoji": "🌏",
+ "en": {
+  "question": "Why is Christmas hot in Australia but snowy in Hungary?",
+  "explain": "The Earth is tilted a little, like a spinning top leaning to one side. When Australia leans towards the Sun, it gets lots of sunshine and it is summer. Right now Hungary leans away from the Sun, so it gets less warmth and it is often cold and snowy there.",
+  "tryIt": "Grab a torch and shine it straight down onto a piece of paper, then tilt the torch so the light slants. Which one makes a smaller, dimmer spot? Slanted sunshine is weaker, just like in winter.",
+  "wow": "Earth is actually closest to the Sun in early January, even though it's summer in Australia! So the tilt matters more than the distance.",
+  "ask": "Would you rather spend Christmas at the beach or in the snow?",
+  "ask7": "Why do you think the tilt of the Earth makes the seasons, and not how close we are to the Sun?",
+  "word": "tilt",
+  "wordMeaning": "when something leans a little to one side instead of standing straight."
+ },
+ "hu": {
+  "question": "Miért meleg a karácsony Ausztráliában, Magyarországon pedig havas?",
+  "explain": "A Föld kicsit meg van dőlve, mint egy pörgő búgócsiga, ami egy kicsit oldalra billen. Amikor Ausztrália a Nap felé dől, sok napsütést kap, ezért ott most nyár van. Magyarország most a Naptól elfelé dől, kevesebb meleget kap, ezért ott gyakran hideg van és hó esik.",
+  "tryIt": "Vegyetek egy zseblámpát, világítsatok vele egyenesen le egy papírra, majd dőlve, ferdén. Melyik esetben lesz a fényfolt kisebb és halványabb? A ferde napfény is gyengébb, pont mint télen.",
+  "wow": "A Föld januárban van a legközelebb a Naphoz, mégis Ausztráliában ilyenkor nyár van! Vagyis a dőlés fontosabb, mint a távolság.",
+  "ask": "Ti inkább a strandon vagy a hóban szeretnétek karácsonyozni?",
+  "ask7": "Szerinted miért a Föld dőlése okozza az évszakokat, és nem az, hogy milyen közel van a Naphoz?",
+  "word": "dőlés",
+  "wordMeaning": "amikor valami nem egyenesen áll, hanem egy kicsit oldalra billen."
+ },
+ "forParent": "Seasons come from the Earth's 23.5 degree axial tilt, not its distance from the Sun, which is closest in early January. Christmas in Hungary is often cold and snowy but not always, so keep the wording as 'often'.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "☀️",
+ "en": {
+  "question": "How big do you think the Sun is, compared with our Earth?",
+  "explain": "The Sun is a huge ball of hot gas, and it is much, much bigger than Earth. About 100 Earths could fit side by side across the Sun. Even though it looks small in the sky, that's only because it is very, very far away.",
+  "tryIt": "Hold up a small coin or a pea at arm's length and close one eye. Now look at something far away, like a tree or a house. Could the coin cover it? That's how a far-away giant can look small!",
+  "wow": "The Sun is so big that about 1.3 million Earths could fit inside it. It makes up more than 99 percent of all the mass in our solar system.",
+  "ask": "Which thing did you find the most surprising?",
+  "ask7": "Why do you think the Sun looks so small in the sky, even though it is so big?",
+  "word": "distance",
+  "wordMeaning": "how far away something is from you."
+ },
+ "hu": {
+  "question": "Szerinted mekkora a Nap, a mi Földünkhöz képest?",
+  "explain": "A Nap egy hatalmas, forró gázgömb, és sokkal-sokkal nagyobb a Földnél. Kb. 100 Föld férne el egymás mellett a Nap felszínén. A Nap azért tűnik kicsinek az égen, mert nagyon-nagyon messze van tőlünk.",
+  "tryIt": "Tartsatok egy kis érmét vagy egy borsószemet karnyújtásnyi távolságban, és csukjátok be az egyik szemeteket. Most nézzetek egy messzi dolgot, például egy fát vagy egy házat. Eltakarja az érme? Így tud a messzi óriás kicsinek látszani!",
+  "wow": "A Nap olyan nagy, hogy kb. 1,3 millió Föld férne bele. A Naprendszer összes tömegének több mint 99 százalékát ő adja.",
+  "ask": "Melyik dolog volt a legmeglepőbb számotokra?",
+  "ask7": "Szerinted miért tűnik a Nap olyan kicsinek az égen, pedig valójában milyen nagy?",
+  "word": "távolság",
+  "wordMeaning": "az, hogy milyen messze van valami tőled."
+ },
+ "forParent": "The Sun's diameter is about 1.39 million km, roughly 109 Earths across, and it holds about 99.86 percent of the solar system's mass. It appears about the same angular size as the Moon, which is a coincidence of its distance, about 150 million km away.",
+ "model": "claude-haiku-5-5"
+}

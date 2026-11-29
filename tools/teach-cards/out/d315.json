@@ -1,0 +1,25 @@
+{
+ "emoji": "🦟",
+ "en": {
+  "question": "Why do you think mosquitoes bite us?",
+  "explain": "Mosquitoes are not trying to be mean. Only female mosquitoes bite, because they need a little blood to make their eggs. They use their long, thin mouth like a straw to sip it, and they can smell the warm breath and sweat that our bodies make.",
+  "tryIt": "Sit still for 30 seconds and count how long it takes before you feel a tickle or hear a buzz near your ear. Then wave your hands and see if the buzzing goes away.",
+  "wow": "A mosquito's bite isn't really a bite at all. It is a tiny straw that pokes into your skin, and the itchy bump comes from the spit it leaves behind.",
+  "ask": "What do you do when a mosquito buzzes near you?",
+  "ask7": "Why do you think mosquitoes like to come out near water and at dusk?",
+  "word": "mosquito",
+  "wordMeaning": "a tiny flying insect with long legs and a thin mouth that sips blood."
+ },
+ "hu": {
+  "question": "Szerintetek miért csípnek a szúnyogok?",
+  "explain": "A szúnyogok nem akarnak rosszat. Csak a nőstény szúnyogok szúrnak, mert egy kis vérre van szükségük a tojásaik megcsinálásához. Hosszú, vékony szájukkal, mint egy szívószállal, kortyolnak, és meg tudják érezni a testünk meleg leheletét és izzadságát.",
+  "tryIt": "Üljetek nyugodtan 30 másodpercig, és számoljátok meg, mennyi idő telik el, mire érzitek a csiklandozást vagy hallatszik a zümmögés a fületek mellett. Utána csapkodjatok a kezetekkel, és nézzétek meg, eltűnik-e a zümmögés.",
+  "wow": "A szúnyogcsípés nem igazán harapás. Egy apró szívószál, ami a bőrbe bökődik, a viszketős dudort pedig a nyál okozza, amit hagy maga után.",
+  "ask": "Mit csináltok, amikor egy szúnyog zümmög a közeletekben?",
+  "ask7": "Szerintetek miért szeretnek a szúnyogok víz közelében és alkonyatkor előjönni?",
+  "word": "szúnyog",
+  "wordMeaning": "apró repülő rovar, hosszú lábakkal és vékony szájjal, ami vért szív."
+ },
+ "forParent": "Only female mosquitoes bite, needing blood protein for egg development; they detect carbon dioxide, body heat and skin odours to find hosts. Saliva causes the itch, and in spring in Australia, mosquito numbers rise after rain, so the tryIt can be done in the evening or near a pond.",
+ "model": "claude-haiku-5-5"
+}

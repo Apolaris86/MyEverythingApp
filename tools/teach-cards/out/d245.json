@@ -1,0 +1,25 @@
+{
+ "emoji": "🐦",
+ "en": {
+  "question": "Why do you think birds sing so much in the morning?",
+  "explain": "Birds sing to say hello, to tell other birds where their home is, and to say 'this tree is mine!' Mornings are quiet and the air is still, so their songs travel far. Many birds also sing because they feel good after a long night's sleep.",
+  "tryIt": "Sit still with eyes closed for 30 seconds and count how many different bird sounds you can hear. Then open your eyes and point to where each one might be.",
+  "wow": "Some Australian magpies can sing a whole song that is different from their neighbour's, almost like each family has its own tune.",
+  "ask": "How many bird sounds did you count?",
+  "ask7": "Why do you think a bird would want other birds to know where its home is?",
+  "word": "chorus",
+  "wordMeaning": "lots of birds singing together at the same time."
+ },
+ "hu": {
+  "question": "Szerinted miért énekelnek annyit a madarak reggel?",
+  "explain": "A madarak azért énekelnek, hogy köszönjenek, megmondják a többieknek, hol a otthonuk, és azt, hogy ez a fa az övék. Reggel csend van és nyugodt a levegő, ezért a dalaik messzire elhallatszanak. Sok madár azért is énekel, mert jól érzi magát egy hosszú éjszakai alvás után.",
+  "tryIt": "Üljetek le csendben, csukjátok be a szemeteket 30 másodpercre, és számoljátok meg, hány különböző madárhangot hallotok. Utána nyissátok ki a szemeteket, és mutassatok, szerintetek merre lehet az egyik.",
+  "wow": "Egyes ausztrál szarkák olyan dalt tudnak énekelni, ami más, mint a szomszédjuké, mintha minden családnak saját dallama lenne.",
+  "ask": "Hány madárhangot számoltatok össze?",
+  "ask7": "Szerinted miért szeretné egy madár, hogy a többi madár tudja, hol van az otthona?",
+  "word": "kórus",
+  "wordMeaning": "sok madár, aki egyszerre énekel."
+ },
+ "forParent": "Dawn chorus is strongest in late winter and spring, when birds are setting up territories and breeding; in August, Australian birds such as magpies and wrens are already starting to sing early. Singing is mostly males defending territory and attracting mates, and the still morning air carries sound best.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🏮",
+ "en": {
+  "question": "How could we make a glowing lantern using only paper and tape?",
+  "explain": "A lantern is a light you can carry. When we fold paper and cut little slits, it can bend into a tube and hold a glow inside. Paper lets some light shine through, so the lantern looks bright.",
+  "tryIt": "Fold a sheet of paper in half the long way. With kids' scissors, cut slits from the fold almost to the edge, stopping before the edge. Open it up, tape the ends into a loop, and add a strip of paper for a handle.",
+  "wow": "Lantern Festival is the end of Lunar New Year celebrations. Families in many countries hang up or carry lanterns on that night.",
+  "ask": "Which part of your lantern did you like making best?",
+  "ask7": "Why do you think the slits make the paper easier to open up into a lantern shape?",
+  "word": "lantern",
+  "wordMeaning": "a light you can carry or hang up, with a cover that keeps the flame or glow safe inside."
+ },
+ "hu": {
+  "question": "Hogyan készíthetnénk fénylő lampiont csak papírból és ragasztószalagból?",
+  "explain": "A lámpion egy fény, amit magunkkal vihetünk. Ha papírt hajtunk és kis csíkokat vágunk bele, a papír hengerré hajlik, és a fény szépen kiragyog belőle. A papír átengedi a fényt, ezért a lámpion ragyogni fog.",
+  "tryIt": "Hajtsatok egy papírlapot félbe, hosszában. Gyerekollóval vágjatok csíkokat a hajtástól majdnem a szélig, de ne vágjátok át. Nyissátok ki, ragasszátok össze a végeit gyűrűvé, és ragasszatok rá egy papírcsíkot fogónak.",
+  "wow": "A lampionfesztivál a holdújév ünnepének a vége. Sok országban az emberek ezen az estén lampiont akasztanak ki vagy visznek magukkal.",
+  "ask": "Melyik részét szeretted legjobban készíteni a lampionnak?",
+  "ask7": "Szerinted miért könnyíti meg a csíkok vágása, hogy a papírt lampion alakra lehessen nyitni?",
+  "word": "lampion",
+  "wordMeaning": "olyan fénylő lámpás, amit kézben vihetünk vagy felakaszthatunk, és papírburkolata van."
+ },
+ "forParent": "Lantern Festival (Yuanxiao) falls on the 15th day of the first lunar month, about two weeks after Lunar New Year, which is 6 February 2027. Paper lanterns are a symbol of family reunion and light in Chinese tradition; this craft keeps it safe with no flame.",
+ "model": "claude-haiku-5-5"
+}

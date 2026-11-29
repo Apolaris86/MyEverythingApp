@@ -1,0 +1,25 @@
+{
+ "emoji": "🚗",
+ "en": {
+  "question": "How do you think a seatbelt keeps us safe when the car stops very fast?",
+  "explain": "When a car stops suddenly, our bodies want to keep moving forward. The seatbelt holds us back gently, so we don't bump into the seat in front or hit the windscreen. It spreads the stopping push across our strong chest and hips.",
+  "tryIt": "Sit on a chair and put a pillow on your lap. Pretend the chair is a car. Slowly lean forward, then stop your arms quickly. Notice how your body wants to keep going, just like a seatbelt catches you.",
+  "wow": "In Australia, the law says everyone in a car must wear a seatbelt, even on short trips to the shops. Seatbelts have saved many thousands of lives.",
+  "ask": "Why do we always click our seatbelt before the car starts?",
+  "ask7": "Why do you think the seatbelt goes across your chest and lap, and not across your neck?",
+  "word": "seatbelt",
+  "wordMeaning": "a strap that holds you in your seat so you stay safe if the car stops suddenly."
+ },
+ "hu": {
+  "question": "Szerinted hogyan véd meg minket a biztonsági öv, amikor az autó nagyon hirtelen megáll?",
+  "explain": "Amikor az autó hirtelen megáll, a testünk továbbmenne előre. A biztonsági öv finoman visszatart minket, így nem ütközünk a másik ülésnek, és nem verődünk a szélvédőnek. Az öv a megállító erőt az erős mellkasunkon és a csípőnkön osztja el.",
+  "tryIt": "Üljetek egy székre, és tegyetek egy párnát az ölbe. Képzeljétek, hogy a szék egy autó. Lassan dőljetek előre, aztán hirtelen álljatok meg. Figyeljétek meg, hogy a testetek tovább akarna menni, pont mint ahogy az öv megfogja!",
+  "wow": "Ausztráliában a törvény szerint mindenkinek be kell kötnie a biztonsági övét autóban, még rövid boltba menet is. A biztonsági övek már sok-sok ezer életet mentettek meg.",
+  "ask": "Miért kattintunk be mindig az övet, mielőtt az autó elindul?",
+  "ask7": "Szerinted miért megy az öv a mellkason és az ölön át, és miért nem a nyakon?",
+  "word": "biztonsági öv",
+  "wordMeaning": "olyan szíj, ami az ülésen tart, hogy biztonságban legyél, ha az autó hirtelen megáll."
+ },
+ "forParent": "Seatbelts work with the car's crumple zones and airbags by slowing the body over a longer distance, reducing injury forces. In Australia, wearing a seatbelt is compulsory for all occupants, including rear-seat passengers.",
+ "model": "claude-haiku-5-5"
+}

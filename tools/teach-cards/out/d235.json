@@ -1,0 +1,25 @@
+{
+ "emoji": "🇭🇺",
+ "en": {
+  "question": "What games do children play in Hungary?",
+  "explain": "Hungarian kids love games outside, like hopscotch, which they call 'classic' or 'ugrókötél' (skipping with a rope). Many also play card games and board games at home, especially on cold winter days. Some games are played in a circle, and many of them have songs and rhymes.",
+  "tryIt": "Pick one game you know, like hopscotch or skipping. Draw a hopscotch grid with chalk or a stick in the dirt, or use a sock as a bean bag. Try hopping on one foot for 30 seconds!",
+  "wow": "A famous Hungarian game is 'Rubik's Cube', invented by a Hungarian professor, Ernő Rubik, in 1974. It was made to help his students understand 3D shapes.",
+  "ask": "Which game would you most like to play with a Hungarian friend?",
+  "ask7": "Why do you think games with rhymes and songs are easy to remember and fun to play with lots of kids?",
+  "word": "tradíció",
+  "wordMeaning": "something people have done for a very long time and keep passing on to children."
+ },
+ "hu": {
+  "question": "Milyen játékokat játszanak a gyerekek Magyarországon?",
+  "explain": "A magyar gyerekek szeretnek kint játszani, például ugróiskolát, amit 'classic' néven is ismernek, és ugrókötelezni. Sok játékot otthon is játszanak, főleg hideg téli napokon, társasjátékkal vagy kártyával. Sok játék körben játszódik, és van hozzájuk dal vagy mondóka.",
+  "tryIt": "Válasszatok egy játékot, amit ismertek, például az ugróiskolát vagy az ugrókötelezést. Rajzoljatok ugróiskolát krétával vagy egy botocskával a földbe, vagy használjatok egy zoknit babzsáknak. Próbáljatok meg egy lábon ugrálni 30 másodpercig!",
+  "wow": "Egy híres magyar 'játék' a Rubik-kocka, amit Rubik Ernő professzor talált ki 1974-ben. Azért készítette, hogy a diákjai jobban megértsék a térbeli alakzatokat.",
+  "ask": "Melyik játékot játszanád a legszívesebben egy magyar barátoddal?",
+  "ask7": "Szerinted miért könnyű megjegyezni a dalos, mondókás játékokat, és miért jó sok gyerekkel játszani őket?",
+  "word": "hagyomány",
+  "wordMeaning": "olyan dolog, amit az emberek nagyon régóta csinálnak, és tovább adnak a gyerekeknek."
+ },
+ "forParent": "Hungarian children traditionally play hopscotch, skipping, and circle games with rhymes, alongside card and board games. Rubik's Cube was invented by architecture professor Ernő Rubik in 1974, and it became a worldwide hit in the early 1980s.",
+ "model": "claude-haiku-5-5"
+}

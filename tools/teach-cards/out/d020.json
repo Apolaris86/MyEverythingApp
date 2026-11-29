@@ -1,0 +1,25 @@
+{
+ "emoji": "🙏",
+ "en": {
+  "question": "Why do you think it feels nice when someone says thank you?",
+  "explain": "When someone says thank you, they are telling you that you helped them or gave them something. It makes the other person feel seen and happy. Saying thank you is like giving a little present with words.",
+  "tryIt": "Take turns. Say thank you to each other for one thing you noticed today, like a drawing, a hug or a tidy room. Then look at each other's faces and notice who smiles.",
+  "wow": "Scientists have found that people who say thank you often feel happier and sleep a bit better. Saying thanks is one of the easiest ways to feel good.",
+  "ask": "Who is one person you want to say thank you to today?",
+  "ask7": "Why do you think a small thank you can sometimes make someone's whole day better?",
+  "word": "grateful",
+  "wordMeaning": "feeling happy and glad because someone was kind to you."
+ },
+ "hu": {
+  "question": "Szerinted miért esik jól, amikor valaki azt mondja, köszönöm?",
+  "explain": "Amikor valaki azt mondja, köszönöm, azt mutatja, hogy segítettél neki, vagy adtál valamit. Attól a másik ember érzi, hogy észrevették, és boldog lesz. A köszönöm olyan, mint egy kis ajándék, csak szavakból.",
+  "tryIt": "Váltogassátok egymást. Mondjatok köszönömöt egymásnak valamiért, amit ma észrevettetek, például egy rajzért, egy öleléshez vagy egy rendes szobáért. Utána nézzétek meg egymás arcát, és figyeljétek, ki mosolyog.",
+  "wow": "A kutatók azt találták, hogy akik gyakran mondanak köszönömöt, többet érzik magukat boldognak, és kicsit jobban alszanak. A hálálkodás az egyik legegyszerűbb módja annak, hogy jól érezd magad.",
+  "ask": "Kinek szeretnél ma köszönetet mondani?",
+  "ask7": "Szerinted miért tudja egy kis köszönöm egész napot jobbá tenni valaki számára?",
+  "word": "hálás",
+  "wordMeaning": "jó érzés, amikor valaki kedves volt veled, és ezért örülsz neki."
+ },
+ "forParent": "Gratitude research (for example Emmons and McCullough) links regular thankfulness with better mood and sleep in both children and adults. Keep the tone light, since the aim is noticing kindness, not forcing politeness.",
+ "model": "claude-haiku-5-5"
+}

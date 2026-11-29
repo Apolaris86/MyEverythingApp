@@ -1,0 +1,25 @@
+{
+ "emoji": "🎒",
+ "en": {
+  "question": "How do you think children in Japan get to school?",
+  "explain": "Many children in Japan walk, ride bikes or catch trains to school, just like you might. Lots of Japanese kids wear the same school uniform every day, and they often take turns cleaning their classroom together. Some kids walk in small groups so they can look out for each other.",
+  "tryIt": "Walk, hop or march around your home or yard for one minute, pretending you are going to school. Count how many steps it takes from your bedroom to the front door.",
+  "wow": "In Japan, many children walk to school alone or in groups of friends, and they often learn the safest way to walk when they are about six years old.",
+  "ask": "How do you get to school, and what do you like about it?",
+  "ask7": "Why do you think a school might want children to walk in groups?",
+  "word": "uniform",
+  "wordMeaning": "special clothes that everyone at a school wears, so they all look like one team."
+ },
+ "hu": {
+  "question": "Szerinted hogyan jutnak el a gyerekek Japánban az iskolába?",
+  "explain": "Sok japán gyerek gyalog megy, biciklivel jár vagy vonatra száll az iskolába, ahogy ti is. Sok japán kisgyerek minden nap ugyanazt az iskolai egyenruhát viseli, és az osztálytermüket közösen takarítják. Néhányan kis csoportokban sétálnak, hogy vigyázhassanak egymásra.",
+  "tryIt": "Egy percig sétáljatok, ugráljatok vagy meneteljetek a lakásban vagy a kertben úgy, mintha iskolába mennétek. Számoljátok meg, hány lépés van a szobátok és a bejárati ajtó között.",
+  "wow": "Japánban sok gyerek egyedül vagy barátokkal együtt gyalogol iskolába, és már körülbelül hat évesen megtanulják, melyik a legbiztonságosabb út.",
+  "ask": "Hogyan jutsz el az iskolába, és mi tetszik benne?",
+  "ask7": "Szerinted miért szeretné egy iskola, hogy a gyerekek csoportosan sétáljanak?",
+  "word": "egyenruha",
+  "wordMeaning": "speciális ruha, amit egy iskola minden diákja visel, hogy mindannyian egy csapatnak látszódjanak."
+ },
+ "forParent": "Japanese primary schoolers often walk or cycle in groups, and many schools teach routes and safety skills from the first year. Daily cleaning by pupils, called o-soji, is a common part of school life in Japan.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🎭",
+ "en": {
+  "question": "Why do Chinese opera actors paint their faces in such bright colours?",
+  "explain": "In Chinese opera, the face paint shows what kind of character you are. Red often means brave and loyal, and white can mean sly or tricky. Black can mean fair and honest, and gold or silver often means gods or spirits. The audience can tell who is who just by looking at the colours.",
+  "tryIt": "Grab some crayons or paints and draw a simple face on paper. Pick one colour for brave, one for tricky, and one for kind. Then show your drawing to Mum or Dad and guess each other's character!",
+  "wow": "Some Chinese opera face paintings are so detailed they are called lianpu, which means face patterns, and each design takes actors a long time to paint.",
+  "ask": "Which colour would you choose for a brave hero?",
+  "ask7": "Why do you think the audience needs to know a character's personality just by looking at their face?",
+  "word": "opera",
+  "wordMeaning": "a show where actors sing, act and tell a story, often with music and costumes."
+ },
+ "hu": {
+  "question": "Miért festik a kínai operaszínészek bordó és élénk színűre az arcukat?",
+  "explain": "A kínai operában az arcfestés megmutatja, milyen figura vagy. A piros gyakran bátrat és hűségeset jelent, a fehér pedig ravaszt vagy cselesét. A fekete általában becsületes embert jelent, az arany vagy ezüst pedig isteneket vagy szellemeket. A néző a színekből rögtön látja, ki kicsoda.",
+  "tryIt": "Vegyetek elő színes ceruzákat vagy festéket, és rajzoljatok egy egyszerű arcot papírra. Válasszatok egy színt a bátornak, egyet a ravasznak és egyet a kedvesnek. Aztán mutassátok meg Anyának vagy Apának, és találgassátok egymás figuráját!",
+  "wow": "Egyes kínai operai arcfestések olyan részletesek, hogy lianpunak, vagyis arcmintának hívják őket, és egy-egy minta megfestése órákig tart.",
+  "ask": "Melyik színt választanád egy bátor hősnek?",
+  "ask7": "Szerinted miért kell a nézőnek az arcról azonnal látnia, milyen a figura jelleme?",
+  "word": "opera",
+  "wordMeaning": "olyan előadás, ahol a színészek énekelnek, játszanak és történetet mesélnek, gyakran zenével és jelmezben."
+ },
+ "forParent": "Chinese opera (xiqu) uses a stylised facial makeup system called lianpu, where colours and patterns signal a role's personality, such as red for loyalty and white for treachery; the exact meanings vary by regional opera and character type.",
+ "zh": {
+  "chars": "京剧",
+  "pinyin": "Jīngjù",
+  "meaning": "Peking opera, a famous style of Chinese opera with painted faces"
+ },
+ "model": "claude-haiku-5-5"
+}

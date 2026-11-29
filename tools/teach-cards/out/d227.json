@@ -1,0 +1,25 @@
+{
+ "emoji": "🕳️",
+ "en": {
+  "question": "Have you ever heard of something so heavy that even light can't escape from it?",
+  "explain": "A black hole is a place in space where stuff is squeezed into a very small spot, so it has an extremely strong pull. It pulls in dust, gas and even starlight, and nothing can get back out. We can't see the black hole itself, but we can see the glowing gas swirling around it.",
+  "tryIt": "Put a small ball on a soft pillow or bed and press your finger into it to make a dip. Roll a marble near the dip and watch it curl towards the middle. That's a bit like how a black hole pulls things in.",
+  "wow": "Scientists took a real picture of a black hole in 2019, and it looked like a glowing orange ring around a dark circle. The black hole it came from is about 55 million light years away.",
+  "ask": "What would you pull in if you were a black hole?",
+  "ask7": "Why do you think light can't escape from a black hole even though light is so fast?",
+  "word": "gravity",
+  "wordMeaning": "the invisible pull that makes things fall down towards bigger, heavier things."
+ },
+ "hu": {
+  "question": "Hallottatok már olyan nehéz dologról az űrben, amiből még a fény sem tud kiszabadulni?",
+  "explain": "A fekete lyuk az űrnek olyan helye, ahol nagyon sok anyag van összenyomva egy nagyon kicsi helyen, ezért óriási a húzóereje. Porszemeket, gázt és még a csillagok fényét is magába húzza, és onnan semmi nem tud visszajönni. Magát a fekete lyukat nem látjuk, de a körülötte forgó, izzó gázt igen.",
+  "tryIt": "Tegyetek egy kis labdát egy puha párnára vagy ágyra, és nyomjátok bele az ujjatokat, hogy gödör legyen. Gurítsatok egy golyót a gödör közelébe, és nézzétek, hogy a közepe felé görbül. Ez kicsit olyan, mint ahogy a fekete lyuk magához húzza a dolgokat.",
+  "wow": "2019-ben a tudósok valódi képet készítettek egy fekete lyukról, és egy izzó narancssárga gyűrűnek látszott, egy sötét kör körül. Az a fekete lyuk körülbelül 55 millió fényévre van tőlünk.",
+  "ask": "Mit húznál magadhoz, ha te lennél a fekete lyuk?",
+  "ask7": "Szerinted miért nem tud kiszabadulni a fény a fekete lyukból, pedig a fény nagyon gyors?",
+  "word": "gravitáció",
+  "wordMeaning": "az a láthatatlan húzóerő, ami a dolgokat a nagyobb, nehezebb dolgok felé húzza."
+ },
+ "forParent": "A black hole is a region where matter is compressed so densely that its gravity traps even light beyond the event horizon. The first direct image, from the Event Horizon Telescope in 2019, showed M87* about 55 million light years away.",
+ "model": "claude-haiku-5-5"
+}

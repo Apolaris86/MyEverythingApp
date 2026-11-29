@@ -1,0 +1,25 @@
+{
+ "emoji": "🐾",
+ "en": {
+  "question": "Have you ever seen a possum in the garden or on the roof at night?",
+  "explain": "Possums are furry animals that come out at night. They sleep during the day in tree hollows, roof spaces or big leafy nests. Many Australian possums eat leaves, flowers, fruit and bugs, so gardens are a tasty place for them.",
+  "tryIt": "Go to a window or the back door and look carefully at the trees and fences. Can you spot any leaves that look chewed, or a gap where a possum could fit? Count how many trees you can see from there.",
+  "wow": "A brushtail possum can have its tail wrapped around a branch to hang on, and some possums glide between trees using a flap of skin between their legs.",
+  "ask": "What do you think a possum would like to eat in our garden?",
+  "ask7": "Why do you think possums sleep in the day and come out at night?",
+  "word": "nocturnal",
+  "wordMeaning": "awake and busy at night, and sleeping during the day."
+ },
+ "hu": {
+  "question": "Láttatok már oposszumot a kertben vagy a tetőn éjszaka?",
+  "explain": "Az oposszumok szőrös állatok, és éjszaka jönnek elő. Nappal fák odvában, tetőterekben vagy nagy, lombos fészkekben alszanak. Sok ausztráliai oposszum levelet, virágot, gyümölcsöt és rovarokat eszik, ezért a kert nekik finom hely.",
+  "tryIt": "Menjetek az ablakhoz vagy a hátsó ajtóhoz, és nézzétek meg figyelmesen a fákat és a kerítést. Láttok rágott leveleket, vagy olyan rést, ahová egy oposszum be tudna bújni? Számoljátok meg, hány fát láttok onnan.",
+  "wow": "A barna oposszum farkával rátekeredik egy ágra, így kapaszkodik. Egyes oposszumok a lábuk közti bőrredőnek köszönhetően fáról fára tudnak siklani.",
+  "ask": "Szerinted mit szeretne enni egy oposszum a mi kertünkben?",
+  "ask7": "Szerinted miért alszanak az oposszumok nappal, és miért jönnek elő éjszaka?",
+  "word": "éjszakai állat",
+  "wordMeaning": "olyan állat, amely éjszaka ébren van és aktív, nappal pedig alszik."
+ },
+ "forParent": "Common brushtail and ringtail possums are nocturnal marsupials that den in tree hollows and roof cavities, and they are protected in Australia. Tips for coexisting: block roof gaps with mesh and keep fruit trees netted, rather than removing animals.",
+ "model": "claude-haiku-5-5"
+}

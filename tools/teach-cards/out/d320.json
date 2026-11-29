@@ -1,0 +1,25 @@
+{
+ "emoji": "🪇",
+ "en": {
+  "question": "What makes a sound when you shake something, and can you make your own shaker?",
+  "explain": "When you shake a container with small things inside, they bang against the sides again and again. Each bang makes a little vibration, and that vibration travels to your ears as sound. Different fillings, like rice or beans, make different sounds.",
+  "tryIt": "Make & do: Take a clean empty plastic bottle or yogurt tub with a lid. Put in a spoonful of dry rice, dried beans or pasta, then tape or screw the lid on tight. Shake it softly, then shake it again with more or less filling and listen to the change. Decorate it with stickers or kids' felt-tip drawings.",
+  "wow": "Some of the oldest instruments in the world are shakers, and people have been making them from gourds, shells and seeds for thousands of years.",
+  "ask": "Which shaker sounded the loudest, and which sounded the softest?",
+  "ask7": "Why do you think a shaker with rice sounds different from one with beans?",
+  "word": "vibration",
+  "wordMeaning": "a very quick shake or wobble that you can hear or feel."
+ },
+ "hu": {
+  "question": "Mitől szól a hangszer, ha megrázzuk, és tudtok-e ti is készíteni egy zörgőt?",
+  "explain": "Ha megrázunk egy dobozt apró dolgokkal együtt, azok újra és újra nekiütköznek az oldalának. Minden ütközés egy kis rezgést kelt, és a rezgés eljut a fülünkig hangként. A rizs vagy a bab más hangot ad.",
+  "tryIt": "Készítsétek el! Vegyetek egy tiszta, üres műanyag palackot vagy joghurtos dobozt fedéllel. Tegyetek bele egy kanálnyi száraz rizst, babot vagy tésztát, és zárjátok le jól. Először lassan rázzátok, aztán erősebben, és figyeljétek a hangot. Díszítsétek matricákkal vagy filctollal.",
+  "wow": "A zörgők a világ legrégebbi hangszerei közé tartoznak, az emberek több ezer éve készítenek tökből, kagylóból vagy magvakból.",
+  "ask": "Melyik zörgő szólt a leghangosabban, és melyik a leghalkabban?",
+  "ask7": "Szerinted miért szól másként a rizzsel töltött zörgő, mint a babbal töltött?",
+  "word": "rezgés",
+  "wordMeaning": "egy nagyon gyors remegés vagy rázkódás, amit hallani vagy érezni lehet."
+ },
+ "forParent": "Shakers are among the oldest instruments, made from gourds, shells, and seeds across many cultures. The sound comes from the filling striking the container walls, producing vibrations; denser or larger fillings change the tone and volume.",
+ "model": "claude-haiku-5-5"
+}

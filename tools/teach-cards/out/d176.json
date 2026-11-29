@@ -1,0 +1,25 @@
+{
+ "emoji": "🫃",
+ "en": {
+  "question": "Why do we have belly buttons?",
+  "explain": "Before you were born, you grew inside your mum, and you got food and air through a special cord that joined you to her. When you were born, the cord was cut and tied off. The little spot where it was is your belly button, a little reminder of where you grew.",
+  "tryIt": "Gently poke your tummy and count how many bumps or dips you can feel around your belly button. Then press a finger on your sister's belly button and see if it feels the same as yours.",
+  "wow": "Every person has a belly button, even though we all came from a cord, and the cord leaves a scar that is different in every person, just like fingerprints!",
+  "ask": "Do you think your belly button looks like your sister's?",
+  "ask7": "Why do you think babies need a cord to get food before they are born?",
+  "word": "scar",
+  "wordMeaning": "a mark that stays on your skin after a cut or wound has healed."
+ },
+ "hu": {
+  "question": "Miért van köldöke mindenkinek?",
+  "explain": "Mielőtt megszülettetek, anyukátok hasában nőttetek, és egy speciális köldökzsinóron keresztül kaptátok a táplálékot és a levegőt. Amikor megszülettetek, a zsinórt elvágták és elkötötték. A hely, ahol volt, lett a köldök, ami emlékeztet arra, hol nőttetek.",
+  "tryIt": "Óvatosan nyomkodjátok meg a hasatokat, és számoljátok meg, hány kis púpot vagy mélyedést éreztek a köldök körül. Aztán tegyetek ujjat a másik köldökére, és nézzétek meg, ugyanolyan-e.",
+  "wow": "Mindenkinek van köldöke, pedig mindannyian ugyanabból a zsinórból nőttünk ki, és a heg minden embernél más, mint az ujjlenyomat!",
+  "ask": "Szerinted a köldököd hasonlít a húgod köldökére?",
+  "ask7": "Szerinted miért kell a babának zsinór, hogy táplálékot kapjon, mielőtt megszületik?",
+  "word": "heg",
+  "wordMeaning": "nyom a bőrön, ami akkor marad, miután egy seb már begyógyult."
+ },
+ "forParent": "The belly button is the scar left where the umbilical cord was clamped and cut after birth, and the stump usually falls off within 1-3 weeks. Its shape varies between people, which is why it makes a good body-detective topic.",
+ "model": "claude-haiku-5-5"
+}

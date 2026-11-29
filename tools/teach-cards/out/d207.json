@@ -1,0 +1,25 @@
+{
+ "emoji": "🏰",
+ "en": {
+  "question": "What do you think it is like to live in Budapest, the city where Daddy grew up?",
+  "explain": "Budapest is the capital city of Hungary, and it sits on both sides of the big Danube River. The two sides are called Buda and Pest, and a famous bridge joins them. People there ride trams and metro trains, and in winter it can snow, even though it is very far from Australia.",
+  "tryIt": "Find Hungary on a map or globe with your finger. Then find Australia. Count how many big oceans or seas you would cross to get from one to the other, then guess how long the plane trip takes.",
+  "wow": "Budapest has one of the biggest parliament buildings in the world, and it sits right on the river and is lit up with thousands of lights at night.",
+  "ask": "What would you like to see first in Budapest?",
+  "ask7": "Why do you think a city might be built on both sides of a river?",
+  "word": "capital",
+  "wordMeaning": "the most important city in a country, where the government works."
+ },
+ "hu": {
+  "question": "Hogyan képzeljátok el, milyen Budapesten élni, ahol apu felnőtt?",
+  "explain": "Budapest Magyarország fővárosa, és a nagy Duna folyó két partján fekszik. A két része Buda és Pest, és egy híres híd köti össze őket. Az emberek villamossal és metróval járnak, télen pedig havazhat is, pedig nagyon messze van Ausztráliától.",
+  "tryIt": "Keressétek meg az atlaszon vagy a gömbön Magyarországot az ujjatokkal. Utána keressétek meg Ausztráliát is. Számoljátok meg, hány nagy óceánt vagy tengert kellene átszelni, aztán tippeljetek, meddig tart a repülőút.",
+  "wow": "Budapesten az egyik legnagyobb parlamentiépület áll a világon, ami közvetlenül a folyó partján van, és este ezer fény világítja meg.",
+  "ask": "Mit szeretnétek legelőször megnézni Budapesten?",
+  "ask7": "Szerintetek miért épülhet egy város a folyó két partjára?",
+  "word": "főváros",
+  "wordMeaning": "egy ország legfontosabb városa, ahol a kormány dolgozik."
+ },
+ "forParent": "Budapest has about 1.7 million residents and straddles the Danube, with Buda on the hilly west bank and Pest on the flat east bank, joined by several bridges including the Chain Bridge. The Hungarian Parliament Building on the Pest side is one of the largest in Europe and is illuminated at night.",
+ "model": "claude-haiku-5-5"
+}

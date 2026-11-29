@@ -1,0 +1,30 @@
+{
+ "emoji": "🌏",
+ "en": {
+  "question": "Can you name the three cultures in our family?",
+  "explain": "Our family has Hungarian, Chinese and Australian ways of doing things. Culture means the food we eat, the words we speak, the songs we sing and the celebrations we love. When people from different countries join a family, they bring all of these, and the girls get to enjoy them all.",
+  "tryIt": "Say hello three ways: in English (hello), in Hungarian (szia), and in Chinese (nǐ hǎo). Then say it together, and try a big wave for each one.",
+  "wow": "More than 50 different groups of people are officially recognised in China, and their languages, foods and clothes are all different from one another.",
+  "ask": "Which hello was the most fun to say?",
+  "ask7": "Why do you think it's good to learn words from more than one language?",
+  "word": "culture",
+  "wordMeaning": "the way of life of a group of people, including their food, words, songs and celebrations."
+ },
+ "hu": {
+  "question": "Meg tudjátok nevezni a családunk három kultúráját?",
+  "explain": "A mi családunkban magyar, kínai és ausztrál szokások is vannak. A kultúra azt jelenti, hogy mit eszünk, milyen szavakat mondunk, milyen dalokat énekelünk és miket ünneplünk. Amikor különböző országokból származó emberek egy családba kerülnek, mindezt hozzák magukkal, és ti mindegyikből tanultok.",
+  "tryIt": "Köszönjetek három nyelven: angolul (hello), magyarul (szia), és kínaiul (nǐ hǎo). Utána mondjátok együtt, és mindegyikre integessetek egy nagyot.",
+  "wow": "Kínában hivatalosan több mint ötven különböző népcsoportot ismernek el, és nyelvük, ételeik és ruháik is eltérnek egymástól.",
+  "ask": "Melyik köszönés volt a legvidámabb?",
+  "ask7": "Szerinted miért jó több nyelvből is tanulni szavakat?",
+  "word": "kultúra",
+  "wordMeaning": "egy csoport emberek élete, beleértve az ételeiket, szavaikat, dalaikat és ünnepeiket."
+ },
+ "forParent": "China officially recognises 56 ethnic groups, with the Han majority making up roughly 91 percent of the population; many children in multicultural families benefit from hearing several languages early on.",
+ "zh": {
+  "chars": "你好",
+  "pinyin": "nǐ hǎo",
+  "meaning": "hello (literally 'you good')"
+ },
+ "model": "claude-haiku-5-5"
+}

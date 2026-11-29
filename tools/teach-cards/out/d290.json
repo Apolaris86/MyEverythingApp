@@ -1,0 +1,25 @@
+{
+ "emoji": "☀️",
+ "en": {
+  "question": "How hot do you think the Sun is?",
+  "explain": "The Sun is a giant ball of very hot gas. Its outside is about 5,500 degrees Celsius, which is hotter than any oven at home. Its middle is even hotter, around 15 million degrees, and that heat is what makes the Sun shine.",
+  "tryIt": "Stand in the sunshine for 10 seconds and feel the warmth on your arms. Now step into the shade. Which spot feels warmer, and why do you think that is?",
+  "wow": "The middle of the Sun is hot enough to squeeze tiny bits of atoms together, and that makes light and warmth that take about 8 minutes to reach Australia.",
+  "ask": "Where do you feel the Sun's warmth most, on your face or your hands?",
+  "ask7": "Why do you think we need sunscreen and a hat in Australia, even on a cool spring day?",
+  "word": "atmosphere",
+  "wordMeaning": "the layer of air that wraps around the Earth."
+ },
+ "hu": {
+  "question": "Szerinted milyen meleg a Nap?",
+  "explain": "A Nap egy óriási, nagyon forró gázgömb. A felszíne körülbelül 5500 fok Celsius, ez forróbb, mint bármelyik sütő otthon. A belseje ennél is sokkal melegebb, körülbelül 15 millió fok, és ez a hő teszi, hogy a Nap fénylik.",
+  "tryIt": "Álljatok egy percre a napsütésbe, és érezzétek meg a meleget a karotokon. Aztán lépjetek árnyékba. Melyik helyen érzitek melegebbnek, és szerintetek miért?",
+  "wow": "A Nap belsejében olyan magas a hőmérséklet, hogy apró atommagok összeolvadnak, és ettől fény és meleg keletkezik. Ez a fény körülbelül 8 perc alatt ér el Ausztráliába.",
+  "ask": "Hol érzed a Nap melegét a legjobban, az arcodon vagy a kezeidben?",
+  "ask7": "Szerinted miért kell Ausztráliában napvédő krém és kalap, még egy hűvösebb tavaszi napon is?",
+  "word": "légkör",
+  "wordMeaning": "a levegőnek az a rétege, ami körbeveszi a Földet."
+ },
+ "forParent": "The Sun's surface (photosphere) is about 5,500°C and its core about 15 million°C; sunlight takes roughly 8 minutes 20 seconds to reach Earth. Australia's UV is high even in spring, so sun protection is worth mentioning.",
+ "model": "claude-haiku-5-5"
+}

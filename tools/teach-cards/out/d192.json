@@ -1,0 +1,25 @@
+{
+ "emoji": "❄️",
+ "en": {
+  "question": "Does it ever snow in Australia?",
+  "explain": "Yes, it does! Snow falls in the cold, high mountains in the south-east, like the Snowy Mountains in New South Wales and Mount Buller in Victoria. Most of Australia is too warm for snow, but in winter the tops of these mountains can get white and fluffy.",
+  "tryIt": "Get a cup of ice from the freezer or an ice cube and look at it closely. Then put it in your hand and count how many seconds until it starts to melt. Snow is tiny ice crystals, so it melts fast too!",
+  "wow": "Every snowflake has six sides, and no two snowflakes are exactly the same shape.",
+  "ask": "Would you like to build a snowman or go sledding on the snow?",
+  "ask7": "Why do you think the snow only falls on the mountains and not on the beach?",
+  "word": "mountain",
+  "wordMeaning": "a very big, high hill of rock and earth that sticks up above the land around it."
+ },
+ "hu": {
+  "question": "Esik-e valaha hó Ausztráliában?",
+  "explain": "Igen, esik! A hó a hideg, magas hegyekben hullik, délkeleten, például az Új-Dél-Walesben lévő Snowy-hegységben és a Victoria államban lévő Mount Bullerben. Ausztrália nagy része túl meleg a hóhoz, de télen ezeknek a hegyeknek a teteje fehér és puha lehet.",
+  "tryIt": "Vegyetek ki egy jégkockát a fagyasztóból, és nézzétek meg közelről. Aztán tegyétek a tenyereteken, és számoljátok meg, hány másodperc alatt kezd olvadni. A hó apró jégkristályokból áll, ezért az is gyorsan olvad!",
+  "wow": "Minden hópehelynek hat ága van, és nincs két teljesen egyforma hópehely.",
+  "ask": "Szeretnétek hóembert építeni, vagy szánkózni a hóban?",
+  "ask7": "Szerintetek miért esik a hó csak a hegyekre, és nem esik a tengerpartra?",
+  "word": "hegy",
+  "wordMeaning": "nagyon magas, nagy domb kőből és földből, ami kiemelkedik a környező földből."
+ },
+ "forParent": "Snow falls in Australia's south-eastern highlands (Snowy Mountains, Victoria's alpine areas, and Tasmania's peaks) most winters, usually from June to August, with snow cover varying a lot year to year. Snowflakes form around tiny particles in cold clouds and typically have six-fold symmetry because of how water molecules bond into ice crystals.",
+ "model": "claude-haiku-5-5"
+}

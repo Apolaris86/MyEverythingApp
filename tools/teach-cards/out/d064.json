@@ -1,0 +1,25 @@
+{
+ "emoji": "🥱",
+ "en": {
+  "question": "Why do we yawn when we are sleepy?",
+  "explain": "When you yawn, you open your mouth really wide and take a big, deep breath. Scientists think yawning helps your body wake up a little, like a stretch for your face and throat. Yawns can also be catching, so when you see someone yawn, you might yawn too!",
+  "tryIt": "Sit together and try to yawn on purpose, then count how many yawns you get in one minute. Now watch Mum or Dad and see if you can catch a yawn from them.",
+  "wow": "Babies can yawn inside their mum's tummy before they are even born!",
+  "ask": "Did you catch a yawn from someone today?",
+  "ask7": "Why do you think yawning might be catching, and who in our family yawns the most?",
+  "word": "yawn",
+  "wordMeaning": "a big, wide open mouth and a deep breath that your body does when you are tired or sleepy."
+ },
+ "hu": {
+  "question": "Miért ásítunk, amikor álmosak vagyunk?",
+  "explain": "Amikor ásítotok, nagyon kinyitjátok a szátokat, és mélyen levegőt vesztek. A tudósok szerint az ásítás segít a testnek kicsit felébredni, mintha az arcotoknak és a torkotoknak nyújtózkodnátok. Az ásítás ráadásul ragadós is lehet, ezért ha valaki ásít, ti is könnyen ásíthattok!",
+  "tryIt": "Üljetek le együtt, és próbáljatok szándékosan ásítani, aztán számoljátok meg, hányszor ásítottatok egy perc alatt. Most figyeljetek anyukára vagy apukára, és nézzétek meg, el tudtok-e kapni tőlük egy ásítást!",
+  "wow": "A babák még azelőtt tudnak ásítani anyukájuk pocakjában, hogy megszületnének!",
+  "ask": "Kaptatok ma el valakitől ásítást?",
+  "ask7": "Szerinted miért lehet ragadós az ásítás, és kinek ásít a legtöbbet a családunkban?",
+  "word": "ásítás",
+  "wordMeaning": "amikor nagyon kinyitod a szádat és mélyen beszívsz, mert fáradt vagy vagy álmos."
+ },
+ "forParent": "Yawning is linked to brain temperature regulation and alertness, though the exact reason is still debated. Contagious yawning appears from around age 4 to 5 and is linked to empathy and social bonding. Fetal yawning has been observed on ultrasound from about 11 weeks of pregnancy.",
+ "model": "claude-haiku-5-5"
+}

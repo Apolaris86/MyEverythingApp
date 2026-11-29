@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "Do you know what a red envelope is, and why Mum's family gives them at New Year?",
+  "explain": "A red envelope is a little red paper packet with money inside. Grown-ups give them to children and friends as a wish for good luck and a happy year. Red is a lucky colour in Chinese culture, so the envelopes are always red.",
+  "tryIt": "Find something red at home, like a cup, a toy or a sock. Count how many red things you can find in one minute, then say a lucky wish for each one.",
+  "wow": "In Chinese, the word for money in a red envelope sounds a bit like the word for good luck, so the envelopes are a little bit of wordplay too!",
+  "ask": "What colour would you choose for your lucky envelope?",
+  "ask7": "Why do you think people picked red, and not blue or green, for luck?",
+  "word": "lucky",
+  "wordMeaning": "when good things happen, and people hope for more good things to come."
+ },
+ "hu": {
+  "question": "Tudjátok, mi az a piros boríték, és miért adnak Mama családjában újévkor?",
+  "explain": "A piros boríték egy kis piros papírtasak, benne pénzzel. A felnőttek a gyerekeknek és a barátoknak adják, hogy szerencsét és boldog évet kívánjanak. A piros a szerencse színe a kínai kultúrában, ezért mindig piros.",
+  "tryIt": "Keressetek otthon valami pirosat, például egy poharat, egy játékot vagy egy zoknit. Egy perc alatt számoljátok meg, hányat találtok, és mondjatok mindegyikhez egy szerencsekívánságot.",
+  "wow": "A kínai nyelvben a pénzt jelentő szó hasonlóan hangzik, mint a szerencsét jelentő szó, így a piros boríték egy kis szójáték is!",
+  "ask": "Milyen színű borítékot választanál a szerencséhez?",
+  "ask7": "Szerinted miért a pirosat választották a szerencséhez, és miért nem a kéket vagy a zöldet?",
+  "word": "szerencsés",
+  "wordMeaning": "amikor jó dolgok történnek, és az ember további jókra remél."
+ },
+ "forParent": "Hongbao are given at Lunar New Year and weddings, and the red colour symbolises luck and joy; the money is usually given in even amounts, and the wordplay on 'fu' (luck) and 'fu' (bat) is a common decoration theme; in Chinese the sound of 'money' and 'luck' is close enough to be a playful pun.",
+ "zh": {
+  "chars": "红包",
+  "pinyin": "hóngbāo",
+  "meaning": "red envelope (a red packet with money, given as a lucky gift)"
+ },
+ "model": "claude-haiku-5-5"
+}

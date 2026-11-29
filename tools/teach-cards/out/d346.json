@@ -1,0 +1,25 @@
+{
+ "emoji": "🚀",
+ "en": {
+  "question": "Do you think people will live on Mars one day?",
+  "explain": "Mars is a planet very far away, and it is very cold and has almost no air to breathe. Scientists are working on ways to build homes there, with air, water and warm rooms made inside. Nobody lives there yet, but scientists and engineers are getting closer every year.",
+  "tryIt": "Lie on the floor and look up at the ceiling. Pretend the ceiling is the sky and your bed is Mars. What would you need to bring with you to stay alive there? Name three things, like a warm jacket, water and a helmet with air.",
+  "wow": "Mars has the biggest volcano in our solar system, called Olympus Mons. It is about three times taller than Mount Everest!",
+  "ask": "What would you bring with you to Mars?",
+  "ask7": "Why do you think people need to build a special home on Mars instead of just living outside?",
+  "word": "planet",
+  "wordMeaning": "a big round world that goes around a star, like our Earth goes around the Sun."
+ },
+ "hu": {
+  "question": "Szerintetek fog egyszer ember élni a Marson?",
+  "explain": "A Mars nagyon messze van, nagyon hideg, és szinte nincs benne levegő, amit lélegezni lehetne. A tudósok azon dolgoznak, hogyan lehetne ott házakat építeni, levegővel, vízzel és meleg szobákkal. Ott még senki nem lakik, de a tudósok és a mérnökök minden évben egy kicsit közelebb kerülnek hozzá.",
+  "tryIt": "Feküdjetek le a padlóra, és nézzetek fel a mennyezetre. Képzeljétek el, hogy a mennyezet az égbolt, az ágyatok pedig a Mars. Mit kellene magatokkal vinnetek, hogy ott életben maradjatok? Mondjatok három dolgot, például egy meleg kabátot, vizet és egy sisakot levegővel.",
+  "wow": "A Marson van a Naprendszer legnagyobb vulkánja, az Olympus Mons. Körülbelül háromszor magasabb, mint a Mount Everest!",
+  "ask": "Mit vinnél magaddal a Marsra?",
+  "ask7": "Szerintetek miért kell a Marson különleges házat építeni, ahelyett, hogy kint élnének az emberek?",
+  "word": "bolygó",
+  "wordMeaning": "egy nagy, kerek világ, ami egy csillag körül kering, ahogy a Föld is kering a Nap körül."
+ },
+ "forParent": "Mars is cold (average about minus 60 C), has a thin carbon dioxide atmosphere, and no breathable air, so crewed missions would need pressurised habitats, oxygen and radiation shielding. Olympus Mons is about 22 km high, roughly 2.5 to 3 times Everest's height.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "📚",
+ "en": {
+  "question": "What is your favourite story, and why do you love it so much?",
+  "explain": "A story is a way of telling what happens to people or animals, real or made up. When we read or hear a story, our heart and our brain can feel the same things the characters feel, like happy, scared or proud. That's why some stories stay with us for years.",
+  "tryIt": "Pick a favourite book from your shelf and show me the cover. Then, with a big smile, act out one happy moment from it in ten seconds.",
+  "wow": "Stories help us practise feelings: research shows that reading fiction can help people understand how others feel. Scientists call this empathy, and every story you love is a little training for it.",
+  "ask": "Who is your favourite character, and what do you like about them?",
+  "ask7": "Why do you think a sad story can still be a favourite?",
+  "word": "character",
+  "wordMeaning": "a person or animal in a story, like the hero or the friend who helps."
+ },
+ "hu": {
+  "question": "Melyik a kedvenc meséd, és miért szereted annyira?",
+  "explain": "A történet arról szól, mi történik embervel vagy állatokkal, igazi vagy kitalált módon. Amikor olvasunk vagy hallgatunk egy történetet, a szívünk és az agyunk érezheti azt, amit a szereplők éreznek, például örömet, félelmet vagy büszkeséget. Ezért maradnak egyes történetek sokáig velünk.",
+  "tryIt": "Válassz egy kedvenc könyvet a polcról, és mutasd meg a borítóját. Aztán tíz másodpercig mosolyogva játszd el az egyik vidám jelenetét.",
+  "wow": "A mesék segítenek gyakorolni az érzéseket: kutatások szerint a regények olvasása segíthet megérteni mások érzéseit. A tudósok ezt empátiának hívják, és minden kedvenc történet egy kis edzés hozzá.",
+  "ask": "Ki a kedvenc szereplőd, és mit szeretsz benne?",
+  "ask7": "Szerinted miért lehet kedvenc egy szomorú történet is?",
+  "word": "szereplő",
+  "wordMeaning": "az a személy vagy állat a történetben, például a hős vagy a segítő barát."
+ },
+ "forParent": "Research on 'reading fiction and empathy' (e.g., Kidd and Castano, 2013, and later replications with mixed results) suggests stories can build perspective-taking, though effects are modest. Ask the girls to say why a story matters to them, since this builds emotional vocabulary and reflection at both ages.",
+ "model": "claude-haiku-5-5"
+}

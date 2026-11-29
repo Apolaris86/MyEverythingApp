@@ -1,0 +1,25 @@
+{
+ "emoji": "💃",
+ "en": {
+  "question": "Have you ever heard of a táncház, which is a Hungarian dance house where everyone dances together?",
+  "explain": "A táncház is a place where people gather to dance old Hungarian folk dances. Nobody needs to be a super dancer, because a teacher shows you the steps and everyone joins in. Grown-ups and kids often dance side by side, holding hands and spinning around.",
+  "tryIt": "Put on some music with a steady beat, then clap a simple pattern: clap, clap, slap your knees, and turn around. Do it three times, then try it with a friend or with Dad.",
+  "wow": "Táncház started in Hungary in the 1970s, when people wanted to keep old village dances alive. Today there are táncház events all over the world, including in Australia!",
+  "ask": "Which dance move was your favourite?",
+  "ask7": "Why do you think a dance like this is fun to do with lots of people instead of alone?",
+  "word": "táncház",
+  "wordMeaning": "a dance house, a place where people gather to learn and dance old Hungarian folk dances together."
+ },
+ "hu": {
+  "question": "Hallottatok már a táncházról, ahol mindenki együtt táncol?",
+  "explain": "A táncház olyan hely, ahol az emberek régi magyar néptáncokat járnak együtt. Nem kell nagy táncosnak lenni, mert a tanító megmutatja a lépéseket, és mindenki beszáll. Felnőttek és gyerekek is egymás mellett pörögnek, kézen fogva.",
+  "tryIt": "Tegyetek fel egy zenét, ami egyenletes ritmusú, aztán tapsoljatok egy egyszerű mintát: taps, taps, csapjatok a térdetekre, és fordultok egyet. Háromszor csináljátok, aztán próbáljátok meg egy barátotokkal vagy apuval is.",
+  "wow": "A táncház Magyarországon az 1970-es években indult, amikor az emberek régi falusi táncokat akartak megőrizni. Ma már táncházakat tartanak a világ sok országában, Ausztráliában is!",
+  "ask": "Melyik táncmozdulat tetszett a legjobban?",
+  "ask7": "Szerinted miért jó sok emberrel együtt táncolni, és nem egyedül?",
+  "word": "táncház",
+  "wordMeaning": "olyan hely, ahol az emberek együtt tanulnak és táncolnak régi magyar néptáncokat."
+ },
+ "forParent": "Táncház (dance house) revived Hungarian village dance and music in the 1970s, led by young urban folk movements, and it is now practised by communities worldwide, including Australia. Most events are led by a teacher and welcome complete beginners and children.",
+ "model": "claude-haiku-5-5"
+}

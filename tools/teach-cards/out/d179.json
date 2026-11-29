@@ -1,0 +1,25 @@
+{
+ "emoji": "🎈",
+ "en": {
+  "question": "Did you know Hungary has a special day just for kids?",
+  "explain": "In Hungary, there is a day called Gyereknap, which means Children's Day. It comes in early June, on the first Sunday of the month. Families go to parks, play games and have fun together, just for kids.",
+  "tryIt": "Stand up and do your three favourite moves, like a jump, a spin and a silly dance. Then ask your sister to copy them all!",
+  "wow": "Many countries celebrate International Children's Day on 1 June, but Hungary's Gyereknap is on the first Sunday in June, which is 6 June this year.",
+  "ask": "What would you like to do on a day that is just for kids?",
+  "ask7": "Why do you think people might want a special day for children?",
+  "word": "celebrate",
+  "wordMeaning": "to do something fun to show that a day is special."
+ },
+ "hu": {
+  "question": "Tudjátok, hogy Magyarországon van egy nap, ami csak a gyerekeké?",
+  "explain": "Magyarországon van egy ünnep, amit Gyereknapnak hívnak, vagyis a gyerekek napjának. Júniusban van, a hónap első vasárnapján. Ilyenkor a családok parkba mennek, játszanak és együtt szórakoznak, mert ez a gyerekek napja.",
+  "tryIt": "Álljatok fel, és csináljatok három kedvenc mozdulatot, például egy ugrást, egy pörgést és egy vicces táncot. Aztán a testvéretek utánozza mindet!",
+  "wow": "Sok országban június 1-jén ünneplik a gyerekek napját, de Magyarországon ez a június első vasárnapja, idén június 6-a.",
+  "ask": "Mit szeretnétek csinálni egy olyan napon, ami csak a gyerekeké?",
+  "ask7": "Szerinted miért jó, hogy a felnőttek külön napot szentelnek a gyerekeknek?",
+  "word": "ünnepel",
+  "wordMeaning": "valami szépet vagy különlegeset csinál, hogy vidáman megmutassa, mennyire fontos."
+ },
+ "forParent": "Hungary marks Gyereknap on the first Sunday of June, separate from the global International Children's Day on 1 June, which traces back to a 1925 Geneva child welfare conference. Celebrations usually include family outings, funfairs, games and small treats.",
+ "model": "claude-haiku-5-5"
+}

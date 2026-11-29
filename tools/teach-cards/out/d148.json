@@ -1,0 +1,25 @@
+{
+ "emoji": "🫁",
+ "en": {
+  "question": "What do you think happens inside you when you breathe in and out?",
+  "explain": "When you breathe in, air goes into your nose and down into your lungs. Your lungs are like two soft bags that fill up with air. Inside the lungs, your blood takes a tiny piece of the air called oxygen, and it carries it all around your body.",
+  "tryIt": "Put one hand on your tummy and one on your chest. Breathe in slowly, then breathe out. Which hand moves more? Now take a big breath in and count how high you can count before you need to breathe out.",
+  "wow": "Your lungs hold about 5 to 6 litres of air, and if you spread out all the tiny air bubbles inside them, they would cover about the size of a tennis court!",
+  "ask": "Which hand moved more when you breathed?",
+  "ask7": "Why do you think your body needs oxygen all the time, even when you are asleep?",
+  "word": "oxygen",
+  "wordMeaning": "a invisible part of the air that our body needs to keep going."
+ },
+ "hu": {
+  "question": "Szerinted mi történik bennetek, amikor belélegeztek és kilélegeztek?",
+  "explain": "Amikor belélegeztek, a levegő az orrotokon át lemegy a tüdőbe. A tüdő olyan, mint két puha zsák, ami megtelik levegővel. A tüdőben a vér felveszi a levegő egy apró részét, az oxigént, és elviszi az egész testetekbe.",
+  "tryIt": "Tegyétek az egyik kezeteket a hasatokra, a másikat a mellkasotokra. Lassan lélegezzetek be, majd ki. Melyik kezetek mozog többet? Most vegyetek egy nagy levegőt, és számoljatok, meddig tudtok számolni, mielőtt ki kell fújnotok.",
+  "wow": "A tüdőtökben kb. 5-6 liter levegő fér el, és ha kiterítenétek az összes apró levegőbuborékot, kb. egy teniszpálya méretű lenne!",
+  "ask": "Melyik kezetek mozgott többet, amikor lélegeztetek?",
+  "ask7": "Szerinted miért kell a testünknek folyamatosan oxigén, még akkor is, amikor alszunk?",
+  "word": "oxigén",
+  "wordMeaning": "a levegő láthatatlan része, amire a testünknek szüksége van, hogy működjön."
+ },
+ "forParent": "Each breath moves air into the alveoli, where oxygen passes into the blood and carbon dioxide leaves, and adults have roughly 5-6 litres of lung capacity at rest. The tennis-court figure refers to the alveolar surface area of roughly 70 square metres, which is an approximation often quoted for adults.",
+ "model": "claude-haiku-5-5"
+}

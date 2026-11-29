@@ -1,0 +1,25 @@
+{
+ "emoji": "👀",
+ "en": {
+  "question": "Why do you think we have two eyes instead of just one?",
+  "explain": "Each eye sees the world from a slightly different spot, a bit like two cameras side by side. Your brain joins the two pictures into one, and that helps you tell how far away things are. It also helps you catch a ball or pour a drink without missing.",
+  "tryIt": "Hold one finger up in front of your nose. Close one eye, then the other, and watch how the finger seems to jump sideways. Now try reaching out to touch a pencil with one eye closed, then with two.",
+  "wow": "Your brain makes a 3D picture by mixing the two slightly different views from your eyes, and it does this so fast you never notice.",
+  "ask": "Did the finger jump when you closed one eye?",
+  "ask7": "Why do you think it's harder to catch a ball when you close one eye?",
+  "word": "depth",
+  "wordMeaning": "how near or far away something is from you."
+ },
+ "hu": {
+  "question": "Szerinted miért van két szemünk, és nem csak egy?",
+  "explain": "Mindkét szemünk kicsit más helyről lát, a két kamerához hasonlóan, amelyek egymás mellett állnak. Az agyunk ezt a két képet egybe rakja, és így tudjuk megmondani, milyen messze van valami. Ezért tudunk labdát elkapni vagy poharat megtölteni anélkül, hogy mellé öntenénk.",
+  "tryIt": "Tartsatok fel egy ujjat az orrotok elé. Először csukjátok be az egyik szemeteket, aztán a másikat, és figyeljétek, hogyan ugrik oldalra az ujj. Most próbáljatok meg egy ceruzát megfogni úgy, hogy csak az egyik szemetek van nyitva, aztán úgy is, hogy mindkettő nyitva van.",
+  "wow": "Az agyatok a két szemetek kicsit eltérő képéből egy háromdimenziós képet készít, és ezt olyan gyorsan csinálja, hogy észre sem vesszük.",
+  "ask": "Ugrált az ujj, amikor az egyik szemetek csuktad be?",
+  "ask7": "Szerinted miért nehezebb labdát elkapni, ha csak az egyik szemünk van nyitva?",
+  "word": "mélységérzékelés",
+  "wordMeaning": "az, hogy tudjuk, mennyire van közel vagy messze valami tőlünk."
+ },
+ "forParent": "Binocular vision gives stereopsis, where the brain fuses two slightly offset images to judge depth; it works best for objects within about 6 metres. Children's depth perception keeps refining until around age 7 to 8, so the one-eye ball game is a fun way to notice it.",
+ "model": "claude-haiku-5-5"
+}

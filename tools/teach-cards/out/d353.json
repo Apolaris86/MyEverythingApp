@@ -1,0 +1,25 @@
+{
+ "emoji": "🌅",
+ "en": {
+  "question": "Why do you think the sky turns orange and pink when the sun goes down?",
+  "explain": "Sunlight is made of many colours mixed together. As the sun sets, its light has to travel through much more air to reach your eyes. The air scatters the blue light away, so the orange and red light is what gets through to us.",
+  "tryIt": "Shine a torch through a glass of water with a teaspoon of milk stirred in, in a dark room. Look at the light from the side, then from the front. Does it look blue or orange?",
+  "wow": "At sunset the sky looks orange because the light has travelled through the most air. The same thing makes the sky blue at midday.",
+  "ask": "What colour was the sky at our last sunset?",
+  "ask7": "Why do you think the sunset looks more colourful after a hot, dusty day?",
+  "word": "scatter",
+  "wordMeaning": "when tiny bits spread light in many directions, like tiny balls bouncing everywhere."
+ },
+ "hu": {
+  "question": "Szerintetek miért lesz narancssárga és rózsaszín az ég, amikor lemegy a nap?",
+  "explain": "A napfény sok színből áll, amelyek össze vannak keverve. Naplementekor a fénynek sokkal több levegőn kell átjutnia, hogy elérjen a szemetekig. A levegő szétszórja a kék fényt, így a narancssárga és a piros fény jut el hozzánk.",
+  "tryIt": "Sötét szobában világítsatok egy elemlámpával egy pohár vízen, amibe egy teáskanál tejet kevertetek. Nézzétek a fényt oldalról, aztán elölről. Kéknek vagy narancsnak látszik?",
+  "wow": "Naplementekor azért narancssárga az ég, mert a fény a legtöbb levegőn halad át. Ugyanez teszi délben kékké az eget.",
+  "ask": "Milyen színű volt az ég a legutóbbi naplementekor?",
+  "ask7": "Szerintetek miért lesz színesebb a naplemente egy meleg, poros nap után?",
+  "word": "szóródik",
+  "wordMeaning": "amikor a fény apró részecskéken szétszóródik, mint a labdák, amik mindenfelé pattognak."
+ },
+ "forParent": "Rayleigh scattering removes shorter blue wavelengths over the long low-angle path through the atmosphere at sunset, leaving reds and oranges. Dust, smoke and aerosols add to the vivid colours, which is why bushfire seasons can produce striking sunsets across Australia.",
+ "model": "claude-haiku-5-5"
+}

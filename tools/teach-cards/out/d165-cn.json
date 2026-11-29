@@ -1,0 +1,30 @@
+{
+ "emoji": "🥋",
+ "en": {
+  "question": "Do you know what kung fu and tai chi are?",
+  "explain": "Kung fu is a Chinese way of moving your body with strong kicks, punches and jumps, and it takes lots of practice. Tai chi is a slow, gentle version, where you move like you are floating through water. People in China have practised both for hundreds of years to stay strong, calm and healthy.",
+  "tryIt": "Stand tall, then move your arms in a slow circle, like you are stirring a big pot of soup. Do it very slowly for 10 breaths. Now do one quick, strong punch in the air. Which one feels calmer?",
+  "wow": "Tai chi is so gentle that many people in Australian parks do it every morning, including grandmas and grandpas!",
+  "ask": "Which one would you like to try, slow or fast?",
+  "ask7": "Why do you think people might practise slow movements as well as fast ones?",
+  "word": "practise",
+  "wordMeaning": "doing something again and again so you get better at it."
+ },
+ "hu": {
+  "question": "Tudjátok, mi a kung fu és a tai chi?",
+  "explain": "A kung fu egy kínai mozgásforma, erős rúgásokkal, ütésekkel és ugrásokkal, és sok gyakorlás kell hozzá. A tai chi a lassú, szelíd változata, olyan, mintha víz alatt úsznátok. Kínában évszázadok óta gyakorolják mindkettőt, hogy erősek, nyugodtak és egészségesek maradjanak.",
+  "tryIt": "Álljatok egyenesen, aztán lassan körözzétek a karjaitokat, mintha egy nagy fazék levest kevernétek. Tegyétek ezt 10 lassú lélegzetvételen át. Most adjatok egy gyors, erős ütést a levegőbe. Melyik érzés nyugodtabb?",
+  "wow": "A tai chi olyan szelíd, hogy Ausztráliában sok ember, köztük nagymamák és nagypapák is, minden reggel a parkban gyakorolja!",
+  "ask": "Melyiket szeretnétek kipróbálni, a lassút vagy a gyorsat?",
+  "ask7": "Szerinted miért gyakorolják az emberek a lassú mozdulatokat is, nem csak a gyorsakat?",
+  "word": "gyakorol",
+  "wordMeaning": "valamit újra és újra csinál, hogy jobb legyen benne."
+ },
+ "forParent": "Kung fu (wushu) is a broad term for Chinese martial arts; tai chi, a slow, flowing form linked to Daoist ideas of balance, is often practised for health and is popular in Australian parks and community centres.",
+ "zh": {
+  "chars": "太极拳",
+  "pinyin": "tàijíquán",
+  "meaning": "tai chi, literally 'supreme ultimate fist'"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,30 @@
+{
+ "emoji": "🏞️",
+ "en": {
+  "question": "Do you know the names of two very big rivers in China?",
+  "explain": "China has two giant rivers that flow from the mountains in the west to the sea in the east. The Yellow River is called that because its water is muddy and yellow-brown, like the soil it carries. The Yangtze is the longest river in Asia and is so long that boats travel on it for a very long way.",
+  "tryIt": "Fill a clear cup with water, then stir in a spoonful of dirt or sand from the garden. Watch the water turn brown and cloudy. Now you know why the Yellow River looks yellow!",
+  "wow": "The Yangtze is the third longest river in the world, and people have lived beside it for thousands of years.",
+  "ask": "What colour do you think the water in our creek or river is?",
+  "ask7": "Why do you think so many people chose to live near big rivers long ago?",
+  "word": "river",
+  "wordMeaning": "a long, moving stream of water that flows across the land to the sea."
+ },
+ "hu": {
+  "question": "Tudtok valamit Kína két nagy folyójáról?",
+  "explain": "Kínában van két óriási folyó, amelyek a nyugati hegyekből folynak a keleti tengerig. A Sárga-folyót azért hívják így, mert a vize zavaros, sárgásbarna, mint a föld, amit magával visz. A Jangce Ázsia leghosszabb folyója, és olyan hosszú, hogy hajók mennek rajta nagyon messzire.",
+  "tryIt": "Töltsetek egy átlátszó pohárba vizet, aztán keverjetek bele egy kanálnyi földet vagy homokot a kertből. Nézzétek, ahogy a víz barnás és zavaros lesz. Most már tudjátok, miért néz ki sárgának a Sárga-folyó!",
+  "wow": "A Jangce a világ harmadik leghosszabb folyója, és az emberek évezredek óta élnek a partján.",
+  "ask": "Szerintetek milyen színű a víz a mi patakunkban vagy folyónkban?",
+  "ask7": "Szerintetek miért akart sok ember régen nagy folyók mellett élni?",
+  "word": "folyó",
+  "wordMeaning": "hosszú, mozgó vízfolyás, ami átfolyik a földön a tengerig."
+ },
+ "forParent": "The Yellow River (Huang He) is about 5,400 km long and carries heavy loess silt, giving it its colour; the Yangtze (Chang Jiang) is about 6,300 km long, Asia's longest and the world's third longest, and both cradled early Chinese civilisation.",
+ "zh": {
+  "chars": "长江",
+  "pinyin": "Cháng Jiāng",
+  "meaning": "Yangtze River (literally 'Long River')"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "⭐",
+ "en": {
+  "question": "Can you find a star pattern that looks like a cross in the night sky?",
+  "explain": "The Southern Cross is a group of stars that you can see from Australia. It has four main stars that make a kite or cross shape. People in the south have used it for a very long time to find their way and to know what season it is.",
+  "tryIt": "Lie on the floor or sit by a window on a clear night and look up. Can you find four bright stars that make a kite shape? Draw the shape on paper with your finger in the air.",
+  "wow": "The Southern Cross is on the flag of Australia and New Zealand. Those flags show the stars as a reminder of the southern sky.",
+  "ask": "What shape did you see in the stars?",
+  "ask7": "Why do you think sailors and travellers in the south used the Southern Cross to find their way?",
+  "word": "constellation",
+  "wordMeaning": "a group of stars that people have given a name and a shape to."
+ },
+ "hu": {
+  "question": "Meg tudtok keresni az égen egy csillagcsoportot, ami kereszthez hasonlít?",
+  "explain": "A Déli Kereszt egy csillagcsoport, amit Ausztráliából is lehet látni. Négy fő csillaga egy sárkány- vagy kereszt-alakot rajzol ki. Az emberek a délen már nagyon régóta használják, hogy megtalálják az utat, és tudják, melyik évszak van.",
+  "tryIt": "Feküdjetek le a padlóra, vagy üljetek az ablaknál egy tiszta éjszakán, és nézzetek fel. Megtaláljátok a négy fényes csillagot, ami egy papírsárkány alakját adja? Az ujjatokkal rajzoljátok meg a levegőbe.",
+  "wow": "A Déli Kereszt szerepel Ausztrália és Új-Zéland zászlaján is. A zászlókon a csillagok a déli égboltra emlékeztetnek.",
+  "ask": "Milyen alakot láttatok a csillagok között?",
+  "ask7": "Szerinted miért használták a tengerészek és az utazók a délen a Déli Keresztet, hogy megtalálják az utat?",
+  "word": "csillagkép",
+  "wordMeaning": "csillagok olyan csoportja, amelynek az emberek nevet és alakot adtak."
+ },
+ "forParent": "The Southern Cross (Crux) is the smallest of the 88 modern constellations, best seen from the Southern Hemisphere in the evening during autumn and winter. Its long axis points toward the south celestial pole, so it has long helped navigators find south; it appears on the Australian and New Zealand flags.",
+ "model": "claude-haiku-5-5"
+}

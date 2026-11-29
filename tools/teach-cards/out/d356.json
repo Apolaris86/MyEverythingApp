@@ -1,0 +1,25 @@
+{
+ "emoji": "🌟",
+ "en": {
+  "question": "What is the best thing you learned this year?",
+  "explain": "Every day your brain grows a little, like a plant. When you learn something new, tiny connections form inside your head. The more you practise, the stronger they get, so even hard things become easy in time.",
+  "tryIt": "Think of one thing you could do in January that you can't do well now. Now show me one thing you can do today that you couldn't do at the start of the year.",
+  "wow": "Your brain has around 86 billion nerve cells, and each one can connect to thousands of others. Learning means building new paths between them.",
+  "ask": "What is one thing you learned this year that made you smile?",
+  "ask7": "Why do you think practising something again and again makes it easier?",
+  "word": "practise",
+  "wordMeaning": "doing something again and again so you get better at it."
+ },
+ "hu": {
+  "question": "Mi a legjobb dolog, amit idén megtanultatok?",
+  "explain": "Minden nap egy kicsit nő az agyatok, mint egy növény. Amikor valami újat tanultok, apró kapcsolatok alakulnak ki bennetek. Minél többet gyakoroltok, annál erősebbek lesznek, így a nehéz dolgok is idővel könnyűvé válnak.",
+  "tryIt": "Gondoljátok végig, mit tudtok ma, amit januárban még nem tudtatok. Mutassatok nekem egy dolgot, amit ma már tudtok, de az év elején még nem.",
+  "wow": "Az agyatokban körülbelül 86 milliárd idegsejt van, és mindegyik több ezer másikhoz kapcsolódhat. A tanulás azt jelenti, hogy új utak épülnek ki köztük.",
+  "ask": "Mit tanultatok idén, amitől mosolyogtok?",
+  "ask7": "Szerinted miért lesz valami könnyebb, ha újra és újra gyakoroljuk?",
+  "word": "gyakorol",
+  "wordMeaning": "valamit újra és újra csinálni, hogy egyre jobban menjen."
+ },
+ "forParent": "Neuroplasticity means the brain forms and strengthens connections through repeated practice, which supports the idea that effort builds ability. The tryIt uses the girls' own progress to make a 'growth mindset' point concrete and positive for a late-November reflection.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🎂",
+ "en": {
+  "question": "Do you know what a name day is?",
+  "explain": "In Hungary, every day of the year belongs to one or more names. On your name day, people who share that name wish you well, like a birthday but for your name. Lots of Hungarian kids celebrate their name day with a small treat or a card.",
+  "tryIt": "Look at a calendar together and find today's date, 30 July. Ask each girl to say her own name, then clap the number of letters in it, and count them out loud together.",
+  "wow": "In Hungary, some names have their own day in the calendar, and the calendar is printed with lots of names on each day!",
+  "ask": "If you had a name day, what would you like to do to celebrate?",
+  "ask7": "Why do you think people in Hungary have a special day for names?",
+  "word": "névnap",
+  "wordMeaning": "a special day in the year that belongs to a name, when people who have that name are wished well."
+ },
+ "hu": {
+  "question": "Tudjátok, mi az a névnap?",
+  "explain": "Magyarországon minden napnak van egy vagy több neve. A névnapotokon azok, akik ugyanazt a nevet viselik, jókívánságokat kapnak, mint a születésnapon, csak a nevetek napján. Sok magyar gyerek egy kis ajándékkal vagy egy képeslappal ünnepli a névnapját.",
+  "tryIt": "Nézzétek meg együtt a naptárat, és keressétek meg a mai dátumot, július 30-at. Mondja ki mindegyik lány a saját nevét, tapsoljatok minden betűre, és számoljátok meg hangosan együtt.",
+  "wow": "Magyarországon a naptárban minden napon több név is szerepel, így sok név kap külön napot az évben!",
+  "ask": "Ha lenne névnapod, mit szeretnél csinálni az ünneplésen?",
+  "ask7": "Szerinted miért van külön napja a neveknek Magyarországon?",
+  "word": "névnap",
+  "wordMeaning": "az évnek az a napja, amely egy névhez tartozik, és amikor az ilyen nevű embereknek jókívánságokat mondanak."
+ },
+ "forParent": "In Hungary the calendar lists one or more name days for almost every date, and many families celebrate them alongside birthdays, often with small gifts and flowers. Some names are also linked to saints of the Catholic calendar, which is why the tradition is so widespread.",
+ "model": "claude-haiku-5-5"
+}

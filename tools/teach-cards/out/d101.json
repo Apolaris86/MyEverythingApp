@@ -1,0 +1,25 @@
+{
+ "emoji": "⭐",
+ "en": {
+  "question": "Why do some stars look brighter than others in the night sky?",
+  "explain": "Stars are huge balls of hot gas, and they shine with their own light. Some stars are much bigger or hotter than others, so they give out more light. Other stars are very far away, so their light gets weaker before it reaches us.",
+  "tryIt": "Go outside after dark, or look through a window. Pick the brightest star you can see, then find a dimmer one nearby. Point at each and say which one you think is closer.",
+  "wow": "The brightest star in our night sky, Sirius, is not the biggest one. It looks bright mostly because it is one of our closest neighbours among the bright stars.",
+  "ask": "Which star did you find the brightest tonight?",
+  "ask7": "Why do you think a star that is very far away might look dim, even if it is very big?",
+  "word": "bright",
+  "wordMeaning": "giving out lots of light, so you can see it easily."
+ },
+ "hu": {
+  "question": "Miért világosabbak egyes csillagok az égen, mint mások?",
+  "explain": "A csillagok hatalmas, forró gázgömbök, és saját fényük van. Van, amelyik sokkal nagyobb vagy forróbb, ezért több fényt ad ki. Más csillagok nagyon messze vannak, ezért a fényük gyengébb lesz, mire ideér hozzánk.",
+  "tryIt": "Menjetek ki sötétedés után, vagy nézzetek ki az ablakon. Keressetek egy nagyon fényes csillagot, aztán egy halványabbat a közelében. Mutassatok rájuk, és mondjátok meg, szerintetek melyik lehet közelebb.",
+  "wow": "Az égbolt legfényesebb csillaga, a Szíriusz nem a legnagyobb. Azért látszik ilyen fényesnek, mert a fényes csillagok közül az egyik legközelebbi szomszédunk.",
+  "ask": "Melyik csillagot találtátok ma este a legfényesebbnek?",
+  "ask7": "Szerinted miért tűnhet halványnak egy nagyon nagy csillag, ha nagyon messze van?",
+  "word": "fényes",
+  "wordMeaning": "sok fényt ad, ezért könnyen észrevehető."
+ },
+ "forParent": "Apparent brightness depends on a star's intrinsic luminosity (size and temperature) and its distance from Earth. Sirius is about 8.6 light-years away and is the brightest star in the night sky, though it is not the largest, and it is best seen from the Southern Hemisphere in March evenings during autumn.",
+ "model": "claude-haiku-5-5"
+}

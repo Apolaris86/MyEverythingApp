@@ -1,0 +1,25 @@
+{
+ "emoji": "🐔",
+ "en": {
+  "question": "Why do chickens lay eggs?",
+  "explain": "A hen lays eggs so she can have babies. Inside each egg is a tiny yolk and white that can grow into a chick if a rooster has fertilised it. Hens lay eggs even when there is no rooster, and those eggs are the ones we eat for breakfast.",
+  "tryIt": "Find an egg in the fridge and an empty egg box. Count how many eggs fit in one row, then guess how many boxes you would need for a whole dozen.",
+  "wow": "A hen's egg starts forming inside her body about 24 to 26 hours before it is laid, and a hen can lay almost one egg a day when she is happy.",
+  "ask": "What colour is the egg we have at home?",
+  "ask7": "Why do you think a hen doesn't need a rooster to lay an egg, but she does need one for a chick to hatch?",
+  "word": "fertilised",
+  "wordMeaning": "when a tiny cell from a boy animal joins with an egg so it can grow into a baby."
+ },
+ "hu": {
+  "question": "Miért tojnak a tyúkok tojást?",
+  "explain": "A tyúk azért tojik tojást, hogy kiscsibéi legyenek. A tojásban van egy sárgája és egy fehérje, és ha a kakas megtermékenyítette, abból csibe nőhet. A tyúkok kakas nélkül is tojnak, és ezeket a tojásokat eszünk reggelire.",
+  "tryIt": "Keressetek egy tojást a hűtőben és egy üres tojástartót. Számoljátok meg, hány tojás fér egy sorba, aztán tippeljétek meg, hány doboz kell egy tucathoz.",
+  "wow": "A tojás a tyúk testében kb. 24-26 órával a tojás lerakása előtt kezd kialakulni, és egy boldog tyúk majdnem minden nap tojik egyet.",
+  "ask": "Milyen színű a tojás otthon?",
+  "ask7": "Szerinted miért nem kell a tyúknak kakas ahhoz, hogy tojjon, de ahhoz kell, hogy csibe keljen ki a tojásból?",
+  "word": "megtermékenyített",
+  "wordMeaning": "olyan, amikor egy hím állat apró sejtje összeolvad a tojással, hogy abból kis állat nőhessen."
+ },
+ "forParent": "Hens produce ova and lay eggs regularly without a rooster; fertilisation only matters for hatching. Most Australian shop eggs are unfertilised because hens are kept without roosters for egg production.",
+ "model": "claude-haiku-5-5"
+}

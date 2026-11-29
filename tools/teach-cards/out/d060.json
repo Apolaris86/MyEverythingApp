@@ -1,0 +1,25 @@
+{
+ "emoji": "🌏",
+ "en": {
+  "question": "Who were the first people to live in Australia?",
+  "explain": "The first people in Australia were Aboriginal and Torres Strait Islander peoples. They have lived here for at least 60,000 years, longer than anyone else. They learned how to find food, water and shelter from the land and the animals around them.",
+  "tryIt": "Look around your room or garden and find 3 natural things, like a stone, a leaf or a feather. Count them, then say what you could use each one for.",
+  "wow": "Aboriginal and Torres Strait Islander cultures are among the oldest continuing cultures in the world, passing down stories for thousands of generations.",
+  "ask": "Which Australian animal would you most like to see?",
+  "ask7": "Why do you think it is important to keep old stories alive?",
+  "word": "ancestors",
+  "wordMeaning": "family members who lived a very long time ago."
+ },
+ "hu": {
+  "question": "Kik éltek elsőként Ausztráliában?",
+  "explain": "Ausztráliában az első emberek az őslakos népek voltak, vagyis az aborigin és a Torres-szoros-szigeteki népek. Legalább 60 000 éve élnek itt, így régebben, mint bárki más. A környezetükből, a földből és az állatokból tanulták meg, hogyan találjanak ételt, vizet és menedéket.",
+  "tryIt": "Keressetek a szobában vagy a kertben három természetes dolgot, például egy kavicsot, egy levelet vagy egy tollat. Számoljátok meg őket, aztán mondjátok el, mire használnátok mindegyiket.",
+  "wow": "Az őslakos népek kultúrája a világ egyik legrégebbi, ma is élő kultúrája, és ezrek nemzedékein át adták tovább a meséiket.",
+  "ask": "Melyik ausztrál állatot szeretnéd a legjobban látni?",
+  "ask7": "Szerinted miért fontos, hogy a régi történeteket életben tartsuk?",
+  "word": "ősök",
+  "wordMeaning": "olyan családtagok, akik nagyon régen éltek."
+ },
+ "forParent": "Archaeological evidence at Madjedbebe in Arnhem Land dates human occupation to around 65,000 years ago, and Aboriginal and Torres Strait Islander peoples hold some of the world's oldest continuing cultures. Estimates vary, so 'at least 60,000 years' is a safe, accurate phrase.",
+ "model": "claude-haiku-5-5"
+}

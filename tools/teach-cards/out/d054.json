@@ -1,0 +1,25 @@
+{
+ "emoji": "🥫",
+ "en": {
+  "question": "Can you talk to a friend without using a phone, just with a string?",
+  "explain": "Sound is a wiggle that travels through the air. When you talk into a cup, the cup catches the wiggles and passes them along the string. The string shakes the other cup, and your friend hears your voice.",
+  "tryIt": "Make a cup-and-string phone with two clean paper cups and a long string. Poke a small hole in the bottom of each cup with a kid's pencil, thread the string through, and tie a knot inside. Walk apart until the string is tight, then take turns talking and listening.",
+  "wow": "Sound travels faster through solid things like string than through air, so the voice can reach the other cup quickly even though the string is thin.",
+  "ask": "How far apart could you stand and still hear each other?",
+  "ask7": "Why do you think the string has to be tight to make it work?",
+  "word": "vibrate",
+  "wordMeaning": "to shake back and forth very quickly, which makes sound."
+ },
+ "hu": {
+  "question": "Tudtok-e egymással beszélni telefon nélkül, csak egy zsinórral?",
+  "explain": "A hang olyan láthatatlan rezgés, ami a levegőn keresztül utazik. Ha a pohárba beszéltek, a pohár felfogja a rezgéseket, és továbbadja a zsinórnak. A zsinór megrezgeti a másik poharat, és a barátotok hallja a hangotokat.",
+  "tryIt": "Készítsetek egy pohártelefont két tiszta papírpohárból és egy hosszú zsinórból. Gyerekollóval vagy ceruzával csináljatok egy kis lyukat a poharak aljába, fűzzétek át a zsinórt, és belül kössetek csomót. Sétáljatok messzire, amíg a zsinór feszes lesz, aztán váltogatva beszéljetek és figyeljetek!",
+  "wow": "A hang szilárd anyagokban, például zsinórban gyorsabban halad, mint a levegőben, ezért a vékony zsinóron is gyorsan eljut a hang a másik pohárba.",
+  "ask": "Milyen messze tudtatok állni, és mégis hallottátok egymást?",
+  "ask7": "Szerintetek miért kell feszesnek lennie a zsinórnak, hogy működjön?",
+  "word": "rezeg",
+  "wordMeaning": "gyorsan oda-vissza mozog, és ettől keletkezik a hang."
+ },
+ "forParent": "Sound is vibration carried through a solid medium; the taut string transmits vibrations faster than air, which is why the cup telephone works. Use clean cups and kids' supervision when poking holes, and keep the string away from necks.",
+ "model": "claude-haiku-5-5"
+}

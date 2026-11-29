@@ -1,0 +1,25 @@
+{
+ "emoji": "🃏",
+ "en": {
+  "question": "How could you make a memory game with pairs of cards at home?",
+  "explain": "A memory game has cards that come in matching pairs. You turn them face down, then flip two over at a time. If the pictures match, you keep the pair. If not, you turn them back and try to remember where they were.",
+  "tryIt": "Grab 8 pieces of paper and draw 4 simple pictures, like a star, a fish, a heart and a sun, so each one appears twice. Use kids' scissors to cut them into cards, mix them up face down, and play a round together.",
+  "wow": "Your brain is like a little filing cabinet: it stores where things are, and playing memory games gives that filing system a workout, which is why it gets better the more you play.",
+  "ask": "Which card was the hardest to remember?",
+  "ask7": "Why do you think it's easier to remember a card when you've already seen it twice?",
+  "word": "pair",
+  "wordMeaning": "two things that go together or match each other."
+ },
+ "hu": {
+  "question": "Hogyan készíthetnétek otthon memóriajátékot párosával?",
+  "explain": "A memóriajátéknak olyan kártyái vannak, amelyek párban egyeznek. Lefordítjátok őket, majd kettőt-kettőt megfordítotok. Ha a képek egyeznek, megtartjátok a párt. Ha nem, visszafordítjátok, és próbáljátok megjegyezni, hol volt melyik.",
+  "tryIt": "Vegyetek elő 8 papírdarabot, és rajzoljatok 4 egyszerű képet, például csillagot, halat, szívet és napot, úgy, hogy mindegyik kétszer szerepeljen. Gyerekollóval vágjátok ki a kártyákat, keverjétek meg lefordítva, és játsszatok együtt egy kört.",
+  "wow": "Az agyatok olyan, mint egy kis iratszekrény: eltárolja, hol vannak a dolgok, és a memóriajátékok edzik ezt a rendszert, ezért minél többet játszotok, annál jobb lesz.",
+  "ask": "Melyik kártyát volt a legnehezebb megjegyezni?",
+  "ask7": "Szerinted miért könnyebb megjegyezni egy kártyát, ha már kétszer láttad?",
+  "word": "pár",
+  "wordMeaning": "két dolog, amely összetartozik vagy egyezik egymással."
+ },
+ "forParent": "Memory games train visual working memory and attention, and young children improve with repeated play. Keep the card count small (8 to 12) for 6 and 7-year-olds, and use kids' scissors only.",
+ "model": "claude-haiku-5-5"
+}

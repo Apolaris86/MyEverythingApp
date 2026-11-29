@@ -1,0 +1,25 @@
+{
+ "emoji": "🥣",
+ "en": {
+  "question": "What do children eat for breakfast in other countries?",
+  "explain": "Breakfast looks different all over the world. In Japan many kids eat rice, fish and soup. In Mexico lots of children have tortillas with beans, and in Hungary many families eat bread with cheese or a boiled egg. Lots of kids in Australia have cereal, toast or fruit, just like you!",
+  "tryIt": "Ask each girl to name one breakfast food they like. Then put those foods in a row on the table and count how many are sweet, and how many are savoury.",
+  "wow": "In some countries, like Japan, people really do eat fish and rice for breakfast, and it is very normal there.",
+  "ask": "What is your favourite thing to eat in the morning?",
+  "ask7": "Why do you think families in hot countries and cold countries might eat different breakfasts?",
+  "word": "breakfast",
+  "wordMeaning": "the first meal of the day, eaten after sleeping overnight."
+ },
+ "hu": {
+  "question": "Mit reggeliznek a gyerekek más országokban?",
+  "explain": "A reggeli mindenhol máshogy néz ki. Japánban sok gyerek rizst, halat és levest eszik. Mexikóban sok gyerek babbal töltött tortillát eszik, Magyarországon pedig sok családnál kenyér sajttal vagy főtt tojás a reggeli. Ausztráliában sok gyerek müzlit, pirítóst vagy gyümölcsöt eszik, pont mint ti!",
+  "tryIt": "Kérdezzétek meg mindkét lányt, hogy melyik reggelit szereti. Tegyétek az ételeket sorba az asztalra, és számoljátok meg, melyik édes és melyik sós.",
+  "wow": "Japánban tényleg esznek halat rizzsel reggelire, és ott ez teljesen szokásos.",
+  "ask": "Mit szeretsz legjobban reggelire enni?",
+  "ask7": "Szerinted miért eszhetnek más reggelit a forró és a hideg országokban élő családok?",
+  "word": "reggeli",
+  "wordMeaning": "a nap első étkezése, amit felébredés után eszünk."
+ },
+ "forParent": "Breakfast habits vary widely by region, shaped by local crops, climate and culture; Japan's traditional breakfast of rice, fish and miso soup is still common at home, while Australian children often eat cereal or toast.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🇭🇺",
+ "en": {
+  "question": "Why do lots of Hungarians wear a red, white and green rosette on 15 March?",
+  "explain": "15 March is Hungary's national day. Long ago, in 1848, people wanted to be free and make their own choices, and they stood up together to ask for it. The red, white and green rosette, called a kokárda, shows those brave people and the colours of the Hungarian flag.",
+  "tryIt": "Using kids' scissors, cut a circle from paper. Colour three stripes on it: red, white and green. Then tape it to your top and say hello to your sister!",
+  "wow": "In 1848, a young poet called Sándor Petőfi read a poem to a crowd in Pest, and people sang it to show they wanted freedom.",
+  "ask": "What colours are on the rosette?",
+  "ask7": "Why do you think people wear a symbol on their clothes when they want to show what they believe?",
+  "word": "cockade",
+  "wordMeaning": "a round badge of ribbon that people wear on their clothes to show what they stand for."
+ },
+ "hu": {
+  "question": "Miért viselnek sok magyar embert március 15-én piros-fehér-zöld kokárdát?",
+  "explain": "Március 15. Magyarország nemzeti ünnepe. 1848-ban az emberek szabadok akartak lenni, és együtt kiálltak ezért. A piros-fehér-zöld kokárda azokat a bátor embereket és a magyar zászló színeit mutatja.",
+  "tryIt": "Gyerekollóval vágjatok ki egy kört papírból. Színezzétek be három csíkra: pirosra, fehérre és zöldre. Aztán ragasszátok a pulcsitokra, és mutassátok meg egymásnak!",
+  "wow": "1848-ban egy fiatal költő, Petőfi Sándor, verset olvasott fel a pesti tömegnek, és az emberek énekelni kezdték, mert szabadságot akartak.",
+  "ask": "Milyen színek vannak a kokárdán?",
+  "ask7": "Szerinted miért viselnek az emberek jelvényt a ruhájukon, ha meg akarják mutatni, miben hisznek?",
+  "word": "szabadság",
+  "wordMeaning": "az a állapot, amikor valaki azt csinálhat, amit szeretne, és ő dönthet a saját dolgairól."
+ },
+ "forParent": "The kokárda became a symbol of the 1848 Hungarian Revolution, and 15 March is still marked as national day with ribbons, speeches and poetry readings. The tricolour cockade in red, white and green follows the national flag colours.",
+ "model": "claude-haiku-5-5"
+}

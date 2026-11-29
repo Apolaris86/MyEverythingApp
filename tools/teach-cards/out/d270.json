@@ -1,0 +1,25 @@
+{
+ "emoji": "🔤",
+ "en": {
+  "question": "Why do people in different countries write with different alphabets?",
+  "explain": "Long ago, people in different places made up their own ways to write down sounds and words. English uses letters like A, B and C. Hungarian uses similar letters but adds a few extra marks, like ő and ű. Chinese uses characters, where one picture-like symbol can stand for a whole word.",
+  "tryIt": "Write your name in English letters. Then try writing a simple word in a different way you know, like a Hungarian word or a Chinese character Mum can show you. Which one looks the most like a picture?",
+  "wow": "There are more than 100 writing systems used in the world today, and some are very old, like Chinese characters, which are thousands of years old.",
+  "ask": "Which writing do you like to look at the most?",
+  "ask7": "Why do you think people who lived far apart made different ways to write?",
+  "word": "alphabet",
+  "wordMeaning": "a set of letters that we use to write the sounds of a language."
+ },
+ "hu": {
+  "question": "Miért írnak az emberek különböző országokban különböző betűkkel?",
+  "explain": "Régen az emberek különböző helyeken saját módot találtak ki arra, hogyan írják le a hangokat és a szavakat. Az angol az A, B, C betűket használja. A magyar hasonló betűket használ, de van néhány plusz jele is, például az ő és az ű. A kínai írásban karakterek vannak, és egy kép-szerű jel egy egész szót jelenthet.",
+  "tryIt": "Írjátok le a neveteket angol betűkkel! Aztán írjatok egy egyszerű szót egy másik módon, például egy magyar szót, vagy egy kínai karaktert, amit Anyu megmutathat. Melyik hasonlít a legjobban egy képre?",
+  "wow": "Ma a világon több mint 100 írásrendszert használnak, és egyes közülük nagyon régiek, például a kínai karakterek, amelyek több ezer évesek.",
+  "ask": "Melyik írást nézed a legszívesebben?",
+  "ask7": "Szerinted miért alkottak az egymástól messze élő emberek különböző írásmódokat?",
+  "word": "ábécé",
+  "wordMeaning": "azoknak a betűknek a sorozata, amelyekkel egy nyelv hangjait írjuk le."
+ },
+ "forParent": "Writing systems fall into alphabets (letters for sounds, like English and Hungarian), syllabaries, and logographic systems like Chinese characters, which mainly represent meaning and syllables. Chinese characters date back over 3,000 years, and the world has well over 100 scripts in use.",
+ "model": "claude-haiku-5-5"
+}

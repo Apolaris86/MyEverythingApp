@@ -1,0 +1,25 @@
+{
+ "emoji": "🪼",
+ "en": {
+  "question": "How do jellyfish swim when they don't have a brain?",
+  "explain": "A jellyfish doesn't have a brain, but it has a simple nerve net spread all through its body, like a web of tiny wires. When the nerves send a signal, the jellyfish squeezes its bell-shaped body and pushes water out, and that pushes it along. Squeeze, push, rest, repeat!",
+  "tryIt": "Make a fist, then open your hand slowly and quickly. Squeeze a sponge or a soft toy in the bath, then let it go. Notice how the water moves when you squeeze.",
+  "wow": "Some jellyfish have no brain at all, but they have eyes and can sense light. Some of them have been around for more than 500 million years, long before dinosaurs!",
+  "ask": "Would you rather be a jellyfish or a dolphin? Why?",
+  "ask7": "Why do you think a jellyfish can swim without a brain, but it still needs to rest between pushes?",
+  "word": "nerve net",
+  "wordMeaning": "a spread-out set of tiny nerve wires that carries messages all around a jellyfish's body."
+ },
+ "hu": {
+  "question": "Hogyan úszik a medúza, ha nincs agya?",
+  "explain": "A medúzának nincs agya, de van egy egyszerű idegháló, ami az egész testében szét van terítve, mint apró drótok hálója. Amikor az idegek jelet küldenek, a medúza összehúzza harang alakú testét, és vizet lök ki, ettől halad előre. Összehúz, kilök, pihen, újra!",
+  "tryIt": "Szorítsátok ökölbe a kezeteket, aztán lassan és gyorsan nyissátok ki. Fürdetéskor szorítsatok össze egy szivacsot vagy egy puha játékot, majd engedjétek el. Figyeljétek meg, hogyan mozdul a víz, amikor összenyomjátok.",
+  "wow": "Van olyan medúza, aminek egyáltalán nincs agya, de vannak szemei, és érzékeli a fényt. Egyes fajok több mint 500 millió éve élnek a Földön, jóval a dinoszauruszok előtt!",
+  "ask": "Szeretnél inkább medúza vagy delfin lenni? Miért?",
+  "ask7": "Szerinted miért tud a medúza agy nélkül úszni, de a lökések között mégis pihennie kell?",
+  "word": "idegháló",
+  "wordMeaning": "apró idegszálakból álló, szétterülő hálózat, ami üzeneteket visz a medúza testében."
+ },
+ "forParent": "Jellyfish (Cnidaria) have no brain or centralised nervous system, only a diffuse nerve net that coordinates rhythmic bell contractions for jet propulsion. Some species, like box jellyfish (Chironex), do have simple light-sensing eyes (rhopalia), and Australian waters, including the Great Barrier Reef, host many species.",
+ "model": "claude-haiku-5-5"
+}

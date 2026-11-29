@@ -1,0 +1,25 @@
+{
+ "emoji": "🔑",
+ "en": {
+  "question": "How does a key know how to open a lock?",
+  "explain": "Inside a lock there are little pins of different heights, like a row of tiny steps. When you put the right key in, its shape lifts each pin to just the right height, so the lock can turn. A wrong key doesn't lift the pins correctly, so nothing happens.",
+  "tryIt": "Look at your door key and your bedroom key, if you have one. Run your finger along the teeth and count the bumps and notches. Are they the same? Can you guess which key goes to which door?",
+  "wow": "Most keys have a secret: pin tumbler locks have about five pins, and each pin can sit at around ten different heights, so there are many possible key shapes.",
+  "ask": "Which key is your favourite to hold?",
+  "ask7": "Why do you think a lock needs every pin to be lifted to the right height before it turns?",
+  "word": "lock",
+  "wordMeaning": "a special catch that keeps a door or box shut until the right key turns it."
+ },
+ "hu": {
+  "question": "Hogyan tudja a kulcs, hogy melyik zárat kell kinyitnia?",
+  "explain": "A zárban kis csapok vannak, különböző magasságban, mintha apró lépcsők lennének. Amikor a jó kulcsot dugod be, a kulcs alakja minden csapot pont a megfelelő magasságba emel, így a zár el tud fordulni. A rossz kulcs nem emeli jól a csapokat, ezért nem történik semmi.",
+  "tryIt": "Nézzétek meg a házajtó kulcsát és a szobaajtó kulcsát, ha van. Futtassátok végig az ujjatokat a bordázaton, és számoljátok meg a kiemelkedéseket és a bemélyedéseket. Ugyanolyanok? Ki tudjátok találni, melyik kulcs melyik ajtóhoz való?",
+  "wow": "A legtöbb zárban körülbelül öt csap van, és minden csap körülbelül tíz különböző magasságba kerülhet, ezért nagyon sokféle kulcsforma létezik.",
+  "ask": "Melyik kulcsot szeretitek a legjobban fogni?",
+  "ask7": "Szerinted miért kell minden csapnak pont a megfelelő magasságba kerülnie, mielőtt a zár elfordulhat?",
+  "word": "zár",
+  "wordMeaning": "olyan szerkezet, ami zárva tartja az ajtót vagy a dobozt, amíg a megfelelő kulcs el nem fordítja."
+ },
+ "forParent": "Most household locks are pin tumbler locks: spring-loaded pins split between the plug and the housing must line up at the shear line, and the cuts on the key set their heights. Typical residential locks use five pins with around ten depth options each, which is where the large number of key combinations comes from.",
+ "model": "claude-haiku-5-5"
+}

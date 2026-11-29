@@ -1,0 +1,25 @@
+{
+ "emoji": "😂",
+ "en": {
+  "question": "Why do we laugh when someone tickles us?",
+  "explain": "Laughing is your body's way of saying something is fun or silly. When someone tickles you, nerves in your skin send messages to your brain very fast. Your brain then tells your face, chest and voice to laugh.",
+  "tryIt": "Tickle your own arm very gently with a finger. Can you make yourself laugh? Now try having a grown-up tickle you, and notice how it feels different.",
+  "wow": "Scientists found that rats make chirping sounds when they are tickled, which is like their laugh! Even though they cannot talk, they seem to enjoy play in a similar way.",
+  "ask": "Where do you feel the tickle first?",
+  "ask7": "Why do you think it is hard to tickle yourself as much as someone else?",
+  "word": "reflex",
+  "wordMeaning": "a quick action your body does on its own, without you having to think about it."
+ },
+ "hu": {
+  "question": "Miért nevettek, amikor valaki csiklandoz titeket?",
+  "explain": "A nevetés az, ahogy a testetek megmutatja, hogy valami vicces vagy játékos. Amikor csiklandoztok, a bőrötökben lévő idegek nagyon gyorsan üzennek az agyatoknak. Az agy aztán azt mondja az arcotoknak, a mellkasotoknak és a hangotoknak, hogy nevessenek.",
+  "tryIt": "Finoman csiklandozzátok meg a karotokat egy ujjal. Tudtok magatoknak nevetést csikarni? Aztán kérjétek meg egy felnőttet, hogy csiklandozzon meg, és figyeljétek meg, mennyire más érzés.",
+  "wow": "A kutatók azt találták, hogy a patkányok csiripelnek, amikor csiklandozzák őket. Ez olyan, mint a nevetésük! Bár nem tudnak beszélni, a játékot hasonlóan élvezik.",
+  "ask": "Hol érzitek először a csiklandozást?",
+  "ask7": "Szerintetek miért nehéz magunkat annyira csiklandozni, mint valaki mást?",
+  "word": "reflex",
+  "wordMeaning": "egy gyors mozdulat, amit a tested magától csinál, anélkül hogy gondolkodnál rajta."
+ },
+ "forParent": "Tickle laughter is a reflex that is hard to self-produce because the brain predicts and dampens the sensation of your own movements. Rat tickling research by Jaak Panksepp showed ultrasonic chirps, often called rat laughter, though whether this is true laughter is still debated.",
+ "model": "claude-haiku-5-5"
+}

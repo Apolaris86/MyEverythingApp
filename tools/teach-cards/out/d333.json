@@ -1,0 +1,25 @@
+{
+ "emoji": "🪔",
+ "en": {
+  "question": "Why do people light lots of little lamps for Diwali?",
+  "explain": "Diwali is the Festival of Lights, a happy festival for many Hindu families. People light small lamps called diyas to show that light beats darkness, and that good things can win over bad. The lights make homes bright and welcoming.",
+  "tryIt": "Turn off the lights in one room for 10 seconds, then switch on a torch or phone light. Hold it up high, then low. Which spot is brightest? Now draw a little diya lamp with a flame on paper.",
+  "wow": "In 2017, the city of Ayodhya in India lit more than a million diyas at the same time, which made a world record!",
+  "ask": "What colour would your diya flame be?",
+  "ask7": "Why do you think people chose light, and not something else, as a symbol for a big celebration?",
+  "word": "diya",
+  "wordMeaning": "a small lamp, often made of clay, with a little flame or light inside."
+ },
+ "hu": {
+  "question": "Miért gyújtanak sok kis mécsest a Diwali ünnepén?",
+  "explain": "A Diwali a fények ünnepe, sok hindu család nagyon szereti. Az emberek kis mécseseket, úgynevezett diyákat gyújtanak, hogy megmutassák: a fény legyőzi a sötétséget, a jó pedig a rossz felett győz. A fények melegebbé és vidámabbá teszik az otthonokat.",
+  "tryIt": "Kapcsoljátok le a villanyt egy szobában tíz másodpercre, aztán kapcsoljatok be egy zseblámpát vagy a telefon fényét. Tartsátok magasra, majd alacsonyra. Hol a legfényesebb? Most rajzoljatok egy kis diya mécsest lánggal a papírra.",
+  "wow": "2017-ben az indiai Ayodhya városban egyszerre több mint egymillió diyát gyújtottak meg, ez világrekord lett!",
+  "ask": "Milyen színű lenne a ti mécsesetek lángja?",
+  "ask7": "Szerinted miért éppen a fényt választották egy nagy ünnep jelképének?",
+  "word": "diya",
+  "wordMeaning": "egy kis mécses, gyakran agyagból, amelynek a belsejében kis láng ég."
+ },
+ "forParent": "Diwali is a major Hindu festival also celebrated by Sikhs and Jains, with lamps symbolising the victory of light over darkness and good over evil, and welcoming Lakshmi, goddess of prosperity. Traditional diyas use oil and cotton wicks, though battery-powered lights are now common, and the Ayodhya record was set in 2017 with about 1.7 million lamps.",
+ "model": "claude-haiku-5-5"
+}

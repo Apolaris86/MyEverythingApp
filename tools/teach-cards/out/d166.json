@@ -1,0 +1,25 @@
+{
+ "emoji": "🎈",
+ "en": {
+  "question": "What do you think will make a balloon zoom along a string?",
+  "explain": "When you let go of a balloon, the air inside rushes out the open end. The air pushing out one way pushes the balloon the other way, just like a rocket. The string keeps the balloon going straight.",
+  "tryIt": "Thread a long drinking straw onto a string tied between two chairs, or between two people. Blow up a balloon, pinch its neck closed, then tape the balloon to the straw. Let go of the neck and watch it zoom! (Use a fresh balloon and do this with a grown-up holding one end of the string.)",
+  "wow": "Rockets in space work the same way: they push hot gas out the back, and that push sends them up, even in the empty space where there is no air to push against.",
+  "ask": "How far did your balloon rocket go?",
+  "ask7": "Why do you think the balloon zoomed when the air came out, but not when we just squeezed it?",
+  "word": "push back",
+  "wordMeaning": "when something pushes out one way and gets a push the opposite way."
+ },
+ "hu": {
+  "question": "Szerinted mitől rohan a léggömb a zsinóron?",
+  "explain": "Amikor elengeditek a léggömböt, a benne lévő levegő kifelé rohan a nyitott száján. A levegő kifelé nyomja a léggömböt az ellenkező irányba, ahogy a rakéta is megy. A zsinór segít, hogy egyenesen menjen.",
+  "tryIt": "Fűzzetek egy hosszú szívószálat egy zsinórra, amit két szék közé kötöttetek. Fújjatok fel egy léggömböt, csippentsétek össze a nyakát, majd ragasszátok a szívószálhoz. Engedjétek el, és nézzétek, ahogy száguld! (Felnőtt tartsa a zsinór egyik végét.)",
+  "wow": "Az űrrakéták is így működnek: forró gázt lövellnek hátrafelé, és ettől a lökéstől mennek előre, még a légüres űrben is, ahol nincs levegő, amit tolhatnának.",
+  "ask": "Milyen messzire ment a ti léggömb-rakétátok?",
+  "ask7": "Szerinted miért rohant a léggömb, amikor kijött a levegő, de nem rohant, amikor csak összenyomtuk?",
+  "word": "visszalökés",
+  "wordMeaning": "amikor valami egyik irányba kifelé nyomja a levegőt, és ezért ellenkező irányba lökést kap."
+ },
+ "forParent": "Balloon rockets demonstrate Newton's third law: the air pushed backward produces an equal forward reaction on the balloon. Rockets in space carry their own oxidiser and expel exhaust gas, so they do not need air to push against.",
+ "model": "claude-haiku-5-5"
+}

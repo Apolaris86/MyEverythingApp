@@ -1,0 +1,25 @@
+{
+ "emoji": "🤝",
+ "en": {
+  "question": "What does it mean to share?",
+  "explain": "Sharing means letting someone else use or enjoy something that is yours, for a little while. When you share, you can take turns or split things up so everyone gets a fair go. Sharing can feel hard sometimes, and that's okay, because it's a skill that gets easier with practice.",
+  "tryIt": "Grab 10 pieces of pasta, cereal or pegs from the kitchen. Give one to Mum, one to Dad, and keep the rest. Then try splitting the rest into two equal piles, one for each of you.",
+  "wow": "Scientists have seen that even very young children, around toddler age, often help or share with others without being asked. Sharing feels good for the brain too, because it can make us feel happy and warm inside.",
+  "ask": "What is one thing you like to share with your sister?",
+  "ask7": "Why do you think it can feel hard to share something you really love, and what could help make it feel easier?",
+  "word": "fair",
+  "wordMeaning": "when everyone gets the same amount or a turn that is equal."
+ },
+ "hu": {
+  "question": "Mit jelent az, hogy megosztani valamit?",
+  "explain": "Megosztani azt jelenti, hogy egy kis időre másnak is engeded használni vagy élvezni valamit, ami a tiéd. Megosztáskor váltogathattok egymással, vagy szétoszthatjátok a dolgokat, hogy mindenki igazságosan kapjon. Néha nehéz lehet, és ez rendben van, mert ez egy képesség, ami gyakorlással könnyebb lesz.",
+  "tryIt": "Fogjatok 10 darab tésztát, müzlit vagy ruhacsipeszt a konyhából. Adjatok egyet anyának, egyet apának, a többit pedig tartsátok meg. Aztán próbáljátok meg a maradékot két egyforma halomra osztani, egyet-egyet nektek.",
+  "wow": "A kutatók azt látták, hogy már egész kicsi gyerekek is gyakran segítenek vagy megosztanak másokkal, akkor is, ha senki nem kéri tőlük. A megosztás az agyunknak is jót tesz, mert boldognak és melegnek érezhetjük magunkat tőle.",
+  "ask": "Mit szoktatok megosztani a nővéreddel?",
+  "ask7": "Szerinte miért nehéz megosztani valamit, amit nagyon szeretsz, és mi segíthetne, hogy könnyebb legyen?",
+  "word": "igazságos",
+  "wordMeaning": "olyan, amikor mindenki ugyanannyit vagy egyenlő sorban kap."
+ },
+ "forParent": "Research on toddlers and preschoolers (e.g. Warneken and Tomasello) shows spontaneous helping and sharing appear before age two, but sharing valued possessions is harder and develops with practice and modelling through the early school years. Keep the chat warm and avoid framing sharing as a moral test.",
+ "model": "claude-haiku-5-5"
+}

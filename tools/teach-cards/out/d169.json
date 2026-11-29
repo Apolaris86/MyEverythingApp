@@ -1,0 +1,25 @@
+{
+ "emoji": "🧼",
+ "en": {
+  "question": "What are germs, and why do we wash our hands before we eat?",
+  "explain": "Germs are tiny, tiny living things so small you need a microscope to see them. Some germs can make us feel sick, so we wash them away. Soap and water lift the germs off our hands and rinse them down the sink.",
+  "tryIt": "Sprinkle a little pepper on a bowl of water. Touch one finger gently in the middle, then watch the pepper run away. Now try again with a drop of dish soap on your finger. Watch what happens!",
+  "wow": "Your hands carry billions of germs, but most of them are harmless, and some even help keep your body healthy.",
+  "ask": "What do you wash your hands with at school?",
+  "ask7": "Why do you think singing 'Happy Birthday' twice is a good length for washing hands?",
+  "word": "germ",
+  "wordMeaning": "a tiny living thing that is too small to see and can sometimes make us unwell."
+ },
+ "hu": {
+  "question": "Mik azok a kórokozók, és miért mossuk meg a kezünket evés előtt?",
+  "explain": "A kórokozók nagyon-nagyon aprók, olyan picik, hogy csak mikroszkóppal látszanak. Néhányuk megbetegíthet minket, ezért le kell mosni őket. A szappan és a víz lemossa a kórokozókat a kezünkről, és lefolynak a lefolyón.",
+  "tryIt": "Szórjatok egy kis borsot egy tál vízre. Óvatosan érintsétek meg egy ujjatokkal a víz közepét, és nézzétek, hogyan szalad szét a bors. Most próbáljátok ki egy csepp mosogatószappannal is. Mit láttok?",
+  "wow": "A kezeteken több milliárd kórokozó élhet, de a legtöbb ártalmatlan, sőt néhány segít is a testünknek egészségesnek maradni.",
+  "ask": "Mivel mostok kezet az iskolában?",
+  "ask7": "Szerinted miért jó, ha a kézmosás annyi ideig tart, mint a Boldog születésnapot kétszer elénekelni?",
+  "word": "kórokozó",
+  "wordMeaning": "nagyon apró élőlény, amit nem látunk, és néha betegséget okozhat."
+ },
+ "forParent": "Germs include bacteria, viruses and fungi; most are harmless or helpful, but handwashing with soap removes many that cause illness. Australian health guidance recommends about 20 seconds of washing, roughly the length of singing Happy Birthday twice.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "❤️",
+ "en": {
+  "question": "What do you think your heart does all day, even while you sleep?",
+  "explain": "Your heart is a strong muscle about the size of your fist. It squeezes and relaxes again and again, about 100 thousand times a day, to push blood around your whole body. The blood carries food and air to every part of you, even your toes.",
+  "tryIt": "Put your hand on your chest and sit still for 20 seconds. Count the thumps you feel. Then jump on the spot for 20 seconds and count again. Which number is bigger?",
+  "wow": "Your heart beats about 100 thousand times a day, and it keeps going without you ever having to remember to make it work.",
+  "ask": "Where did you feel your heart thumping the most?",
+  "ask7": "Why do you think your heart beats faster when you run or jump?",
+  "word": "muscle",
+  "wordMeaning": "a part of your body that squeezes and relaxes to make you move or keep things working."
+ },
+ "hu": {
+  "question": "Szerintetek mit csinál a szívetek egész nap, sőt alvás közben is?",
+  "explain": "A szív egy erős izom, nagyjából akkora, mint az öklötök. Újra meg újra összehúzódik és elernyed, napi körülbelül százezerszer, hogy a vért eljuttassa az egész testetekbe. A vér visz ételt és levegőt minden testrészhez, még a lábujjaitokig is.",
+  "tryIt": "Tegyétek a kezeteket a mellkasotokra, és 20 másodpercig üljetek nyugodtan. Számoljátok a dobbanásokat. Aztán 20 másodpercig ugráljatok helyben, és számoljatok újra. Melyik szám a nagyobb?",
+  "wow": "A szívetek naponta körülbelül százezerszer ver, és úgy működik, hogy nektek nem kell emlékezni rá.",
+  "ask": "Hol éreztétek a legjobban a szívetek dobogását?",
+  "ask7": "Szerintetek miért ver gyorsabban a szívünk, amikor futunk vagy ugrálunk?",
+  "word": "izom",
+  "wordMeaning": "a testünknek az a része, ami összehúzódik és elernyed, hogy mozogjunk, vagy hogy a dolgok működjenek."
+ },
+ "forParent": "An adult heart beats roughly 100,000 times a day, pumping about 7,000 litres of blood, and the heart rate rises with activity because muscles need more oxygen. Children's resting heart rates are typically higher than adults', so the counting game works well for this age.",
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "❤️",
+ "en": {
+  "question": "Why does our heart beat faster when we run?",
+  "explain": "Your heart is a strong muscle that pumps blood all around your body. When you run, your legs and arms need more oxygen, which is a gas from the air that gives you energy. So your heart speeds up to pump blood faster and deliver more oxygen to your muscles.",
+  "tryIt": "Sit still and put two fingers on the side of your neck or wrist. Count your heartbeats for 15 seconds, then multiply by 4. Now jump on the spot for 30 seconds and count again. Was the number bigger?",
+  "wow": "Your heart beats about 100,000 times in one day, and it keeps going without you ever having to tell it to.",
+  "ask": "How did your heartbeat feel after jumping?",
+  "ask7": "Why do you think your heart doesn't need a rest between beats like your legs do after running?",
+  "word": "oxygen",
+  "wordMeaning": "a gas in the air that our body needs to make energy."
+ },
+ "hu": {
+  "question": "Miért ver gyorsabban a szívünk, amikor futunk?",
+  "explain": "A szívetek egy erős izom, ami vért pumpál az egész testetekben. Amikor futtok, a lábaitoknak és a karjaitoknak több oxigénre van szükségük, ez egy gáz a levegőben, ami energiát ad. Ezért a szív gyorsabban ver, hogy több vért és több oxigént juttasson az izmaitokba.",
+  "tryIt": "Üljetek nyugodtan, és tegyetek két ujjat a nyakatok oldalára vagy a csuklótokra. Számoljátok a szívveréseket 15 másodpercig, aztán szorozzátok meg néggyel. Most ugráljatok helyben 30 másodpercig, és számoljatok újra. Nagyobb lett a szám?",
+  "wow": "A szívetek egy nap alatt körülbelül 100 000-szer ver, és úgy működik tovább, hogy nektek nem kell szólnotok neki.",
+  "ask": "Hogy éreztétek a szívveréseteket ugrálás után?",
+  "ask7": "Szerinted miért nem kell a szívednek pihennie a verések között úgy, ahogy a lábaidnak pihenni kell futás után?",
+  "word": "oxigén",
+  "wordMeaning": "a levegőben lévő gáz, amire a testünknek energia készítéséhez van szüksége."
+ },
+ "forParent": "The heart rate rises during exercise to meet higher oxygen demand in working muscles, and it is mainly driven by the nervous system and adrenaline. Resting adults average roughly 60 to 100 beats per minute, and the heart beats about 100,000 times a day.",
+ "model": "claude-haiku-5-5"
+}

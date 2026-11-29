@@ -1,0 +1,25 @@
+{
+ "emoji": "🍂",
+ "en": {
+  "question": "What do you think happens if we rub a crayon over a leaf that's under paper?",
+  "explain": "Leaves have tiny bumps and lines on their surface, called veins. When you rub a crayon gently over paper on top of a leaf, the crayon catches on the bumps and leaves a copy of the leaf's shape and pattern on the paper.",
+  "tryIt": "Find a fallen leaf in the yard or park, put it under a sheet of plain paper, and rub the side of a crayon gently over it. Use kids' scissors only if you want to trim the edges, and keep the paper flat.",
+  "wow": "Some leaf rubbings show veins so clearly that scientists use leaf patterns to help identify different tree species.",
+  "ask": "What colour did your leaf turn out?",
+  "ask7": "Why do you think the crayon only picks up the bumpy parts of the leaf and not the smooth parts?",
+  "word": "texture",
+  "wordMeaning": "how something feels or looks on its surface, like bumpy, smooth or rough."
+ },
+ "hu": {
+  "question": "Mi történik szerintetek, ha egy levél fölé papírt teszünk, és arra zsírkrétával dörzsölünk?",
+  "explain": "A leveleknek apró dudorai és vonalai vannak, ezeket hívjuk ereknek. Ha óvatosan dörzsöltök zsírkrétával a papír fölött, a kréta megakad a dudorokon, és a levél mintáját rajzolja a papírra.",
+  "tryIt": "Keressetek egy lehullott levelet a kertben vagy a parkban, tegyétek egy sima papír alá, és óvatosan dörzsöljétek rá a zsírkréta oldalát. Ha szeretnétek, gyerekollóval vágjátok szépre a széleit, a papírt pedig tartsátok simán.",
+  "wow": "Egyes levélnyomatokon az erek olyan tisztán látszanak, hogy a tudósok a levélmintákból tudják felismerni a különböző fafajokat.",
+  "ask": "Milyen színű lett a leveletek?",
+  "ask7": "Szerintetek miért csak a levél érdes részeit veszi fel a kréta, a sima részeket nem?",
+  "word": "textúra",
+  "wordMeaning": "az, ahogy valami a felületén kinéz vagy tapintásra érződik, például egyenetlen, sima vagy érdes."
+ },
+ "forParent": "Leaf rubbings pick up the raised venation and surface texture of the leaf, and autumn leaves are ideal because they are dry and flat. Scientists do use leaf venation patterns, sometimes called leaf architecture, to help identify plant species.",
+ "model": "claude-haiku-5-5"
+}

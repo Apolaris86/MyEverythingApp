@@ -1,0 +1,25 @@
+{
+ "emoji": "🎵",
+ "en": {
+  "question": "How does music make you feel happy, sad or excited, even when nobody says a word?",
+  "explain": "Music is made of fast or slow beats, high or low sounds, and loud or soft notes. Your brain hears these and gets a feeling inside, like a happy skip or a calm sleepy feeling. That's why a fast, bouncy song can make you want to dance.",
+  "tryIt": "Clap a fast beat for 10 seconds, then clap a slow beat for 10 seconds. Notice how your body feels each time, then hum a happy tune and a sleepy tune.",
+  "wow": "Scientists have found that people all over the world, even those who have never heard certain songs, can tell when a song is happy or sad. Music speaks a kind of language that almost everyone understands.",
+  "ask": "Which song makes you want to jump up and dance?",
+  "ask7": "Why do you think a slow lullaby helps babies fall asleep?",
+  "word": "rhythm",
+  "wordMeaning": "the pattern of beats that repeats, like the steady beat of a drum or your heartbeat."
+ },
+ "hu": {
+  "question": "Hogyan tesz minket zenéje boldoggá, szomorúvá vagy izgatottá, még akkor is, ha senki nem mond egy szót sem?",
+  "explain": "A zene gyors vagy lassú ütemekből, magas vagy mély hangokból és hangos vagy halk dallamokból áll. Az agyunk ezeket meghallja, és belül egy érzés támad, például egy vidám ugrándozás vagy egy nyugodt, álmos érzés. Ezért szeretnénk táncolni egy gyors, pattogós dalra.",
+  "tryIt": "Tapsoljatok egy gyors ritmust 10 másodpercig, aztán egy lassút 10 másodpercig. Figyeljétek meg, mit éreztek a testetekben, aztán dúdoljatok egy vidám és egy álmos dallamot.",
+  "wow": "A tudósok azt találták, hogy az emberek a világ minden táján, még akkor is, ha soha nem hallották az adott dalt, meg tudják mondani, hogy a dal vidám vagy szomorú. A zene olyan nyelv, amelyet szinte mindenki ért.",
+  "ask": "Melyik dal miatt szeretnél felugrani és táncolni?",
+  "ask7": "Szerinted miért segít egy lassú altatódal, hogy a babák elaludjanak?",
+  "word": "ritmus",
+  "wordMeaning": "az ütemeknek az a szabályos ismétlődő mintázata, mint egy dob egyenletes koppanásai vagy a szívverésed."
+ },
+ "forParent": "Research on music and emotion shows that tempo and mode (major or minor) strongly shape perceived happiness or sadness, and that these cues are recognised across cultures. Keep the tone light, since children process feelings through play and movement.",
+ "model": "claude-haiku-5-5"
+}

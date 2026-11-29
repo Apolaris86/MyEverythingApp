@@ -1,0 +1,25 @@
+{
+ "emoji": "🔦",
+ "en": {
+  "question": "How does a torch make light when you press the button?",
+  "explain": "A torch has a battery, which stores energy like a tiny power pack. When you press the button, the energy flows along a wire to a small bulb or LED, and that makes light shine out the front. The reflector behind the light bounces the light forward so it makes a bright beam.",
+  "tryIt": "Hold a torch in a dark room (or under a blanket) and shine it on the wall. Then cover the front with your hand and see how the light changes. Can you make a bright circle and a soft circle?",
+  "wow": "Modern torch LEDs turn most of their energy into light, so they stay bright for hours while using very little battery power.",
+  "ask": "What colour is the light from your torch?",
+  "ask7": "Why do you think a torch doesn't work if the battery is put in the wrong way round?",
+  "word": "battery",
+  "wordMeaning": "a little box that stores energy so a torch can make light when you switch it on."
+ },
+ "hu": {
+  "question": "Hogyan lesz fényt a lámpából, amikor megnyomod a gombot?",
+  "explain": "A lámpában van egy elem, ami energiát tárol, mint egy kis energiatároló. Amikor megnyomod a gombot, az energia egy vezetéken át odaér a kis izzóhoz vagy LED-hez, és az fényt ad. A fény mögötti tükör előre veri a fényt, így lesz erős nyaláb.",
+  "tryIt": "Sötét szobában (vagy takaró alatt) világítsatok vele a falra. Aztán takarjátok be a lámpa elejét a kezetekkel, és nézzétek meg, mi változik. Tudtok erős és halvány köröket csinálni?",
+  "wow": "A mai LED-ek a legtöbb energiát fénnyé alakítják, ezért órákig fényesen égnek, és alig fogyasztanak elemet.",
+  "ask": "Milyen színű a fény a lámpátokból?",
+  "ask7": "Szerinted miért nem működik a lámpa, ha az elemet fordítva teszed be?",
+  "word": "elem",
+  "wordMeaning": "egy kis doboz, ami energiát tárol, hogy a lámpa fényt adhasson, amikor bekapcsoljuk."
+ },
+ "forParent": "Torches usually use an alkaline or lithium battery feeding a small incandescent bulb or, more commonly now, a white LED, with a reflector or lens shaping the beam. LEDs convert a much larger share of electrical energy into light than old filament bulbs, which waste most of it as heat.",
+ "model": "claude-haiku-5-5"
+}

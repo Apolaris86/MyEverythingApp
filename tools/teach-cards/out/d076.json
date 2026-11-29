@@ -1,0 +1,25 @@
+{
+ "emoji": "🌱",
+ "en": {
+  "question": "Is it okay to make mistakes?",
+  "explain": "Yes, making mistakes is a normal part of learning. When you try something new, you often get it wrong at first, and that's how your brain figures out what works. Mistakes are like clues that show you what to try next.",
+  "tryIt": "Ask each girl to draw a quick picture with their eyes closed, then open them and look. Talk about what was wobbly or funny, and say together, 'Mistakes help us learn!'",
+  "wow": "Scientists say that wrong answers can help your brain remember the right answer better later on. So a mistake can actually help you learn!",
+  "ask": "What is one mistake you made that turned out to be okay?",
+  "ask7": "Why do you think people who never try new things might not learn as much?",
+  "word": "mistake",
+  "wordMeaning": "something we do or say that isn't quite right, and that we can fix and learn from."
+ },
+ "hu": {
+  "question": "Szabad hibázni?",
+  "explain": "Igen, a hibázás természetes része a tanulásnak. Amikor valami újat próbálsz, elsőre gyakran nem sikerül, és így jön rá az agyad, mi működik. A hibák olyanok, mint a nyomok, amelyek megmutatják, mit érdemes legközelebb kipróbálni.",
+  "tryIt": "Kérjétek meg mindkét lányt, hogy csukott szemmel rajzoljon egy gyors képet, aztán nyissák ki a szemüket, és nézzétek meg. Beszélgessetek arról, mi lett furcsa vagy vicces, és mondjátok együtt: „A hibák segítenek tanulni!”",
+  "wow": "A tudósok szerint a rossz válaszok segíthetnek abban, hogy később jobban megjegyezd a helyeset. Tehát a hiba valójában segíthet a tanulásban!",
+  "ask": "Melyik hibád lett végül rendben?",
+  "ask7": "Szerinted miért tanulhat kevesebbet az, aki sosem próbál ki új dolgokat?",
+  "word": "hiba",
+  "wordMeaning": "olyan dolog, amit nem egészen jól csinálunk vagy mondunk, de ki tudjuk javítani, és tanulhatunk belőle."
+ },
+ "forParent": "Research on the 'hypercorrection effect' and productive failure suggests that errors followed by feedback can strengthen later learning, and a growth mindset framing (Dweck) encourages children to see mistakes as part of learning. The card keeps the message simple and warm for ages 6 and 7.",
+ "model": "claude-haiku-5-5"
+}

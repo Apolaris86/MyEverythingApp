@@ -1,0 +1,30 @@
+{
+ "emoji": "🧧",
+ "en": {
+  "question": "How do Chinese families get their home ready for Chinese New Year?",
+  "explain": "Before Chinese New Year, many families give their home a big clean to sweep away dust and any bad luck. Then they decorate with red, because red is the lucky colour. Red paper, lanterns and pictures help the home feel happy and ready for a fresh start.",
+  "tryIt": "Find 5 red things in your home, like a cup, a toy or a cushion. Count them out loud, then tidy one small corner with a little broom or your hands and say, 'Goodbye dust, hello luck!'",
+  "wow": "In Chinese, the word for bat sounds like the word for good fortune, so bats are a popular lucky picture for New Year decorations.",
+  "ask": "What red thing did you find first?",
+  "ask7": "Why do you think families clean before the New Year instead of after it?",
+  "word": "decorate",
+  "wordMeaning": "to make something look pretty with colours, pictures or decorations."
+ },
+ "hu": {
+  "question": "Hogyan készülnek a kínai családok a kínai újévre otthon?",
+  "explain": "A kínai újév előtt sok család nagytakarítást csinál, hogy a házból elsöpörje a port és a szerencsétlenséget. Utána pirossal díszítenek, mert a piros a szerencse színe. A piros papírok, a lampionok és a képek vidámmá és szerencsésszé teszik az otthont.",
+  "tryIt": "Keressetek 5 piros dolgot otthon, például egy poharat, egy játékot vagy egy párnát. Számoljátok meg hangosan, aztán takarítsatok ki egy kis sarkot egy kis seprűvel vagy kézzel, és mondjátok: Szia, por, szia, szerencse!",
+  "wow": "A kínai nyelvben a denevér szava úgy hangzik, mint a szerencse szava, ezért a denevér népszerű szerencsés kép az újévi díszeken.",
+  "ask": "Melyik piros dolgot találtátok meg először?",
+  "ask7": "Szerinted miért takarítanak a családok az újév előtt, és nem utána?",
+  "word": "díszít",
+  "wordMeaning": "szépé tesz valamit színekkel, képekkel vagy díszekkel."
+ },
+ "forParent": "Pre-New Year cleaning (sao chen) is traditional, and sweeping is avoided on New Year's Day so luck is not swept away. Red spring couplets (chunlian) go on doors on Lunar New Year's Eve; in 2027 Lunar New Year falls on 6 February, the Year of the Goat.",
+ "zh": {
+  "chars": "春联",
+  "pinyin": "chūnlián",
+  "meaning": "spring couplets: red paper strips with lucky wishes, pasted on both sides of the front door"
+ },
+ "model": "claude-haiku-5-5"
+}

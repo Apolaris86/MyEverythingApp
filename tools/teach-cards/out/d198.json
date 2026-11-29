@@ -1,0 +1,25 @@
+{
+ "emoji": "🌡️",
+ "en": {
+  "question": "How does a thermometer know how hot or cold it is?",
+  "explain": "Inside a thermometer is a thin tube with a little bit of liquid, usually coloured red or silver. When it gets warm, the liquid takes up more space and climbs up the tube. When it gets cold, it shrinks and goes down. The numbers on the side tell us how far it has moved.",
+  "tryIt": "Hold a cup of cold water from the tap with both hands for a few seconds, then touch a warm cup or a sunny patch of floor. Notice how your hands feel different. Then guess: which one would make a thermometer go up?",
+  "wow": "Some thermometers have no liquid at all. Digital ones use tiny sensors that change how electricity flows when the temperature changes.",
+  "ask": "Which thing did you feel was the warmest?",
+  "ask7": "Why do you think the liquid inside a thermometer needs a thin tube to climb up?",
+  "word": "thermometer",
+  "wordMeaning": "a tool that tells us how hot or cold something is."
+ },
+ "hu": {
+  "question": "Honnan tudja a hőmérő, hogy milyen meleg vagy hideg van?",
+  "explain": "A hőmérő belsejében egy vékony cső van, benne egy kis folyadék, ami általában piros vagy ezüstös. Ha melegszik, a folyadék több helyet foglal el, és felmegy a csőben. Ha hidegebb lesz, összehúzódik, és lejjebb megy. A cső oldalán lévő számok megmutatják, mennyit mozdult el.",
+  "tryIt": "Fogjátok két kezetekbe egy pohár hideg csapvizet pár másodpercig, aztán érintsétek meg egy meleg poharat vagy a napsütötte padlót. Figyeljétek meg, hogy a kezetek másképp érzi. Most tippeljetek: melyik tenné feljebb a hőmérőt?",
+  "wow": "Vannak olyan hőmérők, amelyekben egyáltalán nincs folyadék. A digitális hőmérőkben apró érzékelők vannak, amelyek a hőmérséklet változásával megváltoztatják az áram folyását.",
+  "ask": "Melyik dolgot éreztétek a legmelegebbnek?",
+  "ask7": "Szerinted miért kell a folyadéknak vékony csőben felmennie a hőmérőben?",
+  "word": "hőmérő",
+  "wordMeaning": "olyan eszköz, ami megmutatja, mennyire meleg vagy hideg valami."
+ },
+ "forParent": "Most, Australian winter, is a good time to talk about this, since the girls may notice the thermometer reading low in the mornings. Liquid thermometers (alcohol or mercury) work by thermal expansion, while digital ones use thermistors or similar sensors, and mercury thermometers are now rarely used because of their toxicity.",
+ "model": "claude-haiku-5-5"
+}

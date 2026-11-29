@@ -1,0 +1,25 @@
+{
+ "emoji": "❄️",
+ "en": {
+  "question": "Can we make our own snowfall inside a jar?",
+  "explain": "A snow globe is a jar of water with tiny bits floating inside. When you turn it upside down, the bits drift down like snow. The water slows them down, so they float gently, just like real snowflakes.",
+  "tryIt": "Fill a clean jar with cold tap water almost to the top. Add a spoonful of glitter and a few tiny plastic toys, then screw the lid on tight. Turn it upside down and watch the snow fall! For extra fun, glue a small toy to the inside of the lid first and let it dry for an hour.",
+  "wow": "Snow looks white, but each snowflake is actually clear ice. Its tiny ice edges bounce all the colours of light back to our eyes at once, so it looks white.",
+  "ask": "What would you put inside your snow globe?",
+  "ask7": "Why do you think the glitter floats down slowly in the water instead of dropping like a stone?",
+  "word": "snowflake",
+  "wordMeaning": "a tiny piece of ice that falls from the clouds when it is very cold."
+ },
+ "hu": {
+  "question": "Készíthetünk hógömböt egy befőttesüvegben?",
+  "explain": "A hógömb egy üveg víz, amiben apró szemcsék lebegnek. Amikor fejjel lefelé fordítjuk, a szemcsék lassan lehullanak, mint a hó. A víz lassítja őket, ezért szépen, finoman lebegnek, mint az igazi hópihék.",
+  "tryIt": "Töltsetek tele egy tiszta üveget hideg csapvízzel majdnem a tetejéig. Szórjatok bele egy kanál csillámport és pár apró játékot, aztán csavarjátok rá szorosan a tetejét. Fordítsátok fejjel lefelé, és nézzétek, hogyan esik a hó! Ha szeretnétek, ragasszatok egy kis játékot a tető belsejébe, és hagyjátok egy órát száradni.",
+  "wow": "A hópehely valójában átlátszó jég, de fehérnek látszik, mert apró jégszélei a fény minden színét egyszerre verik vissza a szemünkbe.",
+  "ask": "Mit tennétek a ti hógömbötökbe?",
+  "ask7": "Szerinted miért esik lassan a csillámpor a vízben, és miért nem zuhan le gyorsan, mint egy kő?",
+  "word": "hópehely",
+  "wordMeaning": "apró jégdarab, ami hideg időben a felhőkből hull le."
+ },
+ "forParent": "Glitter snow globes are a classic craft, and a drop of glycerin or dish soap can slow the glitter down. Use cold water, let the glue dry before sealing, and supervise the small toys. In Australia, snow only falls in alpine areas such as the Snowy Mountains and Victoria's high country, so this is a nice winter link.",
+ "model": "claude-haiku-5-5"
+}

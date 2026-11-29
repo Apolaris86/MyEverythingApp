@@ -1,0 +1,25 @@
+{
+ "emoji": "🎈",
+ "en": {
+  "question": "How do you think a giant hot air balloon can float up into the sky?",
+  "explain": "A hot air balloon is filled with air that has been heated by a burner. Warm air is lighter than cool air, so it rises, like a bubble floating up in a bath. When the pilot heats the air more, the balloon goes up, and when the air cools a little, it comes gently down.",
+  "tryIt": "Hold a tissue or a small paper bag, open at the bottom, over your head and watch it. Then try a balloon from the party box: blow it up and let go. Which way does the air rush?",
+  "wow": "A hot air balloon can rise to over 1,000 metres high, and the air inside can be around 100 degrees Celsius hotter than the air outside.",
+  "ask": "Would you like to ride in a hot air balloon? Where would you float to?",
+  "ask7": "Why do you think warm air rises while cold air sinks?",
+  "word": "lighter",
+  "wordMeaning": "not as heavy, so it can float up and away."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan tud egy óriási forró levegős léggömb felszállni az égbe?",
+  "explain": "A forró levegős léggömböt egy égő melegítette levegővel töltik meg. A meleg levegő könnyebb a hideg levegőnél, ezért felfelé száll, mint egy buborék a fürdővízben. Ha a pilóta jobban melegíti a levegőt, a léggömb emelkedik, ha pedig kicsit lehűl, lassan leereszkedik.",
+  "tryIt": "Tartsatok egy papírzsebkendőt vagy egy kis papírzacskót a fejetek fölé, az alját nyitva hagyva, és figyeljétek meg. Utána fújjatok fel egy lufit, engedjétek el, és nézzétek, merre szalad a levegő.",
+  "wow": "A forró levegős léggömb több mint 1000 méter magasra is felemelkedhet, a benne lévő levegő pedig akár 100 Celsius-fokkal is melegebb lehet, mint a környező levegő.",
+  "ask": "Szeretnétek egyszer léggömbön utazni? Hová szállnátok?",
+  "ask7": "Szerintetek miért száll felfelé a meleg levegő, a hideg pedig lefelé?",
+  "word": "könnyebb",
+  "wordMeaning": "nem olyan nehéz, ezért fel tud szállni és el tud úszni."
+ },
+ "forParent": "Hot air balloons work because heated air expands and becomes less dense than the cooler air around it, creating buoyant lift. Typical envelope temperatures reach roughly 100 °C above ambient, and flights commonly reach several hundred to over a thousand metres.",
+ "model": "claude-haiku-5-5"
+}

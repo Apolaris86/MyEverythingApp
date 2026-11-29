@@ -1,0 +1,30 @@
+{
+ "emoji": "🐉",
+ "en": {
+  "question": "How are Chinese dragons different from the dragons in European stories?",
+  "explain": "In many European stories, dragons are big, scary monsters with wings that breathe fire and guard gold. In Chinese stories, dragons are kind and wise. They have no wings, but they can fly through the clouds and make rain come. Chinese people even call themselves 'children of the dragon'.",
+  "tryIt": "Draw two dragons on paper, one like a European dragon with wings and spiky scales, and one like a Chinese dragon with a long, wiggly body and no wings. Then say which one you would like to meet!",
+  "wow": "Chinese dragons are linked with water and rain, so people held dragon dances in spring to ask for good rain for their crops.",
+  "ask": "Which dragon would you like to be friends with, and why?",
+  "ask7": "Why do you think people in China liked dragons that brought rain, while European stories often had dragons guarding treasure?",
+  "word": "dragon",
+  "wordMeaning": "a big, made-up animal from stories, and in China it is a friendly and lucky creature."
+ },
+ "hu": {
+  "question": "Miben különböznek a kínai sárkányok az európai mesék sárkányaitól?",
+  "explain": "Sok európai mesében a sárkányok nagy, ijesztő szörnyek, szárnyuk van, tüzet fújnak, és aranyat őriznek. A kínai mesékben a sárkányok kedvesek és bölcsek. Nincs szárnyuk, mégis tudnak repülni a felhők között, és esőt hoznak. A kínaiak még azt is mondják magukra, hogy a sárkány gyermekei.",
+  "tryIt": "Rajzoljatok két sárkányt papírra: egy európait szárnyakkal és tüskés pikkelyekkel, és egy kínait hosszú, kanyargós testtel, szárnyak nélkül. Aztán mondjátok el, melyikkel szeretnétek találkozni!",
+  "wow": "A kínai sárkányok a vízhez és az esőhöz kötődnek, ezért az emberek tavasszal sárkánytáncot jártak, hogy jó eső legyen a termésre.",
+  "ask": "Melyik sárkánnyal lennél szívesen barátságban, és miért?",
+  "ask7": "Szerinted miért szerették a kínaiak az esőt hozó sárkányokat, míg az európai mesékben a sárkányok gyakran kincset őriznek?",
+  "word": "sárkány",
+  "wordMeaning": "egy nagy, kitalált állat a mesékből, Kínában pedig barátságos és szerencsét hozó lény."
+ },
+ "forParent": "In Chinese tradition, dragons are symbols of good luck, power and rain, linked to rivers and seas and to the emperor, and are celebrated in Lunar New Year dragon dances. European dragons, especially in medieval legends, were often hostile creatures guarding treasure and were slain by heroes.",
+ "zh": {
+  "chars": "龙",
+  "pinyin": "lóng",
+  "meaning": "dragon"
+ },
+ "model": "claude-haiku-5-5"
+}

@@ -1,0 +1,25 @@
+{
+ "emoji": "🦅",
+ "en": {
+  "question": "How can an eagle spot a tiny mouse from way up in the sky?",
+  "explain": "An eagle's eyes are very big for its head, and they have lots of tiny light-catching cells at the back. These cells help it see small details from far away. Eagles also have a special pit in each eye that zooms in, a bit like binoculars.",
+  "tryIt": "Hold one finger out at arm's length and look at it with one eye, then the other. Now slowly move it far away across the room and see how small and blurry it gets. Eagles have sharper eyes than us, so they can see small things far away.",
+  "wow": "An eagle can see a rabbit from more than 3 kilometres up in the air. That is about as far as it is from our house to the shops, and more!",
+  "ask": "If you were an eagle, what would you look for first?",
+  "ask7": "Why do you think a hunting bird needs such sharp eyes, but a wombat that digs underground might not?",
+  "word": "eagle",
+  "wordMeaning": "a big, strong bird with excellent eyesight that hunts from the sky."
+ },
+ "hu": {
+  "question": "Hogyan lát a sas ilyen messzire, és hogyan veszi észre a kis egeret magasan az égen?",
+  "explain": "A sas szeme nagy a fejéhez képest, és a szemének hátsó részében nagyon sok apró fénykereső sejt van. Ezek segítenek neki apró részleteket is meglátni messziről. A sasnak a szemében van egy különleges gödör is, ami úgy nagyít, mint egy távcső.",
+  "tryIt": "Tartsatok ki egy ujjat karnyújtásnyira, és nézzetek rá először az egyik, majd a másik szemmel. Most lassan vigyétek távolabb a szobában, és figyeljétek, hogyan lesz egyre kisebb és homályosabb. A sasok szeme élesebb, mint a miénk, ezért messzire is látnak.",
+  "wow": "A sas akár 3 kilométer magasról is meglát egy nyulat a földön. Ez nagyjából olyan messze van, mint a házunktól a boltig, sőt még messzebb!",
+  "ask": "Ha sas lennél, mit keresnél elsőnek?",
+  "ask7": "Szerinted miért kell egy vadászó madárnak ilyen éles szem, de egy föld alatt ásó vombatnak talán nem?",
+  "word": "sas",
+  "wordMeaning": "egy nagy, erős madár, amelynek kiváló a látása, és az égből vadászik."
+ },
+ "forParent": "Eagles have roughly four to five times human visual acuity thanks to a dense packing of cone cells and a deep central fovea; their second fovea gives sharp side vision. Wedge-tailed eagles, common in Australia, can spot prey from very high altitude, though the 3 km figure is an approximate, commonly cited estimate.",
+ "model": "claude-haiku-5-5"
+}

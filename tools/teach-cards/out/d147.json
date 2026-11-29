@@ -1,0 +1,25 @@
+{
+ "emoji": "🦇",
+ "en": {
+  "question": "How do you think bats find their way around in the dark?",
+  "explain": "Bats mostly fly at night, when it is very dark. They make tiny squeaks that are too high for us to hear. The squeaks bounce off things around them, and the echoes come back to their ears. From the echoes, the bat knows where trees, walls and bugs are.",
+  "tryIt": "Clap your hands once, then listen for the clap coming back from a wall or a cupboard. Try it with your eyes closed and tell me where you think the wall is.",
+  "wow": "Some bats can catch a moth in the dark just by listening to its wings. Their squeaks can be louder than a smoke alarm, but they are too high for us to hear.",
+  "ask": "Would you rather fly at night or sleep at night?",
+  "ask7": "Why do you think it helps a bat to make its squeaks very quick and very high?",
+  "word": "echo",
+  "wordMeaning": "a sound that bounces back to you after it hits something."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan találják meg a denevérek az utat a sötétben?",
+  "explain": "A denevérek többnyire éjszaka repülnek, amikor nagyon sötét van. Olyan apró csipogásokat adnak ki, amiket mi nem hallunk, mert túl magasak. A csipogás visszapattan a körülöttük lévő dolgokról, és a visszhang visszajut a füleikbe. A visszhangból a denevér tudja, hol van a fa, a fal és a rovar.",
+  "tryIt": "Tapsoljatok egyet, aztán figyeljetek, hogyan jön vissza a taps a falról vagy a szekrényből. Próbáljátok csukott szemmel is, és mondjátok meg, szerintetek hol van a fal.",
+  "wow": "Egyes denevérek a sötétben is el tudnak kapni egy lepkét, csak a szárnyának hangjából. Csipogásuk hangosabb lehet, mint egy füstjelző, mégsem halljuk, mert túl magas.",
+  "ask": "Melyik lenne jobb: éjjel repülni vagy éjjel aludni?",
+  "ask7": "Szerintetek miért jó a denevérnek, hogy a csipogása nagyon gyors és nagyon magas?",
+  "word": "visszhang",
+  "wordMeaning": "olyan hang, ami visszapattan hozzánk, miután valaminek nekiütközött."
+ },
+ "forParent": "Microbats, which are common in Australia, use echolocation by emitting ultrasonic calls and reading the returning echoes, while flying foxes (megabats) mostly navigate by sight and smell. Many Australian microbats eat insects and can catch them mid-air using sound alone.",
+ "model": "claude-haiku-5-5"
+}

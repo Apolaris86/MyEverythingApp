@@ -1,0 +1,25 @@
+{
+ "emoji": "🚽",
+ "en": {
+  "question": "Where does the water go when we flush the toilet?",
+  "explain": "When you flush, the water and waste go down a pipe under the ground. The pipe carries it to a big treatment plant, where workers clean the water. Then the clean water goes back into rivers and the sea, or gets used again.",
+  "tryIt": "Get a cup of water and a small spoonful of sand or dirt. Pour them into a clear bowl, stir, and watch. Then let it sit for a minute and see how the dirt sinks to the bottom.",
+  "wow": "In big treatment plants, bacteria, which are tiny living helpers too small to see, eat up the dirty bits in the water.",
+  "ask": "What do you think happens to the dirt in the bowl when it settles?",
+  "ask7": "Why do you think we shouldn't flush things like wipes or toys down the toilet?",
+  "word": "treatment plant",
+  "wordMeaning": "a special place where dirty water is cleaned so it is safe to use again."
+ },
+ "hu": {
+  "question": "Hová megy a víz, amikor leöblítjük a WC-t?",
+  "explain": "Amikor leöblítünk, a víz és a szennyeződés egy cső mentén a föld alatt utazik. A cső egy nagy tisztítótelepre viszi, ahol a dolgozók megtisztítják a vizet. Utána a tiszta víz visszakerül a folyókba és a tengerbe, vagy újra felhasználják.",
+  "tryIt": "Vegyetek egy pohár vizet és egy kevés homokot vagy földet. Öntsétek egy átlátszó tálba, keverjétek meg, és nézzétek. Aztán hagyjátok állni egy percig, és figyeljétek, hogyan süllyed le a piszok az aljára.",
+  "wow": "A nagy tisztítótelepeken baktériumok, vagyis apró élő segítők, amelyeket nem látunk, megeszik a piszkos részeket a vízből.",
+  "ask": "Szerinted mi történik a tálban lévő piszokkal, amikor leül?",
+  "ask7": "Szerinted miért nem szabad WC-be dobni a nedves törlőkendőt vagy a játékokat?",
+  "word": "tisztítótelep",
+  "wordMeaning": "olyan különleges hely, ahol a piszkos vizet megtisztítják, hogy újra biztonságosan lehessen használni."
+ },
+ "forParent": "In Australia most wastewater goes through screening, settling, biological treatment and disinfection before release or reuse, and wipes and other non-flushables cause blockages in sewers.",
+ "model": "claude-haiku-5-5"
+}

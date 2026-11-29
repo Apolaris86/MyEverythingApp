@@ -1,0 +1,25 @@
+{
+ "emoji": "🗣️",
+ "en": {
+  "question": "Why do some people speak two languages, like Dad, Mum and us?",
+  "explain": "Lots of children learn two languages at the same time, just like you. Some families speak one language at home and another language at school or outside. Your brain is clever and can keep both languages in different boxes.",
+  "tryIt": "Say 'hello' in English, then in Hungarian (Szia!), then in Chinese (Mum, can you say it?). Which one do you say most often? Clap once for each language you know.",
+  "wow": "Babies can tell apart the sounds of every language in the world, but by about one year old their brains start to focus on the sounds they hear most.",
+  "ask": "Which language do you like to speak with Nagymama or your friends?",
+  "ask7": "Why do you think it helps to know more than one language when you travel or make new friends?",
+  "word": "bilingual",
+  "wordMeaning": "knowing and using two languages."
+ },
+ "hu": {
+  "question": "Miért beszél néhány ember két nyelven, mint mi?",
+  "explain": "Sok gyerek egyszerre tanul két nyelvet, ahogy ti is. Néhány családban otthon az egyik nyelven beszélnek, az iskolában vagy az utcán pedig a másikon. Az agyatok nagyon ügyes, és mindkét nyelvet külön dobozokba tudja tenni.",
+  "tryIt": "Mondjátok ki angolul a 'hello'-t, aztán magyarul (Szia!), aztán kínaiul (Anyu, te is mondd meg!). Melyiket mondjátok a leggyakrabban? Minden nyelvre egyszer tapsoljatok!",
+  "wow": "A babák már meg tudják különböztetni a világ összes nyelvének hangjait, de egyéves korukra az agyuk arra kezd összpontosítani, amit a legtöbbet hallják.",
+  "ask": "Melyik nyelven szeretsz beszélni a nagymamával vagy a barátaiddal?",
+  "ask7": "Szerinted miért segít, ha több nyelvet tudunk utazáskor vagy új barátok keresésekor?",
+  "word": "kétnyelvű",
+  "wordMeaning": "olyan ember, aki két nyelven tud beszélni és használ."
+ },
+ "forParent": "Children raised with two languages are not confused; they typically separate them and gradually build each one, with exposure to each language and consistent contexts mattering more than strict rules. Mixing words within a sentence is a normal stage and not a sign of delay.",
+ "model": "claude-haiku-5-5"
+}

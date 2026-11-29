@@ -1,0 +1,25 @@
+{
+ "emoji": "💦",
+ "en": {
+  "question": "How does your body keep cool when it gets really hot in summer?",
+  "explain": "Your body has tiny sweat holes all over your skin. When you get hot, your body makes sweat, which is water that comes out onto your skin. As the sweat dries, it takes heat away from you, so you feel cooler.",
+  "tryIt": "Put a few drops of water on the back of your hand and blow on it gently. Feel how cold it gets as it dries. Then try it on the other hand without blowing and compare.",
+  "wow": "Your body can make up to a litre or more of sweat in one hot day when you are very active, and it helps keep your inside temperature at about 37 degrees.",
+  "ask": "What did your hand feel like when the water dried?",
+  "ask7": "Why do you think you feel cooler after a swim on a hot Australian day?",
+  "word": "sweat",
+  "wordMeaning": "the watery liquid your body makes to help you cool down."
+ },
+ "hu": {
+  "question": "Hogyan hűti le magát a tested, amikor nyáron nagyon meleg van?",
+  "explain": "A bőrödön apró izzadólyukak vannak. Amikor melegetek lesz, a tested izzadságot termel, ami víz, és kijön a bőrödre. Ahogy az izzadság megszárad, elviszi a meleget tőled, ezért hűvösebbnek érzed magad.",
+  "tryIt": "Cseppentsetek pár csepp vizet a kézhátatokra, és finoman fújjátok meg. Figyeljétek meg, milyen hideg lesz, ahogy megszárad. Aztán próbáljátok ki a másik kézzel fújás nélkül, és hasonlítsátok össze.",
+  "wow": "Egy nagyon meleg napon, ha sokat mozogsz, a tested akár egy liter vagy még több izzadságot is termelhet, és így a belső hőmérsékleted körülbelül 37 fokon marad.",
+  "ask": "Milyen volt a kezed érzése, amikor a víz megszáradt?",
+  "ask7": "Szerinted miért érzed magad hűvösebbnek egy úszás után egy forró ausztrál napon?",
+  "word": "izzadság",
+  "wordMeaning": "az a vizes folyadék, amit a tested termel, hogy lehűljön."
+ },
+ "forParent": "Sweating cools the body through evaporation, which uses heat from the skin; the body also widens blood vessels near the skin to release heat. A 37 degree core temperature is normal, and sweat output varies a lot with activity and humidity.",
+ "model": "claude-haiku-5-5"
+}

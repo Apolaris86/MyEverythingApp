@@ -1,0 +1,25 @@
+{
+ "emoji": "🌿",
+ "en": {
+  "question": "Why do Australians remember people on Anzac Day?",
+  "explain": "Anzac Day is on 25 April. It is a day to remember the people who went to war and the ones who never came home. Many families, like ours, can wear a red poppy or go to a dawn service to say thank you and remember them quietly.",
+  "tryIt": "Stand up together and stay very quiet for one whole minute, like at a dawn service. Then each say one thing you are thankful for about someone you love.",
+  "wow": "Anzac Day started in 1916, one year after the Gallipoli landing in Turkey. Some people still gather at sunrise on 25 April every year, all over Australia.",
+  "ask": "How did it feel to be quiet for one minute?",
+  "ask7": "Why do you think people hold a quiet moment instead of a party when they remember someone?",
+  "word": "remember",
+  "wordMeaning": "to keep someone or something in your mind, so you think of them again."
+ },
+ "hu": {
+  "question": "Miért emlékeznek az ausztrálok az emberekre Anzac-napon?",
+  "explain": "Anzac-nap április 25-én van. Ez a nap arról szól, hogy emlékezünk azokra, akik háborúba mentek, és azokra is, akik nem jöttek haza. Sok család, mint a mienk, piros mákvirágot visel, vagy hajnali megemlékezésre megy, hogy csendben köszönetet mondjon és emlékezzen.",
+  "tryIt": "Álljatok fel együtt, és maradjatok nagyon csendben egy egész percig, mint egy hajnali megemlékezésen. Utána mindegyikőtök mondjon egy dolgot, amiért hálás valakinek, akit szerettek.",
+  "wow": "Az Anzac-napot 1916-ban kezdték el megtartani, egy évvel a gallipoli partraszállás után Törökországban. Ma is sokan gyűlnek össze napfelkeltekor április 25-én, szerte Ausztráliában.",
+  "ask": "Milyen volt egy percig csendben lenni?",
+  "ask7": "Szerinted miért tartanak az emberek csendes pillanatot, és nem bulit, amikor valakire emlékeznek?",
+  "word": "emlékezni",
+  "wordMeaning": "valakit vagy valamit gondolatban megtartani, hogy újra eszünkbe jusson."
+ },
+ "forParent": "Anzac Day, 25 April, commemorates Australian and New Zealand Army Corps soldiers, first honoured after the 1915 Gallipoli campaign, with the first dawn service held in 1923 and the first anniversary marked in 1916. Keep it gentle for young children, focusing on gratitude and quiet remembrance rather than war details.",
+ "model": "claude-haiku-5-5"
+}

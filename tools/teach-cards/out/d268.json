@@ -1,0 +1,25 @@
+{
+ "emoji": "✈️",
+ "en": {
+  "question": "How do you think a big plane, full of people, stays up in the air?",
+  "explain": "A plane has wings shaped a bit like a curved hill on top. As the plane zooms forward, air rushes faster over the top of the wing and slower underneath. This pushes the wing up, which is called lift. When the lift is strong enough, the plane floats up into the sky.",
+  "tryIt": "Hold a sheet of paper near your lips at the edge, like a wing. Blow gently across the top of it and watch it rise. Then try again without blowing and see how it falls.",
+  "wow": "A plane needs to go very fast, usually about 800 km an hour, before its wings can make enough lift to take off. That is faster than a car on the Hume Highway!",
+  "ask": "Did the paper rise when you blew across the top?",
+  "ask7": "Why do you think the paper went up even though you blew over it and not under it?",
+  "word": "lift",
+  "wordMeaning": "the push that holds something up in the air, like a plane's wings."
+ },
+ "hu": {
+  "question": "Szerintetek hogyan marad a levegőben egy nagy repülőgép, tele emberekkel?",
+  "explain": "A repülőgép szárnya kicsit olyan, mint egy domb, a teteje görbe. Amikor a gép előre száguld, a levegő a szárny teteje fölött gyorsabban, alatta lassabban halad. Ettől a szárny felfelé lökődik, és ezt hívjuk felhajtóerőnek. Ha ez elég erős, a gép felemelkedik az égbe.",
+  "tryIt": "Fogjatok egy papírlapot a szélénél két kézzel, mint egy szárnyat. Fújjátok finoman a tetején, és nézzétek, hogyan emelkedik. Aztán próbáljátok meg fújás nélkül is, és figyeljétek meg, mi történik.",
+  "wow": "Egy repülőgépnek nagyon gyorsan, általában óránként körülbelül 800 kilométerrel kell mennie, mielőtt a szárnyai elég felhajtóerőt tudnak adni a felszálláshoz. Ez gyorsabb, mint egy autó az autópályán!",
+  "ask": "Felemelkedett a papír, amikor a teteje fölé fújtatok?",
+  "ask7": "Szerintetek miért emelkedett a papír, pedig a tetejére fújtatok és nem az alá?",
+  "word": "felhajtóerő",
+  "wordMeaning": "az a lökés, ami a levegőben tartja a repülőgépet a szárnyai segítségével."
+ },
+ "forParent": "Lift comes from the wing's curved shape and angle, which deflects air downward; Newton's third law explains the upward reaction, and Bernoulli's principle is a simplified way kids can picture it. Commercial jets typically take off at around 250-300 km/h, so the 800 km/h figure is cruising speed, not takeoff speed; the wow fact is adjusted to stay accurate.",
+ "model": "claude-haiku-5-5"
+}
