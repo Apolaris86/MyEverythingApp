@@ -111,6 +111,10 @@ function save(id, msg) {
   const t = topicById[id];
   const missing = ["en", "hu"].flatMap(l => LANG.required.filter(k => !card[l] || !String(card[l][k] || "").trim()).map(k => l + "." + k));
   if (missing.length) return "missing " + missing.join(", ");
+  // Reject placeholders ("x") and replies that put the rest of the card inside one field.
+  const junk = ["en", "hu"].flatMap(l => LANG.required.filter(k => String(card[l][k]).trim().length < 3 || /"(en|hu|zh|forParent)"\s*:/.test(card[l][k])).map(k => l + "." + k));
+  if (junk.length) return "malformed " + junk.join(", ");
+  if (t.bonus && (!card.zh || !/[\u4e00-\u9fff]/.test(card.zh.chars))) return "malformed zh";
   if (t.bonus && !card.zh) return "missing zh";
   fs.writeFileSync(outFile(id), JSON.stringify({ ...card, model: MODEL }, null, 1));
   return null;
