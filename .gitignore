@@ -1,2 +1,4 @@
 dist/
 year-of-knowing-*.tgz
+tools/yok-lessons/node_modules/
+lessons/yok/.last-batch

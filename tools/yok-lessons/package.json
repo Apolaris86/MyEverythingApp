@@ -1,0 +1,14 @@
+{
+  "name": "yok-lessons",
+  "private": true,
+  "type": "module",
+  "description": "One-off generator for the Year of Knowing lessons (lessons/yok/*.md). Uses the Anthropic Message Batches API.",
+  "scripts": {
+    "sample": "node generate.mjs sample",
+    "batch": "node generate.mjs batch"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "year-of-knowing": "file:../../year-of-knowing-1.0.0.tgz"
+  }
+}

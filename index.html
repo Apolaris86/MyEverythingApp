@@ -1635,7 +1635,19 @@ async function yokFlush(){
 }
 
 // Lessons are generated on the relay (POST /api/yok-lesson); the browser only sends the day and its Supabase login.
+// Pregenerated lessons ship with the site (lessons/yok/<month>-<day>.md, made once by tools/yok-lessons),
+// so reading costs nothing and needs no login. The relay only fills in a lesson that isn't there yet.
+async function yokPregenerated(monthIndex, dayIndex){
+  try{
+    const r = await fetch("lessons/yok/" + monthIndex + "-" + dayIndex + ".md", { cache:"no-cache" });
+    if(!r.ok) return null;
+    const text = (await r.text()).trim();
+    return text && !/^\s*</.test(text) ? text : null; // ignore an HTML error page
+  }catch(e){ return null; }
+}
 async function yokGenerate({ monthIndex, dayIndex }){
+  const ready = await yokPregenerated(monthIndex, dayIndex);
+  if(ready) return ready;
   if(!relayBase()) throw new Error("Set the price source address in Settings first");
   const session = sync.client && (await sync.client.auth.getSession()).data.session;
   if(!session) throw new Error("Sign in under Settings to generate lessons");
@@ -1674,7 +1686,7 @@ function renderLearn(){
   view.innerHTML = '<div class="page wide"><div class="page-head"><div><h1>Learn</h1><p class="muted">The Year of Knowing: 12 subjects, 336 study days, one deep-dive lesson a day.</p></div>'+
     (YOK ? '<span class="pill">'+(sync.user ? 'Synced to your account' : 'Saved on this device')+'</span>' : '')+'</div>'+
     (!YOK ? '<div class="empty">Learn works on the website and in the app: <b>apolaris86.github.io/MyEverythingApp</b>. This preview can’t load it.</div>' :
-     !sync.user ? '<div class="card signin-card"><div><b>Sign in to generate lessons and sync your progress</b><div class="muted" style="font-size:.85rem">You can tick days without signing in; they’re kept on this device and upload when you sign in.</div></div><button class="btn primary small" type="button" data-action="open-settings">Sign in</button></div>' : '')+
+     !sync.user ? '<div class="card signin-card"><div><b>Sign in to sync your progress across devices</b><div class="muted" style="font-size:.85rem">Lessons work without signing in. Ticks are kept on this device and upload when you sign in.</div></div><button class="btn primary small" type="button" data-action="open-settings">Sign in</button></div>' : '')+
   '</div>';
   if(YOK){
     if(!learnHost.querySelector(".yok-slot")) learnHost.innerHTML = '<div class="page wide"><div class="yok-slot"></div></div>';
