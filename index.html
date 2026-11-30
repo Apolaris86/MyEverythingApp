@@ -821,13 +821,19 @@ state.pf.portfolios = {investment: state.pf.portfolios.investment || []}; state.
 const PF_UPDATES = [{ id:"2026-11-30", set:{AIPO:160, NVDA:60, NVO:25}, add:[
   ["AVGO","Broadcom Inc.",15,"Stock","Technology","United States"],
   ["PTY","PIMCO Corporate & Income Opportunity Fund",100,"Fund","Bonds","United States"],
-  ["SOXX","iShares Semiconductor ETF",10,"ETF","Technology","United States"]] }];
+  ["SOXX","iShares Semiconductor ETF",10,"ETF","Technology","United States"]] },
+  { id:"2026-11-30-cost", avg:{AAPL:199.32, ADBE:429.00, AIPO:27.1775, AMZN:147.7633, AVGO:330.00, BOTZ:29.37, BXSL:26.1357, CELH:38.8983,
+    CPRT:46.151, CRM:207.50, DIS:85.4775, ELV:327.676, FTNT:82.50, GOOGL:161.1596, GXC:74.7905, IGV:78.00, MCD:259.86, META:223.2997,
+    MSFT:299.3759, NLR:135.00, NOW:116.4475, NUKZ:58.00, NVDA:129.6091, NVO:57.00, PANW:169.7275, PBDC:31.9358, PTY:10.82, SHLD:51.51,
+    SOXX:130.00, SPCX:146.18, TCEHY:72.5875, TLT:90.66, TMO:407.592, TSLA:202.1678, UNH:322.7587, V:244.4119, VBK:257.00, VEEV:190.225,
+    WM:200.00, XPEV:19.81} }];
 function pfApplyUpdates(pf){
   const list = pf.portfolios.investment; pf.updates = pf.updates || {}; let changed = false;
   PF_UPDATES.forEach(u => {
     if(pf.updates[u.id]) return;
-    Object.entries(u.set).forEach(([sym, n]) => { const h = list.find(x => x.symbol===sym); if(h) h.shares = n; });
-    u.add.forEach(a => { const h = list.find(x => x.symbol===a[0]); if(h) h.shares = a[2]; else list.push({id:uid(), symbol:a[0], name:a[1], shares:a[2], avg:0, avgFromPrice:true, type:a[3], sector:a[4], country:a[5]}); });
+    Object.entries(u.set || {}).forEach(([sym, n]) => { const h = list.find(x => x.symbol===sym); if(h) h.shares = n; });
+    Object.entries(u.avg || {}).forEach(([sym, v]) => { const h = list.find(x => x.symbol===sym); if(h){ h.avg = v; delete h.avgFromPrice; } });
+    (u.add || []).forEach(a => { const h = list.find(x => x.symbol===a[0]); if(h) h.shares = a[2]; else list.push({id:uid(), symbol:a[0], name:a[1], shares:a[2], avg:0, avgFromPrice:true, type:a[3], sector:a[4], country:a[5]}); });
     pf.updates[u.id] = true; changed = true;
   });
   return changed;
