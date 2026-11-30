@@ -816,9 +816,26 @@ function seedQuotes(){
 state.pf = store.get("pf", null) || seedPortfolio();
 // Single investment portfolio: Trading was removed.
 state.pf.portfolios = {investment: state.pf.portfolios.investment || []}; state.pf.active = "investment";
+// One-time holding updates from broker screenshots. Each runs once per portfolio (the flag syncs with it).
+// New holdings start with avg = live price (avgFromPrice) until the real average cost is entered.
+const PF_UPDATES = [{ id:"2026-11-30", set:{AIPO:160, NVDA:60, NVO:25}, add:[
+  ["AVGO","Broadcom Inc.",15,"Stock","Technology","United States"],
+  ["PTY","PIMCO Corporate & Income Opportunity Fund",100,"Fund","Bonds","United States"],
+  ["SOXX","iShares Semiconductor ETF",10,"ETF","Technology","United States"]] }];
+function pfApplyUpdates(pf){
+  const list = pf.portfolios.investment; pf.updates = pf.updates || {}; let changed = false;
+  PF_UPDATES.forEach(u => {
+    if(pf.updates[u.id]) return;
+    Object.entries(u.set).forEach(([sym, n]) => { const h = list.find(x => x.symbol===sym); if(h) h.shares = n; });
+    u.add.forEach(a => { const h = list.find(x => x.symbol===a[0]); if(h) h.shares = a[2]; else list.push({id:uid(), symbol:a[0], name:a[1], shares:a[2], avg:0, avgFromPrice:true, type:a[3], sector:a[4], country:a[5]}); });
+    pf.updates[u.id] = true; changed = true;
+  });
+  return changed;
+}
 state.quotes = store.get("quotes", null) || seedQuotes();
 state.fx = store.get("fx", null) || {aud:SNAP_AUD, src:"snapshot"};
 state.hist = {};
+const pfUpdatedAtLoad = pfApplyUpdates(state.pf);
 store.set("pf", state.pf); store.set("quotes", state.quotes);
 
 const pfHoldings = () => state.pf.portfolios[state.pf.active] || [];
@@ -881,6 +898,7 @@ function applyQuote(o, src){
   const q = state.quotes[o.symbol] || (state.quotes[o.symbol] = {});
   Object.assign(q, {price:o.price, change:o.change ?? q.change ?? 0, dp:o.dp ?? q.dp ?? 0, prev:o.prev ?? q.prev, ts:Date.now(), src});
   if(o.name) Object.values(state.pf.portfolios).flat().forEach(h => { if(h.symbol===o.symbol && !h.name) h.name = o.name; });
+  Object.values(state.pf.portfolios).flat().forEach(h => { if(h.symbol===o.symbol && h.avgFromPrice && o.price > 0){ h.avg = o.price; delete h.avgFromPrice; save("pf"); } });
 }
 function normCandles(arr){
   if(!Array.isArray(arr)) return [];
@@ -1271,6 +1289,7 @@ const SB_URL = "https://hnptfejxbxvqhdmyzpig.supabase.co";
 const SB_KEY = "sb_publishable_J5f2Xt6vI2jhW3lpfa2DbQ_HC7QItjj"; // publishable key: safe in the browser, data is protected by Row Level Security
 const SYNC_KEYS = ["todos", "training", "pf", "settings"];
 const sync = { client:null, user:null, status:"off", msg:"", last:0, meta: store.get("syncmeta", {}), dirty:new Set(), timer:null, pulling:false };
+if(pfUpdatedAtLoad) markDirty("pf"); // upload the one-time holding update once signed in
 // meta[key] = {local: ms of last change on this device, pushed: value of local when last uploaded, remote: updated_at last seen}; meta.__linked = user id this device's data belongs to
 
 function syncData(k){
@@ -1315,6 +1334,7 @@ function applyRemote(k, data){
   if(k==="training"){ state.training.done = state.training.done || {}; state.training.gear = state.training.gear || {}; state.training.moves = state.training.moves || {}; state.training.skipped = state.training.skipped || {}; state.training.teach = state.training.teach || { done:{} }; }
   if(k==="pf"){ state.pf.portfolios = {investment: (state.pf.portfolios && state.pf.portfolios.investment) || []}; state.pf.active = "investment"; }
   store.set(k, state[k]);
+  if(k==="pf" && pfApplyUpdates(state.pf)) save("pf");
 }
 
 async function pullAll(){
@@ -2254,7 +2274,7 @@ document.addEventListener("submit", e => {
   } else if(f.id==="holding-edit-form"){
     const h = pfHoldings().find(x=>x.id===f.dataset.id), sh = parseFloat(document.getElementById("he-shares").value), av = parseFloat(document.getElementById("he-avg").value);
     if(!h || !(sh>0) || !(av>=0)) return;
-    h.shares = sh; h.avg = av; state.ui.editHolding = null; save("pf"); render(); toast(h.symbol+" updated");
+    h.shares = sh; h.avg = av; delete h.avgFromPrice; state.ui.editHolding = null; save("pf"); render(); toast(h.symbol+" updated");
   } else if(f.id==="holding-form"){
     const sym = document.getElementById("ah-sym").value.trim().toUpperCase(), sh = parseFloat(document.getElementById("ah-shares").value), av = parseFloat(document.getElementById("ah-avg").value);
     if(!/^\^?[A-Z0-9][A-Z0-9.\-=]{0,14}$/.test(sym)){ toast("Enter a ticker like AAPL or D05.SI"); return; }
