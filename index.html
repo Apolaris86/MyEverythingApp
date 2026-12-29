@@ -826,13 +826,15 @@ const PF_UPDATES = [{ id:"2026-11-30", set:{AIPO:160, NVDA:60, NVO:25}, add:[
     CPRT:46.151, CRM:207.50, DIS:85.4775, ELV:327.676, FTNT:82.50, GOOGL:161.1596, GXC:74.7905, IGV:78.00, MCD:259.86, META:223.2997,
     MSFT:299.3759, NLR:135.00, NOW:116.4475, NUKZ:58.00, NVDA:129.6091, NVO:57.00, PANW:169.7275, PBDC:31.9358, PTY:10.82, SHLD:51.51,
     SOXX:130.00, SPCX:146.18, TCEHY:72.5875, TLT:90.66, TMO:407.592, TSLA:202.1678, UNH:322.7587, V:244.4119, VBK:257.00, VEEV:190.225,
-    WM:200.00, XPEV:19.81} }];
+    WM:200.00, XPEV:19.81} },
+  { id:"2026-12-29-sold", set:{AVGO:5, GXC:215.4344}, avg:{GXC:74.8087}, remove:["ADBE","CELH","DIS","NUKZ","PTY","TCEHY","XPEV"] }];
 function pfApplyUpdates(pf){
   const list = pf.portfolios.investment; pf.updates = pf.updates || {}; let changed = false;
   PF_UPDATES.forEach(u => {
     if(pf.updates[u.id]) return;
     Object.entries(u.set || {}).forEach(([sym, n]) => { const h = list.find(x => x.symbol===sym); if(h) h.shares = n; });
     Object.entries(u.avg || {}).forEach(([sym, v]) => { const h = list.find(x => x.symbol===sym); if(h){ h.avg = v; delete h.avgFromPrice; } });
+    if(u.remove){ const keep = list.filter(h => !u.remove.includes(h.symbol)); list.length = 0; list.push(...keep); } // sold: drop in place
     (u.add || []).forEach(a => { const h = list.find(x => x.symbol===a[0]); if(h) h.shares = a[2]; else list.push({id:uid(), symbol:a[0], name:a[1], shares:a[2], avg:0, avgFromPrice:true, type:a[3], sector:a[4], country:a[5]}); });
     pf.updates[u.id] = true; changed = true;
   });
